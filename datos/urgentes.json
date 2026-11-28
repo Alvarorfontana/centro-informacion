@@ -1,23 +1,21 @@
 {
- "generado": "2026-11-28T17:13:50+00:00",
+ "generado": "2026-11-28T17:50:17+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "Tribunal del Mar rechaza pedido de Argentina de frenar proyecto petrolero en Islas Malvinas",
-   "n_medios": 7,
+   "n_medios": 6,
    "paises": [
     "Argentina",
     "España",
     "Francia",
-    "Reino Unido",
     "Rusia"
    ],
    "region": null,
    "tema": "Geopolítica",
    "ejes": [
-    "internacional",
-    "politica"
+    "internacional"
    ],
    "desde": "2026-11-28T17:13:50+00:00",
    "avisado": false,
@@ -97,47 +95,6 @@
      "url": "https://noticiasargentinas.com/espectaculos/murio-un-reconocido-periodista-y-cronista-de-tn_a6b0ae9f22650c851d70e1306",
      "medio": "Noticias Argentinas",
      "fecha": "2026-11-28T14:53:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Quirno tras el fallo por los recursos de Malvinas: “El Tribunal reconoció la disputa de la soberanía, eso es un triunfo\"",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Energía",
-   "ejes": [
-    "energia",
-    "politica"
-   ],
-   "desde": "2026-11-28T17:13:50+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Petróleo en Malvinas: Quirno destacó el reconocimiento de la disputa de soberanía tras el fallo del Tribunal del Mar",
-     "url": "https://www.rionegro.com.ar/politica/petroleo-en-malvinas-quirno-destaco-el-reconocimiento-de-la-disputa-de-soberania-tras-el-fallo-del-tribunal-del-mar-4817610/",
-     "medio": "Río Negro",
-     "fecha": "2026-11-28T16:55:00+00:00"
-    },
-    {
-     "titulo": "Quirno tras el fallo del Tribunal del Mar por los recursos de Malvinas: “Hemos dado un paso histórico”",
-     "url": "https://www.pagina12.com.ar/2026/11/28/quirno-tras-el-fallo-del-tribunal-del-mar-por-los-recursos-de-malvinas-hemos-dado-un-paso-historico/",
-     "medio": "Página/12",
-     "fecha": "2026-11-28T14:32:05+00:00"
-    },
-    {
-     "titulo": "Quirno tras el fallo por los recursos de Malvinas: “El Tribunal reconoció la disputa de la soberanía, eso es un triunfo\"",
-     "url": "https://noticiasargentinas.com/politica/quirno-tras-el-fallo-del-tribunal-del-mar-por-los-recursos-de-malvinas---hemos-dado-un-paso-historico-_a6b0ad3972650c851d70d5cd0",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-11-28T13:32:32+00:00"
-    },
-    {
-     "titulo": "Malvinas: el Gobierno celebró el reconocimiento de la disputa de soberanía con el Reino Unido y anticipó nuevas acciones judiciales",
-     "url": "https://www.ambito.com/politica/malvinas-el-gobierno-celebro-el-reconocimiento-la-disputa-soberania-el-reino-unido-y-anticipo-nuevas-acciones-judiciales-n6350319",
-     "medio": "Ámbito",
-     "fecha": "2026-11-28T13:15:00+00:00"
     }
    ]
   }
