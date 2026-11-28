@@ -1,6 +1,145 @@
 {
- "generado": "2026-11-28T08:09:11+00:00",
+ "generado": "2026-11-28T17:13:50+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Tribunal del Mar rechaza pedido de Argentina de frenar proyecto petrolero en Islas Malvinas",
+   "n_medios": 7,
+   "paises": [
+    "Argentina",
+    "España",
+    "Francia",
+    "Reino Unido",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-11-28T17:13:50+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Las reacciones de los medios británicos al fallo del Tribunal del Mar contra la Argentina por Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/las-reacciones-de-los-medios-britanicos-al-fallo-del-tribunal-del-mar-contra-la-argentina-por-nid28112026/",
+     "medio": "La Nación",
+     "fecha": "2026-11-28T16:58:24+00:00"
+    },
+    {
+     "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar la explotación petrolera británica en Malvinas",
+     "url": "https://elpais.com/argentina/2026-11-28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-la-explotacion-petrolera-britanica-en-malvinas.html",
+     "medio": "El País · América",
+     "fecha": "2026-11-28T16:00:36+00:00"
+    },
+    {
+     "titulo": "Malvinas: el Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino",
+     "url": "https://www.unoentrerios.com.ar/el-mundo/malvinas-el-tribunal-del-mar-rechazo-18-votos-contra-3-el-pedido-argentino-n10294700.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-11-28T15:39:36+00:00"
+    },
+    {
+     "titulo": "Tribunal del Mar rechaza pedido de Argentina de frenar proyecto petrolero en Islas Malvinas",
+     "url": "https://noticiaslatam.lat/20261128/tribunal-del-mar-rechaza-pedido-de-argentina-de-frenar-proyecto-petrolero-en-islas-malvinas-1176068242.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-11-28T15:32:56+00:00"
+    },
+    {
+     "titulo": "Revés para Argentina: la Justicia internacional rechaza frenar el proyecto petrolero en las Malvinas",
+     "url": "https://es.euronews.com/2026/11/28/argentina-reino-unido-malvinas-tribunal-mar-proyecto-petrolero-sea-lion",
+     "medio": "Euronews Español",
+     "fecha": "2026-11-28T14:35:37+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "desde": "2026-11-28T17:13:50+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "De qué murió Javier Lozano, histórico periodista de TN y El Trece, a sus 66 años",
+     "url": "https://www.perfil.com/entretenimiento/de-que-murio-javier-lozano-historico-periodista-de-tn-y-el-trece-a-sus-66-anos-a45b18p30GQT",
+     "medio": "Perfil",
+     "fecha": "2026-11-28T16:46:20+00:00"
+    },
+    {
+     "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
+     "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-javier-lozano-periodista-de-tn-y-eltrece-a-los-66-anos-nid28112026/",
+     "medio": "La Nación",
+     "fecha": "2026-11-28T16:42:27+00:00"
+    },
+    {
+     "titulo": "Murió un histórico periodista y cronista a los 66 años",
+     "url": "https://www.ambito.com/informacion-general/murio-un-historico-periodista-y-cronista-los-66-anos-n6350350",
+     "medio": "Ámbito",
+     "fecha": "2026-11-28T16:19:00+00:00"
+    },
+    {
+     "titulo": "Murió Javier Lozano, el reconocido cronista de TN y Eltrece",
+     "url": "https://www.diarionorte.com/337436-murio-javier-lozano-el-reconocido-cronista-de-tn-y-eltrece",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-28T15:05:29+00:00"
+    },
+    {
+     "titulo": "Murió un reconocido periodista y cronista de TN",
+     "url": "https://noticiasargentinas.com/espectaculos/murio-un-reconocido-periodista-y-cronista-de-tn_a6b0ae9f22650c851d70e1306",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-11-28T14:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Quirno tras el fallo por los recursos de Malvinas: “El Tribunal reconoció la disputa de la soberanía, eso es un triunfo\"",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Energía",
+   "ejes": [
+    "energia",
+    "politica"
+   ],
+   "desde": "2026-11-28T17:13:50+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Petróleo en Malvinas: Quirno destacó el reconocimiento de la disputa de soberanía tras el fallo del Tribunal del Mar",
+     "url": "https://www.rionegro.com.ar/politica/petroleo-en-malvinas-quirno-destaco-el-reconocimiento-de-la-disputa-de-soberania-tras-el-fallo-del-tribunal-del-mar-4817610/",
+     "medio": "Río Negro",
+     "fecha": "2026-11-28T16:55:00+00:00"
+    },
+    {
+     "titulo": "Quirno tras el fallo del Tribunal del Mar por los recursos de Malvinas: “Hemos dado un paso histórico”",
+     "url": "https://www.pagina12.com.ar/2026/11/28/quirno-tras-el-fallo-del-tribunal-del-mar-por-los-recursos-de-malvinas-hemos-dado-un-paso-historico/",
+     "medio": "Página/12",
+     "fecha": "2026-11-28T14:32:05+00:00"
+    },
+    {
+     "titulo": "Quirno tras el fallo por los recursos de Malvinas: “El Tribunal reconoció la disputa de la soberanía, eso es un triunfo\"",
+     "url": "https://noticiasargentinas.com/politica/quirno-tras-el-fallo-del-tribunal-del-mar-por-los-recursos-de-malvinas---hemos-dado-un-paso-historico-_a6b0ad3972650c851d70d5cd0",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-11-28T13:32:32+00:00"
+    },
+    {
+     "titulo": "Malvinas: el Gobierno celebró el reconocimiento de la disputa de soberanía con el Reino Unido y anticipó nuevas acciones judiciales",
+     "url": "https://www.ambito.com/politica/malvinas-el-gobierno-celebro-el-reconocimiento-la-disputa-soberania-el-reino-unido-y-anticipo-nuevas-acciones-judiciales-n6350319",
+     "medio": "Ámbito",
+     "fecha": "2026-11-28T13:15:00+00:00"
+    }
+   ]
+  }
+ ]
 }
