@@ -1,15 +1,14 @@
 {
- "generado": "2026-11-28T18:57:30+00:00",
+ "generado": "2026-11-28T19:33:32+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar la explotación petrolera británica en Malvinas",
+   "titulo": "Malvinas: el Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino",
    "n_medios": 4,
    "paises": [
     "Argentina",
-    "España",
-    "Rusia"
+    "España"
    ],
    "region": null,
    "tema": "General",
@@ -18,10 +17,10 @@
    "avisado": false,
    "notas": [
     {
-     "titulo": "Las reacciones de los medios británicos al fallo del Tribunal del Mar contra la Argentina por Malvinas",
-     "url": "https://www.lanacion.com.ar/politica/las-reacciones-de-los-medios-britanicos-al-fallo-del-tribunal-del-mar-contra-la-argentina-por-nid28112026/",
-     "medio": "La Nación",
-     "fecha": "2026-11-28T16:58:24+00:00"
+     "titulo": "Malvinas: tras el revés en el Tribunal del Mar, Argentina prepara una nueva ofensiva contra Sea Lion",
+     "url": "https://www.rionegro.com.ar/politica/malvinas-tras-el-reves-en-el-tribunal-del-mar-argentina-prepara-una-nueva-ofensiva-contra-sea-lion-4817811/",
+     "medio": "Río Negro",
+     "fecha": "2026-11-28T18:25:00+00:00"
     },
     {
      "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar la explotación petrolera británica en Malvinas",
@@ -30,56 +29,16 @@
      "fecha": "2026-11-28T16:00:36+00:00"
     },
     {
+     "titulo": "Malvinas: quiénes fueron los tres jueces que respaldaron a la Argentina en el Tribunal del Mar",
+     "url": "https://www.lagaceta.com.ar/nota/1164726/politica/malvinas-quienes-fueron-tres-jueces-respaldaron-argentina-tribunal-mar.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-28T15:47:00+00:00"
+    },
+    {
      "titulo": "Malvinas: el Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino",
      "url": "https://www.unoentrerios.com.ar/el-mundo/malvinas-el-tribunal-del-mar-rechazo-18-votos-contra-3-el-pedido-argentino-n10294700.html",
      "medio": "Uno Entre Ríos",
      "fecha": "2026-11-28T15:39:36+00:00"
-    },
-    {
-     "titulo": "Tribunal del Mar rechaza pedido de Argentina de frenar proyecto petrolero en Islas Malvinas",
-     "url": "https://noticiaslatam.lat/20261128/tribunal-del-mar-rechaza-pedido-de-argentina-de-frenar-proyecto-petrolero-en-islas-malvinas-1176068242.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-11-28T15:32:56+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "desde": "2026-11-28T17:13:50+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "De qué murió Javier Lozano, histórico periodista de TN y El Trece, a sus 66 años",
-     "url": "https://www.perfil.com/entretenimiento/de-que-murio-javier-lozano-historico-periodista-de-tn-y-el-trece-a-sus-66-anos-a45b18p30GQT",
-     "medio": "Perfil",
-     "fecha": "2026-11-28T16:46:20+00:00"
-    },
-    {
-     "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
-     "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-javier-lozano-periodista-de-tn-y-eltrece-a-los-66-anos-nid28112026/",
-     "medio": "La Nación",
-     "fecha": "2026-11-28T16:42:27+00:00"
-    },
-    {
-     "titulo": "Murió un histórico periodista y cronista a los 66 años",
-     "url": "https://www.ambito.com/informacion-general/murio-un-historico-periodista-y-cronista-los-66-anos-n6350350",
-     "medio": "Ámbito",
-     "fecha": "2026-11-28T16:19:00+00:00"
-    },
-    {
-     "titulo": "Murió Javier Lozano, el reconocido cronista de TN y Eltrece",
-     "url": "https://www.diarionorte.com/337436-murio-javier-lozano-el-reconocido-cronista-de-tn-y-eltrece",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-28T15:05:29+00:00"
     }
    ]
   }

@@ -1,15 +1,64 @@
 {
- "generado": "2026-11-28T18:57:30+00:00",
+ "generado": "2026-11-28T19:33:32+00:00",
  "ventana_horas": 24,
- "primicias": [],
- "quien_se_adelanta": [
+ "primicias": [
   {
-   "medio": "La Gaceta (Tucumán)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 24.1
+   "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-11-27T22:01+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzZ0blpxTDJvd2U2Z0g2ZDAtRmxxc1lmMVlUSGZka0FGd0JyLVVqbW1LM1dWbEw1MDg5MnU5RWs1YThZd1cteEhhcmpJNzRib2ZXMEtUWUlZWjZvT3UxYkpjdU5ZSmpYTjlQZVhybUd2bTZKMVNTSXpqQXhTNEU1TjVWVFI1TzhXUlhkS1ZyQUczSHVjNlQzVUVHRHZCM2liVG9LUGJpSlRWTFR1NTRfZ0tGeXZaNjFnQXNGRGNRc29oRlpaWTJzd9IB3AFBVV95cUxPb3pZc3M2T1VleVdseHZOT1k3ODZ5MGFPNzFVc01PVEtkMXpnajVnQW9DQlNKb0lqdkhod3NRbndWSGtUcVczWjVEcGw4MmJNcm5WOUdPR25fb2VPU2ZYRjhPNlJKVURVWXFhRW52UElZRmpzeWJ5dnJmOFFBUmhQek53ZzMzUjNPaUtPYzlubXFPRmkyTjVjRHBNdkxwcjNaQnJweE5semUwMEFnMy1uWnBDRHBfYkpDSXBkTXZ1WW5CVE5Ea1VJZGs5MjBJMWIyYk1WdThGZU5OVHhL?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-27T22:01:08+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas en Tucumán: qué zonas se verán afectadas, según el SMN",
+     "url": "https://www.lagaceta.com.ar/nota/1164694/sociedad/alerta-amarilla-tormentas-tucuman-zonas-se-veran-afectadas-segun-smn.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-28T10:43:00+00:00"
+    }
+   ],
+   "avisado": false
   }
  ],
+ "quien_se_adelanta": [],
  "seguimiento": [
+  {
+   "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-11-27T22:01+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzZ0blpxTDJvd2U2Z0g2ZDAtRmxxc1lmMVlUSGZka0FGd0JyLVVqbW1LM1dWbEw1MDg5MnU5RWs1YThZd1cteEhhcmpJNzRib2ZXMEtUWUlZWjZvT3UxYkpjdU5ZSmpYTjlQZVhybUd2bTZKMVNTSXpqQXhTNEU1TjVWVFI1TzhXUlhkS1ZyQUczSHVjNlQzVUVHRHZCM2liVG9LUGJpSlRWTFR1NTRfZ0tGeXZaNjFnQXNGRGNRc29oRlpaWTJzd9IB3AFBVV95cUxPb3pZc3M2T1VleVdseHZOT1k3ODZ5MGFPNzFVc01PVEtkMXpnajVnQW9DQlNKb0lqdkhod3NRbndWSGtUcVczWjVEcGw4MmJNcm5WOUdPR25fb2VPU2ZYRjhPNlJKVURVWXFhRW52UElZRmpzeWJ5dnJmOFFBUmhQek53ZzMzUjNPaUtPYzlubXFPRmkyTjVjRHBNdkxwcjNaQnJweE5semUwMEFnMy1uWnBDRHBfYkpDSXBkTXZ1WW5CVE5Ea1VJZGs5MjBJMWIyYk1WdThGZU5OVHhL?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-27T22:01:08+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas en Tucumán: qué zonas se verán afectadas, según el SMN",
+     "url": "https://www.lagaceta.com.ar/nota/1164694/sociedad/alerta-amarilla-tormentas-tucuman-zonas-se-veran-afectadas-segun-smn.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-28T10:43:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "➡️ El gobernador de la provincia de Formosa, el doctor Gildo Insfrán, designó, a través de la firma del Decreto N° 329/2026, a la doctora María Alejandra de Madariaga como la nueva secretaria Legal y Técnica, quien asume en esa función a partir de este m",
    "region": "norte-grande",
@@ -495,77 +544,6 @@
      "url": "https://www.lagaceta.com.ar/nota/1164301/sociedad/tucuman-mujeres-marcharon-contra-violencia.html",
      "medio": "La Gaceta (Tucumán)",
      "fecha": "2026-11-26T00:00:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Santilli defendió la gestión de Milei en el Senado: “No hubo estallido, hubo crecimiento”",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-11-25T19:19+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Santilli defendió la gestión de Milei en el Senado: “No hubo estallido, hubo crecimiento”",
-     "url": "https://www.lagaceta.com.ar/nota/1164270/politica/santilli-defendio-gestion-milei-senado-no-hubo-estallido-hubo-crecimiento.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-25T19:19:00+00:00"
-    },
-    {
-     "titulo": "Santilli defendió la gestión de Milei en el Senado: “Sin orden ganaban los delicuentes”",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-11-25-16-42-0-santilli-defendio-la-gestion-de-milei-en-el-senado-sin-orden-ganaban-los-delicuentes",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-25T19:42:00+00:00"
-    },
-    {
-     "titulo": "Santilli: \"No hubo estallido, hubo crecimiento. Milei va por la reelección\"",
-     "url": "https://www.diarionorte.com/337296-santilli-no-hubo-estallido-hubo-crecimiento-milei-va-por-la-reeleccion",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-26T00:46:22+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Página/12",
-    "url": "https://www.pagina12.com.ar/2026/11/26/diego-santilli-defendio-la-gestion-de-javier-milei-durante-su-extenso-informe-ante-el-senado/",
-    "fecha": "2026-11-26T19:25+00:00",
-    "horas_despues": 24.1
-   }
-  },
-  {
-   "titulo": "Garín: un motociclista alcoholizado embistió a dos policías y fue detenido tras una persecución",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-25T19:15+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Garín: un motociclista alcoholizado embistió a dos policías y fue detenido tras una persecución",
-     "url": "https://www.zonanortediario.com.ar/25/11/2026/garin-un-motociclista-alcoholizado-embistio-a-dos-policias-y-fue-detenido-tras-una-persecucion/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-25T19:15:12+00:00"
-    },
-    {
-     "titulo": "Motociclista embistió a dos policías para evadir un control en Garín y terminó detenido",
-     "url": "https://www.infoban.com.ar/25/11/2026/motociclista-embistio-a-dos-policias-para-evadir-un-control-en-garin-y-termino-detenido/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-25T20:40:04+00:00"
     }
    ],
    "avisado": false
