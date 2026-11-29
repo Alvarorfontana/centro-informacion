@@ -1,30 +1,115 @@
 {
- "generado": "2026-11-28T19:33:32+00:00",
+ "generado": "2026-11-29T00:52:02+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
-   "region": "norte-grande",
+   "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+   "region": "buenos-aires",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-27T22:01+00:00",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-28T22:17+00:00",
    "medios_regionales": [
-    "Formosa (prensa local)",
-    "La Gaceta (Tucumán)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzZ0blpxTDJvd2U2Z0g2ZDAtRmxxc1lmMVlUSGZka0FGd0JyLVVqbW1LM1dWbEw1MDg5MnU5RWs1YThZd1cteEhhcmpJNzRib2ZXMEtUWUlZWjZvT3UxYkpjdU5ZSmpYTjlQZVhybUd2bTZKMVNTSXpqQXhTNEU1TjVWVFI1TzhXUlhkS1ZyQUczSHVjNlQzVUVHRHZCM2liVG9LUGJpSlRWTFR1NTRfZ0tGeXZaNjFnQXNGRGNRc29oRlpaWTJzd9IB3AFBVV95cUxPb3pZc3M2T1VleVdseHZOT1k3ODZ5MGFPNzFVc01PVEtkMXpnajVnQW9DQlNKb0lqdkhod3NRbndWSGtUcVczWjVEcGw4MmJNcm5WOUdPR25fb2VPU2ZYRjhPNlJKVURVWXFhRW52UElZRmpzeWJ5dnJmOFFBUmhQek53ZzMzUjNPaUtPYzlubXFPRmkyTjVjRHBNdkxwcjNaQnJweE5semUwMEFnMy1uWnBDRHBfYkpDSXBkTXZ1WW5CVE5Ea1VJZGs5MjBJMWIyYk1WdThGZU5OVHhL?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-27T22:01:08+00:00"
+     "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+     "url": "https://www.infoban.com.ar/28/11/2026/una-motociclista-fue-embestida-por-un-auto-en-rincon-de-milberg/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-28T22:17:19+00:00"
     },
     {
-     "titulo": "Alerta amarilla por tormentas en Tucumán: qué zonas se verán afectadas, según el SMN",
-     "url": "https://www.lagaceta.com.ar/nota/1164694/sociedad/alerta-amarilla-tormentas-tucuman-zonas-se-veran-afectadas-segun-smn.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-28T10:43:00+00:00"
+     "titulo": "Tigre: una motociclista fue hospitalizada tras chocar con un auto en Rincón de Milberg",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/tigre-una-motociclista-fue-hospitalizada-tras-chocar-con-un-auto-en-rincon-de-milberg/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T00:28:24+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La soberanía no puede quedar en manos de la improvisación",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-28T13:14+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La soberanía no puede quedar en manos de la improvisación",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-28T13:14:00+00:00"
+    },
+    {
+     "titulo": "La soberanía no puede quedar en manos de la improvisación",
+     "url": "https://www.infoban.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-28T23:15:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-11-28T23:06+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+     "url": "https://www.diarionorte.com/337460-feria-nacional-de-ciencias-tras-dejar-en-lo-mas-alto-a-formosa-la-delegacion-estudiantil-regreso-a-la-ciudad-capital",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-28T23:06:37+00:00"
+    },
+    {
+     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDF3OFhpcmVwX1BZWVlRSUxwSXZNZW5BTmJyMDhYaVR5bzAyeF92UVpFdnNPQXRGaDNlSmtDQms4dE5INXNlR2lvOVd4TlJzV3lkdF95LWh4blJXdDF5Slc4SWtLRVh2cUJfcF9McGlFcWk5RTgzRE1hNUNycXFwU0FpVmlFWWlWanh4V3JoWlE1WnUwVTQ3QkszNXVTbzdpYkdReDZJYjlEc1JHSk9GVzhZenZLeFZuandUUUhHN2xJaWNua2VRZ08zWjNWbklnaG1odmpjT3RCaDA0eU1iUG5sNkFxZw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-28T23:09:57+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-11-28T20:49+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-17-49-0-colapinto-largara-decimocuarto-en-el-gp-de-qatar",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-28T20:49:00+00:00"
+    },
+    {
+     "titulo": "Colapinto largará decimocuarto en el Gran Premio de Qatar",
+     "url": "https://www.diarionorte.com/337450-colapinto-largara-decimocuarto-en-el-gran-premio-de-qatar",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-28T20:51:20+00:00"
     }
    ],
    "avisado": false
@@ -32,6 +117,118 @@
  ],
  "quien_se_adelanta": [],
  "seguimiento": [
+  {
+   "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-11-28T23:06+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+     "url": "https://www.diarionorte.com/337460-feria-nacional-de-ciencias-tras-dejar-en-lo-mas-alto-a-formosa-la-delegacion-estudiantil-regreso-a-la-ciudad-capital",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-28T23:06:37+00:00"
+    },
+    {
+     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDF3OFhpcmVwX1BZWVlRSUxwSXZNZW5BTmJyMDhYaVR5bzAyeF92UVpFdnNPQXRGaDNlSmtDQms4dE5INXNlR2lvOVd4TlJzV3lkdF95LWh4blJXdDF5Slc4SWtLRVh2cUJfcF9McGlFcWk5RTgzRE1hNUNycXFwU0FpVmlFWWlWanh4V3JoWlE1WnUwVTQ3QkszNXVTbzdpYkdReDZJYjlEc1JHSk9GVzhZenZLeFZuandUUUhHN2xJaWNua2VRZ08zWjNWbklnaG1odmpjT3RCaDA0eU1iUG5sNkFxZw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-28T23:09:57+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-28T22:17+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+     "url": "https://www.infoban.com.ar/28/11/2026/una-motociclista-fue-embestida-por-un-auto-en-rincon-de-milberg/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-28T22:17:19+00:00"
+    },
+    {
+     "titulo": "Tigre: una motociclista fue hospitalizada tras chocar con un auto en Rincón de Milberg",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/tigre-una-motociclista-fue-hospitalizada-tras-chocar-con-un-auto-en-rincon-de-milberg/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T00:28:24+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-11-28T20:49+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-17-49-0-colapinto-largara-decimocuarto-en-el-gp-de-qatar",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-28T20:49:00+00:00"
+    },
+    {
+     "titulo": "Colapinto largará decimocuarto en el Gran Premio de Qatar",
+     "url": "https://www.diarionorte.com/337450-colapinto-largara-decimocuarto-en-el-gran-premio-de-qatar",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-28T20:51:20+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La soberanía no puede quedar en manos de la improvisación",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-28T13:14+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La soberanía no puede quedar en manos de la improvisación",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-28T13:14:00+00:00"
+    },
+    {
+     "titulo": "La soberanía no puede quedar en manos de la improvisación",
+     "url": "https://www.infoban.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-28T23:15:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Hay alerta amarilla por tormentas para este viernes 27 de noviembre en Formosa: las zonas afectadas",
    "region": "norte-grande",
@@ -451,99 +648,6 @@
      "url": "https://www.diarionorte.com/337315-caso-loan-declara-el-exabogado-de-laudelina-tras-las-graves-acusaciones-por-la-hipotesis-del-accidente",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-11-26T13:13:21+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Nueva York prohibió los juguetes con IA que hablan con chicos",
-   "region": "norte-grande",
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-11-25T23:19+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Nueva York prohibió los juguetes con IA que hablan con chicos",
-     "url": "https://www.diarionorte.com/337281-nueva-york-prohibio-los-juguetes-con-ia-que-hablan-con-chicos",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-25T23:19:52+00:00"
-    },
-    {
-     "titulo": "Estados Unidos prohíbe los juguetes con inteligencia artificial que hablan con los chicos: la situación en Argentina",
-     "url": "https://www.rionegro.com.ar/sociedad/estados-unidos-prohibe-los-juguetes-con-inteligencia-artificial-que-hablan-con-los-chicos-la-situacion-en-argentina-4813811/",
-     "medio": "Río Negro",
-     "fecha": "2026-11-25T23:38:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Tragedia en Uruguay: una entrerriana murió ahogada en playa Chihuahua",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "latinoamerica"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-11-25T21:44+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tragedia en Uruguay: una entrerriana murió ahogada en playa Chihuahua",
-     "url": "https://www.unoentrerios.com.ar/policiales/tragedia-uruguay-una-entrerriana-murio-ahogada-playa-chihuahua-n10294220.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-11-25T21:44:00+00:00"
-    },
-    {
-     "titulo": "Una turista argentina de 36 años murió ahogada en una playa nudista: cómo ocurrió la tragedia",
-     "url": "https://www.lagaceta.com.ar/nota/1164360/seguridad/turista-argentina-36-anos-murio-ahogada-playa-nudista-como-ocurrio-tragedia.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-26T14:17:00+00:00"
-    },
-    {
-     "titulo": "Quién era Graciela Mayer, la turista argentina que murió ahogada en una playa de Punta del Este",
-     "url": "https://www.lagaceta.com.ar/nota/1164393/sociedad/quien-era-graciela-mayer-turista-argentina-murio-ahogada-playa-punta-este.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-26T15:34:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "25N: mujeres marcharon en Posadas contra la violencia y reclamaron que no se naturalicen los femicidios",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-11-25T21:42+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "25N: mujeres marcharon en Posadas contra la violencia y reclamaron que no se naturalicen los femicidios",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYlhRdEFPYTlwMEVWSlpVUG5lZTNzYV9BaU1WZmJsNzdMdUI0UXFjM01VY1BwTU1EZWl3T1Y2RkRYUW9kZUFrZFVaVXdoajA2akNmaEMzcWVjUVl4ZEVCNk54N0pEUU5BamxaTWFRYzkxSG9JSlF2VWdpUjFRVFZsYWJ3ZUFKQ0h6VWN6UjRtTmF0RGVlcmFwQklsLW1KTmxKV2loRDV6OFpnenNjR1JfZFQ3VDB3YVNaQVB5SmlSazM0MjB2Z2JoQUtjZlN3eHIzdnFoRXN0UHMyWVpDWGh0RmdwbUtFQzNlWHdoeXVvY0VUU2vSAfgBQVVfeXFMT2tueXBnalQ3S2FMaW53NFppQml4dDlXdkZYLUlCNFVfQTBwWkNoUkJ0MGVTdDNTZ3VyUmZoSjI1VmRVS1Y5R0F1eGhDSWYyQkw2ZkVxTzRNTlc2STRwUTl1VXlfQmZxaVZ5RDV1WnlpbFhFQktqWGZZNW1USEdrd3N1YVF2UEJBcVpNTTE3b2IwbEJUNk1oUUZjRUlLYWkzZHpqQnpwM1lkS2IwM0lfX2l3YlRYT3MwTVhvY0Z1eTlLbkNhVGJSOWY4YnNjWS1lUTExQjI3NlhnczFrY3lzTjByRE9FR3pJVHgyZllWME4zYTFIb1dTVXQ?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-11-25T21:42:52+00:00"
-    },
-    {
-     "titulo": "Tucumán: mujeres marcharon contra la violencia",
-     "url": "https://www.lagaceta.com.ar/nota/1164301/sociedad/tucuman-mujeres-marcharon-contra-violencia.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-26T00:00:00+00:00"
     }
    ],
    "avisado": false
