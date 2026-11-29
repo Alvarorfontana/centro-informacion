@@ -7,116 +7,95 @@
 <title>Redactor IA · Central de noticias</title>
 <meta name="robots" content="noindex">
 <link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/iconos/icon-192.png">
-<style>
-:root{--papel:#F6F4EF;--barra:#FBFAF7;--tinta:#16181D;--tinta-2:#3F434A;--tinta-3:#5B5F66;--linea:#DEDAD2;--azul:#1D4ED8;--azul-tinta:#1E40AF;--azul-suave:#E3EBFB}
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:var(--papel);color:var(--tinta);font:15px/1.55 "Manrope",system-ui,sans-serif;display:flex;flex-direction:column}
-button,input,textarea{font:inherit;color:inherit}
-header{background:var(--barra);border-bottom:1px solid var(--linea);padding:12px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;position:sticky;top:0;z-index:5}
-.chat{flex:1;overflow:auto}
-.hilo{max-width:820px;margin:0 auto;padding:26px 18px 12px}
-.intro h1{font:600 34px/1.1 "Newsreader",Georgia,serif;margin:0 0 8px}
-.intro p{color:var(--tinta-3);margin:0 0 16px}
-.ideas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.ideas button{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:7px 13px;font-size:13px;cursor:pointer;text-align:left}
-.ideas button:hover{border-color:var(--azul);color:var(--azul-tinta)}
-.msj{margin:16px 0;display:flex}
-.msj .burbuja{padding:12px 15px;border-radius:12px;max-width:100%;white-space:pre-wrap;word-wrap:break-word}
-.msj.yo{justify-content:flex-end}
-.msj.yo .burbuja{background:var(--azul-suave);border:1px solid #C9D7F5;max-width:82%}
-.msj.ia .burbuja{background:#fff;border:1px solid var(--linea);width:100%}
-.msj.ia .quien{font:10px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-3);margin-bottom:6px}
-.acciones{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.acciones button{background:var(--papel);border:1px solid var(--linea);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;cursor:pointer}
-.acciones button.mesa{background:var(--azul);border-color:var(--azul);color:#fff}
-.pensando{color:var(--tinta-3);font-style:italic}
-.caja{border-top:1px solid var(--linea);background:var(--barra);padding:12px 18px 16px}
-.caja form{max-width:820px;margin:0 auto;display:flex;gap:8px;align-items:flex-end}
-.caja textarea{flex:1;resize:none;min-height:52px;max-height:220px;border:1px solid #CFCAC0;border-radius:10px;padding:13px 14px;background:#fff;line-height:1.45}
-.caja textarea:focus{outline:2px solid var(--azul);outline-offset:-1px}
-.boton{border:0;border-radius:10px;height:52px;min-width:52px;padding:0 16px;font-weight:800;cursor:pointer}
-.mic{background:#fff;border:1px solid #CFCAC0;font-size:20px}
-.mic.oyendo{background:#FDE8E8;border-color:#D33;animation:late 1s infinite}
-@keyframes late{50%{opacity:.6}}
-.enviar{background:var(--azul);color:#fff}
-.enviar:disabled{opacity:.5;cursor:default}
-.pie{max-width:820px;margin:6px auto 0;display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--tinta-3)}
-.pie button{background:none;border:0;color:var(--tinta-3);text-decoration:underline;cursor:pointer;font-size:12px;padding:0}
-.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:9px 14px;border-radius:6px;font-size:13px;display:none;z-index:9}
-.mic.ocupado{opacity:.6;cursor:wait}
-.traer-mesa{background:#fff;border:1px solid var(--azul);color:var(--azul-tinta);border-radius:8px;padding:9px 14px;font-weight:800;font-size:14px;cursor:pointer;margin:4px 0 14px}
-.pie .traer-link{font-weight:800;color:var(--azul-tinta)}
-.editando{max-width:820px;margin:0 auto 8px;display:none;align-items:center;gap:10px;background:var(--azul-suave);border:1px solid #C9D7F5;border-radius:8px;padding:8px 12px;font-size:13px}
-.editando.on{display:flex}
-.editando b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.editando button{background:none;border:0;color:var(--tinta-3);text-decoration:underline;cursor:pointer;font-size:12px;padding:0}
-.rapidas{max-width:820px;margin:0 auto 8px;display:none;flex-wrap:wrap;gap:6px}
-.rapidas.on{display:flex}
-.rapidas button{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:5px 11px;font-size:12px;cursor:pointer}
-.modal-fondo{position:fixed;inset:0;background:rgba(22,24,29,.45);display:none;align-items:flex-start;justify-content:center;padding:6vh 12px;z-index:20;overflow:auto}
-.modal-fondo.on{display:flex}
-.modal{background:var(--barra);border:1px solid var(--linea);border-radius:10px;width:min(620px,100%);padding:18px 18px 14px;box-shadow:0 18px 50px rgba(0,0,0,.18)}
-.modal h2{font:600 24px "Newsreader",Georgia,serif;margin:0 0 4px}
-.modal p{margin:0 0 12px;color:var(--tinta-3);font-size:13px}
-.modal input{width:100%;border:1px solid #CFCAC0;border-radius:8px;padding:10px 12px;background:#fff;margin-bottom:8px}
-.lista-notas{max-height:55vh;overflow:auto;border-top:1px solid var(--linea)}
-.lista-notas button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--linea);padding:11px 4px;cursor:pointer}
-.lista-notas button:hover{background:#fff}
-.lista-notas b{display:block;font-size:14px;line-height:1.35}
-.lista-notas small{color:var(--tinta-3);font-size:11px}
-.modal .cerrar{float:right;background:none;border:0;font-size:20px;cursor:pointer;color:var(--tinta-3)}
-@media(max-width:640px){header{padding:10px 14px}.intro h1{font-size:27px}.msj.yo .burbuja{max-width:92%}}
-</style>
 <link rel="stylesheet" href="marca.css">
+<link rel="stylesheet" href="redactor-dashboard.css">
+<link rel="stylesheet" href="material-editorial.css">
+<script src="material-editorial.js"></script>
 </head>
 <body>
 <header>
   <a class="marca-logo" href="index.html#central"><span class="marca-cuad" aria-hidden="true"></span>EL DIARIO<span class="marca-sep" aria-hidden="true"></span><span class="marca-nombre">Redactor IA</span></a>
-  <nav class="marca-nav" aria-label="Pantallas de la Central"><a href="index.html#central">Central</a><a href="index.html#edicion">Edición del día</a><a href="index.html#mapa">Mapa</a><a href="mesa-redaccion-operativa.html">Mesa de Redacción</a><a href="redactor.html" aria-current="page">Redactor IA</a><a href="pj.html">PJ</a><a href="centro-mando.html">Centro de mando</a><a href="vigia.html">Vigía de copias</a><a href="mundo.html">Mundo</a></nav>
+  <nav class="marca-nav" aria-label="Pantallas de la Central"><a href="index.html#central">Central</a><a href="index.html#edicion">Edición del día</a><a href="mesa-redaccion-operativa.html">Mesa de Redacción</a><a href="redactor.html" aria-current="page">Redactor IA</a><a href="centro-mando.html">Centro de mando</a></nav>
 </header>
-
-<main class="chat" id="chat">
-  <div class="hilo" id="hilo">
-    <div class="intro" id="intro">
-      <h1>¿Qué querés que escriba?</h1>
-      <p>Pedile lo que necesites, escribiendo o hablando con el micrófono 🎤. Cuando te arme una nota, la llevás a la Mesa de Redacción con un toque.</p>
-      <button type="button" class="traer-mesa" id="traerIntro">📥 Traer una nota de la Mesa para trabajarla</button>
-      <div class="ideas" id="ideas">
-        <button type="button">Escribime una nota sobre la suba de la nafta, con estos datos: </button>
-        <button type="button">Dame 5 títulos posibles para esta nota: </button>
-        <button type="button">Resumime este texto en 3 párrafos: </button>
-        <button type="button">Armame 8 preguntas para entrevistar a </button>
-        <button type="button">Pasá esta nota a un posteo corto para redes: </button>
+<main class="dashboard">
+  <div class="workspace-heading">
+    <div><p class="eyebrow">CENTRO DE INFORMACIÓN / ESPACIO DE TRABAJO</p><h1>Tu redacción, con IA.</h1><p>Conversá, editá y prepará tu nota sin cambiar de pantalla.</p></div>
+    <div class="workspace-actions"><span id="estado" role="status">IA: comprobando…</span><button type="button" id="nueva" class="secondary">+ Nueva conversación</button></div>
+  </div>
+  <div class="mobile-views" role="group" aria-label="Panel de trabajo">
+    <button type="button" data-vista="conversacion" aria-pressed="true" aria-controls="panelConversacion">Conversación</button>
+    <button type="button" data-vista="nota" aria-pressed="false" aria-controls="panelNota">Nota editable</button>
+  </div>
+  <div class="workbench" id="workbench" data-vista="conversacion">
+    <aside class="tools" aria-label="Herramientas de redacción"><details id="herramientas" open>
+      <summary>Herramientas <span aria-hidden="true">+</span></summary>
+      <div class="tools-content">
+        <p class="tool-label">CREAR CON IA</p>
+        <div id="atajos" class="tool-list">
+          <button type="button" data-prompt="Escribime una nota con estos datos, sin agregar hechos que no estén en el material: "><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM14 6l4 4"/></svg></span> Redactar una nota</button>
+          <button type="button" data-prompt="Dame 5 títulos informativos y una bajada para este texto: "><span aria-hidden="true">T</span> Títulos y bajadas</button>
+          <button type="button" data-prompt="Resumí este material en 3 párrafos, conservando las fuentes y los datos: "><span aria-hidden="true">≡</span> Resumir material</button>
+          <button type="button" data-prompt="Revisá este texto: señalá errores, afirmaciones sin fuente y datos que debo verificar. No des por comprobado lo que no puedas verificar: "><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></span> Revisar un texto</button>
+          <button type="button" data-prompt="Armame 8 preguntas para una entrevista sobre este tema: "><span aria-hidden="true">?</span> Preparar entrevista</button>
+          <button type="button" data-prompt="Adaptá esta nota a un posteo breve para redes, sin agregar datos: "><span aria-hidden="true">↗</span> Adaptar a redes</button>
+        </div>
+        <p class="tool-label">TU MATERIAL</p>
+        <div class="tool-list">
+          <button type="button" id="traerIntro"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span> Traer de la Mesa</button>
+          <button type="button" id="abrirMultimedia"><span aria-hidden="true">+</span> Foto, video o PDF</button><button type="button" id="abrirFuentes"><span aria-hidden="true">↗</span> Fuentes de la nota</button>
+          <button type="button" id="adjuntar"><span aria-hidden="true">+</span> Cargar texto o Markdown</button>
+          <input type="file" id="archivoTexto" accept=".txt,.md,text/plain,text/markdown" hidden>
+        </div>
+        <p class="tool-label">ABRIR HERRAMIENTAS</p>
+        <nav class="tool-links" aria-label="Recursos de la Central"><a href="mesa-redaccion-operativa.html">Mesa de Redacción ↗</a><a href="index.html#central">Noticias y fuentes ↗</a><a href="index.html#mapa">Mapa territorial ↗</a><a href="vigia.html">Vigía de copias ↗</a><a href="mundo.html">Mundo ↗</a><a href="pj.html">PJ ↗</a></nav>
+        <p class="tool-note">La IA puede equivocarse. Contrastá datos, citas y fuentes antes de publicar.</p>
       </div>
-    </div>
+    </details></aside>
+    <section class="conversation panel" id="panelConversacion" aria-labelledby="tituloConversacion">
+      <div class="panel-heading"><div><span class="step">01 / ASISTENTE</span><h2 id="tituloConversacion">Conversación</h2></div><span class="panel-badge">Redactor IA</span></div>
+      <div class="chat" id="chat" role="log" aria-label="Mensajes con el Redactor IA" aria-live="polite" aria-relevant="additions">
+        <div class="hilo" id="hilo"><div class="intro" id="intro">
+          <div class="intro-icon" aria-hidden="true">IA</div><h3>¿Qué trabajamos hoy?</h3>
+          <p>Traé tus datos o una nota. Pedile a la IA un borrador, otro enfoque o una revisión.</p>
+          <div class="ideas" id="ideas"><button type="button">Ayudame a escribir una nota con este material: </button><button type="button">Quiero mejorar el título de esta nota: </button></div>
+          <p class="intro-help">Elegí una herramienta a la izquierda o empezá a escribir abajo. Las respuestas se pueden llevar al editor de la derecha.</p>
+        </div></div>
+      </div>
+      <div class="caja">
+        <div class="editando" id="editando"><b id="editandoTit"></b><button type="button" id="soltar">Soltar nota</button></div>
+        <div class="rapidas" id="rapidas"><button type="button">Hacela más corta, hasta 500 palabras</button><button type="button">Mejorá el título y la bajada</button><button type="button">Ajustala al estilo del diario</button><button type="button">Sumale contexto y explicá mejor los datos</button><button type="button">Contala desde el bolsillo de la gente</button></div>
+        <form id="form" autocomplete="off">
+          <label for="txt">Tu pedido o material de trabajo</label>
+          <textarea id="txt" rows="3" placeholder="Escribí tu pedido o pegá el material acá…"></textarea>
+          <div class="composer-actions"><button type="button" class="boton mic" id="mic" title="Hablar en vez de escribir" aria-label="Dictar con el micrófono">🎤</button><span>Enter envía · Mayús + Enter agrega una línea</span><button type="submit" class="boton enviar" id="enviar">Enviar ↗</button></div>
+        </form>
+        <div class="pie"><button type="button" id="traerPie">Traer nota de la Mesa</button><span>Revisá la respuesta antes de usarla.</span></div>
+      </div>
+    </section>
+    <section class="editor-panel panel" id="panelNota" aria-labelledby="tituloNota">
+      <div class="panel-heading"><div><span class="step">02 / EDICIÓN</span><h2 id="tituloNota">Tu nota</h2></div><span class="panel-badge" id="palabras">0 palabras</span></div>
+      <div class="editor-tabs" role="group" aria-label="Herramientas de la nota"><button type="button" data-editor="texto" aria-pressed="true" aria-controls="editorTexto">Nota</button><button type="button" data-editor="media" aria-pressed="false" aria-controls="editorMedia">Fotos y videos</button><button type="button" data-editor="fuentes" aria-pressed="false" aria-controls="editorFuentes">Fuentes</button></div>
+      <div class="editor-toolbar"><button type="button" id="usarRespuesta" class="secondary">← Usar última respuesta</button><button type="button" id="limpiarEditor" class="text-button">Limpiar</button></div>
+      <div class="editor-fields">
+        <div id="editorTexto">
+        <p class="editor-hint" id="editorDestino">Borrador nuevo. Podés escribir directamente o traer una respuesta de la IA.</p>
+        <label for="notaVolanta">Volanta</label><input id="notaVolanta" placeholder="Tema o contexto" autocomplete="off">
+        <label for="notaTitulo">Título</label><textarea id="notaTitulo" rows="2" placeholder="El título de tu nota"></textarea>
+        <label for="notaBajada">Bajada</label><textarea id="notaBajada" rows="3" placeholder="La información principal en una o dos oraciones"></textarea>
+        <label for="notaCuerpo">Cuerpo de la nota</label><textarea id="notaCuerpo" rows="12" placeholder="Escribí y editá acá. El borrador se guarda en este navegador. Podés conservar enlaces con el formato [fuente](https://…)."></textarea>
+        </div>
+        <section id="editorMedia" hidden aria-label="Multimedia de la nota"></section><section id="editorFuentes" hidden aria-label="Fuentes de la nota"></section>
+      </div>
+      <div class="editor-footer"><p id="guardado" role="status">Borrador local · no publicado</p><div class="editor-buttons"><button type="button" id="copiarNota" class="secondary">Copiar nota</button><button type="button" id="enviarNota" class="primary">Enviar a la Mesa ↗</button></div><small>Guarda la nota en la Mesa de este navegador. No publica en el diario.</small></div>
+    </section>
   </div>
 </main>
-
-<div class="caja">
-  <div class="editando" id="editando"><span>✏️</span><b id="editandoTit"></b><button type="button" id="soltar">Soltar nota</button></div>
-  <div class="rapidas" id="rapidas">
-    <button type="button">Hacela más corta, hasta 500 palabras</button>
-    <button type="button">Mejorá el título y la bajada</button>
-    <button type="button">Ajustala al estilo del diario</button>
-    <button type="button">Sumale contexto y explicá mejor los datos</button>
-    <button type="button">Contala desde el bolsillo de la gente</button>
-  </div>
-  <form id="form" autocomplete="off">
-    <button type="button" class="boton mic" id="mic" title="Hablar en vez de escribir" aria-label="Hablar">🎤</button>
-    <textarea id="txt" rows="1" placeholder="Escribile a la IA… (Enter para enviar, Shift+Enter para otra línea)"></textarea>
-    <button type="submit" class="boton enviar" id="enviar">Enviar</button>
-  </form>
-  <div class="pie"><span id="estado">IA: comprobando…</span><span><button type="button" class="traer-link" id="traerPie">📥 Traer nota de la Mesa</button> · <button type="button" id="nueva">Empezar charla nueva</button></span></div>
-</div>
 <div class="modal-fondo" id="modalMesa" role="dialog" aria-modal="true" aria-labelledby="modalTit"><div class="modal">
-  <button type="button" class="cerrar" id="modalCerrar" aria-label="Cerrar">✕</button>
-  <h2 id="modalTit">Traer una nota de la Mesa</h2>
-  <p>Elegí la nota. Se carga entera acá y le pedís los cambios a la IA, escribiendo o con el micrófono. Al final la devolvés a la Mesa con un toque.</p>
-  <input id="buscarNota" placeholder="Buscar por título o sección…">
-  <div class="lista-notas" id="listaNotas"></div>
+  <button type="button" class="cerrar" id="modalCerrar" aria-label="Cerrar">✕</button><h2 id="modalTit">Traer una nota de la Mesa</h2>
+  <p>Se abre en el editor y en la conversación. Al enviarla a la Mesa, se conserva allí la versión anterior.</p>
+  <label for="buscarNota">Buscar por título o sección</label><input id="buscarNota" placeholder="Buscar una nota…"><div class="lista-notas" id="listaNotas"></div>
 </div></div>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
@@ -140,11 +119,12 @@ function pintar(){
       var acc=m.local?'':(editando?
         '<div class="acciones"><button type="button" class="mesa" data-devolver="'+i+'">📝 Devolver a la Mesa (reemplaza la nota)</button><button type="button" data-mesa="'+i+'">Llevar como nota nueva</button><button type="button" data-copiar="'+i+'">Copiar</button><button type="button" data-otra="'+i+'">Otra versión</button></div>':
         '<div class="acciones"><button type="button" class="mesa" data-mesa="'+i+'">📝 Llevar a la Mesa</button><button type="button" data-copiar="'+i+'">Copiar</button><button type="button" data-otra="'+i+'">Otra versión</button></div>');
+      if(!m.local)acc='<div class="acciones editor-action"><button type="button" data-editar="'+i+'">Abrir en el editor →</button></div>'+acc;
       d.innerHTML='<div class="burbuja"><div class="quien">Redactor IA'+(m.ia?' · '+esc(m.ia):'')+'</div>'+esc(m.texto)+acc+'</div>';
     }
     h.appendChild(d);
   });
-  var c=$('chat'); c.scrollTop=c.scrollHeight;
+  var c=$('chat'); c.scrollTop=charla.length?c.scrollHeight:0;
 }
 
 function preguntar(aMesa){
@@ -166,7 +146,8 @@ function preguntar(aMesa){
 }
 
 function enviar(texto){
-  texto=String(texto||'').trim(); if(!texto)return;
+  texto=String(texto||'').trim(); if(!texto||$('enviar').disabled)return;
+  if(texto.length>12000){toast('El pedido supera los 12.000 caracteres. Usá un fragmento más corto para que llegue completo a la IA.');return}
   var aMesa=pideMesa(texto), previa=ultimaNota();
   charla.push({rol:'yo',texto:texto}); guardar(); $('txt').value=''; ajustar();
   // Arreglo: si le pedís que la mande a la Mesa y la nota ya está escrita, la manda sola (corregida y con foto)
@@ -184,6 +165,9 @@ function firmaPara(sec){sec=String(sec||'').toLowerCase();if(sec.indexOf('econom
 var mandando=false;
 function mandarAMesa(i){
   if(mandando)return; i=+i; var m=charla[i]; if(!m)return;
+  if(materialUI.busy()){toast('Esperá a que termine la carga de archivos.');return}
+  var adjuntos=materialUI.get();
+  if(adjuntos.items.length||adjuntos.sources.length){respuestaAlEditor(i);toast('Revisá el texto junto a sus archivos y fuentes. Enviá todo con «Enviar a la Mesa» desde el editor.');return}
   var reemplazar=!!editando; mandando=true;
   toast('Mandando a la Mesa: corrijo, ordeno y busco foto…');
   document.querySelectorAll('.acciones button').forEach(function(b){b.disabled=true});
@@ -208,15 +192,17 @@ function guardarNueva(n){
   try{localStorage.setItem(MESA,JSON.stringify(db))}catch(err){pintar();toast('No hay lugar en la Mesa. Exportá un respaldo allá.');return}
   location.href='mesa-redaccion-operativa.html?nota='+encodeURIComponent(n.id);
 }
-function guardarReemplazo(nueva){
-  var db=leer(MESA,null), n=db&&Array.isArray(db.notes)?db.notes.find(function(x){return x.id===editando.id}):null;
+function guardarReemplazo(nueva,destino){
+  var objetivo=destino||editando;
+  var db=leer(MESA,null), n=db&&Array.isArray(db.notes)?db.notes.find(function(x){return objetivo&&x.id===objetivo.id}):null;
   if(!n){toast('Esa nota ya no está en la Mesa. La llevo como nota nueva.');editando=null;marcarEditando();return guardarNueva(nueva)}
-  n.versions=n.versions||[]; n.versions.unshift({at:new Date().toISOString(),title:n.title,summary:n.summary,body:n.body,by:n.updatedBy||'Editor local'}); n.versions=n.versions.slice(0,30);
-  n.title=nueva.title; n.summary=nueva.summary||n.summary; if(nueva.volanta)n.volanta=nueva.volanta; n.body=nueva.body;
-  // La foto que ya tenía no se toca; si no tenía, se le pone la que se encontró
+  n.versions=n.versions||[]; n.versions.unshift({at:new Date().toISOString(),title:n.title,summary:n.summary,body:n.body,image:n.image,caption:n.caption,video_url:n.video_url,sources:n.sources,editorialMaterial:n.editorialMaterial,by:n.updatedBy||'Editor local'}); n.versions=n.versions.slice(0,30);
+  n.title=nueva.title; n.summary=destino?nueva.summary:(nueva.summary||n.summary); if(destino||nueva.volanta)n.volanta=nueva.volanta; n.body=nueva.body;
+  if(nueva.editorialMaterial)MaterialEditorial.apply(n,nueva.editorialMaterial);
+  // La foto que ya tenía no se toca al enviar una respuesta sin pasar por el editor
   if(!n.image&&nueva.image){n.image=nueva.image;n.caption=nueva.caption}
   if(nueva.photos&&nueva.photos.length)n.photos=nueva.photos;
-  if(nueva.sources&&nueva.sources.length)n.sources=nueva.sources;
+  if(!nueva.editorialMaterial&&nueva.sources&&nueva.sources.length)n.sources=nueva.sources;
   if(nueva.correcciones)n.correcciones=nueva.correcciones;
   if(n.status==='Borrador IA')n.status='En edición';
   n.updated=new Date().toISOString(); n.updatedBy=nueva.updatedBy||'Redactor IA'; n.localEdited=true;
@@ -268,16 +254,22 @@ function marcarEditando(){
   try{editando?localStorage.setItem(EDIT,JSON.stringify(editando)):localStorage.removeItem(EDIT)}catch(e){}
 }
 function cargarNota(n){
+  if($('enviar').disabled){toast('Esperá a que termine la respuesta actual.');return}
+  if(materialUI.busy()){toast('Esperá a que termine la carga de archivos.');return}
+  if(hayBorrador()&&!confirm('¿Reemplazar el borrador del editor con la nota de la Mesa?'))return;
   if(charla.length&&!confirm('Para trabajar esta nota se empieza una charla nueva. ¿Seguimos?'))return;
   var texto=(n.volanta?'VOLANTA: '+n.volanta+'\n':'')+'TÍTULO: '+(n.title||'')+'\n'+(n.summary?'BAJADA: '+n.summary+'\n':'')+'\n'+htmlATexto(n.body);
   charla=[
     {rol:'yo',texto:'Te paso esta nota de la Mesa para trabajarla. Quiero hacerle cambios:\n\n'+texto},
     {rol:'ia',local:true,ia:'listo',texto:'Ya tengo la nota «'+(n.title||'sin título')+'». Decime qué cambio querés: más corta, otro título, más contexto, otro enfoque… Podés escribirlo o decírmelo con el micrófono 🎤. Cuando te guste, tocá «Devolver a la Mesa» y la reemplazo allá (la versión anterior queda guardada en el historial).'}
   ];
+  cargarEditor(n,{id:n.id,title:n.title||'Sin título'});mostrarEditor('texto');mostrarVista('nota');
   editando={id:n.id,title:n.title||'Sin título'}; marcarEditando(); guardar(); pintar(); cerrarModal(); $('txt').focus();
 }
-function abrirModal(){$('buscarNota').value='';listar();$('modalMesa').classList.add('on');setTimeout(function(){$('buscarNota').focus()},50)}
-function cerrarModal(){$('modalMesa').classList.remove('on')}
+var focoModal=null;
+function abrirModal(){focoModal=document.activeElement;$('buscarNota').value='';listar();$('modalMesa').classList.add('on');setTimeout(function(){$('buscarNota').focus()},50)}
+function cerrarModal(){$('modalMesa').classList.remove('on');if(focoModal)focoModal.focus()}
+document.addEventListener('keydown',function(e){if(!$('modalMesa').classList.contains('on'))return;if(e.key==='Escape')cerrarModal();if(e.key==='Tab'){var items=Array.from($('modalMesa').querySelectorAll('button,input,a[href]'));var first=items[0],last=items[items.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
 function listar(){
   var q=$('buscarNota').value.toLowerCase();
   var ns=notasMesa().filter(function(n){return n.status!=='Archivada'&&((n.title||'')+' '+(n.section||'')+' '+(n.status||'')).toLowerCase().indexOf(q)>=0}).slice(0,80);
@@ -317,6 +309,7 @@ $('hilo').addEventListener('click',function(e){
   if(b.id==='traerIntro')return;
   if(b.parentNode&&b.parentNode.id==='ideas'){$('txt').value=b.textContent;ajustar();$('txt').focus();return}
   var i;
+  if((i=b.getAttribute('data-editar'))!==null){respuestaAlEditor(+i);return}
   if((i=b.getAttribute('data-devolver'))!==null){mandarAMesa(i);return}
   if((i=b.getAttribute('data-mesa'))!==null){var ed=editando;editando=null;mandarAMesa(i);editando=ed;return}
   if((i=b.getAttribute('data-copiar'))!==null){
@@ -329,7 +322,84 @@ $('form').addEventListener('submit',function(e){e.preventDefault();enviar($('txt
 $('txt').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();enviar($('txt').value)}});
 function ajustar(){var t=$('txt');t.style.height='auto';t.style.height=Math.min(t.scrollHeight,220)+'px'}
 $('txt').addEventListener('input',ajustar);
-$('nueva').onclick=function(){if(!charla.length||confirm('¿Borrar esta charla y empezar otra?')){charla=[];guardar();pintar()}};
+$('nueva').onclick=function(){if($('enviar').disabled){toast('Esperá a que termine la respuesta actual.');return}if(!charla.length||confirm('¿Borrar esta charla y empezar otra?')){charla=[];editando=null;marcarEditando();guardar();pintar();toast('Conversación nueva. El borrador del editor se conserva.')}};
+
+// Dashboard: editor local independiente de la conversación. Nunca se sobrescribe al responder la IA.
+var BORRADOR='df_redactor_borrador_v1', origenEditor=null;
+var campos=['notaVolanta','notaTitulo','notaBajada','notaCuerpo'];
+function mostrarVista(vista){
+  $('workbench').dataset.vista=vista;
+  document.querySelectorAll('[data-vista][aria-controls]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.vista===vista))});
+}
+document.querySelectorAll('[data-vista][aria-controls]').forEach(function(b){b.onclick=function(){mostrarVista(b.dataset.vista)}});
+if(window.matchMedia('(max-width:1100px)').matches)$('herramientas').open=false;
+function hayBorrador(){var m=materialUI.get();return campos.some(function(id){return $(id).value.trim()})||m.items.length||m.sources.length}
+function textoEditor(){return ($('notaVolanta').value?'VOLANTA: '+$('notaVolanta').value+'\n':'')+'TÍTULO: '+$('notaTitulo').value+'\nBAJADA: '+$('notaBajada').value+'\n\n'+$('notaCuerpo').value}
+function actualizarEditor(){
+  var texto=campos.map(function(id){return $(id).value}).join(' ').trim();
+  $('palabras').textContent=(texto?texto.split(/\s+/).length:0)+' palabras';
+  $('editorDestino').textContent=origenEditor?'Al enviar, reemplaza «'+origenEditor.title+'» en la Mesa. La versión anterior se conserva.':'Borrador nuevo. Podés escribir directamente o traer una respuesta de la IA.';
+}
+function guardarEditor(){
+  actualizarEditor();
+  try{localStorage.setItem(BORRADOR,JSON.stringify({volanta:$('notaVolanta').value,titulo:$('notaTitulo').value,bajada:$('notaBajada').value,cuerpo:$('notaCuerpo').value,origen:origenEditor,material:materialUI.get()}));$('guardado').textContent='Guardado en este navegador · no publicado'}
+  catch(e){$('guardado').textContent='No se pudo guardar. Copiá la nota como respaldo.'}
+}
+function cargarEditor(n,origen,conservarMaterial){
+  if(!conservarMaterial)materialUI.set(MaterialEditorial.fromNote(n));
+  $('notaVolanta').value=n.volanta||'';$('notaTitulo').value=n.title||'';$('notaBajada').value=n.summary||'';$('notaCuerpo').value=htmlATexto(n.body||'');
+  origenEditor=origen||null;guardarEditor();
+}
+function respuestaAlEditor(i){
+  if(materialUI.busy()){toast('Esperá a que termine la carga de archivos.');return}
+  var m=charla[i];if(!m||m.pensando||m.local)return;
+  if(hayBorrador()&&!confirm('¿Reemplazar el texto del editor con esta respuesta? Se conservan archivos y fuentes.'))return;
+  cargarEditor(aNota(m.texto),editando?{id:editando.id,title:editando.title}:null,true);
+  mostrarEditor('texto');
+  mostrarVista('nota');$('notaTitulo').focus();toast('Respuesta cargada. Podés editarla antes de enviarla a la Mesa.');
+}
+campos.forEach(function(id){$(id).addEventListener('input',guardarEditor)});
+$('usarRespuesta').onclick=function(){for(var i=charla.length-1;i>=0;i--){if(charla[i].rol==='ia'&&!charla[i].local&&!charla[i].pensando){respuestaAlEditor(i);return}}toast('Todavía no hay una respuesta de la IA para usar.')};
+$('limpiarEditor').onclick=function(){if(materialUI.busy()){toast('Esperá a que termine la carga de archivos.');return}if(hayBorrador()&&!confirm('¿Limpiar el borrador, sus archivos y fuentes? La conversación y las notas de la Mesa se conservan.'))return;cargarEditor({},null);$('notaTitulo').focus()};
+$('copiarNota').onclick=function(){if(!hayBorrador()){toast('Primero escribí o cargá una nota.');return}(navigator.clipboard?navigator.clipboard.writeText(textoEditor()):Promise.reject()).then(function(){toast('Nota copiada')},function(){toast('No se pudo copiar. Seleccioná el texto del editor y copialo.')})};
+$('enviarNota').onclick=function(){
+  if(materialUI.busy()){toast('Esperá a que termine la carga de archivos.');return}
+  if(!$('notaTitulo').value.trim()||!$('notaCuerpo').value.trim()){toast('Completá el título y el cuerpo antes de enviar.');mostrarVista('nota');mostrarEditor('texto');(!$('notaTitulo').value.trim()?$('notaTitulo'):$('notaCuerpo')).focus();return}
+  var n=aNota(textoEditor());
+  n.volanta=$('notaVolanta').value.trim();n.title=$('notaTitulo').value.trim();n.summary=$('notaBajada').value.trim();
+  n.body=$('notaCuerpo').value.split(/\n\s*\n/).filter(function(p){return p.trim()}).map(function(p){return '<p>'+enlaces(esc(p.trim())).replace(/\n/g,'<br>')+'</p>'}).join('');
+  n.status='En edición';n.updatedBy='Editor del Redactor IA';
+  MaterialEditorial.apply(n,materialUI.get());
+  if(origenEditor){if(!confirm('¿Reemplazar «'+origenEditor.title+'» en la Mesa con este borrador? Se guarda la versión anterior.'))return;guardarReemplazo(n,origenEditor)}else guardarNueva(n);
+};
+$('atajos').addEventListener('click',function(e){
+  var b=e.target.closest('[data-prompt]');if(!b)return;
+  var material=hayBorrador()?textoEditor():'';
+  if($('txt').value.trim()&&!confirm('¿Reemplazar el pedido que estás escribiendo?'))return;
+  $('txt').value=b.dataset.prompt+(material?'\n\n'+material:'');
+  mostrarVista('conversacion');if(window.matchMedia('(max-width:1100px)').matches)$('herramientas').open=false;
+  ajustar();$('txt').focus();
+});
+$('adjuntar').onclick=function(){$('archivoTexto').click()};
+$('archivoTexto').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  if(!/\.(txt|md)$/i.test(f.name)){toast('Elegí un archivo .txt o .md.');this.value='';return}
+  if(f.size>12000){toast('El texto es demasiado largo. Cargá hasta 12 KB.');this.value='';return}
+  var reader=new FileReader();reader.onload=function(){var material=String(reader.result||'');if(($('txt').value+'\n\n'+material).length>12000){toast('Hay demasiado material. Usá un fragmento más corto.');return}ponerTexto(material);mostrarVista('conversacion');if(window.matchMedia('(max-width:1100px)').matches)$('herramientas').open=false;toast('Material cargado. Revisalo antes de enviarlo a la IA.')};reader.onerror=function(){toast('No pude leer el archivo.')};reader.readAsText(f);this.value='';
+});
+function mostrarEditor(vista){
+  ['texto','media','fuentes'].forEach(function(v){$(v==='texto'?'editorTexto':v==='media'?'editorMedia':'editorFuentes').hidden=v!==vista});
+  document.querySelectorAll('[data-editor]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.editor===vista))});
+  document.querySelector('.editor-toolbar').hidden=vista!=='texto';
+}
+var materialUI=MaterialEditorial.mount({media:$('editorMedia'),sources:$('editorFuentes')},{value:null,onChange:guardarEditor,notify:toast,onBusy:function(busy){$('enviarNota').disabled=busy;$('limpiarEditor').disabled=busy}});
+document.querySelectorAll('[data-editor]').forEach(function(b){b.onclick=function(){mostrarEditor(b.dataset.editor)}});
+$('abrirMultimedia').onclick=function(){mostrarVista('nota');mostrarEditor('media');if(window.matchMedia('(max-width:1100px)').matches)$('herramientas').open=false};
+$('abrirFuentes').onclick=function(){mostrarVista('nota');mostrarEditor('fuentes');if(window.matchMedia('(max-width:1100px)').matches)$('herramientas').open=false};
+window.addEventListener('pagehide',function(e){if(!e.persisted)materialUI.destroy()});
+var borrador=leer(BORRADOR,null);
+if(borrador){materialUI.set(borrador.material);$('notaVolanta').value=borrador.volanta||'';$('notaTitulo').value=borrador.titulo||'';$('notaBajada').value=borrador.bajada||'';$('notaCuerpo').value=borrador.cuerpo||'';origenEditor=borrador.origen||null;$('guardado').textContent='Borrador recuperado de este navegador · no publicado'}
+actualizarEditor();
 
 // Micrófono. En el teléfono graba el audio y lo pasa a texto en el servidor (Groq Whisper o Gemini, gratis).
 // Si no hay servidor para eso, usa el dictado del navegador (Chrome/Edge). Siempre avisa qué pasó.

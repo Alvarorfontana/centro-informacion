@@ -1,0 +1,33 @@
+/* Componentes acotados: adjuntos y referencias del Redactor y de la Mesa. */
+.editor-tabs{display:flex;gap:4px;padding:8px 12px;border-bottom:1px solid #DCE2EA;flex-shrink:0;background:#FAFBFD}
+.editor-tabs button{flex:1;min-height:44px;border:0;border-radius:6px;padding:8px 4px;background:none;color:#526176;font:700 13px/1.4 "Manrope",system-ui,sans-serif;cursor:pointer}
+.editor-tabs button[aria-pressed="true"]{background:#EDF3FF;color:#1E40AF;box-shadow:inset 0 -2px #1D4ED8}
+.editor-tabs button:focus-visible,.material-workspace :is(button,a,summary):focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+[hidden]{display:none!important}
+.material-workspace{font:15px/1.6 "Manrope",system-ui,sans-serif;color:#172337;min-width:0;overflow-wrap:anywhere}
+.material-workspace h3{font:800 21px/1.35 "Manrope",system-ui,sans-serif;margin:0 0 14px;letter-spacing:-.03em}
+.material-workspace h4{font:800 16px/1.5 "Manrope",system-ui,sans-serif;margin:0 0 8px}
+.material-notice{font-size:12px;line-height:1.6;border-left:3px solid #A9BFF0;padding:10px 12px;background:#EDF3FF;color:#344C72;margin:12px 0 18px}
+.material-meta,.material-status{font-size:12px;line-height:1.6;color:#526176;margin:8px 0 12px}
+.material-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.material-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #CCD6E6;border-radius:7px;background:#fff;padding:10px 12px;text-decoration:none;color:#1E40AF;font:700 13px/1.5 "Manrope",system-ui,sans-serif;cursor:pointer;max-width:100%;white-space:normal;text-align:center}
+.material-button:hover{background:#EDF3FF;border-color:#8EA9E2}
+.material-button[aria-pressed="true"]{background:#EDF3FF;border-color:#1D4ED8}
+.material-button:disabled{opacity:.5;cursor:wait}
+.material-preview{display:block;width:100%;max-height:250px;object-fit:contain;border-radius:6px;background:#EDF0F5;margin-bottom:14px}
+.material-card{border:1px solid #DCE2EA;background:#fff;border-radius:9px;padding:16px;margin:16px 0}
+.material-field{display:flex!important;flex-direction:column;gap:6px;font:700 12px/1.5 "Manrope",system-ui,sans-serif!important;color:#344C72;margin:12px 0!important;letter-spacing:0!important;text-transform:none!important}
+.material-field input,.material-field textarea,.material-workspace select{display:block;width:100%;max-width:100%;min-height:44px;border:1px solid #C8D2E1;border-radius:6px;background:#FCFDFE;padding:10px;font:400 15px/1.6 "Manrope",system-ui,sans-serif!important;color:#172337;box-sizing:border-box}
+.material-field textarea{min-height:90px;resize:vertical}
+.material-check{display:flex!important;align-items:flex-start;gap:10px;font:500 13px/1.5 "Manrope",system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important;margin:16px 0!important;min-height:44px}
+.material-check input{width:20px!important;height:20px;margin:0;flex-shrink:0;accent-color:#1D4ED8}
+.material-remote{margin:18px 0;padding:12px;border:1px solid #DCE2EA;border-radius:7px}
+.material-remote summary{font-weight:700;font-size:13px;cursor:pointer;padding:5px 0}
+.material-remote select{margin-top:14px;font-size:13px!important}
+.material-source-form{border:1px solid #DCE2EA;border-radius:8px;padding:14px;margin:16px 0}
+.material-empty{padding:24px 12px;border:1px dashed #B9C8E0;border-radius:8px;font-size:14px;color:#526176}
+.material-remove{color:#9C3030;margin-top:10px}
+#materialesNota .material-card{padding:10px}
+#materialesNota .material-workspace{font-size:13px}
+#materialesNota .material-preview{max-height:180px}
+@media(max-width:760px){.editor-tabs{padding:7px}.editor-tabs button{font-size:12px}.material-card{padding:12px}.material-actions .material-button{width:100%}}
