@@ -1,6 +1,50 @@
 {
- "generado": "2026-11-29T03:02:25+00:00",
+ "generado": "2026-11-29T08:01:20+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Perfiles de Sánchez y Feijóo: elecciones generales en España",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "Cuba",
+    "España",
+    "Estados Unidos"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "desde": "2026-11-29T08:01:20+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las últimas noticias del 29-N, voto a voto",
+     "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/",
+     "medio": "La Nación",
+     "fecha": "2026-11-29T07:13:21+00:00"
+    },
+    {
+     "titulo": "Elecciones en España: lo que hay que saber",
+     "url": "https://www.nytimes.com/es/2026/11/29/espanol/mundo/elecciones-espana-sanchez-feijoo-abascal.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-11-29T05:10:05+00:00"
+    },
+    {
+     "titulo": "España dirime las elecciones más trascendentales en décadas",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html",
+     "medio": "El País · América",
+     "fecha": "2026-11-29T04:30:01+00:00"
+    },
+    {
+     "titulo": "Perfiles de Sánchez y Feijóo: elecciones generales en España",
+     "url": "https://www.prensa-latina.cu/2026/11/29/perfiles-de-sanchez-y-feijoo-elecciones-generales-en-espana/",
+     "medio": "Prensa Latina",
+     "fecha": "2026-11-29T04:19:45+00:00"
+    }
+   ]
+  }
+ ]
 }
