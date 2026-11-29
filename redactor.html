@@ -30,16 +30,16 @@
       <div class="tools-content">
         <p class="tool-label">CREAR CON IA</p>
         <div id="atajos" class="tool-list">
-          <button type="button" data-prompt="Escribime una nota con estos datos, sin agregar hechos que no estén en el material: "><span aria-hidden="true">✎</span> Redactar una nota</button>
+          <button type="button" data-prompt="Escribime una nota con estos datos, sin agregar hechos que no estén en el material: "><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM14 6l4 4"/></svg></span> Redactar una nota</button>
           <button type="button" data-prompt="Dame 5 títulos informativos y una bajada para este texto: "><span aria-hidden="true">T</span> Títulos y bajadas</button>
           <button type="button" data-prompt="Resumí este material en 3 párrafos, conservando las fuentes y los datos: "><span aria-hidden="true">≡</span> Resumir material</button>
-          <button type="button" data-prompt="Revisá este texto: señalá errores, afirmaciones sin fuente y datos que debo verificar. No des por comprobado lo que no puedas verificar: "><span aria-hidden="true">✓</span> Revisar un texto</button>
+          <button type="button" data-prompt="Revisá este texto: señalá errores, afirmaciones sin fuente y datos que debo verificar. No des por comprobado lo que no puedas verificar: "><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></span> Revisar un texto</button>
           <button type="button" data-prompt="Armame 8 preguntas para una entrevista sobre este tema: "><span aria-hidden="true">?</span> Preparar entrevista</button>
           <button type="button" data-prompt="Adaptá esta nota a un posteo breve para redes, sin agregar datos: "><span aria-hidden="true">↗</span> Adaptar a redes</button>
         </div>
         <p class="tool-label">TU MATERIAL</p>
         <div class="tool-list">
-          <button type="button" id="traerIntro"><span aria-hidden="true">▤</span> Traer de la Mesa</button>
+          <button type="button" id="traerIntro"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span> Traer de la Mesa</button>
           <button type="button" id="adjuntar"><span aria-hidden="true">+</span> Cargar texto o Markdown</button>
           <input type="file" id="archivoTexto" accept=".txt,.md,text/plain,text/markdown" hidden>
         </div>
@@ -117,7 +117,7 @@ function pintar(){
     }
     h.appendChild(d);
   });
-  var c=$('chat'); c.scrollTop=c.scrollHeight;
+  var c=$('chat'); c.scrollTop=charla.length?c.scrollHeight:0;
 }
 
 function preguntar(aMesa){
