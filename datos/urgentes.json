@@ -1,13 +1,12 @@
 {
- "generado": "2026-11-29T17:14:12+00:00",
+ "generado": "2026-11-29T18:20:17+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "España registra participación récord en las elecciones generales",
-   "n_medios": 10,
+   "n_medios": 9,
    "paises": [
-    "Alemania",
     "Argentina",
     "España",
     "Estados Unidos",
