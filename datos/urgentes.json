@@ -1,48 +1,55 @@
 {
- "generado": "2026-11-29T08:01:20+00:00",
+ "generado": "2026-11-29T17:14:12+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Perfiles de Sánchez y Feijóo: elecciones generales en España",
-   "n_medios": 4,
+   "titulo": "España registra participación récord en las elecciones generales",
+   "n_medios": 10,
    "paises": [
+    "Alemania",
     "Argentina",
-    "Cuba",
     "España",
-    "Estados Unidos"
+    "Estados Unidos",
+    "Rusia"
    ],
    "region": null,
    "tema": "Política",
    "ejes": [
     "politica"
    ],
-   "desde": "2026-11-29T08:01:20+00:00",
+   "desde": "2026-11-29T17:14:12+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las últimas noticias del 29-N, voto a voto",
-     "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/",
-     "medio": "La Nación",
-     "fecha": "2026-11-29T07:13:21+00:00"
-    },
-    {
-     "titulo": "Elecciones en España: lo que hay que saber",
-     "url": "https://www.nytimes.com/es/2026/11/29/espanol/mundo/elecciones-espana-sanchez-feijoo-abascal.html",
-     "medio": "NYT en Español",
-     "fecha": "2026-11-29T05:10:05+00:00"
-    },
-    {
-     "titulo": "España dirime las elecciones más trascendentales en décadas",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html",
+     "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68%, récord histórico",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
      "medio": "El País · América",
-     "fecha": "2026-11-29T04:30:01+00:00"
+     "fecha": "2026-11-29T17:13:21+00:00"
     },
     {
-     "titulo": "Perfiles de Sánchez y Feijóo: elecciones generales en España",
-     "url": "https://www.prensa-latina.cu/2026/11/29/perfiles-de-sanchez-y-feijoo-elecciones-generales-en-espana/",
-     "medio": "Prensa Latina",
-     "fecha": "2026-11-29T04:19:45+00:00"
+     "titulo": "Cómo va la participación en las elecciones generales a las 18:00 horas: sube hasta el 68%, marcando récord histórico y 15 puntos por encima de los comicios de 2023",
+     "url": "https://www.infobae.com/espana/2026/11/29/como-va-la-participacion-en-las-elecciones-generales-a-las-1800-horas-sube-casi-15-puntos-por-encima-de-la-de-2023-hasta-el-68/",
+     "medio": "Infobae",
+     "fecha": "2026-11-29T17:09:49+00:00"
+    },
+    {
+     "titulo": "Resultados en vivo de las elecciones en España: cómo van las generales para presidente 2026",
+     "url": "https://www.lanacion.com.ar/el-mundo/resultados-en-vivo-de-las-elecciones-en-espana-como-van-las-generales-para-presidente-2026-nid29112026/",
+     "medio": "La Nación",
+     "fecha": "2026-11-29T17:09:04+00:00"
+    },
+    {
+     "titulo": "A qué hora se conocerán los resultados de las elecciones en España 2026 este domingo 29 de noviembre",
+     "url": "https://www.rionegro.com.ar/mundo/a-que-hora-se-conoceran-los-resultados-de-las-elecciones-en-espana-2026-este-domingo-29-de-noviembre-4818541/",
+     "medio": "Río Negro",
+     "fecha": "2026-11-29T17:06:42+00:00"
+    },
+    {
+     "titulo": "España registra participación récord en las elecciones generales",
+     "url": "https://noticiaslatam.lat/20261129/espana-registra-participacion-record-en-las-elecciones-generales-1176076646.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-11-29T16:36:00+00:00"
     }
    ]
   }

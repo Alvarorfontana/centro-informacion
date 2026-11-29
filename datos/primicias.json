@@ -1,57 +1,32 @@
 {
- "generado": "2026-11-29T08:01:20+00:00",
+ "generado": "2026-11-29T17:14:12+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "River venció a Instituto y está en semifinales",
-   "region": "norte-grande",
+   "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+   "region": "buenos-aires",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-29T02:48+00:00",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-28T22:17+00:00",
    "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "River venció a Instituto y está en semifinales",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-23-48-0-river-vencio-a-instituto-y-esta-en-semifinales",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T02:48:00+00:00"
+     "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+     "url": "https://www.infoban.com.ar/28/11/2026/una-motociclista-fue-embestida-por-un-auto-en-rincon-de-milberg/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-28T22:17:19+00:00"
     },
     {
-     "titulo": "River derrotó a Instituto y será rival de Independiente en semifinales",
-     "url": "https://www.diarionorte.com/337477-river-derroto-a-instituto-y-sera-rival-de-independiente-en-semifinales",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T03:01:57+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Independiente eliminó a Vélez por penales",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-29T02:24+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Independiente eliminó a Vélez por penales",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-23-24-0-independiente-elimino-a-velez-por-penales",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T02:24:00+00:00"
-    },
-    {
-     "titulo": "Independiente eliminó a Vélez en los penales y es semifinalista",
-     "url": "https://www.diarionorte.com/337476-independiente-elimino-a-velez-en-los-penales-y-es-semifinalista",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T03:01:56+00:00"
+     "titulo": "Tigre: una motociclista fue hospitalizada tras chocar con un auto en Rincón de Milberg",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/tigre-una-motociclista-fue-hospitalizada-tras-chocar-con-un-auto-en-rincon-de-milberg/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T00:28:24+00:00"
     }
    ],
    "avisado": false
@@ -94,36 +69,15 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Germán Martínez pidió la renuncia de Quirno",
-   "region": "patagonia",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Sureño (Tierra del Fuego)",
-   "primera_hora": "2026-11-28T21:57+00:00",
-   "medios_regionales": [
-    "El Sureño (Tierra del Fuego)",
-    "La Arena (La Pampa)"
-   ],
-   "notas": [
-    {
-     "titulo": "Germán Martínez pidió la renuncia de Quirno",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VLU90N2Z3dVhib1NtS3c4amtPTklsZlVtd3dETWxZdlJIQ09QajY4ZFV1NTBWcDJVUTZmeXREVDdGbHpZaFR1SlZBS1ZLQXZnUkk5SVl2ZXFYSWJTMi1kdGgtRU41RWJ6RVd3T0pSUUg0WUxMN3JWN284NA?oc=5",
-     "medio": "El Sureño (Tierra del Fuego)",
-     "fecha": "2026-11-28T21:57:45+00:00"
-    },
-    {
-     "titulo": "Germán Martínez pidió la renuncia de Quirno por la estrategia oficial sobre Malvinas",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmQtTnhOSVZHNHgzZmZPVC1COUd3dlh1emVyVkpwZVl4MExqT0lYRzJiM2FpR1NEdnNtTTNaUVVSOGV3VkJXWjktd1RxUGdka2JCbFVVd2J5bXkteEh4emdKVEw1WVA0MTlKZ2RIejNkaFU2aHNYY0YtWDVmaDl3VmRxM1dFT1V4NEt4VTk5QUhHU0wydjlfV0RoRURKNlhkVjFoQ1BtNkJDYUFPVzEzSDJJaEl6cmtFN1QyVjhVeFdGR2lvMjU4OWxnN3NBQQ?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-11-28T22:41:48+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
- "quien_se_adelanta": [],
+ "quien_se_adelanta": [
+  {
+   "medio": "El Litoral (Corrientes)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 16.1
+  }
+ ],
  "seguimiento": [
   {
    "titulo": "River venció a Instituto y está en semifinales",
@@ -299,7 +253,13 @@
      "fecha": "2026-11-28T20:51:20+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/deportes/colapinto-marcha-9-en-el-gran-premio-de-qatar-seguilo-en-vivo-aAKhE7O9dxwD",
+    "fecha": "2026-11-29T12:56+00:00",
+    "horas_despues": 16.1
+   }
   },
   {
    "titulo": "La soberanía no puede quedar en manos de la improvisación",
@@ -603,116 +563,6 @@
      "url": "https://www.infoban.com.ar/26/11/2026/fernando-espinoza-recorrio-moron-y-alerto-sobre-la-situacion-de-las-pymes-bonaerenses/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-11-26T18:43:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Uno de los hijos de Nanci Godoy fue condenado a 14 años de prisión por abuso de menores",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-26T14:02+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Confirman 14 años de prisión para uno de los hijos de Nanci Godoy por abuso sexual",
-     "url": "https://www.diarionorte.com/337337-confirman-14-anos-de-prision-para-uno-de-los-hijos-de-nanci-godoy-por-abuso-sexual",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-26T17:41:39+00:00"
-    },
-    {
-     "titulo": "Confirmaron la condena contra un exentrenador de Boca por abuso sexual",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-11-26-21-1-0-confirmaron-la-condena-contra-un-exentrenador-de-boca-por-abuso-sexual",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-27T00:01:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Formosa se prepara para vivir la Ruta del Café, una propuesta que fortalece el comercio local y la identidad formoseña",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-26T13:35+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Formosa se prepara para vivir la Ruta del Café, una propuesta que fortalece el comercio local y la identidad formoseña",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOckZsMjZteFltUGxnblBxQXpmbkM4TVJqNHJrTE1WdnFKRlVRY1VWRmQxbnJULWQ1VG15OUlzeDNzRVVVQjRWTU11eHVCUXk5dXF3RVo5ajVyUmZHWEhXN3R2cEpLVUltMVR4ZEF2UUV4TzhLZVNyYVBTWDBISHA2OXJiZGRKWUdvTHlZN3l6WWF5ZllIQnZIdUd0TTlfc3RQMFplTjJvUkJJekhkaTVTaVFETU96QzNtSGdrNWphcUJtX1RDMkpRNWRJNEc0MzBldHZaUTRFVHFGOFpQVThTVHpjRQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-26T13:35:21+00:00"
-    },
-    {
-     "titulo": "Formosa se prepara para la Ruta del Café, una apuesta al comercio y la identidad local",
-     "url": "https://www.diarionorte.com/337342-formosa-se-prepara-para-la-ruta-del-cafe-una-apuesta-al-comercio-y-la-identidad-local",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-26T21:42:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Red de Infarto de Misiones oficialmente nominada a los Martín Fierro de Salud",
-   "region": "norte-grande",
-   "tema": "Sociedad",
-   "ejes": [],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-11-26T12:43+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Red de Infarto de Misiones oficialmente nominada a los Martín Fierro de Salud",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUZuQ2xYMUkybWpNazlKZkpDaVVFRHZiZzY0anBwc2JSbDh4VXJFVG9HVDNaNUtJV2N5TDZ4Y3hZSHJnMGFHbFJpbE54d3lydXlCMk5uYzBOeDhvd1lGVGRTdjl3akZTQk40emozMkU3Nk9MT01zUWJ1N2wzNnpSRHpMV19yMjRkbTFDdDF5QVhQdGdWaVBvOUdqNXZZOWtub2p1bV9ua0NNOVB2Q0lILWJxR3NDV0xvTUl3TEh2QldDa09mRnRxa0xRSWp6RThES1pqTzRR0gHbAUFVX3lxTE15QTJBdWE3eFdtaEpteVgtWkdUWVlCdHdSbWdPMzlueVFhcFpxLWtrMXJwMEEzM05wY1FpQm5wa2JfS05fNlpBemJBTTRRdG5yNDdnaUJQN2FHSGJWMVJKSUctQmxIOTRVZFRiQ1BqY2hJenBYYlo0LVVCR3RITmxrUFUzVlZvRGZYcmp3Um1aaEZfaTdkTWc3eGU4bmRfN2pWWXpHbVdkTVU1akpPREpmSldqWU9MVWRjeDFHVm85RXFFajNXNDRxQTBuZEYwd3RfZHQ4akxBdTNCQQ?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-11-26T12:43:42+00:00"
-    },
-    {
-     "titulo": "Cuenta regresiva para la entrega de los Martín Fierro de la Salud",
-     "url": "https://www.diarionorte.com/337352-cuenta-regresiva-para-la-entrega-de-los-martin-fierro-de-la-salud",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-27T00:14:08+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Fernández Codazzi declaró en el juicio por Loan: \"Laudelina me dijo que fue un accidente\"",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "mercosur"
-   ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-26T12:12+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Fernández Codazzi declaró en el juicio por Loan: \"Laudelina me dijo que fue un accidente\"",
-     "url": "https://www.ellitoral.com.ar/policiales/2026-11-26-9-12-0-jose-fernandez-codazzi-declara-bajo-juramento-en-el-juicio-por-loan",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-26T12:12:00+00:00"
-    },
-    {
-     "titulo": "Caso Loan: declara el exabogado de Laudelina tras las graves acusaciones por la hipótesis del accidente",
-     "url": "https://www.diarionorte.com/337315-caso-loan-declara-el-exabogado-de-laudelina-tras-las-graves-acusaciones-por-la-hipotesis-del-accidente",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-26T13:13:21+00:00"
     }
    ],
    "avisado": false
