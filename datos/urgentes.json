@@ -1,11 +1,11 @@
 {
- "generado": "2026-11-29T00:52:02+00:00",
+ "generado": "2026-11-29T01:40:23+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Tras el fallo del Tribunal del Mar, Malvinas encabeza la agenda del Congreso en las sesiones extraordinarias",
-   "n_medios": 7,
+   "titulo": "Malvinas: tras el fallo del Tribunal del Mar, el Gobierno va por nuevas sanciones contra cinco accionistas de una petrolera",
+   "n_medios": 5,
    "paises": [
     "Argentina",
     "Francia",
@@ -15,11 +15,10 @@
    "tema": "Política",
    "ejes": [
     "brasil",
-    "economia",
     "internacional",
     "politica"
    ],
-   "desde": "2026-11-29T00:52:02+00:00",
+   "desde": "2026-11-29T01:40:23+00:00",
    "avisado": false,
    "notas": [
     {
@@ -47,54 +46,10 @@
      "fecha": "2026-11-28T23:14:14+00:00"
     },
     {
-     "titulo": "El Gobierno convocó al Congreso a sesiones extraordinarias con una agenda de 11 temas",
-     "url": "https://www.unoentrerios.com.ar/el-pais/el-gobierno-convoco-al-congreso-sesiones-extraordinarias-una-agenda-11-temas-n10294752.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-11-28T23:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Milei diz não ter interesse em ser convidado para a posse de Lula",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Brasil"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "brasil",
-    "internacional",
-    "mercosur",
-    "politica"
-   ],
-   "desde": "2026-11-29T00:52:02+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Milei llamó \"corrupto\" a Lula y dijo que no le interesa ir a su asunción",
-     "url": "https://www.unoentrerios.com.ar/el-pais/milei-llamo-corrupto-lula-y-dijo-que-no-le-interesa-ir-su-asuncion-n10294741.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-11-28T21:40:56+00:00"
-    },
-    {
-     "titulo": "Milei diz não ter interesse em ser convidado para a posse de Lula",
-     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/milei-diz-nao-ter-interesse-em-ser-convidado-para-a-posse-de-lula.shtml",
-     "medio": "Folha · Mundo",
-     "fecha": "2026-11-28T21:16:00+00:00"
-    },
-    {
-     "titulo": "Milei diz não ter interesse em ser convidado para a posse de Lula",
-     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/milei-diz-nao-ter-interesse-em-ser-convidado-para-a-posse-de-lula.shtml",
-     "medio": "Folha · Poder",
-     "fecha": "2026-11-28T21:16:00+00:00"
-    },
-    {
-     "titulo": "Javier Milei mantiene la tensión diplomática con Lula da Silva: lo llamó \"corrupto\" y dijo que no le interesa ir a su asunción",
-     "url": "https://www.ambito.com/politica/javier-milei-mantiene-la-tension-diplomatica-lula-da-silva-lo-llamo-corrupto-y-dijo-que-no-le-interesa-ir-su-asuncion-n6350402",
-     "medio": "Ámbito",
-     "fecha": "2026-11-28T21:01:00+00:00"
+     "titulo": "Malvinas: tras el fallo del Tribunal del Mar, el Gobierno va por nuevas sanciones contra cinco accionistas de una petrolera",
+     "url": "https://www.cronista.com/economia-politica/malvinas-tras-el-fallo-del-tribunal-del-mar-el-gobierno-va-por-nuevas-sanciones-contra-empresas-y-fondos/",
+     "medio": "El Cronista",
+     "fecha": "2026-11-28T22:07:40+00:00"
     }
    ]
   },
