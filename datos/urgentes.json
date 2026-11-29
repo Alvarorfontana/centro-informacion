@@ -1,15 +1,16 @@
 {
- "generado": "2026-11-29T18:20:17+00:00",
+ "generado": "2026-11-29T19:02:26+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "España registra participación récord en las elecciones generales",
-   "n_medios": 9,
+   "n_medios": 12,
    "paises": [
     "Argentina",
     "España",
     "Estados Unidos",
+    "Francia",
     "Rusia"
    ],
    "region": null,
@@ -21,34 +22,121 @@
    "avisado": false,
    "notas": [
     {
-     "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68%, récord histórico",
+     "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
      "medio": "El País · América",
-     "fecha": "2026-11-29T17:13:21+00:00"
+     "fecha": "2026-11-29T18:59:10+00:00"
     },
     {
-     "titulo": "Cómo va la participación en las elecciones generales a las 18:00 horas: sube hasta el 68%, marcando récord histórico y 15 puntos por encima de los comicios de 2023",
-     "url": "https://www.infobae.com/espana/2026/11/29/como-va-la-participacion-en-las-elecciones-generales-a-las-1800-horas-sube-casi-15-puntos-por-encima-de-la-de-2023-hasta-el-68/",
-     "medio": "Infobae",
-     "fecha": "2026-11-29T17:09:49+00:00"
+     "titulo": "Resultados de las elecciones generales 2026 en España: escrutinio, votos y escaños en tiempo real",
+     "url": "https://www.europapress.es/nacional/noticia-resultados-elecciones-generales-2026-espana-escrutinio-votos-escanos-tiempo-real-20261129195720.html",
+     "medio": "Europa Press",
+     "fecha": "2026-11-29T18:57:20+00:00"
+    },
+    {
+     "titulo": "Elecciones en España: lo que hay que saber",
+     "url": "https://www.nytimes.com/es/2026/11/29/espanol/mundo/elecciones-espana-sanchez-feijoo-abascal.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-11-29T18:55:30+00:00"
     },
     {
      "titulo": "Resultados en vivo de las elecciones en España: cómo van las generales para presidente 2026",
      "url": "https://www.lanacion.com.ar/el-mundo/resultados-en-vivo-de-las-elecciones-en-espana-como-van-las-generales-para-presidente-2026-nid29112026/",
      "medio": "La Nación",
-     "fecha": "2026-11-29T17:09:04+00:00"
+     "fecha": "2026-11-29T18:53:09+00:00"
     },
     {
-     "titulo": "A qué hora se conocerán los resultados de las elecciones en España 2026 este domingo 29 de noviembre",
-     "url": "https://www.rionegro.com.ar/mundo/a-que-hora-se-conoceran-los-resultados-de-las-elecciones-en-espana-2026-este-domingo-29-de-noviembre-4818541/",
-     "medio": "Río Negro",
-     "fecha": "2026-11-29T17:06:42+00:00"
+     "titulo": "Récord histórico de participación en las elecciones generales: ya ha votado el 68%, 15 puntos más que en 2023",
+     "url": "https://www.infobae.com/espana/2026/11/29/como-va-la-participacion-en-las-elecciones-generales-a-las-1800-horas-sube-casi-15-puntos-por-encima-de-la-de-2023-hasta-el-68/",
+     "medio": "Infobae",
+     "fecha": "2026-11-29T18:49:43+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Con una emotiva sorpresa de su hija y una fiesta a pura diversión , así fue el casamiento de Nahuel Pennisi y Mayra Deleo en Tucumán",
+   "n_medios": 7,
+   "paises": [
+    "Argentina"
+   ],
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "desde": "2026-11-29T19:02:26+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Con una emotiva sorpresa de su hija y una fiesta a pura diversión , así fue el casamiento de Nahuel Pennisi y Mayra Deleo en Tucumán",
+     "url": "https://exitoina.perfil.com/noticias/corazon/emotiva-sorpresa-hija-fiesta-pura-diversion-asi-fue-casamiento-nahuel-pennisi-mayra-deleo-tucuman.phtml",
+     "medio": "exitoina.perfil.com",
+     "fecha": "2026-11-29T18:30:00+00:00"
     },
     {
-     "titulo": "España registra participación récord en las elecciones generales",
-     "url": "https://noticiaslatam.lat/20261129/espana-registra-participacion-record-en-las-elecciones-generales-1176076646.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-11-29T16:36:00+00:00"
+     "titulo": "Nahuel Pennisi se casó en Tucumán : la sorpresa romántica a su esposa",
+     "url": "https://www.diariopopular.com.ar/espectaculos/nahuel-pennisi-se-caso-tucuman-la-sorpresa-romantica-su-esposa-n931684",
+     "medio": "diariopopular.com.ar",
+     "fecha": "2026-11-29T18:15:00+00:00"
+    },
+    {
+     "titulo": "Se casaron : Nahuel Pennisi le cantó el Ave María a su esposa Mayra Deleo en el altar",
+     "url": "https://www.minutouno.com/espectaculos/se-casaron-nahuel-pennisi-le-canto-el-ave-maria-su-esposa-mayra-deleo-el-altar-n6350533",
+     "medio": "minutouno.com",
+     "fecha": "2026-11-29T18:15:00+00:00"
+    },
+    {
+     "titulo": "La emotiva sorpresa de Nahuel Pennisi a su esposa durante su casamiento en Tucumán",
+     "url": "https://www.diariopanorama.com/noticia/574578/emotiva-sorpresa-nahuel-pennisi-esposa-durante-casamiento-tucuman",
+     "medio": "diariopanorama.com",
+     "fecha": "2026-11-29T17:30:00+00:00"
+    },
+    {
+     "titulo": "El inesperado gesto de Nahuel Pennisi en su casamiento que sorprendió a todos",
+     "url": "https://diariolaprovinciasj.com/espectaculos/el-inesperado-gesto-de-nahuel-pennisi-en-su-casamiento-que-sorprendio-a-todos-402742/",
+     "medio": "diariolaprovinciasj.com",
+     "fecha": "2026-11-29T16:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Fiscalía israelí pedirá por primera vez la pena de muerte para un palestino",
+   "n_medios": 4,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "Brasil"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "mercosur"
+   ],
+   "desde": "2026-11-29T19:02:26+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Fiscalía israelí pedirá por primera vez la pena de muerte para un palestino",
+     "url": "https://www.dw.com/es/fiscalía-israelí-pedirá-por-primera-vez-la-pena-de-muerte-para-un-palestino/a-80092034?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-11-29T17:39:00+00:00"
+    },
+    {
+     "titulo": "La Fiscalía del Ejército israelí pidió la pena de muerte para el terrorista palestino que perpetró un atentado en la víspera de Yom Kipur",
+     "url": "https://www.infobae.com/america/mundo/2026/11/29/la-fiscalia-del-ejercito-israeli-pidio-la-pena-de-muerte-para-el-terrorista-palestino-que-perpetro-un-atentado-en-la-vispera-de-yom-kipur/",
+     "medio": "Infobae América",
+     "fecha": "2026-11-29T16:57:48+00:00"
+    },
+    {
+     "titulo": "Exército de Israel pedirá pela 1ª vez pena de morte para palestino sob nova lei",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/promotoria-de-israel-pedira-pela-1a-vez-pena-de-morte-para-palestino-sob-nova-lei.shtml",
+     "medio": "Folha · Mundo",
+     "fecha": "2026-11-29T16:51:00+00:00"
+    },
+    {
+     "titulo": "Por primera vez, Israel pide aplicar la pena de muerte a un palestino",
+     "url": "https://www.clarin.com/mundo/primera-vez-israel-pide-aplicar-pena-muerte-palestino_0_EAKJRLgN1R.html",
+     "medio": "Clarín",
+     "fecha": "2026-11-29T15:44:36+00:00"
     }
    ]
   }

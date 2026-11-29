@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T18:20:17+00:00",
+ "generado": "2026-11-29T19:02:26+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -30,45 +30,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-11-28T23:06+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-     "url": "https://www.diarionorte.com/337460-feria-nacional-de-ciencias-tras-dejar-en-lo-mas-alto-a-formosa-la-delegacion-estudiantil-regreso-a-la-ciudad-capital",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-28T23:06:37+00:00"
-    },
-    {
-     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDF3OFhpcmVwX1BZWVlRSUxwSXZNZW5BTmJyMDhYaVR5bzAyeF92UVpFdnNPQXRGaDNlSmtDQms4dE5INXNlR2lvOVd4TlJzV3lkdF95LWh4blJXdDF5Slc4SWtLRVh2cUJfcF9McGlFcWk5RTgzRE1hNUNycXFwU0FpVmlFWWlWanh4V3JoWlE1WnUwVTQ3QkszNXVTbzdpYkdReDZJYjlEc1JHSk9GVzhZenZLeFZuandUUUhHN2xJaWNua2VRZ08zWjNWbklnaG1odmpjT3RCaDA0eU1iUG5sNkFxZw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-28T23:09:57+00:00"
-    },
-    {
-     "titulo": "\"Formosa brilló\": sobresaliente desempeño de los estudiantes en los diferentes ejes de la Feria Nacional de Ciencias",
-     "url": "https://www.diarionorte.com/337471-formosa-brillo-sobresaliente-desempeno-de-los-estudiantes-en-los-diferentes-ejes-de-la-feria-nacional-de-ciencias",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T07:30:03+00:00"
-    },
-    {
-     "titulo": "\"Formosa brilló\": sobresaliente desempeño de los estudiantes en los diferentes ejes de la Feria Nacional de Ciencias",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3ZaMlY5NkxfSkN4dWlGUzlfZ2lFOTRjT0QtU1VVbVU4WmlqR1hkN3R4TmdzQzk3cDltcWNXMWx3bzMwSkVMMDB5QWFmTW11bDFTV2FyMVZsV0VKamNmYV9jV1QyM2paV3ZNaWRZUXdVT084Nmg1WjNFX3RjMFk4UWVUQUdPbHhHSmJqTTlxR0VnWWNMZE8zSG84cGJYd1R4T2Z5ekV2aTR1Z2x0X0J1M2NsZG56UFF0eTBnTEtyQS05cS1qMHpocWp5SnlZWlRLXzU4eV9POUo5SjR4VnpKeXpR?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-29T07:33:25+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -76,6 +37,11 @@
    "medio": "El Litoral (Corrientes)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 16.1
+  },
+  {
+   "medio": "Formosa (prensa local)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 38.7
   }
  ],
  "seguimiento": [
@@ -315,7 +281,13 @@
      "fecha": "2026-11-28T10:43:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "tn.com.ar",
+    "url": "https://tn.com.ar/sociedad/2026/11/29/hay-alerta-amarilla-por-tormentas-en-buenos-aires-y-otras-siete-provincias-para-hoy/",
+    "fecha": "2026-11-29T12:45+00:00",
+    "horas_despues": 38.7
+   }
   },
   {
    "titulo": "➡️ El gobernador de la provincia de Formosa, el doctor Gildo Insfrán, designó, a través de la firma del Decreto N° 329/2026, a la doctora María Alejandra de Madariaga como la nueva secretaria Legal y Técnica, quien asume en esa función a partir de este m",
