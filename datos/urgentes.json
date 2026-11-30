@@ -1,17 +1,16 @@
 {
- "generado": "2026-11-30T02:13:05+00:00",
+ "generado": "2026-11-30T03:26:25+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Elecciones en España: Feijóo celebró la victoria del PP y prometió «gobernar para todos»",
-   "n_medios": 15,
+   "titulo": "Alberto Nuñez Feijóo celebró la victoria del PP: \"España ha pedido un cambio contundente\"",
+   "n_medios": 9,
    "paises": [
     "Argentina",
     "Cuba",
     "Estados Unidos",
     "Francia",
-    "Reino Unido",
     "Rusia"
    ],
    "region": null,
@@ -21,7 +20,7 @@
     "migracion",
     "politica"
    ],
-   "desde": "2026-11-30T01:40:44+00:00",
+   "desde": "2026-11-30T03:26:25+00:00",
    "avisado": false,
    "notas": [
     {
@@ -29,12 +28,6 @@
      "url": "https://noticiaslatam.lat/20261130/lideres-latinoamericanos-felicitan-a-nunez-feijoo-por-triunfo-en-elecciones-generales-de-espana-1176078701.html",
      "medio": "Sputnik Mundo",
      "fecha": "2026-11-30T01:30:00+00:00"
-    },
-    {
-     "titulo": "Las reacciones de los políticos argentinos tras el triunfo del Partido Popular en España",
-     "url": "https://www.perfil.com/politica/que-escribieron-los-funcionarios-argentinos-sobre-las-elecciones-en-espana-a50-bgd-a30hU3K7Riac",
-     "medio": "Perfil",
-     "fecha": "2026-11-30T01:11:39+00:00"
     },
     {
      "titulo": "Honduras: Asfura felicita a Alberto Núñez Feijóo por su triunfo en España y busca fortalecer la cooperación bilateral",
@@ -53,97 +46,12 @@
      "url": "https://www.pagina12.com.ar/2026/11/30/espana-feijoo-gana-las-elecciones-pero-necesita-a-vox-para-gobernar/",
      "medio": "Página/12",
      "fecha": "2026-11-30T00:41:43+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "«Qué buena noticia»: Trump celebró la derrota de Pedro Sánchez y cuestionó su gestión en España",
-   "n_medios": 7,
-   "paises": [
-    "Argentina",
-    "España",
-    "Francia",
-    "Reino Unido",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-11-30T02:13:05+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "\"A la España progresista le pido que no se rinda, que resista\": Pedro Sánchez",
-     "url": "https://www.france24.com/es/video/20261130-a-la-espa%C3%B1a-progresista-le-pido-que-no-se-rinda-que-resista-pedro-s%C3%A1nchez",
-     "medio": "France 24 Español",
-     "fecha": "2026-11-30T00:52:06+00:00"
     },
     {
-     "titulo": "Pedro Sánchez reconoció la derrota y advirtió a Feijóo: \"No le vamos a dejar pasar ni una\"",
-     "url": "https://www.perfil.com/internacional/pedro-sanchez-reconocio-la-derrota-y-advirtio-a-feijoo-no-le-vamos-a-dejar-pasar-ni-una-a9lUO7j8dcdf",
+     "titulo": "Núñez Feijóo: “España ha pedido un cambio contundente”",
+     "url": "https://www.perfil.com/internacional/nunez-feijoo-espana-ha-pedido-un-cambio-contundente-agUKz1a7auJQ",
      "medio": "Perfil",
-     "fecha": "2026-11-30T00:32:24+00:00"
-    },
-    {
-     "titulo": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
-     "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
-     "medio": "BBC Mundo",
-     "fecha": "2026-11-30T00:13:52+00:00"
-    },
-    {
-     "titulo": "«Qué buena noticia»: Trump celebró la derrota de Pedro Sánchez y cuestionó su gestión en España",
-     "url": "https://www.rionegro.com.ar/mundo/donald-trump-celebro-la-derrota-de-pedro-sanchez-en-espana-que-buena-noticia-4818884/",
-     "medio": "Río Negro",
-     "fecha": "2026-11-29T23:22:04+00:00"
-    },
-    {
-     "titulo": "Sánchez admite la derrota y avanza una oposición dura: \"No vamos a dejarles pasar ni una\"",
-     "url": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html",
-     "medio": "Europa Press",
-     "fecha": "2026-11-29T22:54:21+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Argentina se sacó la espina: derrotó a Canadá y se clasificó al Mundial de Básquetbol de Qatar 2027",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "internacional"
-   ],
-   "desde": "2026-11-30T01:40:44+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "La selección argentina volverá a jugar el Mundial de básquetbol: le ganó a Canadá y se clasificó a Qatar 2027",
-     "url": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-volvera-a-jugar-el-mundial-de-basquetbol-le-gano-a-canada-y-se-clasifico-a-nid29112026/",
-     "medio": "La Nación",
-     "fecha": "2026-11-30T00:37:01+00:00"
-    },
-    {
-     "titulo": "¡Misión cumplida! Argentina derrotó con autoridad a Canadá y jugará el próximo Mundial",
-     "url": "https://www.rionegro.com.ar/deportes/mision-cumplida-argentina-derroto-con-autoridad-a-canada-y-jugara-el-proximo-mundial-4818904/",
-     "medio": "Río Negro",
-     "fecha": "2026-11-29T23:51:20+00:00"
-    },
-    {
-     "titulo": "Argentina venció a Canadá y clasificó a la Copa del Mundo de Qatar 2027",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-20-51-0-argentina-vencio-a-canada-y-clasifico-a-la-copa-del-mundo-de-qatar-2027",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T23:51:00+00:00"
-    },
-    {
-     "titulo": "Argentina se sacó la espina: derrotó a Canadá y se clasificó al Mundial de Básquetbol de Qatar 2027",
-     "url": "https://www.clarin.com/deportes/argentina-saco-espina-derroto-canada-clasifico-mundial-basquetbol-qatar-2027_0_wFa25MX9WC.html",
-     "medio": "Clarín",
-     "fecha": "2026-11-29T23:22:32+00:00"
+     "fecha": "2026-11-30T00:19:38+00:00"
     }
    ]
   }
