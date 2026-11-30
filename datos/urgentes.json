@@ -1,6 +1,55 @@
 {
- "generado": "2026-11-30T21:41:06+00:00",
+ "generado": "2026-11-30T22:57:33+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las Islas Malvinas",
+   "n_medios": 6,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "latinoamerica",
+    "politica"
+   ],
+   "desde": "2026-11-30T22:57:33+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las Islas Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-denuncio-una-operacion-aerea-no-autorizada-entre-punta-arenas-y-las-islas-malvinas-nid30112026/",
+     "medio": "La Nación",
+     "fecha": "2026-11-30T22:52:13+00:00"
+    },
+    {
+     "titulo": "Ruta Chile – Malvinas: el Gobierno denunció un nuevo «vuelo ilegal» desde Punta Arenas e inició una causa penal",
+     "url": "https://www.rionegro.com.ar/politica/ruta-chile-malvinas-el-gobierno-denuncio-un-nuevo-vuelo-ilegal-desde-punta-arenas-e-inicio-una-causa-penal-4820224/",
+     "medio": "Río Negro",
+     "fecha": "2026-11-30T22:06:39+00:00"
+    },
+    {
+     "titulo": "El Gobierno denunció una violación del espacio aéreo en Malvinas",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-11-30-18-58-0-el-gobierno-denuncio-una-violacion-del-espacio-aereo-en-malvinas-y-anticipo-que-aplicara-sanciones",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-30T21:58:00+00:00"
+    },
+    {
+     "titulo": "El Gobierno denunció la violación del espacio áereo de las islas Malvinas y presentará una denuncia penal",
+     "url": "https://www.ambito.com/politica/el-gobierno-denuncio-la-violacion-del-espacio-aereo-las-islas-malvinas-y-presentara-una-denuncia-penal-n6350973",
+     "medio": "Ámbito",
+     "fecha": "2026-11-30T21:55:00+00:00"
+    },
+    {
+     "titulo": "El Gobierno denunció un vuelo clandestino que partió hacia Malvinas desde Punta Arenas: “Violación a la soberanía”",
+     "url": "https://www.cronista.com/economia-politica/el-gobierno-denunciara-penalmente-a-los-responsables-de-un-vuelo-hacia-malvinas/",
+     "medio": "El Cronista",
+     "fecha": "2026-11-30T21:09:49+00:00"
+    }
+   ]
+  }
+ ]
 }
