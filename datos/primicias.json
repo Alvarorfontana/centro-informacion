@@ -1,87 +1,88 @@
 {
- "generado": "2026-11-30T08:01:29+00:00",
+ "generado": "2026-11-30T19:01:57+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
+   "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local",
-    "politica"
+    "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-29T17:16+00:00",
+   "primera_hora": "2026-11-30T16:44+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
-     "url": "https://www.zonanortediario.com.ar/29/11/2026/luis-vivona-presento-su-libro-ante-miles-de-personas-y-proyecto-a-leo-nardini-hacia-la-provincia/",
+     "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/circuito-malvinas-reunio-a-mas-de-11-mil-personas-y-nardini-propuso-replicarlo-en-toda-la-provincia/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-11-29T17:16:20+00:00"
+     "fecha": "2026-11-30T16:44:55+00:00"
     },
     {
-     "titulo": "Ante miles de personas, Luis Vivona presentó su libro y planteó el desafío de llevar el proyecto de Malvinas a la Provincia",
-     "url": "https://www.infoban.com.ar/29/11/2026/ante-miles-de-personas-luis-vivona-presento-su-libro-y-planteo-el-desafio-de-llevar-el-proyecto-de-malvinas-a-la-provincia/",
+     "titulo": "Nardini propuso llevar a escala provincial las políticas deportivas desarrolladas en Malvinas Argentinas",
+     "url": "https://www.infoban.com.ar/30/11/2026/nardini-propuso-llevar-a-escala-provincial-las-politicas-deportivas-desarrolladas-en-malvinas-argentinas/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-29T20:10:30+00:00"
+     "fecha": "2026-11-30T16:54:23+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
+   "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
    "region": "buenos-aires",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-11-29T23:30+00:00",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-30T15:11+00:00",
    "medios_regionales": [
-    "Uno Entre Ríos",
-    "El Litoral (Corrientes)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
-     "url": "https://www.unoentrerios.com.ar/ovacion/boca-le-gano-gimnasia-la-plata-el-alargue-y-se-clasifico-las-semifinales-n10294888.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-11-29T23:30:00+00:00"
+     "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
+     "url": "https://www.infoban.com.ar/30/11/2026/una-multitud-disfruto-del-escobar-vuela-2026/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-30T15:11:07+00:00"
     },
     {
-     "titulo": "Boca derrotó a Gimnasia en el alargue",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-23-12-0-boca-derroto-a-gimnasia-en-el-alargue",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-30T02:12:00+00:00"
+     "titulo": "Más de 40 mil personas disfrutaron del festival aeronáutico Escobar Vuela",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-30T16:06:48+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "➡ La primera edición de “La Ruta del Café” comenzó a vivirse en la ciudad de Formosa, donde la propuesta, que inició el viernes 27, se desarrollará hasta el 8 de diciembre, con 16 cafeterías. Se trata de una iniciativa que busca fortalecer el comercio local y l",
+   "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-29T22:19+00:00",
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-11-30T11:48+00:00",
    "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
    ],
    "notas": [
     {
-     "titulo": "➡ La primera edición de “La Ruta del Café” comenzó a vivirse en la ciudad de Formosa, donde la propuesta, que inició el viernes 27, se desarrollará hasta el 8 de diciembre, con 16 cafeterías. Se trata de una iniciativa que busca fortalecer el comercio local y l",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sUmV0QjY1MGlwcDIwVHZkcFl6dEowNmdhRWo2YjNQSk9IdzlJRE9kVVdWcndLYUN1cXYzQVZMRlVPOG9MZ09mUWZINEF5dk1CTkE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-29T22:19:32+00:00"
+     "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-11-30-8-48-0-melina-brizuela-regresa-a-agapornis-despues-de-casi-cinco-anos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-30T11:48:00+00:00"
     },
     {
-     "titulo": "Con gran expectativa comenzó a vivirse la primera edición de La Ruta del Café",
-     "url": "https://www.diarionorte.com/337533-con-gran-expectativa-comenzo-a-vivirse-la-primera-edicion-de-la-ruta-del-cafe",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-30T02:32:34+00:00"
+     "titulo": "Melina Brizuela vuelve a Agapornis después de casi cinco años: \"Hoy soy otra persona\"",
+     "url": "https://www.lagaceta.com.ar/nota/1165001/cultura/melina-brizuela-vuelve-agapornis-despues-casi-cinco-anos-hoy-soy-otra-persona.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-30T14:40:00+00:00"
     }
    ],
    "avisado": false
@@ -100,6 +101,91 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-30T16:44+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/circuito-malvinas-reunio-a-mas-de-11-mil-personas-y-nardini-propuso-replicarlo-en-toda-la-provincia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-30T16:44:55+00:00"
+    },
+    {
+     "titulo": "Nardini propuso llevar a escala provincial las políticas deportivas desarrolladas en Malvinas Argentinas",
+     "url": "https://www.infoban.com.ar/30/11/2026/nardini-propuso-llevar-a-escala-provincial-las-politicas-deportivas-desarrolladas-en-malvinas-argentinas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-30T16:54:23+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-30T15:11+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
+     "url": "https://www.infoban.com.ar/30/11/2026/una-multitud-disfruto-del-escobar-vuela-2026/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-30T15:11:07+00:00"
+    },
+    {
+     "titulo": "Más de 40 mil personas disfrutaron del festival aeronáutico Escobar Vuela",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-30T16:06:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-11-30T11:48+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-11-30-8-48-0-melina-brizuela-regresa-a-agapornis-despues-de-casi-cinco-anos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-30T11:48:00+00:00"
+    },
+    {
+     "titulo": "Melina Brizuela vuelve a Agapornis después de casi cinco años: \"Hoy soy otra persona\"",
+     "url": "https://www.lagaceta.com.ar/nota/1165001/cultura/melina-brizuela-vuelve-agapornis-despues-casi-cinco-anos-hoy-soy-otra-persona.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-30T14:40:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
    "region": "buenos-aires",
@@ -545,129 +631,6 @@
     "fecha": "2026-11-29T12:45+00:00",
     "horas_despues": 38.7
    }
-  },
-  {
-   "titulo": "➡️ El gobernador de la provincia de Formosa, el doctor Gildo Insfrán, designó, a través de la firma del Decreto N° 329/2026, a la doctora María Alejandra de Madariaga como la nueva secretaria Legal y Técnica, quien asume en esa función a partir de este m",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-27T17:00+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ El gobernador de la provincia de Formosa, el doctor Gildo Insfrán, designó, a través de la firma del Decreto N° 329/2026, a la doctora María Alejandra de Madariaga como la nueva secretaria Legal y Técnica, quien asume en esa función a partir de este m",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1idVFsSVF6VFZXOHd6ZUV1WU5QSjlraF9LZF84VTFUSlVzaTZocWhBN3dEZE5oNTcwVmc1dndIVm5YUFVXWlVwVDlPRVpYQ1ZURXVma21n?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-27T17:00:47+00:00"
-    },
-    {
-     "titulo": "María Alejandra de Madariaga asumió en la Secretaría Legal y Técnica",
-     "url": "https://www.diarionorte.com/337391-maria-alejandra-de-madariaga-asumio-en-la-secretaria-legal-y-tecnica",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-27T21:39:14+00:00"
-    },
-    {
-     "titulo": "María Alejandra de Madariaga asumió como la nueva secretaria Legal y Técnica de la provincia de Formosa - Diario La Mañana",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZmFuRDZfdnlhTjRSMlVIZnZmYXQ2ZG52Q29VYURLXzVHYkl2QXpQald3anJ6UWN3V0thSWI5SHMza1lXRXB3c3NQU1NIdjRsYUtERHU4RkhJODZGRzJTdkZlc0tHWHdWWEJvall0QUJiSGNXSXR2Tjd5d2xSeUZUdWN5WDZfeUhXWlpocWpkWHNvTHZpRXVNOUlJUXpnS3BOLXV5dW9QN0VHNVdRY0dKRWY1dVNaMURjT0RVYi1qRVdmb0ZVdU9TTEpqM0NLdE5EVnkyQ3dtVzdpTzdWVS14MFdNV1NvZ1ItSkpWbDZB?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-27T23:02:49+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Kicillof se reunió con intendentes y entregó equipamiento para fortalecer la respuesta ante el fenómeno de El Niño",
-   "region": "buenos-aires",
-   "tema": "Política",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-27T16:37+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Kicillof se reunió con intendentes y entregó equipamiento para fortalecer la respuesta ante el fenómeno de El Niño",
-     "url": "https://www.infoban.com.ar/27/11/2026/kicillof-se-reunio-con-intendentes-y-entrego-equipamiento-para-fortalecer-la-respuesta-ante-el-fenomeno-de-el-nino/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-27T16:37:35+00:00"
-    },
-    {
-     "titulo": "El Niño: Kicillof reunió a intendentes y entregó equipamiento para prevenir y afrontar inundaciones",
-     "url": "https://www.zonanortediario.com.ar/27/11/2026/el-nino-kicillof-reunio-a-intendentes-y-entrego-equipamiento-para-prevenir-y-afrontar-inundaciones/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-27T17:04:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro: una feria de arte, música en vivo y descuentos gastronómicos llega al Bajo este domingo",
-   "region": "buenos-aires",
-   "tema": "Energía",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-27T16:08+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro: una feria de arte, música en vivo y descuentos gastronómicos llega al Bajo este domingo",
-     "url": "https://www.zonanortediario.com.ar/27/11/2026/san-isidro-una-feria-de-arte-musica-en-vivo-y-descuentos-gastronomicos-llega-al-bajo-este-domingo/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-27T16:08:00+00:00"
-    },
-    {
-     "titulo": "Arte y gastronomía se encuentran en el Bajo de San Isidro",
-     "url": "https://www.infoban.com.ar/27/11/2026/arte-y-gastronomia-se-encuentran-en-el-bajo-de-san-isidro/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-27T19:40:04+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Convierten en ley el proyecto que habilita a la Defensoría a intervenir ante el sobreendeudamiento",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-27T15:50+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Convierten en ley el proyecto que habilita a la Defensoría a intervenir ante el sobreendeudamiento",
-     "url": "https://www.infoban.com.ar/27/11/2026/convierten-en-ley-el-proyecto-que-habilita-a-la-defensoria-a-intervenir-ante-el-sobreendeudamiento/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-27T15:50:17+00:00"
-    },
-    {
-     "titulo": "Convierten en ley el proyecto que habilita a la Defensoría a intervenir ante el sobreendeudamiento",
-     "url": "https://www.zonanortediario.com.ar/27/11/2026/convierten-en-ley-el-proyecto-que-habilita-a-la-defensoria-a-intervenir-ante-el-sobreendeudamiento/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-27T15:51:42+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
