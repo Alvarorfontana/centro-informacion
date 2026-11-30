@@ -1,59 +1,6 @@
 {
- "generado": "2026-11-30T03:26:25+00:00",
+ "generado": "2026-11-30T08:01:29+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Alberto Nuñez Feijóo celebró la victoria del PP: \"España ha pedido un cambio contundente\"",
-   "n_medios": 9,
-   "paises": [
-    "Argentina",
-    "Cuba",
-    "Estados Unidos",
-    "Francia",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "latinoamerica",
-    "migracion",
-    "politica"
-   ],
-   "desde": "2026-11-30T03:26:25+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Líderes latinoamericanos felicitan a Núñez Feijóo por triunfo en elecciones generales de España",
-     "url": "https://noticiaslatam.lat/20261130/lideres-latinoamericanos-felicitan-a-nunez-feijoo-por-triunfo-en-elecciones-generales-de-espana-1176078701.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-11-30T01:30:00+00:00"
-    },
-    {
-     "titulo": "Honduras: Asfura felicita a Alberto Núñez Feijóo por su triunfo en España y busca fortalecer la cooperación bilateral",
-     "url": "https://www.infobae.com/honduras/2026/11/30/honduras-asfura-felicita-a-alberto-nunez-feijoo-por-su-triunfo-en-espana-y-busca-fortalecer-la-cooperacion-bilateral/",
-     "medio": "Infobae América",
-     "fecha": "2026-11-30T01:02:33+00:00"
-    },
-    {
-     "titulo": "Alberto Nuñez Feijóo celebró la victoria del PP: \"España ha pedido un cambio contundente\"",
-     "url": "https://www.ambito.com/mundo/alberto-nunez-feijoo-celebro-la-victoria-del-pp-espana-ha-pedido-un-cambio-contundente-n6350592",
-     "medio": "Ámbito",
-     "fecha": "2026-11-30T00:51:00+00:00"
-    },
-    {
-     "titulo": "España: Feijóo gana las elecciones, pero necesita a Vox para gobernar",
-     "url": "https://www.pagina12.com.ar/2026/11/30/espana-feijoo-gana-las-elecciones-pero-necesita-a-vox-para-gobernar/",
-     "medio": "Página/12",
-     "fecha": "2026-11-30T00:41:43+00:00"
-    },
-    {
-     "titulo": "Núñez Feijóo: “España ha pedido un cambio contundente”",
-     "url": "https://www.perfil.com/internacional/nunez-feijoo-espana-ha-pedido-un-cambio-contundente-agUKz1a7auJQ",
-     "medio": "Perfil",
-     "fecha": "2026-11-30T00:19:38+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
