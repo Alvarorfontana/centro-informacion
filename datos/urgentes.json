@@ -1,15 +1,14 @@
 {
- "generado": "2026-11-30T01:40:44+00:00",
+ "generado": "2026-11-30T02:13:05+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "España: Feijóo gana las elecciones, pero necesita a Vox para gobernar",
-   "n_medios": 20,
+   "titulo": "Elecciones en España: Feijóo celebró la victoria del PP y prometió «gobernar para todos»",
+   "n_medios": 15,
    "paises": [
     "Argentina",
     "Cuba",
-    "España",
     "Estados Unidos",
     "Francia",
     "Reino Unido",
@@ -18,7 +17,6 @@
    "region": null,
    "tema": "Política",
    "ejes": [
-    "internacional",
     "latinoamerica",
     "migracion",
     "politica"
@@ -26,12 +24,6 @@
    "desde": "2026-11-30T01:40:44+00:00",
    "avisado": false,
    "notas": [
-    {
-     "titulo": "Pedro Sánchez pierde las elecciones frente al PP de Feijóo y saldrá de la Moncloa ocho años después",
-     "url": "https://www.infobae.com/espana/2026/11/29/pedro-sanchez-pierde-las-elecciones-frente-al-pp-de-feijoo-y-no-tiene-opciones-de-alcanzar-la-mayoria-absoluta-por-el-descalabro-de-la-izquierda/",
-     "medio": "Infobae",
-     "fecha": "2026-11-30T01:31:54+00:00"
-    },
     {
      "titulo": "Líderes latinoamericanos felicitan a Núñez Feijóo por triunfo en elecciones generales de España",
      "url": "https://noticiaslatam.lat/20261130/lideres-latinoamericanos-felicitan-a-nunez-feijoo-por-triunfo-en-elecciones-generales-de-espana-1176078701.html",
@@ -51,10 +43,67 @@
      "fecha": "2026-11-30T01:02:33+00:00"
     },
     {
+     "titulo": "Alberto Nuñez Feijóo celebró la victoria del PP: \"España ha pedido un cambio contundente\"",
+     "url": "https://www.ambito.com/mundo/alberto-nunez-feijoo-celebro-la-victoria-del-pp-espana-ha-pedido-un-cambio-contundente-n6350592",
+     "medio": "Ámbito",
+     "fecha": "2026-11-30T00:51:00+00:00"
+    },
+    {
+     "titulo": "España: Feijóo gana las elecciones, pero necesita a Vox para gobernar",
+     "url": "https://www.pagina12.com.ar/2026/11/30/espana-feijoo-gana-las-elecciones-pero-necesita-a-vox-para-gobernar/",
+     "medio": "Página/12",
+     "fecha": "2026-11-30T00:41:43+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "«Qué buena noticia»: Trump celebró la derrota de Pedro Sánchez y cuestionó su gestión en España",
+   "n_medios": 7,
+   "paises": [
+    "Argentina",
+    "España",
+    "Francia",
+    "Reino Unido",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-11-30T02:13:05+00:00",
+   "avisado": false,
+   "notas": [
+    {
      "titulo": "\"A la España progresista le pido que no se rinda, que resista\": Pedro Sánchez",
      "url": "https://www.france24.com/es/video/20261130-a-la-espa%C3%B1a-progresista-le-pido-que-no-se-rinda-que-resista-pedro-s%C3%A1nchez",
      "medio": "France 24 Español",
      "fecha": "2026-11-30T00:52:06+00:00"
+    },
+    {
+     "titulo": "Pedro Sánchez reconoció la derrota y advirtió a Feijóo: \"No le vamos a dejar pasar ni una\"",
+     "url": "https://www.perfil.com/internacional/pedro-sanchez-reconocio-la-derrota-y-advirtio-a-feijoo-no-le-vamos-a-dejar-pasar-ni-una-a9lUO7j8dcdf",
+     "medio": "Perfil",
+     "fecha": "2026-11-30T00:32:24+00:00"
+    },
+    {
+     "titulo": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+     "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-11-30T00:13:52+00:00"
+    },
+    {
+     "titulo": "«Qué buena noticia»: Trump celebró la derrota de Pedro Sánchez y cuestionó su gestión en España",
+     "url": "https://www.rionegro.com.ar/mundo/donald-trump-celebro-la-derrota-de-pedro-sanchez-en-espana-que-buena-noticia-4818884/",
+     "medio": "Río Negro",
+     "fecha": "2026-11-29T23:22:04+00:00"
+    },
+    {
+     "titulo": "Sánchez admite la derrota y avanza una oposición dura: \"No vamos a dejarles pasar ni una\"",
+     "url": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html",
+     "medio": "Europa Press",
+     "fecha": "2026-11-29T22:54:21+00:00"
     }
    ]
   },
