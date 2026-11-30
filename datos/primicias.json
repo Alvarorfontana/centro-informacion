@@ -1,32 +1,151 @@
 {
- "generado": "2026-11-29T19:14:08+00:00",
+ "generado": "2026-11-30T01:40:44+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
+   "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local"
+    "local",
+    "politica"
    ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-28T22:17+00:00",
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-29T17:16+00:00",
    "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
-     "url": "https://www.infoban.com.ar/28/11/2026/una-motociclista-fue-embestida-por-un-auto-en-rincon-de-milberg/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-28T22:17:19+00:00"
+     "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
+     "url": "https://www.zonanortediario.com.ar/29/11/2026/luis-vivona-presento-su-libro-ante-miles-de-personas-y-proyecto-a-leo-nardini-hacia-la-provincia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T17:16:20+00:00"
     },
     {
-     "titulo": "Tigre: una motociclista fue hospitalizada tras chocar con un auto en Rincón de Milberg",
-     "url": "https://www.zonanortediario.com.ar/28/11/2026/tigre-una-motociclista-fue-hospitalizada-tras-chocar-con-un-auto-en-rincon-de-milberg/",
+     "titulo": "Ante miles de personas, Luis Vivona presentó su libro y planteó el desafío de llevar el proyecto de Malvinas a la Provincia",
+     "url": "https://www.infoban.com.ar/29/11/2026/ante-miles-de-personas-luis-vivona-presento-su-libro-y-planteo-el-desafio-de-llevar-el-proyecto-de-malvinas-a-la-provincia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-29T20:10:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El 72% de los empleados argentinos no llega a cubrir la canasta básica",
+   "region": "patagonia",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-11-29T15:31+00:00",
+   "medios_regionales": [
+    "La Arena (La Pampa)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "El 72% de los empleados argentinos no llega a cubrir la canasta básica",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0kzVFhXcFFMV0hUZkZDUmpvOG9sY3EtREM1VGo3anctelJvYkJJSHR1Y1U4QWowTTZLOW53aUd5WUxia0x0Q1BoaGIzaXV5aElldjV2WHZGeXFlaFJQdDQtUnZQbGU2UVpWUlVlRGRjWUJ5Q1lDUWJQbGRUMU8xQTdVcUtZY3ZXVXRiNHpRMnJGZUlHUWd0WnVVLWdHSlpDY25HOW5scWJWQ0FBem5rZU95NTNOOVlneWc?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-11-29T15:31:48+00:00"
+    },
+    {
+     "titulo": "Un informe advierte que el 72% de los empleados argentinos no llega a cubrir la canasta básica",
+     "url": "https://www.unoentrerios.com.ar/economia/un-informe-advierte-que-el-72-los-empleados-argentinos-no-llega-cubrir-la-canasta-basica-n10294864.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-11-29T20:58:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-11-29T19:17+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
+     "url": "https://www.lagaceta.com.ar/nota/1164867/deportes/franco-colapinto-termino-13-qatar-problemas-alpine-condicionaron-carrera.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-29T19:17:00+00:00"
+    },
+    {
+     "titulo": "Colapinto terminó decimotercero el GP de Qatar",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-16-38-0-colapinto-termino-decimotercero-el-gp-de-qatar",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-29T19:38:00+00:00"
+    },
+    {
+     "titulo": "Colapinto terminó decimotercero en el Gran Premio de Qatar",
+     "url": "https://www.diarionorte.com/337498-colapinto-termino-decimotercero-en-el-gran-premio-de-qatar",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-29T20:38:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Los casos de COVID-19 registraron esta semana otro importante aumento en Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-11-29T15:36+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Los casos de COVID-19 registraron esta semana otro importante aumento en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHIzVlAtclF4QXVNWVZrZXBnMTgya04xbjFFenZ3cUF1OU00dldIaURwdlJkX0VNU2ZaU2ZjOVFJZjFyOWZxNl9RaE1MMGVuaFlXc2pzeW5JejI1c2FteUUzRUlnbUU1WUpQSVVGNlIzYkpFeHBlTURuT0tCem1RT0JNZlhDbWN5TUs3QzlFVkVRSWpnLXN2YlhxNllPNkt6SkZNRDBaMFl5Mkc4WXVlU29R?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-29T15:36:24+00:00"
+    },
+    {
+     "titulo": "Los casos de COVID-19 registraron otro importante aumento en Formosa",
+     "url": "https://www.diarionorte.com/337500-los-casos-de-covid-19-registraron-otro-importante-aumento-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-29T21:05:58+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-29T04:15+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
+     "url": "https://www.zonanortediario.com.ar/29/11/2026/escobar-alquilaron-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-y-cayeron-detenidos/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-11-29T00:28:24+00:00"
+     "fecha": "2026-11-29T04:15:38+00:00"
+    },
+    {
+     "titulo": "Alquiló una casa en un country de Ingeniero Maschwitz para robar a sus vecinos: hay dos detenidos",
+     "url": "https://www.infoban.com.ar/29/11/2026/alquilo-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-hay-dos-detenidos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-29T19:59:03+00:00"
     }
    ],
    "avisado": false
@@ -45,6 +164,154 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-11-29T19:17+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
+     "url": "https://www.lagaceta.com.ar/nota/1164867/deportes/franco-colapinto-termino-13-qatar-problemas-alpine-condicionaron-carrera.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-11-29T19:17:00+00:00"
+    },
+    {
+     "titulo": "Colapinto terminó decimotercero el GP de Qatar",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-16-38-0-colapinto-termino-decimotercero-el-gp-de-qatar",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-11-29T19:38:00+00:00"
+    },
+    {
+     "titulo": "Colapinto terminó decimotercero en el Gran Premio de Qatar",
+     "url": "https://www.diarionorte.com/337498-colapinto-termino-decimotercero-en-el-gran-premio-de-qatar",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-29T20:38:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-29T17:16+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
+     "url": "https://www.zonanortediario.com.ar/29/11/2026/luis-vivona-presento-su-libro-ante-miles-de-personas-y-proyecto-a-leo-nardini-hacia-la-provincia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T17:16:20+00:00"
+    },
+    {
+     "titulo": "Ante miles de personas, Luis Vivona presentó su libro y planteó el desafío de llevar el proyecto de Malvinas a la Provincia",
+     "url": "https://www.infoban.com.ar/29/11/2026/ante-miles-de-personas-luis-vivona-presento-su-libro-y-planteo-el-desafio-de-llevar-el-proyecto-de-malvinas-a-la-provincia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-29T20:10:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Los casos de COVID-19 registraron esta semana otro importante aumento en Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-11-29T15:36+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Los casos de COVID-19 registraron esta semana otro importante aumento en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHIzVlAtclF4QXVNWVZrZXBnMTgya04xbjFFenZ3cUF1OU00dldIaURwdlJkX0VNU2ZaU2ZjOVFJZjFyOWZxNl9RaE1MMGVuaFlXc2pzeW5JejI1c2FteUUzRUlnbUU1WUpQSVVGNlIzYkpFeHBlTURuT0tCem1RT0JNZlhDbWN5TUs3QzlFVkVRSWpnLXN2YlhxNllPNkt6SkZNRDBaMFl5Mkc4WXVlU29R?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-11-29T15:36:24+00:00"
+    },
+    {
+     "titulo": "Los casos de COVID-19 registraron otro importante aumento en Formosa",
+     "url": "https://www.diarionorte.com/337500-los-casos-de-covid-19-registraron-otro-importante-aumento-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-11-29T21:05:58+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El 72% de los empleados argentinos no llega a cubrir la canasta básica",
+   "region": "patagonia",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-11-29T15:31+00:00",
+   "medios_regionales": [
+    "La Arena (La Pampa)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "El 72% de los empleados argentinos no llega a cubrir la canasta básica",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0kzVFhXcFFMV0hUZkZDUmpvOG9sY3EtREM1VGo3anctelJvYkJJSHR1Y1U4QWowTTZLOW53aUd5WUxia0x0Q1BoaGIzaXV5aElldjV2WHZGeXFlaFJQdDQtUnZQbGU2UVpWUlVlRGRjWUJ5Q1lDUWJQbGRUMU8xQTdVcUtZY3ZXVXRiNHpRMnJGZUlHUWd0WnVVLWdHSlpDY25HOW5scWJWQ0FBem5rZU95NTNOOVlneWc?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-11-29T15:31:48+00:00"
+    },
+    {
+     "titulo": "Un informe advierte que el 72% de los empleados argentinos no llega a cubrir la canasta básica",
+     "url": "https://www.unoentrerios.com.ar/economia/un-informe-advierte-que-el-72-los-empleados-argentinos-no-llega-cubrir-la-canasta-basica-n10294864.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-11-29T20:58:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-11-29T04:15+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
+     "url": "https://www.zonanortediario.com.ar/29/11/2026/escobar-alquilaron-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-y-cayeron-detenidos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-11-29T04:15:38+00:00"
+    },
+    {
+     "titulo": "Alquiló una casa en un country de Ingeniero Maschwitz para robar a sus vecinos: hay dos detenidos",
+     "url": "https://www.infoban.com.ar/29/11/2026/alquilo-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-hay-dos-detenidos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-29T19:59:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "River venció a Instituto y está en semifinales",
    "region": "norte-grande",
@@ -408,101 +675,6 @@
      "url": "https://www.zonanortediario.com.ar/27/11/2026/convierten-en-ley-el-proyecto-que-habilita-a-la-defensoria-a-intervenir-ante-el-sobreendeudamiento/",
      "medio": "Zona Norte Diario",
      "fecha": "2026-11-27T15:51:42+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Formosa fortalece la atención integral en la décima Jornada Provincial de Salud Mental",
-   "region": "norte-grande",
-   "tema": "Sociedad",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-11-26T21:42+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Formosa fortalece la atención integral en la décima Jornada Provincial de Salud Mental",
-     "url": "https://www.diarionorte.com/337343-formosa-fortalece-la-atencion-integral-en-la-decima-jornada-provincial-de-salud-mental",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-26T21:42:25+00:00"
-    },
-    {
-     "titulo": "Formosa fortalece la atención integral en la décima Jornada Provincial de Salud Mental",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjY4X2dwUVlCYzJZQm1NMmhPSEoxWUNKQmwyZ1o2cEZPaTNMWGpaR1FjYlJkTmYwblpMRDQyblRxelAwVmg0bjNpLTNzMzVJcEdKSVVfMV8wWEJ6cm5RUzNwV2E3QlNreHhNOFNSVHpRaURtS0F3Qkd6dlVSTmYtdV9DWVVPdXZaVUhJbnBqd3JGdzdNdjhhbEF3ODE3eUNsdEcxcXpBUGNaSURJR2d5eDBFT3FxNjR3NGljbWlR?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-26T21:43:51+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Massa propuso incorporar la Inteligencia Artificial a una agenda de desarrollo productivo y empleo",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "industria",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-26T19:26+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Massa propuso incorporar la Inteligencia Artificial a una agenda de desarrollo productivo y empleo",
-     "url": "https://www.zonanortediario.com.ar/26/11/2026/massa-propuso-incorporar-la-inteligencia-artificial-a-una-agenda-de-desarrollo-productivo-y-empleo/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-26T19:26:42+00:00"
-    },
-    {
-     "titulo": "Sergio Massa planteó en Córdoba una agenda de IA al servicio de la producción, el empleo y el desarrollo",
-     "url": "https://www.infoban.com.ar/26/11/2026/sergio-massa-planteo-en-cordoba-una-agenda-de-ia-al-servicio-de-la-produccion-el-empleo-y-el-desarrollo/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-26T19:33:47+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Escobar suspendió por 60 días las obras del centro de almacenamiento de energía de Genneia en Maschwitz",
-   "region": "buenos-aires",
-   "tema": "Energía",
-   "ejes": [
-    "energia",
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-26T19:15+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Escobar suspendió por 60 días las obras del centro de almacenamiento de energía de Genneia en Maschwitz",
-     "url": "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-26T19:15:15+00:00"
-    },
-    {
-     "titulo": "Genneia se pronunció tras la suspensión de las obras del centro de almacenamiento de energía en Maschwitz",
-     "url": "https://www.zonanortediario.com.ar/26/11/2026/genneia-se-pronuncio-tras-la-suspension-de-las-obras-del-centro-de-almacenamiento-de-energia-en-maschwitz/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-26T21:05:44+00:00"
-    },
-    {
-     "titulo": "Sujarchuk suspendió por 60 días las obras del centro de almacenamiento de energía en Ingeniero Maschwitz",
-     "url": "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-26T22:15:10+00:00"
     }
    ],
    "avisado": false
