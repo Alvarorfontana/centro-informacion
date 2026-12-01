@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T00:05:02+00:00",
+ "generado": "2026-12-01T08:01:26+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -34,6 +34,35 @@
      "url": "https://www.infoban.com.ar/30/11/2026/san-isidro-capacito-a-directivos-de-escuelas-sobre-prevencion-ante-tormentas-fuertes-y-crecidas-por-el-fenomeno-de-el-nino/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-11-30T20:45:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-30T17:42+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
+     "url": "https://www.infoban.com.ar/30/11/2026/ituzaingo-abre-la-inscripcion-para-sus-colonias-de-verano-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-30T17:42:06+00:00"
+    },
+    {
+     "titulo": "San Fernando abrió la inscripción a las Colonias de Verano 2027: fechas, sedes y requisitos",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/san-fernando-abrio-la-inscripcion-a-las-colonias-de-verano-2027-fechas-sedes-y-requisitos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-01T00:45:59+00:00"
     }
    ],
    "avisado": false
@@ -103,12 +132,43 @@
    "avisado": false
   },
   {
+   "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "primer_medio": "Nueva Rioja (La Rioja)",
+   "primera_hora": "2026-11-30T11:30+00:00",
+   "medios_regionales": [
+    "Nueva Rioja (La Rioja)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVU1YakViZ1NvVExGajZmZjZpUDBCM2h6Nzh5MENiWkMtUVJsMzZMVjNmT2FELVYwRjBfLURpY0JzY3N0YTNpOG4xQ3c2MGVWQW5fdzJOOXYwOWJYMnktd0Jja2JuNUJRYUNKT1hIbmxJbXZYVmZLOVl4UzNkbnZBNXg3YWJGUm5oR3o0U1A4VXZmbGxLRmRIMDBqRmdyeHo2UXZGM2hXZkVsbUlDQ3E3VDhKZkRpdzlvcWwyc0NTMVYyajN0c1JrTS1yZG5tcTjSAcgBQVVfeXFMUE5YeWFYdVZsOXhUUEZDdmQ1ZVU3ajZiejI3dmVxdTNzNGVsS2dLak5fTkVPcnptUVhwMHd1ejcxcDZPbTRRUk45dUUwdnFBZzVMLU1OY3NoRUdFMDRTcjhYc25MNWpqTkVoeGN2TTdZaVpLYWk3RTRrU2MxUVljWkNzZjRFcF8wZThZV0xyelFXdTh2eVNQUTBrZmg1V2JxRXhzeXBKdUJwUmZ6UW5Fdk5oekxVQXNjekQ0dTNJS0pKbnpVeDJ1OHI?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-11-30T11:30:00+00:00"
+    },
+    {
+     "titulo": "Javier Milei presentó su nuevo libro con un pase de factura a dos exfuncionarios: «Les agradezco a todos menos a ellos»",
+     "url": "https://www.rionegro.com.ar/politica/javier-milei-presento-su-nuevo-libro-con-un-pase-de-factura-a-dos-exfuncionarios-les-agradezco-a-todos-menos-a-ellos-4820320/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-01T01:30:50+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Formosa incorporó el 135 como nueva línea telefónica para la prevención del suicidio",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
    "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-30T20:00+00:00",
+   "primera_hora": "2026-11-30T15:22+00:00",
    "medios_regionales": [
     "Formosa (prensa local)",
     "Diario Norte (Chaco)"
@@ -116,9 +176,9 @@
    "notas": [
     {
      "titulo": "Formosa incorporó el 135 como nueva línea telefónica para la prevención del suicidio",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT04tcFk2VkpibWpxS3hpb1hIaE1vRHBiaXhZYVpVUU1VeHJKclJXZWtfVkZJSVdKRTBKX0hweXJZR3JTSWpwS1ppZ1JxWDRLRE02NVAwbmxWU24wc1dVOTZ2ZEJiMHFwTlVNakpiVlNDNkhOcWtSQThKTUtsN2JtY0p1aGZJOTlraFZvWGNTYlhXWEszaUNvR2xqVGlGdF9zeGoyaUE0LTUyU2g1WXJTYWdHem8tRmtqQXdPVDR2YkxQRk9UQXZzczc2UFF0emc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXlCZF9vM2NXS3VuZjE0eThnNkt2X0gtOV9sdkFCckpXUnJrVjBPLVN4UWdRTWNZNzJQYlhGWVZYNVhpeVVSTU9Id2VGRXlHeUVsTzgySU9Cc29fTzNENWFRVGltWGVCNmVsbkI2SElmMzVPZkgyM1R2VDdSVVFueW9ybHM2NW1jeVM2QkI1RndzV2NrWHRXaTE3SnlxMmJBM1dHWFZRUm9pamZVdXRCMy13ZGVOWUE?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-30T20:00:08+00:00"
+     "fecha": "2026-11-30T15:22:09+00:00"
     },
     {
      "titulo": "Incorporaron el numero 135 como línea telefónica para la prevención del suicidio",
@@ -131,6 +191,11 @@
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "La Gaceta (Tucumán)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 29.0
+  },
   {
    "medio": "El Litoral (Corrientes)",
    "levantadas": 1,
@@ -152,15 +217,44 @@
    "notas": [
     {
      "titulo": "Formosa incorporó el 135 como nueva línea telefónica para la prevención del suicidio",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT04tcFk2VkpibWpxS3hpb1hIaE1vRHBiaXhZYVpVUU1VeHJKclJXZWtfVkZJSVdKRTBKX0hweXJZR3JTSWpwS1ppZ1JxWDRLRE02NVAwbmxWU24wc1dVOTZ2ZEJiMHFwTlVNakpiVlNDNkhOcWtSQThKTUtsN2JtY0p1aGZJOTlraFZvWGNTYlhXWEszaUNvR2xqVGlGdF9zeGoyaUE0LTUyU2g1WXJTYWdHem8tRmtqQXdPVDR2YkxQRk9UQXZzczc2UFF0emc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXlCZF9vM2NXS3VuZjE0eThnNkt2X0gtOV9sdkFCckpXUnJrVjBPLVN4UWdRTWNZNzJQYlhGWVZYNVhpeVVSTU9Id2VGRXlHeUVsTzgySU9Cc29fTzNENWFRVGltWGVCNmVsbkI2SElmMzVPZkgyM1R2VDdSVVFueW9ybHM2NW1jeVM2QkI1RndzV2NrWHRXaTE3SnlxMmJBM1dHWFZRUm9pamZVdXRCMy13ZGVOWUE?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-30T20:00:08+00:00"
+     "fecha": "2026-11-30T15:22:09+00:00"
     },
     {
      "titulo": "Incorporaron el numero 135 como línea telefónica para la prevención del suicidio",
      "url": "https://www.diarionorte.com/337574-incorporaron-el-numero-135-como-linea-telefonica-para-la-prevencion-del-suicidio",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-11-30T20:55:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-11-30T17:42+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
+     "url": "https://www.infoban.com.ar/30/11/2026/ituzaingo-abre-la-inscripcion-para-sus-colonias-de-verano-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-11-30T17:42:06+00:00"
+    },
+    {
+     "titulo": "San Fernando abrió la inscripción a las Colonias de Verano 2027: fechas, sedes y requisitos",
+     "url": "https://www.zonanortediario.com.ar/30/11/2026/san-fernando-abrio-la-inscripcion-a-las-colonias-de-verano-2027-fechas-sedes-y-requisitos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-01T00:45:59+00:00"
     }
    ],
    "avisado": false
@@ -322,6 +416,37 @@
    "avisado": false
   },
   {
+   "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "primer_medio": "Nueva Rioja (La Rioja)",
+   "primera_hora": "2026-11-30T11:30+00:00",
+   "medios_regionales": [
+    "Nueva Rioja (La Rioja)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVU1YakViZ1NvVExGajZmZjZpUDBCM2h6Nzh5MENiWkMtUVJsMzZMVjNmT2FELVYwRjBfLURpY0JzY3N0YTNpOG4xQ3c2MGVWQW5fdzJOOXYwOWJYMnktd0Jja2JuNUJRYUNKT1hIbmxJbXZYVmZLOVl4UzNkbnZBNXg3YWJGUm5oR3o0U1A4VXZmbGxLRmRIMDBqRmdyeHo2UXZGM2hXZkVsbUlDQ3E3VDhKZkRpdzlvcWwyc0NTMVYyajN0c1JrTS1yZG5tcTjSAcgBQVVfeXFMUE5YeWFYdVZsOXhUUEZDdmQ1ZVU3ajZiejI3dmVxdTNzNGVsS2dLak5fTkVPcnptUVhwMHd1ejcxcDZPbTRRUk45dUUwdnFBZzVMLU1OY3NoRUdFMDRTcjhYc25MNWpqTkVoeGN2TTdZaVpLYWk3RTRrU2MxUVljWkNzZjRFcF8wZThZV0xyelFXdTh2eVNQUTBrZmg1V2JxRXhzeXBKdUJwUmZ6UW5Fdk5oekxVQXNjekQ0dTNJS0pKbnpVeDJ1OHI?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-11-30T11:30:00+00:00"
+    },
+    {
+     "titulo": "Javier Milei presentó su nuevo libro con un pase de factura a dos exfuncionarios: «Les agradezco a todos menos a ellos»",
+     "url": "https://www.rionegro.com.ar/politica/javier-milei-presento-su-nuevo-libro-con-un-pase-de-factura-a-dos-exfuncionarios-les-agradezco-a-todos-menos-a-ellos-4820320/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-01T01:30:50+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
    "region": "buenos-aires",
    "tema": "General",
@@ -407,7 +532,13 @@
      "fecha": "2026-11-29T20:38:11+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/deportes/el-informe-de-alpine-sobre-franco-colapinto-en-qatar-autocritica-por-los-boxes-y-la-mirada-puesta-en-abu-dabi-af15Z8Z0dbWb",
+    "fecha": "2026-12-01T00:17+00:00",
+    "horas_despues": 29.0
+   }
   },
   {
    "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
