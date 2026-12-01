@@ -1,6 +1,145 @@
 {
- "generado": "2026-12-01T10:54:52+00:00",
+ "generado": "2026-12-01T19:01:57+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Murió el actor británico Michael Caine a los 93 años",
+   "n_medios": 9,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "España",
+    "Francia",
+    "Reino Unido"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [],
+   "desde": "2026-12-01T19:01:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Murió Michael Caine, el entrañable actor que dejó un legado de 160 películas",
+     "url": "https://www.lanacion.com.ar/espectaculos/murio-michael-cane-a-los-93-anos-nid01122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-01T18:51:06+00:00"
+    },
+    {
+     "titulo": "Murió Sir Michael Caine, actor de \"Hannah y sus hermanas\", \"Alfie\" y \"Batman Begins\" a los 93 años",
+     "url": "https://www.perfil.com/entretenimiento/murio-sir-michael-caine-actor-de-hannah-y-sus-hermanas-alfie-y-batman-begins-a-los-93-anos-afyWG4j8BbzU",
+     "medio": "Perfil",
+     "fecha": "2026-12-01T18:10:32+00:00"
+    },
+    {
+     "titulo": "Muere el reconocido actor británico Michael Caine a los 93 años de edad en Londres",
+     "url": "https://www.dw.com/es/muere-el-reconocido-actor-británico-michael-caine-a-los-93-años-de-edad-en-londres/a-80111244?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-01T18:01:00+00:00"
+    },
+    {
+     "titulo": "Michael Caine murió a los 93 años",
+     "url": "https://www.unoentrerios.com.ar/show/michael-caine-murio-los-93-anos-n10295226.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-01T18:00:00+00:00"
+    },
+    {
+     "titulo": "Muere el legendario actor Michael Caine a los 93 años",
+     "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-01T17:34:19+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Murió Hugo Curto, histórico intendente de Tres de Febrero durante 24 años",
+   "n_medios": 8,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "industria",
+    "local",
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-01T19:01:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Murió Hugo Curto, exintendente de Tres de Febrero",
+     "url": "https://www.lanacion.com.ar/politica/murio-hugo-curto-exintendente-de-tres-de-febrero-nid01122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-01T18:43:00+00:00"
+    },
+    {
+     "titulo": "Murió Hugo Curto, exintendente de Tres de Febrero y dirigente de la UOM",
+     "url": "https://www.rionegro.com.ar/sociedad/murio-hugo-curto-exintendente-de-tres-de-febrero-y-dirigente-de-la-uom-4821576/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-01T18:28:47+00:00"
+    },
+    {
+     "titulo": "La vida política de Hugo Curto: entre el PJ, la intendencia de Tres de Febrero y el sindicalismo",
+     "url": "https://noticiasargentinas.com/politica/la-vida-politica-de-hugo-curto--entre-el-pj--la-intendencia-de-tres-de-febrero-y-el-sindicalismo_a6b0ef6e0030b36cd43a3f3ed",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-01T16:40:00+00:00"
+    },
+    {
+     "titulo": "Murió Hugo Curto, histórico dirigente sindical y exintendente de Tres de Febrero",
+     "url": "https://www.pagina12.com.ar/2026/12/01/murio-hugo-curto-historico-dirigente-sindical-y-exintendente-de-tres-de-febrero/",
+     "medio": "Página/12",
+     "fecha": "2026-12-01T16:38:10+00:00"
+    },
+    {
+     "titulo": "Murió Hugo Curto, el “barón del conurbano” que gobernó su municipio por 24 años",
+     "url": "https://www.cronista.com/economia-politica/murio-hugo-curto-el-baron-del-conurbano-que-goberno-su-municipio-por-24-anos/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-01T16:15:52+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Karina Milei reunió a la mesa política para ordenar la agenda legislativa de diciembre",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "economia",
+    "politica"
+   ],
+   "desde": "2026-12-01T19:01:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "La mesa política avanzó en la agenda legislativa del Gobierno: la sugestiva ausencia de Santiago Caputo",
+     "url": "https://www.infobae.com/politica/2026/12/01/con-el-presupuesto-2027-y-la-ley-malvinas-en-agenda-karina-milei-reune-a-la-mesa-politica/",
+     "medio": "Infobae",
+     "fecha": "2026-12-01T18:52:59+00:00"
+    },
+    {
+     "titulo": "Karina Milei reunió a la mesa política: Presupuesto, Malvinas y reforma electoral, las prioridades para diciembre",
+     "url": "https://www.rionegro.com.ar/politica/karina-milei-reune-a-la-mesa-politica-para-definir-la-estrategia-para-las-extraordinarias-hora-y-temas-en-foco-4820364/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-01T18:05:00+00:00"
+    },
+    {
+     "titulo": "Entre la furia interna por Malvinas y acorralados por las Universidades, se reunió la Mesa Política",
+     "url": "https://www.cronista.com/economia-politica/entre-la-furia-interna-por-malvinas-y-acorralados-por-las-universidades-se-reune-la-mesa-politica/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-01T17:35:12+00:00"
+    },
+    {
+     "titulo": "Karina Milei reunió a la mesa política para ordenar la agenda legislativa de diciembre",
+     "url": "https://noticiasargentinas.com/politica/karina-milei-reune-a-la-mesa-politica-para-ordenar-la-agenda-legislativa-de-diciembre_a6b0ebc93030b36cd43a03a59",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-01T16:42:35+00:00"
+    }
+   ]
+  }
+ ]
 }
