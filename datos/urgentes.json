@@ -1,50 +1,6 @@
 {
- "generado": "2026-12-02T17:28:17+00:00",
+ "generado": "2026-12-02T19:02:16+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Cómo Warren Buffett se convirtió en el mejor inversor del mundo",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Estados Unidos",
-    "Reino Unido"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "economia-global",
-    "industria"
-   ],
-   "desde": "2026-12-02T15:49:36+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Muere Warren Buffett, inversionista multimillonario, a los 96 años",
-     "url": "https://www.nytimes.com/es/2026/12/02/espanol/cultura/muere-warren-buffett.html",
-     "medio": "NYT en Español",
-     "fecha": "2026-12-02T15:43:58+00:00"
-    },
-    {
-     "titulo": "Cómo Warren Buffett se convirtió en el mejor inversor del mundo",
-     "url": "https://www.cronista.com/financial-times/como-warren-buffett-se-convirtio-en-el-mejor-inversor-del-mundo/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-02T15:07:05+00:00"
-    },
-    {
-     "titulo": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\" (y por qué donó parte de su fortuna)",
-     "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
-     "medio": "BBC Mundo",
-     "fecha": "2026-12-02T14:49:39+00:00"
-    },
-    {
-     "titulo": "Murió a los 96 años Warren Buffett, el mejor inversor de todos los tiempos",
-     "url": "https://www.diarionorte.com/337665-murio-a-los-96-anos-warren-buffett-el-mejor-inversor-de-todos-los-tiempos",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-02T14:13:31+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
