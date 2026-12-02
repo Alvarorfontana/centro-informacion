@@ -1,6 +1,90 @@
 {
- "generado": "2026-12-02T09:00:26+00:00",
+ "generado": "2026-12-02T15:49:36+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Cómo Warren Buffett se convirtió en el mejor inversor del mundo",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "Estados Unidos",
+    "Reino Unido"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "economia-global",
+    "industria"
+   ],
+   "desde": "2026-12-02T15:49:36+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Muere Warren Buffett, inversionista multimillonario, a los 96 años",
+     "url": "https://www.nytimes.com/es/2026/12/02/espanol/cultura/muere-warren-buffett.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-12-02T15:43:58+00:00"
+    },
+    {
+     "titulo": "Cómo Warren Buffett se convirtió en el mejor inversor del mundo",
+     "url": "https://www.cronista.com/financial-times/como-warren-buffett-se-convirtio-en-el-mejor-inversor-del-mundo/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-02T15:07:05+00:00"
+    },
+    {
+     "titulo": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\" (y por qué donó parte de su fortuna)",
+     "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-02T14:49:39+00:00"
+    },
+    {
+     "titulo": "Murió a los 96 años Warren Buffett, el mejor inversor de todos los tiempos",
+     "url": "https://www.diarionorte.com/337665-murio-a-los-96-anos-warren-buffett-el-mejor-inversor-de-todos-los-tiempos",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-02T14:13:31+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Persecución y tiroteo en la Panamericana: un delincuente muerto, otro detenido y dos prófugos",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "desde": "2026-12-02T15:49:36+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Persecución y tiroteo en la Panamericana: un delincuente muerto, otro detenido y dos prófugos",
+     "url": "https://www.lanacion.com.ar/seguridad/persecucion-y-tiroteo-en-la-panamericana-un-delincuente-muerto-otro-detenido-y-dos-profugos-nid02122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-02T15:40:15+00:00"
+    },
+    {
+     "titulo": "Persecución y tiroteo en la Panamericana: el ladrón muerto era un expiloto de TC Mouras con antecedentes por robo",
+     "url": "https://www.ambito.com/informacion-general/persecucion-y-tiroteo-la-panamericana-el-ladron-muerto-era-un-expiloto-tc-mouras-antecedentes-robo-n6351710",
+     "medio": "Ámbito",
+     "fecha": "2026-12-02T15:12:00+00:00"
+    },
+    {
+     "titulo": "Tigre: persecución y tiroteo en la Panamericana terminaron con un muerto, un detenido y dos prófugos",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/tigre-persecucion-y-tiroteo-en-la-panamericana-terminaron-con-un-muerto-un-detenido-y-dos-profugos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T14:41:32+00:00"
+    },
+    {
+     "titulo": "Persecución, choque, tiroteo y muerte en Panamericana",
+     "url": "https://www.infoban.com.ar/02/12/2026/persecucion-choque-tiroteo-y-muerte-en-panamericana/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-02T12:48:30+00:00"
+    }
+   ]
+  }
+ ]
 }
