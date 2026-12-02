@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:26:56+00:00",
+ "generado": "2026-12-02T17:28:17+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -863,36 +863,6 @@
     "fecha": "2026-12-01T00:17+00:00",
     "horas_despues": 29.0
    }
-  },
-  {
-   "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-29T17:16+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Luis Vivona presentó su libro ante miles de personas y proyectó a Leo Nardini hacia la Provincia",
-     "url": "https://www.zonanortediario.com.ar/29/11/2026/luis-vivona-presento-su-libro-ante-miles-de-personas-y-proyecto-a-leo-nardini-hacia-la-provincia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-29T17:16:20+00:00"
-    },
-    {
-     "titulo": "Ante miles de personas, Luis Vivona presentó su libro y planteó el desafío de llevar el proyecto de Malvinas a la Provincia",
-     "url": "https://www.infoban.com.ar/29/11/2026/ante-miles-de-personas-luis-vivona-presento-su-libro-y-planteo-el-desafio-de-llevar-el-proyecto-de-malvinas-a-la-provincia/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-29T20:10:30+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
