@@ -1,32 +1,181 @@
 {
- "generado": "2026-12-01T19:01:57+00:00",
+ "generado": "2026-12-02T06:12:12+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Caída de la coparticipación: Chaco recibió en noviembre $ 30.907 millones menos que octubre",
-   "region": "norte-grande",
-   "tema": "General",
+   "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
+   "region": "buenos-aires",
+   "tema": "Política",
    "ejes": [
-    "economia"
+    "politica"
    ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-01T11:28+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-02T00:28+00:00",
    "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Caída de la coparticipación: Chaco recibió en noviembre $ 30.907 millones menos que octubre",
-     "url": "https://www.diarionorte.com/337605-caida-de-la-coparticipacion-chaco-recibio-en-noviembre-30907-millones-menos-que-octubre",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T11:28:39+00:00"
+     "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
+     "url": "https://www.infoban.com.ar/01/12/2026/javier-milei-cerrara-en-pilar-el-congreso-bonaerense-de-la-libertad-avanza/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-02T00:28:35+00:00"
     },
     {
-     "titulo": "Formosa perdió $27.680 millones por la caída de la coparticipación: qué pasó con los fondos en noviembre",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMk0tOGVrMnFNWkk0S2Jtbm9vSEprMl8tem92OVoyaHRCamkxNFBCbUttWVVNekxBclNET09GcHlmSkhSSEs3OFlmVVNqRWdzdlFaTkM5YzJCSmFTOVI3d0tYYkhhS3NTeUZ3TU9YXzVBTnBnMzBfZkJrSFBEWEJxZE12aDVKVmhUbWVaYUU0cW5xeGZQaExyR0VidzZhcF9PRGxKOG9HeVFiZ2tGUVBucjdEU2xfRjRfS1BFRFZvWFlDLXlyZHgwalhkdi1nYk45YmVjT3NBOVR0LV9mRE5adUg0SlFudw?oc=5",
+     "titulo": "Javier Milei encabezará en Pilar el lanzamiento del plan de gobierno bonaerense de La Libertad Avanza para 2027",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/javier-milei-encabezara-en-pilar-el-lanzamiento-del-plan-de-gobierno-bonaerense-de-la-libertad-avanza-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T03:17:44+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "latinoamerica",
+    "mercosur"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-01T21:21+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
+     "url": "https://www.diarionorte.com/337637-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-el-colapso-de-ueno-bank",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:21:27+00:00"
+    },
+    {
+     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por presunto lavado de dinero",
+     "url": "https://www.ellitoral.com.ar/internacional/2026-12-1-18-29-0-paraguay-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-presunto-lavado-de-dinero",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-01T21:29:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-01T16:00+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
+     "url": "https://www.unoentrerios.com.ar/policiales/ruta-12-volco-un-camion-causa-un-espejo-agua-n10295191.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-01T16:00:01+00:00"
+    },
+    {
+     "titulo": "Volcó un camión jaula que transportaba vacunos por ruta 16",
+     "url": "https://www.diarionorte.com/337643-volco-un-camion-jaula-que-transportaba-vacunos-por-ruta-16",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T23:22:37+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-01T12:01+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHZUOWFLVHM3Tm5VSURZTnBpY2pZNmYtVFRKdk5Zekk2MmdobEZNZnUzNWt1V2o5ajc3b3JmT0tkaE1YN2hYY2dsZlZVS2lkRkkzQzk2QkFxNkRhd0l3XzdyaDFuVDhkVGdHZFhIN3hxOElYOEp5S2RfTGktdVgzaDgzLVNEMUloY3NzX0IyV0N4bkU0WDhLdkFvTFRxR0tmODBRLWt0dE83Mkx4QTFISVlZWTVmajBheXRfZFp6LUoyNnZOaGdvMFFEZHhSc2llRl83RFprc0xXd0hzNENVNWZ3ZGFBeXNEVmlMNHpZamg?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T16:54:47+00:00"
+     "fecha": "2026-12-01T12:01:55+00:00"
+    },
+    {
+     "titulo": "➡ En el marco del fenómeno climático de El Niño y ante las precipitaciones registradas en la cuenca alta del río Paraguay, el Gobierno de la provincia de Formosa, a través del Comando de Emergencia, informó que se mantiene un monitoreo permanente de",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iMTFLbmlWWmhXblVzWUk4S0hVaGMwTVN2amdoVEl0UVdGZXhKY3dreEttVjQ1RThYYVowc1lLbC0tZjc4bno4MlZSR09sR3hCcHc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-01T14:50:21+00:00"
+    },
+    {
+     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de los ríos",
+     "url": "https://www.diarionorte.com/337635-el-comando-de-emergencia-mantiene-el-monitoreo-permanente-de-los-rios",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:07:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-01T19:11+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-1-16-11-0-murio-michael-caine-el-legendario-actor-de-batman",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-01T19:11:00+00:00"
+    },
+    {
+     "titulo": "A los 93 años murió el actor británico Michael Caine",
+     "url": "https://www.diarionorte.com/337640-a-los-93-anos-murio-el-actor-britanico-michael-caine",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T22:07:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-01T14:34+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDZxWlJaZU5rRXIzOVBVWGw0dUYwN3VpcDNBOTVyeWFhc1lPcnptS1JtYXBHTXZRRFpMaVB5QnpwNUFjUUJNYVN1NnZVTXNJdmkyM0NLYnVNVEc2OV9FclI3Ti1jVmFDajd0Zm54QWMySjl1QWdWZnpOYWptcFBaTDRWSUc5ZTJvNnNpbm00NzlONWFpXzZKVjFtU0J4UGJoUWNvdmxNVTNKLXlwNUFpcEZtNA?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-01T14:34:33+00:00"
+    },
+    {
+     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+     "url": "https://www.diarionorte.com/337636-se-realizo-el-decimo-sorteo-de-205-viviendas-sociales-del-barrio-la-nueva-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:07:54+00:00"
     }
    ],
    "avisado": false
@@ -37,14 +186,187 @@
    "medio": "La Gaceta (Tucumán)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 29.0
-  },
-  {
-   "medio": "El Litoral (Corrientes)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 16.1
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
+   "region": "buenos-aires",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-02T00:28+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
+     "url": "https://www.infoban.com.ar/01/12/2026/javier-milei-cerrara-en-pilar-el-congreso-bonaerense-de-la-libertad-avanza/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-02T00:28:35+00:00"
+    },
+    {
+     "titulo": "Javier Milei encabezará en Pilar el lanzamiento del plan de gobierno bonaerense de La Libertad Avanza para 2027",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/javier-milei-encabezara-en-pilar-el-lanzamiento-del-plan-de-gobierno-bonaerense-de-la-libertad-avanza-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T03:17:44+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "latinoamerica",
+    "mercosur"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-01T21:21+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
+     "url": "https://www.diarionorte.com/337637-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-el-colapso-de-ueno-bank",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:21:27+00:00"
+    },
+    {
+     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por presunto lavado de dinero",
+     "url": "https://www.ellitoral.com.ar/internacional/2026-12-1-18-29-0-paraguay-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-presunto-lavado-de-dinero",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-01T21:29:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-01T19:11+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-1-16-11-0-murio-michael-caine-el-legendario-actor-de-batman",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-01T19:11:00+00:00"
+    },
+    {
+     "titulo": "A los 93 años murió el actor británico Michael Caine",
+     "url": "https://www.diarionorte.com/337640-a-los-93-anos-murio-el-actor-britanico-michael-caine",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T22:07:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-01T16:00+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
+     "url": "https://www.unoentrerios.com.ar/policiales/ruta-12-volco-un-camion-causa-un-espejo-agua-n10295191.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-01T16:00:01+00:00"
+    },
+    {
+     "titulo": "Volcó un camión jaula que transportaba vacunos por ruta 16",
+     "url": "https://www.diarionorte.com/337643-volco-un-camion-jaula-que-transportaba-vacunos-por-ruta-16",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T23:22:37+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-01T14:34+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDZxWlJaZU5rRXIzOVBVWGw0dUYwN3VpcDNBOTVyeWFhc1lPcnptS1JtYXBHTXZRRFpMaVB5QnpwNUFjUUJNYVN1NnZVTXNJdmkyM0NLYnVNVEc2OV9FclI3Ti1jVmFDajd0Zm54QWMySjl1QWdWZnpOYWptcFBaTDRWSUc5ZTJvNnNpbm00NzlONWFpXzZKVjFtU0J4UGJoUWNvdmxNVTNKLXlwNUFpcEZtNA?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-01T14:34:33+00:00"
+    },
+    {
+     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
+     "url": "https://www.diarionorte.com/337636-se-realizo-el-decimo-sorteo-de-205-viviendas-sociales-del-barrio-la-nueva-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:07:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-01T12:01+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHZUOWFLVHM3Tm5VSURZTnBpY2pZNmYtVFRKdk5Zekk2MmdobEZNZnUzNWt1V2o5ajc3b3JmT0tkaE1YN2hYY2dsZlZVS2lkRkkzQzk2QkFxNkRhd0l3XzdyaDFuVDhkVGdHZFhIN3hxOElYOEp5S2RfTGktdVgzaDgzLVNEMUloY3NzX0IyV0N4bkU0WDhLdkFvTFRxR0tmODBRLWt0dE83Mkx4QTFISVlZWTVmajBheXRfZFp6LUoyNnZOaGdvMFFEZHhSc2llRl83RFprc0xXd0hzNENVNWZ3ZGFBeXNEVmlMNHpZamg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-01T12:01:55+00:00"
+    },
+    {
+     "titulo": "➡ En el marco del fenómeno climático de El Niño y ante las precipitaciones registradas en la cuenca alta del río Paraguay, el Gobierno de la provincia de Formosa, a través del Comando de Emergencia, informó que se mantiene un monitoreo permanente de",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iMTFLbmlWWmhXblVzWUk4S0hVaGMwTVN2amdoVEl0UVdGZXhKY3dreEttVjQ1RThYYVowc1lLbC0tZjc4bno4MlZSR09sR3hCcHc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-01T14:50:21+00:00"
+    },
+    {
+     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de los ríos",
+     "url": "https://www.diarionorte.com/337635-el-comando-de-emergencia-mantiene-el-monitoreo-permanente-de-los-rios",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-01T21:07:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Caída de la coparticipación: Chaco recibió en noviembre $ 30.907 millones menos que octubre",
    "region": "norte-grande",
@@ -497,215 +819,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-29T04:15+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Escobar: alquilaron una casa en un country de Ingeniero Maschwitz para robar a sus vecinos y cayeron detenidos",
-     "url": "https://www.zonanortediario.com.ar/29/11/2026/escobar-alquilaron-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-y-cayeron-detenidos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-29T04:15:38+00:00"
-    },
-    {
-     "titulo": "Alquiló una casa en un country de Ingeniero Maschwitz para robar a sus vecinos: hay dos detenidos",
-     "url": "https://www.infoban.com.ar/29/11/2026/alquilo-una-casa-en-un-country-de-ingeniero-maschwitz-para-robar-a-sus-vecinos-hay-dos-detenidos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-29T19:59:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "River venció a Instituto y está en semifinales",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-29T02:48+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "River venció a Instituto y está en semifinales",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-23-48-0-river-vencio-a-instituto-y-esta-en-semifinales",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T02:48:00+00:00"
-    },
-    {
-     "titulo": "River derrotó a Instituto y será rival de Independiente en semifinales",
-     "url": "https://www.diarionorte.com/337477-river-derroto-a-instituto-y-sera-rival-de-independiente-en-semifinales",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T03:01:57+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Independiente eliminó a Vélez por penales",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-29T02:24+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Independiente eliminó a Vélez por penales",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-23-24-0-independiente-elimino-a-velez-por-penales",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T02:24:00+00:00"
-    },
-    {
-     "titulo": "Independiente eliminó a Vélez en los penales y es semifinalista",
-     "url": "https://www.diarionorte.com/337476-independiente-elimino-a-velez-en-los-penales-y-es-semifinalista",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T03:01:56+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-11-28T23:06+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-     "url": "https://www.diarionorte.com/337460-feria-nacional-de-ciencias-tras-dejar-en-lo-mas-alto-a-formosa-la-delegacion-estudiantil-regreso-a-la-ciudad-capital",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-28T23:06:37+00:00"
-    },
-    {
-     "titulo": "Feria Nacional de Ciencias: tras dejar en lo más alto a Formosa, la delegación estudiantil regresó a la ciudad capital",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDF3OFhpcmVwX1BZWVlRSUxwSXZNZW5BTmJyMDhYaVR5bzAyeF92UVpFdnNPQXRGaDNlSmtDQms4dE5INXNlR2lvOVd4TlJzV3lkdF95LWh4blJXdDF5Slc4SWtLRVh2cUJfcF9McGlFcWk5RTgzRE1hNUNycXFwU0FpVmlFWWlWanh4V3JoWlE1WnUwVTQ3QkszNXVTbzdpYkdReDZJYjlEc1JHSk9GVzhZenZLeFZuandUUUhHN2xJaWNua2VRZ08zWjNWbklnaG1odmpjT3RCaDA0eU1iUG5sNkFxZw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-28T23:09:57+00:00"
-    },
-    {
-     "titulo": "\"Formosa brilló\": sobresaliente desempeño de los estudiantes en los diferentes ejes de la Feria Nacional de Ciencias",
-     "url": "https://www.diarionorte.com/337471-formosa-brillo-sobresaliente-desempeno-de-los-estudiantes-en-los-diferentes-ejes-de-la-feria-nacional-de-ciencias",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T07:30:03+00:00"
-    },
-    {
-     "titulo": "\"Formosa brilló\": sobresaliente desempeño de los estudiantes en los diferentes ejes de la Feria Nacional de Ciencias",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3ZaMlY5NkxfSkN4dWlGUzlfZ2lFOTRjT0QtU1VVbVU4WmlqR1hkN3R4TmdzQzk3cDltcWNXMWx3bzMwSkVMMDB5QWFmTW11bDFTV2FyMVZsV0VKamNmYV9jV1QyM2paV3ZNaWRZUXdVT084Nmg1WjNFX3RjMFk4UWVUQUdPbHhHSmJqTTlxR0VnWWNMZE8zSG84cGJYd1R4T2Z5ekV2aTR1Z2x0X0J1M2NsZG56UFF0eTBnTEtyQS05cS1qMHpocWp5SnlZWlRLXzU4eV9POUo5SjR4VnpKeXpR?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-29T07:33:25+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-28T22:17+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Una motociclista fue embestida por un auto en Rincón de Milberg",
-     "url": "https://www.infoban.com.ar/28/11/2026/una-motociclista-fue-embestida-por-un-auto-en-rincon-de-milberg/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-28T22:17:19+00:00"
-    },
-    {
-     "titulo": "Tigre: una motociclista fue hospitalizada tras chocar con un auto en Rincón de Milberg",
-     "url": "https://www.zonanortediario.com.ar/28/11/2026/tigre-una-motociclista-fue-hospitalizada-tras-chocar-con-un-auto-en-rincon-de-milberg/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-29T00:28:24+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Germán Martínez pidió la renuncia de Quirno",
-   "region": "patagonia",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Sureño (Tierra del Fuego)",
-   "primera_hora": "2026-11-28T21:57+00:00",
-   "medios_regionales": [
-    "El Sureño (Tierra del Fuego)",
-    "La Arena (La Pampa)"
-   ],
-   "notas": [
-    {
-     "titulo": "Germán Martínez pidió la renuncia de Quirno",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VLU90N2Z3dVhib1NtS3c4amtPTklsZlVtd3dETWxZdlJIQ09QajY4ZFV1NTBWcDJVUTZmeXREVDdGbHpZaFR1SlZBS1ZLQXZnUkk5SVl2ZXFYSWJTMi1kdGgtRU41RWJ6RVd3T0pSUUg0WUxMN3JWN284NA?oc=5",
-     "medio": "El Sureño (Tierra del Fuego)",
-     "fecha": "2026-11-28T21:57:45+00:00"
-    },
-    {
-     "titulo": "Germán Martínez pidió la renuncia de Quirno por la estrategia oficial sobre Malvinas",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmQtTnhOSVZHNHgzZmZPVC1COUd3dlh1emVyVkpwZVl4MExqT0lYRzJiM2FpR1NEdnNtTTNaUVVSOGV3VkJXWjktd1RxUGdka2JCbFVVd2J5bXkteEh4emdKVEw1WVA0MTlKZ2RIejNkaFU2aHNYY0YtWDVmaDl3VmRxM1dFT1V4NEt4VTk5QUhHU0wydjlfV0RoRURKNlhkVjFoQ1BtNkJDYUFPVzEzSDJJaEl6cmtFN1QyVjhVeFdGR2lvMjU4OWxnN3NBQQ?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-11-28T22:41:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-28T20:49+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Colapinto largará decimocuarto en el GP de Qatar",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-28-17-49-0-colapinto-largara-decimocuarto-en-el-gp-de-qatar",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-28T20:49:00+00:00"
-    },
-    {
-     "titulo": "Colapinto largará decimocuarto en el Gran Premio de Qatar",
-     "url": "https://www.diarionorte.com/337450-colapinto-largara-decimocuarto-en-el-gran-premio-de-qatar",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-28T20:51:20+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Perfil",
-    "url": "https://www.perfil.com/deportes/colapinto-marcha-9-en-el-gran-premio-de-qatar-seguilo-en-vivo-aAKhE7O9dxwD",
-    "fecha": "2026-11-29T12:56+00:00",
-    "horas_despues": 16.1
-   }
   }
  ]
 }
