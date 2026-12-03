@@ -1,95 +1,194 @@
 {
- "generado": "2026-12-02T19:02:16+00:00",
+ "generado": "2026-12-03T08:01:42+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Vicente López renovó dos quirófanos de la Maternidad Santa Rosa para incorporar cirugías generales",
+   "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "Nueva Rioja (La Rioja)",
+   "primera_hora": "2026-12-02T22:59+00:00",
+   "medios_regionales": [
+    "Nueva Rioja (La Rioja)",
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVBURk1TN25FVUxuN2pKbUNQZ1RHQ1hySkpZMDN1Z3YtcldNLWpoWVFoY3RORDRXbHZzNHVZS1VIQWRmd2ZmVWhYZWplY3dQcVlQYmpnMmdHak1USW95aUh0eFF2TVdvd2U2aldmUVBtZG5BNmYyaEV6SVdBOThKZTY0ZnVpUlhQWFViSGtnbnRHNklHRkJObmZ0V0IwU2R1SU1GTDZwUm9TZWkwVjg1dlN2TkJpUElScDhXZHNNQzV2UThr0gG-AUFVX3lxTE9CMnZkU1RiSHY2U0NrdERnWEpPSHdVNWtPQm5jY1F3TVp0RDd4dWlRbExuSlNWeUkySDZhT0szOHdMRkxwdzJyMlN1bVVIeDN3MVpHNXd5Yzlad3NqTURRSzFzTWtVWGpXLVJuLWUxUkxpZC1vR3pFQnF1RWoyRGFGd0E1dUcxVUhYQWxjVWs0Q01fZ2JxNDUwWDlPSXI0TUdFSFA4NVZreVZKbmVFMmdWLVFyb1R3Y3dnNFlQRGc?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-02T22:59:00+00:00"
+    },
+    {
+     "titulo": "La UCA estimó que la pobreza subió en el tercer trimestre y llegó al 43,4%",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-2-20-0-0-la-uca-estimo-que-la-pobreza-subio-en-el-tercer-trimestre-y-llego-al-43-4",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-02T23:00:00+00:00"
+    },
+    {
+     "titulo": "La pobreza subió en el tercer trimestre del año un 7,1%",
+     "url": "https://www.diarionorte.com/337700-la-pobreza-subio-en-el-tercer-trimestre-del-ano-un-71",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:00:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+   "region": "patagonia",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-03T01:45+00:00",
+   "medios_regionales": [
+    "Río Negro",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-03T01:45:00+00:00"
+    },
+    {
+     "titulo": "El gobierno consiguió dictamen para la reforma electoral y la ley de biocombustibles",
+     "url": "https://www.diarionorte.com/337698-el-gobierno-consiguio-dictamen-para-la-reforma-electoral-y-la-ley-de-biocombustibles",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:00:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
+    "energia",
+    "internacional"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-02T22:00+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/ignacio-devitt-recibio-a-una-delegacion-del-exim-bank-y-analizo-inversiones-estrategicas-en-la-argentina/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T22:00:59+00:00"
+    },
+    {
+     "titulo": "Ignacio Devitt recibió a autoridades del EXIM Bank para avanzar en inversiones estadounidenses en Argentina",
+     "url": "https://www.infoban.com.ar/02/12/2026/ignacio-devitt-recibio-a-autoridades-del-exim-bank-para-avanzar-en-inversiones-estadounidenses-en-argentina/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T01:27:21+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [
+    "energia",
     "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T16:33+00:00",
+   "primera_hora": "2026-12-02T20:48+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Vicente López renovó dos quirófanos de la Maternidad Santa Rosa para incorporar cirugías generales",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/vicente-lopez-renovo-dos-quirofanos-de-la-maternidad-santa-rosa-para-incorporar-cirugias-generales/",
+     "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/escobar-sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-genneia/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T16:33:12+00:00"
+     "fecha": "2026-12-02T20:48:00+00:00"
     },
     {
-     "titulo": "Vicente López pone a nuevo dos quirófanos de la Maternidad Santa Rosa",
-     "url": "https://www.infoban.com.ar/02/12/2026/vicente-lopez-pone-a-nuevo-dos-quirofanos-de-la-maternidad-santa-rosa/",
+     "titulo": "Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de almacenaje de energía",
+     "url": "https://www.infoban.com.ar/02/12/2026/sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-almacenaje-de-energia/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T17:45:00+00:00"
+     "fecha": "2026-12-02T20:56:58+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Segundo Cernadas acompañó a Patricia Bullrich en la cena anual de Apertura Republicana",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T15:55+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Segundo Cernadas acompañó a Patricia Bullrich en la cena anual de Apertura Republicana",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/segundo-cernadas-acompano-a-patricia-bullrich-en-la-cena-anual-de-apertura-republicana/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T15:55:35+00:00"
-    },
-    {
-     "titulo": "Cernadas acompañó a Patricia Bullrich en la cena de Apertura Republicana",
-     "url": "https://www.infoban.com.ar/02/12/2026/cernadas-acompano-a-patricia-bullrich-en-la-cena-de-apertura-republicana/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T16:41:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Santo Tomé vendió 100 toneladas de material reciclado en lo que va del año",
+   "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-01T20:03+00:00",
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-03T07:30+00:00",
    "medios_regionales": [
-    "El Territorio (Misiones)",
-    "El Litoral (Corrientes)"
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "Santo Tomé vendió 100 toneladas de material reciclado en lo que va del año",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeUZTZGhrZFJKZkVyaFlCMVNJdGowcnFsc19IeVJHWlNQalQ4ZjB5QWtmSHFibGRzelVkWHBOYXlYTXVoU0RWanVRQ295Mm9hU1ROb0x1Mng0ZnZiWmRXN2RudmZFbjVpZjFwVmJpQS0teTJRWldfeHFKMkJmbEhVTGZMQmo0YVpfc3psd3U3MkZGX3VHSEJYVk9wUzFBd0Jab01hMk5ndExCODdpTWEzMm42UWFZWkVsNTFmM3htdEszUjBmcEJlN205ZTAwQdIB0wFBVV95cUxNUy02Q2d3ckRzQ2R2bzdKZUdrS0pNa2JBeVFnWXZfWVluZWt2Z1haS2pheGRxLXBGR0pyVGVJcGFNRV9JVVNxbWJFQW90bUJkbnR4OGhvVWs1MzJWMnd4UEl5YzFfRzJneVJ3LUtXMHo4SmVtYzRxMzRGNEl3eUx5X0VyY1dSa29ING5NdU5QNmstTU9kWVFXY09Wc1NCWldtY0piQ2U3U1FjN3RQcTVnQWttRkhVZUEydzdzQnZQLWV3b1pQZGNJcWVwY3JvdXk4X2dz?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-01T20:03:11+00:00"
+     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://www.diarionorte.com/337705-reunion-virtual-sobre-vigilancia-epidemiologica-del-dengue-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:30:03+00:00"
     },
     {
-     "titulo": "Una ciudad correntina vendió 100 toneladas de materiales reciclados",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-2-8-43-0-una-ciudad-correntina-vendio-100-toneladas-de-materiales-reciclados",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-02T11:43:00+00:00"
+     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T07:32:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-02T21:53+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+     "url": "https://www.diarionorte.com/337685-formosa-lleva-adelante-un-relevamiento-pedagogico-provincial-en-todas-las-delegaciones-zonales",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-02T21:53:32+00:00"
+    },
+    {
+     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1JhQkt2bUtnSTRlR0syeURPT2lSQVpCUmhreGdFNnZ4Qlc2SlRfNXZEenVuWGY3Sm1QX3kwU1J1bzJNbkZkek5Kbjg3SGpZODBlZ0JzRUIzTTdXQkRvc3VTVUdmaHByWElsV2l1NWpjQTNkUEhmYUVyMDBfbDJjdGVwdUcwVExjbmZWem1UN0hacGtzeU82ZzhXMC0wVHNZVVR4bzA0bEprNk9EYmZIc3VIaGNYS3pCdXdETG9wbmFlYmpnUS02TA?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-02T21:56:21+00:00"
     }
    ],
    "avisado": false
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "Formosa (prensa local)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 29.2
+  },
   {
    "medio": "Diario Norte (Chaco)",
    "levantadas": 1,
@@ -99,14 +198,189 @@
    "medio": "El Litoral (Corrientes)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 21.2
-  },
-  {
-   "medio": "La Gaceta (Tucumán)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 29.0
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-03T07:30+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://www.diarionorte.com/337705-reunion-virtual-sobre-vigilancia-epidemiologica-del-dengue-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:30:03+00:00"
+    },
+    {
+     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T07:32:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+   "region": "patagonia",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-03T01:45+00:00",
+   "medios_regionales": [
+    "Río Negro",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-03T01:45:00+00:00"
+    },
+    {
+     "titulo": "El gobierno consiguió dictamen para la reforma electoral y la ley de biocombustibles",
+     "url": "https://www.diarionorte.com/337698-el-gobierno-consiguio-dictamen-para-la-reforma-electoral-y-la-ley-de-biocombustibles",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:00:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "Nueva Rioja (La Rioja)",
+   "primera_hora": "2026-12-02T22:59+00:00",
+   "medios_regionales": [
+    "Nueva Rioja (La Rioja)",
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVBURk1TN25FVUxuN2pKbUNQZ1RHQ1hySkpZMDN1Z3YtcldNLWpoWVFoY3RORDRXbHZzNHVZS1VIQWRmd2ZmVWhYZWplY3dQcVlQYmpnMmdHak1USW95aUh0eFF2TVdvd2U2aldmUVBtZG5BNmYyaEV6SVdBOThKZTY0ZnVpUlhQWFViSGtnbnRHNklHRkJObmZ0V0IwU2R1SU1GTDZwUm9TZWkwVjg1dlN2TkJpUElScDhXZHNNQzV2UThr0gG-AUFVX3lxTE9CMnZkU1RiSHY2U0NrdERnWEpPSHdVNWtPQm5jY1F3TVp0RDd4dWlRbExuSlNWeUkySDZhT0szOHdMRkxwdzJyMlN1bVVIeDN3MVpHNXd5Yzlad3NqTURRSzFzTWtVWGpXLVJuLWUxUkxpZC1vR3pFQnF1RWoyRGFGd0E1dUcxVUhYQWxjVWs0Q01fZ2JxNDUwWDlPSXI0TUdFSFA4NVZreVZKbmVFMmdWLVFyb1R3Y3dnNFlQRGc?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-02T22:59:00+00:00"
+    },
+    {
+     "titulo": "La UCA estimó que la pobreza subió en el tercer trimestre y llegó al 43,4%",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-2-20-0-0-la-uca-estimo-que-la-pobreza-subio-en-el-tercer-trimestre-y-llego-al-43-4",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-02T23:00:00+00:00"
+    },
+    {
+     "titulo": "La pobreza subió en el tercer trimestre del año un 7,1%",
+     "url": "https://www.diarionorte.com/337700-la-pobreza-subio-en-el-tercer-trimestre-del-ano-un-71",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T07:00:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "energia",
+    "internacional"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-02T22:00+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/ignacio-devitt-recibio-a-una-delegacion-del-exim-bank-y-analizo-inversiones-estrategicas-en-la-argentina/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T22:00:59+00:00"
+    },
+    {
+     "titulo": "Ignacio Devitt recibió a autoridades del EXIM Bank para avanzar en inversiones estadounidenses en Argentina",
+     "url": "https://www.infoban.com.ar/02/12/2026/ignacio-devitt-recibio-a-autoridades-del-exim-bank-para-avanzar-en-inversiones-estadounidenses-en-argentina/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T01:27:21+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-02T21:53+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+     "url": "https://www.diarionorte.com/337685-formosa-lleva-adelante-un-relevamiento-pedagogico-provincial-en-todas-las-delegaciones-zonales",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-02T21:53:32+00:00"
+    },
+    {
+     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1JhQkt2bUtnSTRlR0syeURPT2lSQVpCUmhreGdFNnZ4Qlc2SlRfNXZEenVuWGY3Sm1QX3kwU1J1bzJNbkZkek5Kbjg3SGpZODBlZ0JzRUIzTTdXQkRvc3VTVUdmaHByWElsV2l1NWpjQTNkUEhmYUVyMDBfbDJjdGVwdUcwVExjbmZWem1UN0hacGtzeU82ZzhXMC0wVHNZVVR4bzA0bEprNk9EYmZIc3VIaGNYS3pCdXdETG9wbmFlYmpnUS02TA?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-02T21:56:21+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [
+    "energia",
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-02T20:48+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/escobar-sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-genneia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-02T20:48:00+00:00"
+    },
+    {
+     "titulo": "Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de almacenaje de energía",
+     "url": "https://www.infoban.com.ar/02/12/2026/sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-almacenaje-de-energia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-02T20:56:58+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Vicente López renovó dos quirófanos de la Maternidad Santa Rosa para incorporar cirugías generales",
    "region": "buenos-aires",
@@ -342,7 +616,13 @@
      "fecha": "2026-12-02T13:15:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "La Nación",
+    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/",
+    "fecha": "2026-12-03T03:47+00:00",
+    "horas_despues": 29.2
+   }
   },
   {
    "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
@@ -803,100 +1083,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-11-29T23:30+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Boca le ganó a Gimnasia La Plata en el alargue y se clasificó a las semifinales",
-     "url": "https://www.unoentrerios.com.ar/ovacion/boca-le-gano-gimnasia-la-plata-el-alargue-y-se-clasifico-las-semifinales-n10294888.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-11-29T23:30:00+00:00"
-    },
-    {
-     "titulo": "Boca derrotó a Gimnasia en el alargue",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-23-12-0-boca-derroto-a-gimnasia-en-el-alargue",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-30T02:12:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡ La primera edición de “La Ruta del Café” comenzó a vivirse en la ciudad de Formosa, donde la propuesta, que inició el viernes 27, se desarrollará hasta el 8 de diciembre, con 16 cafeterías. Se trata de una iniciativa que busca fortalecer el comercio local y l",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-11-29T22:19+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡ La primera edición de “La Ruta del Café” comenzó a vivirse en la ciudad de Formosa, donde la propuesta, que inició el viernes 27, se desarrollará hasta el 8 de diciembre, con 16 cafeterías. Se trata de una iniciativa que busca fortalecer el comercio local y l",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sUmV0QjY1MGlwcDIwVHZkcFl6dEowNmdhRWo2YjNQSk9IdzlJRE9kVVdWcndLYUN1cXYzQVZMRlVPOG9MZ09mUWZINEF5dk1CTkE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-11-29T22:19:32+00:00"
-    },
-    {
-     "titulo": "Con gran expectativa comenzó a vivirse la primera edición de La Ruta del Café",
-     "url": "https://www.diarionorte.com/337533-con-gran-expectativa-comenzo-a-vivirse-la-primera-edicion-de-la-ruta-del-cafe",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-30T02:32:34+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-11-29T19:17+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Franco Colapinto terminó 13° en Qatar: los problemas de Alpine que condicionaron su carrera",
-     "url": "https://www.lagaceta.com.ar/nota/1164867/deportes/franco-colapinto-termino-13-qatar-problemas-alpine-condicionaron-carrera.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-29T19:17:00+00:00"
-    },
-    {
-     "titulo": "Colapinto terminó decimotercero el GP de Qatar",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-11-29-16-38-0-colapinto-termino-decimotercero-el-gp-de-qatar",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-29T19:38:00+00:00"
-    },
-    {
-     "titulo": "Colapinto terminó decimotercero en el Gran Premio de Qatar",
-     "url": "https://www.diarionorte.com/337498-colapinto-termino-decimotercero-en-el-gran-premio-de-qatar",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-11-29T20:38:11+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Perfil",
-    "url": "https://www.perfil.com/deportes/el-informe-de-alpine-sobre-franco-colapinto-en-qatar-autocritica-por-los-boxes-y-la-mirada-puesta-en-abu-dabi-af15Z8Z0dbWb",
-    "fecha": "2026-12-01T00:17+00:00",
-    "horas_despues": 29.0
-   }
   }
  ]
 }
