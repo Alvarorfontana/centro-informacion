@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:43:32+00:00",
+ "generado": "2026-12-03T12:06:21+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -40,30 +40,31 @@
    "avisado": false
   },
   {
-   "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-   "region": "patagonia",
-   "tema": "Política",
+   "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
+   "region": "centro",
+   "tema": "General",
    "ejes": [
-    "politica"
+    "local",
+    "pj"
    ],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-03T01:45+00:00",
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-03T01:54+00:00",
    "medios_regionales": [
-    "Río Negro",
-    "Diario Norte (Chaco)"
+    "Uno Entre Ríos",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-03T01:45:00+00:00"
+     "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
+     "url": "https://www.unoentrerios.com.ar/escenario/larroque-celebro-su-117-aniversario-una-gran-fiesta-n10295392.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-03T01:54:37+00:00"
     },
     {
-     "titulo": "El gobierno consiguió dictamen para la reforma electoral y la ley de biocombustibles",
-     "url": "https://www.diarionorte.com/337698-el-gobierno-consiguio-dictamen-para-la-reforma-electoral-y-la-ley-de-biocombustibles",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:00:03+00:00"
+     "titulo": "Ricardo Rojas celebró su 68° aniversario con una multitudinaria fiesta junto a Julio Zamora",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/ricardo-rojas-celebro-su-68-aniversario-con-una-multitudinaria-fiesta-junto-a-julio-zamora/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T11:06:54+00:00"
     }
    ],
    "avisado": false
@@ -154,33 +155,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-02T21:53+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
-     "url": "https://www.diarionorte.com/337685-formosa-lleva-adelante-un-relevamiento-pedagogico-provincial-en-todas-las-delegaciones-zonales",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-02T21:53:32+00:00"
-    },
-    {
-     "titulo": "Formosa lleva adelante un relevamiento pedagógico provincial en todas las Delegaciones Zonales",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1JhQkt2bUtnSTRlR0syeURPT2lSQVpCUmhreGdFNnZ4Qlc2SlRfNXZEenVuWGY3Sm1QX3kwU1J1bzJNbkZkek5Kbjg3SGpZODBlZ0JzRUIzTTdXQkRvc3VTVUdmaHByWElsV2l1NWpjQTNkUEhmYUVyMDBfbDJjdGVwdUcwVExjbmZWem1UN0hacGtzeU82ZzhXMC0wVHNZVVR4bzA0bEprNk9EYmZIc3VIaGNYS3pCdXdETG9wbmFlYmpnUS02TA?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-02T21:56:21+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -224,6 +198,36 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-03T07:32:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-03T01:54+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
+     "url": "https://www.unoentrerios.com.ar/escenario/larroque-celebro-su-117-aniversario-una-gran-fiesta-n10295392.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-03T01:54:37+00:00"
+    },
+    {
+     "titulo": "Ricardo Rojas celebró su 68° aniversario con una multitudinaria fiesta junto a Julio Zamora",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/ricardo-rojas-celebro-su-68-aniversario-con-una-multitudinaria-fiesta-junto-a-julio-zamora/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T11:06:54+00:00"
     }
    ],
    "avisado": false
@@ -1022,64 +1026,6 @@
      "url": "https://www.ellitoral.com.ar/sociedad/2026-11-30-16-33-0-corrientes-realizara-una-jornada-de-testeos-gratuitos-por-el-dia-mundial-del-sida",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-11-30T19:33:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-11-30T11:48+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "Melina Brizuela regresa a Agapornis después de casi cinco años",
-     "url": "https://www.ellitoral.com.ar/espectaculos/2026-11-30-8-48-0-melina-brizuela-regresa-a-agapornis-despues-de-casi-cinco-anos",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-11-30T11:48:00+00:00"
-    },
-    {
-     "titulo": "Melina Brizuela vuelve a Agapornis después de casi cinco años: \"Hoy soy otra persona\"",
-     "url": "https://www.lagaceta.com.ar/nota/1165001/cultura/melina-brizuela-vuelve-agapornis-despues-casi-cinco-anos-hoy-soy-otra-persona.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-11-30T14:40:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "internacional",
-    "mercosur",
-    "politica"
-   ],
-   "primer_medio": "Nueva Rioja (La Rioja)",
-   "primera_hora": "2026-11-30T11:30+00:00",
-   "medios_regionales": [
-    "Nueva Rioja (La Rioja)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Inversiones, Cumbre del Mercosur y la presentación de su libro: la agenda semanal de Javier Milei",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVU1YakViZ1NvVExGajZmZjZpUDBCM2h6Nzh5MENiWkMtUVJsMzZMVjNmT2FELVYwRjBfLURpY0JzY3N0YTNpOG4xQ3c2MGVWQW5fdzJOOXYwOWJYMnktd0Jja2JuNUJRYUNKT1hIbmxJbXZYVmZLOVl4UzNkbnZBNXg3YWJGUm5oR3o0U1A4VXZmbGxLRmRIMDBqRmdyeHo2UXZGM2hXZkVsbUlDQ3E3VDhKZkRpdzlvcWwyc0NTMVYyajN0c1JrTS1yZG5tcTjSAcgBQVVfeXFMUE5YeWFYdVZsOXhUUEZDdmQ1ZVU3ajZiejI3dmVxdTNzNGVsS2dLak5fTkVPcnptUVhwMHd1ejcxcDZPbTRRUk45dUUwdnFBZzVMLU1OY3NoRUdFMDRTcjhYc25MNWpqTkVoeGN2TTdZaVpLYWk3RTRrU2MxUVljWkNzZjRFcF8wZThZV0xyelFXdTh2eVNQUTBrZmg1V2JxRXhzeXBKdUJwUmZ6UW5Fdk5oekxVQXNjekQ0dTNJS0pKbnpVeDJ1OHI?oc=5",
-     "medio": "Nueva Rioja (La Rioja)",
-     "fecha": "2026-11-30T11:30:00+00:00"
-    },
-    {
-     "titulo": "Javier Milei presentó su nuevo libro con un pase de factura a dos exfuncionarios: «Les agradezco a todos menos a ellos»",
-     "url": "https://www.rionegro.com.ar/politica/javier-milei-presento-su-nuevo-libro-con-un-pase-de-factura-a-dos-exfuncionarios-les-agradezco-a-todos-menos-a-ellos-4820320/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-01T01:30:50+00:00"
     }
    ],
    "avisado": false
