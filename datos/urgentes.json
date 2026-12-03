@@ -1,48 +1,6 @@
 {
- "generado": "2026-12-03T20:19:48+00:00",
+ "generado": "2026-12-03T20:44:40+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Presupuesto 2027: el Senado postergó el dictamen mientras Bullrich negocia recortar fondos para universidades",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "economia",
-    "politica"
-   ],
-   "desde": "2026-12-03T19:02:28+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Senado: se posterga dictamen de Presupuesto con la disputa de los fondos universitarios como eje",
-     "url": "https://noticiasargentinas.com/politica/senado--se-posterga-dictamen-de-presupuesto-con-la-disputa-de-los-fondos-universitarios-como-eje_a6b11a84a7b3c238227c8101b",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-03T18:42:00+00:00"
-    },
-    {
-     "titulo": "Presupuesto 2027: el Senado postergó el dictamen mientras Bullrich negocia recortar fondos para universidades",
-     "url": "https://www.rionegro.com.ar/politica/presupuesto-2027-el-senado-postergo-el-dictamen-mientras-bullrich-negocia-recortar-fondos-para-universidades-4824853/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-03T18:06:01+00:00"
-    },
-    {
-     "titulo": "Presupuesto 2027: Bullrich busca un acuerdo para el financiamiento universitario y negocia una cifra intermedia",
-     "url": "https://www.cronista.com/economia-politica/presupuesto-2027-bullrich-busca-un-acuerdo-para-el-financiamiento-universitario-y-negocia-una-cifra-intermedia/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-03T17:46:23+00:00"
-    },
-    {
-     "titulo": "Senado: por el financiamiento universitario, se demora el dictamen del Presupuesto 2027",
-     "url": "https://www.ambito.com/politica/senado-el-financiamiento-universitario-se-demora-el-dictamen-del-presupuesto-2027-n6352190",
-     "medio": "Ámbito",
-     "fecha": "2026-12-03T16:38:00+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
