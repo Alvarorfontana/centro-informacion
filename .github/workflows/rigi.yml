@@ -1,0 +1,43 @@
+name: Vigía del RIGI
+
+# Lunes y jueves (9:37 de Argentina) busca proyectos nuevos del RIGI en Google Noticias
+# y avisa por Telegram si hay algo para revisar. Lo visto queda en datos/rigi-novedades.json.
+# Se puede correr a mano desde Actions → Vigía del RIGI → Run workflow.
+on:
+  schedule:
+    - cron: '37 12 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rigi
+  cancel-in-progress: false
+
+jobs:
+  rigi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar
+        run: pip install feedparser
+      - name: Buscar novedades del RIGI
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/rigi.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "Alvarorfontana"
+          git config user.email "alvarorfontana@gmail.com"
+          git add datos/rigi-novedades.json || true
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -m "Vigía del RIGI: revisión"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
