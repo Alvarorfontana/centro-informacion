@@ -810,13 +810,18 @@ body { background: var(--papel); }
       <div class="marca"><div class="nombre">EL DIARIO</div><small>Central de noticias</small><button type="button" class="btn-menu" id="btn-menu" aria-expanded="false" aria-controls="nav">☰ Secciones</button><button type="button" class="btn-instalar" id="btn-instalar" hidden>Instalar en el teléfono</button></div>
       <nav class="nav" id="nav">
         <h3>1 · Hoy</h3>
-        <a href="#agentes" data-vista="agentes" class="destacado">Notas listas para el diario <span class="cuenta" id="c-age">·</span></a>
         <a href="#edicion" data-vista="edicion">Edición del día <span class="cuenta" id="c-edi">·</span></a>
         <a href="#central" data-vista="central">Central de noticias <span class="cuenta" id="c-cen">●</span></a>
-        <h3>2 · Noticias</h3>
         <a href="#portada" data-vista="portada">Portada federal <span class="cuenta">●</span></a>
         <a href="#cubierto" data-vista="cubierto">Lo más cubierto <span class="cuenta" id="c-cub"></span></a>
         <a href="#en-vivo" data-vista="en-vivo">Noticias en vivo <span class="cuenta" id="c-viv"></span></a>
+        <h3>2 · Mesa · las notas</h3>
+        <a href="#agentes" data-vista="agentes" class="destacado">Notas listas para el diario <span class="cuenta" id="c-age">·</span></a>
+        <a href="#mesa" data-vista="mesa">Mesa de edición <span class="cuenta" id="c-mesa">0</span></a>
+        <a href="mesa-redaccion-operativa.html" class="ir-admin">Mesa de Redacción · editar y mandar <span class="cuenta">↗</span></a>
+        <a href="redactor.html" class="ir-admin">Redactor IA · pedile que escriba <span class="cuenta">↗</span></a>
+        <a href="https://www.diariofederal.com.ar/admin/" target="_blank" rel="noopener" class="ir-admin">Administrador de noticias <span class="cuenta">↗</span></a>
+        <h3>3 · Seguimiento</h3>
         <a href="#regiones" data-vista="regiones">Regiones de Argentina <span class="cuenta">5</span></a>
         <a href="#en-vivo" class="sub" data-filtro="region:norte-grande">Norte Grande <small>NEA y NOA</small><span class="cuenta" data-cuenta="region:norte-grande"></span></a>
         <a href="#en-vivo" class="sub" data-filtro="region:centro">Centro <small>Córdoba, Santa Fe, Entre Ríos</small><span class="cuenta" data-cuenta="region:centro"></span></a>
@@ -827,20 +832,14 @@ body { background: var(--papel); }
         <a href="#en-vivo" class="sub" data-filtro="zona:argentina">Argentina · nacional<span class="cuenta" data-cuenta="zona:argentina"></span></a>
         <a href="#en-vivo" class="sub" data-filtro="zona:mercosur">Mercosur y región<span class="cuenta" data-cuenta="zona:mercosur"></span></a>
         <a href="#en-vivo" class="sub" data-filtro="zona:mundo">Mundo<span class="cuenta" data-cuenta="zona:mundo"></span></a>
-        <h3>3 · Mesa</h3>
-        <a href="#mesa" data-vista="mesa">Mesa de edición <span class="cuenta" id="c-mesa">0</span></a>
-        <a href="mesa-redaccion-operativa.html" class="ir-admin">Mesa de Redacción · editar y mandar <span class="cuenta">↗</span></a>
-<a href="redactor.html" class="ir-admin">Redactor IA · pedile que escriba <span class="cuenta">↗</span></a>
-<a href="pj.html" class="ir-admin">Partido Justicialista · sector y gestor <span class="cuenta">↗</span></a>
-        <a href="https://www.diariofederal.com.ar/admin/" target="_blank" rel="noopener" class="ir-admin">Administrador de noticias <span class="cuenta">↗</span></a>
-        <a href="vigia.html" class="ir-admin">Vigía de copias <span class="cuenta">↗</span></a>
-        <h3>4 · Investigación</h3>
-        <a href="#expedientes" data-vista="expedientes">Expedientes <span class="cuenta" id="c-exp"></span></a>
-        <a href="#cronologia" data-vista="cronologia">Cronología <span class="cuenta" id="c-cro"></span></a>
-        <a href="#mapa" data-vista="mapa">Mapa <span class="cuenta">◎</span></a>
+        <a href="pj.html" class="ir-admin">Partido Justicialista · sector y gestor <span class="cuenta">↗</span></a>
         <a href="mundo.html" class="ir-admin">Mundo · World Monitor en vivo <span class="cuenta">↗</span></a>
+        <a href="#mapa" data-vista="mapa">Mapa <span class="cuenta">◎</span></a>
+        <a href="#cronologia" data-vista="cronologia">Cronología <span class="cuenta" id="c-cro"></span></a>
         <a href="#radar" data-vista="radar">Ramas de investigación <span class="cuenta">8</span></a>
         <a href="#fuentes" data-vista="fuentes">Fuentes y agencias <span class="cuenta" id="c-fue"></span></a>
+        <h3>4 · Vigía y sistema</h3>
+        <a href="vigia.html" class="ir-admin">Vigía de copias <span class="cuenta">↗</span></a>
         <a href="#flujo" data-vista="flujo">Flujo y agentes <span class="cuenta">12</span></a>
         <a href="centro-mando.html" class="ir-admin">Centro de mando <span class="cuenta">↗</span></a>
       </nav>
@@ -1908,7 +1907,7 @@ body { background: var(--papel); }
   }).join('');
 
   // ── Navegación ──
-  $('c-exp').textContent = EXP.length; $('c-cro').textContent = todos.length; $('c-fue').textContent = F.length; $('r-age').textContent = agencias.length;
+  $('c-cro').textContent = todos.length; $('c-fue').textContent = F.length; $('r-age').textContent = agencias.length;
   var VISTAS = ['portada', 'central', 'edicion', 'agentes', 'mesa', 'cubierto', 'en-vivo', 'regiones', 'expedientes', 'mapa', 'radar', 'fuentes', 'cronologia', 'flujo'];
   function columnas() {
     document.querySelector('.cuerpo').style.gridTemplateColumns = $('inspector').hidden && window.matchMedia('(min-width: 961px)').matches ? (window.matchMedia('(max-width: 1180px)').matches ? '210px minmax(0,1fr)' : '236px minmax(0,1fr)') : '';
