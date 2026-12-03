@@ -800,6 +800,7 @@ body { background: var(--papel); }
 @media (max-width: 760px) { .aviso { padding-block: 4px; } .aviso #aviso-act { display: none; } .aviso .btn-admin { padding: 4px 10px; font-size: 12px; } .cabeza h2 { font-size: 26px; } .marca small { font-size: 13px; } }
 @media (max-width: 420px) { .aviso-txt { display: none; } }
 </style>
+<link rel="stylesheet" href="tablero.css">
 <div class="app">
   <div class="aviso" role="note">
     <span><b>PROTOTIPO</b><span class="aviso-txt">Noticias reales (GDELT y RSS). Los expedientes son de prueba.</span></span>
@@ -818,8 +819,8 @@ body { background: var(--papel); }
         <h3>2 · Mesa · las notas</h3>
         <a href="#agentes" data-vista="agentes" class="destacado">Notas listas para el diario <span class="cuenta" id="c-age">·</span></a>
         <a href="#mesa" data-vista="mesa">Mesa de edición <span class="cuenta" id="c-mesa">0</span></a>
-        <a href="mesa-redaccion-operativa.html" class="ir-admin">Mesa de Redacción · editar y mandar <span class="cuenta">↗</span></a>
-        <a href="redactor.html" class="ir-admin">Redactor IA · pedile que escriba <span class="cuenta">↗</span></a>
+        <a href="#p/mesa-redaccion-operativa.html" class="ir-admin" data-pagina="mesa-redaccion-operativa.html">Mesa de Redacción · editar y mandar <span class="cuenta">↗</span></a>
+        <a href="#p/redactor.html" class="ir-admin" data-pagina="redactor.html">Redactor IA · pedile que escriba <span class="cuenta">↗</span></a>
         <a href="https://www.diariofederal.com.ar/admin/" target="_blank" rel="noopener" class="ir-admin">Administrador de noticias <span class="cuenta">↗</span></a>
         <h3>3 · Seguimiento</h3>
         <a href="#regiones" data-vista="regiones">Regiones de Argentina <span class="cuenta">5</span></a>
@@ -832,16 +833,16 @@ body { background: var(--papel); }
         <a href="#en-vivo" class="sub" data-filtro="zona:argentina">Argentina · nacional<span class="cuenta" data-cuenta="zona:argentina"></span></a>
         <a href="#en-vivo" class="sub" data-filtro="zona:mercosur">Mercosur y región<span class="cuenta" data-cuenta="zona:mercosur"></span></a>
         <a href="#en-vivo" class="sub" data-filtro="zona:mundo">Mundo<span class="cuenta" data-cuenta="zona:mundo"></span></a>
-        <a href="pj.html" class="ir-admin">Partido Justicialista · sector y gestor <span class="cuenta">↗</span></a>
-        <a href="mundo.html" class="ir-admin">Mundo · World Monitor en vivo <span class="cuenta">↗</span></a>
+        <a href="#p/pj.html" class="ir-admin" data-pagina="pj.html">Partido Justicialista · sector y gestor <span class="cuenta">↗</span></a>
+        <a href="#p/mundo.html" class="ir-admin" data-pagina="mundo.html">Mundo · World Monitor en vivo <span class="cuenta">↗</span></a>
         <a href="#mapa" data-vista="mapa">Mapa <span class="cuenta">◎</span></a>
         <a href="#cronologia" data-vista="cronologia">Cronología <span class="cuenta" id="c-cro"></span></a>
         <a href="#radar" data-vista="radar">Ramas de investigación <span class="cuenta">8</span></a>
         <a href="#fuentes" data-vista="fuentes">Fuentes y agencias <span class="cuenta" id="c-fue"></span></a>
         <h3>4 · Vigía y sistema</h3>
-        <a href="vigia.html" class="ir-admin">Vigía de copias <span class="cuenta">↗</span></a>
+        <a href="#p/vigia.html" class="ir-admin" data-pagina="vigia.html">Vigía de copias <span class="cuenta">↗</span></a>
         <a href="#flujo" data-vista="flujo">Flujo y agentes <span class="cuenta">12</span></a>
-        <a href="centro-mando.html" class="ir-admin">Centro de mando <span class="cuenta">↗</span></a>
+        <a href="#p/centro-mando.html" class="ir-admin" data-pagina="centro-mando.html">Centro de mando <span class="cuenta">↗</span></a>
       </nav>
       <div class="resumen-lat">
         <div><span>Noticias reales</span><b id="r-viv">—</b></div>
@@ -1113,6 +1114,7 @@ body { background: var(--papel); }
         <ol class="flujo" id="flujo"></ol>
         <p class="principio">Ningún agente publica solo y ningún trabajo se da por terminado sin verificar el resultado real.</p>
       </section>
+      <section class="vista vista-marco" id="v-marco" hidden><iframe id="marco" title="Área de trabajo" loading="lazy"></iframe></section>
     </main>
 
     <aside class="inspector" id="inspector" aria-label="Expediente abierto"></aside>
@@ -1913,6 +1915,17 @@ body { background: var(--papel); }
     document.querySelector('.cuerpo').style.gridTemplateColumns = $('inspector').hidden && window.matchMedia('(min-width: 961px)').matches ? (window.matchMedia('(max-width: 1180px)').matches ? '210px minmax(0,1fr)' : '236px minmax(0,1fr)') : '';
   }
   function ir() {
+    if (location.hash.indexOf('#p/') === 0) {
+      var pg = decodeURIComponent(location.hash.slice(3));
+      if (/^[a-z0-9-]+\.html(\?[^#]*)?$/.test(pg)) {
+        VISTAS.forEach(function (x) { $('v-' + x).hidden = true; });
+        $('inspector').hidden = true; $('v-marco').hidden = false; document.body.classList.add('con-marco');
+        var fr = $('marco'); if (fr.getAttribute('src') !== pg) fr.setAttribute('src', pg);
+        document.querySelectorAll('#nav a').forEach(function (a) { if (a.getAttribute('data-pagina') === pg.split('?')[0]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+        columnas(); if (window.abrirMenu) abrirMenu(false); return;
+      }
+    }
+    $('v-marco').hidden = true; document.body.classList.remove('con-marco');
     var v = location.hash.slice(1); if (VISTAS.indexOf(v) < 0) v = 'agentes';
     VISTAS.forEach(function (x) { $('v-' + x).hidden = x !== v; });
     document.querySelectorAll('#nav a').forEach(function (a) { if (a.getAttribute('data-vista') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });

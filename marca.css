@@ -5,11 +5,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap");
 
 :root {
-  --marca-papel: #F6F4EF;
-  --marca-barra: #FBFAF7;
+  --marca-papel: #FFFFFF;
+  --marca-barra: #FAFAFA;
   --marca-tinta: #16181D;
   --marca-tinta-3: #5B5F66;
-  --marca-linea: #DEDAD2;
+  --marca-linea: #E4E4E7;
   --marca-azul: #1D4ED8;
   --marca-azul-tinta: #1E40AF;
 }
@@ -33,3 +33,20 @@ body { background: var(--marca-papel); color: var(--marca-tinta); }
   .marca-logo { font-size: 18px; }
   .marca-nombre { font-size: 14px; }
 }
+
+/* Dentro del tablero (panel izquierdo de la Central) la pantalla se abre sin su propio menú */
+html.embebido .marca-nav, html.embebido .marca-logo .marca-sep, html.embebido .marca-logo .marca-cuad { display: none !important; }
+html.embebido body { background: #FFFFFF; font-family: "Inter", system-ui, sans-serif; }
+html.embebido .top { display: none; }
+
+/* Estética sobria también dentro de cada pantalla */
+html.embebido body, html.embebido body *:not(code):not(pre){font-family:"Inter",system-ui,sans-serif!important}
+html.embebido .brand, html.embebido header .marca-logo{display:none!important}
+html.embebido header a.btn[href="index.html"], html.embebido header a.btn[href="centro-mando.html"]{display:none!important}
+html.embebido header{background:#fff!important;border:0!important;border-bottom:1px solid #E4E4E7!important;box-shadow:none!important;justify-content:flex-end}
+html.embebido .btn, html.embebido button{border-radius:8px!important;font-weight:500!important;box-shadow:none!important}
+html.embebido .btn:not(.red):not(.primario){background:#fff!important;border:1px solid #E4E4E7!important;color:#18181B!important}
+html.embebido .btn.red, html.embebido .btn.primario{background:#18181B!important;border-color:#18181B!important;color:#fff!important}
+html.embebido .panel, html.embebido .card, html.embebido .kpi, html.embebido .stat, html.embebido section.box{background:#fff!important;border:1px solid #E4E4E7!important;border-radius:10px!important}
+html.embebido .notice{display:none!important}
+html.embebido input, html.embebido textarea, html.embebido select{border-radius:8px!important;border-color:#E4E4E7!important;background:#fff!important}

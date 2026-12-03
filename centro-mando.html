@@ -52,7 +52,8 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding-top:12px;color:#
 </style>
 <link rel="stylesheet" href="marca.css">
 <style id="ajustes-telefono">@media(max-width:760px){header{height:auto;min-height:52px;padding:8px 12px}.brand small,.live{display:none}.brand strong{font-size:15px}aside{position:sticky;top:0;z-index:30;background:#F6F5F3}.nav a{font-size:13px;padding:10px 12px}.head-button{padding:8px 10px;font-size:11px}}</style>
-<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/iconos/icon-192.png"><link rel="apple-touch-icon" href="/iconos/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Central"><script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})</script></head>
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/iconos/icon-192.png"><link rel="apple-touch-icon" href="/iconos/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Central"><script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})</script><script>if(window.top!==window.self){document.documentElement.classList.add("embebido");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(/^index\.html/.test(h)){a.target="_top"}else if(/^https?:/.test(h)){a.target="_blank"}var m=h.match(/^([a-z0-9-]+\.html)(\?.*)?$/);if(m&&m[1]!=="index.html"){e.preventDefault();window.top.location.hash="#p/"+h}},true)}</script>
+</head>
 <body>
 <div class="topline"></div>
 <header>

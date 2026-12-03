@@ -1,0 +1,65 @@
+/* Tablero de la Central — estilo sobrio (inspirado en shadcn/ui) con lógica de mesa de agencia (inspirada en Superdesk).
+   Panel izquierdo fijo + área de trabajo a la derecha. Solo apariencia: no cambia el funcionamiento. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+:root{
+  --sh-fondo:#FFFFFF; --sh-panel:#FAFAFA; --sh-borde:#E4E4E7; --sh-tinta:#09090B; --sh-tenue:#71717A;
+  --sh-hover:#F4F4F5; --sh-azul:#2563EB; --sh-azul-suave:#EFF4FF; --sh-radio:10px;
+  --superficie:#FFFFFF; --papel:#FFFFFF; --p:#FFFFFF; --barra:#FAFAFA; --linea:#E4E4E7; --l:#E4E4E7;
+  --tinta:#09090B; --t:#09090B; --rojo:#2563EB; --rojo-tinta:#1D4ED8; --r:#1D4ED8; --rojo-suave:#EFF4FF;
+  --hover:#F4F4F5; --hundido:#F4F4F5;
+}
+html,body{background:var(--sh-fondo)!important;color:var(--sh-tinta);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif!important;-webkit-font-smoothing:antialiased}
+.app{height:100vh}
+.aviso{background:var(--sh-fondo)!important;color:var(--sh-tenue)!important;border:0!important;border-bottom:1px solid var(--sh-borde)!important;font-size:12px}
+.aviso b{color:var(--sh-tinta);font-weight:600}
+.aviso .btn-admin{background:var(--sh-tinta)!important;color:#fff!important;border:0!important;border-radius:8px;font-weight:500}
+
+/* Panel izquierdo */
+.lateral{background:var(--sh-panel)!important;border-right:1px solid var(--sh-borde)!important;color:var(--sh-tinta)}
+.lateral .marca{border-bottom:1px solid var(--sh-borde)!important;padding:16px 16px 14px}
+.lateral .marca .nombre{font-family:"Inter",system-ui,sans-serif!important;font-weight:700;font-size:18px;letter-spacing:-.02em;color:var(--sh-tinta)}
+.lateral .marca .nombre::before{background:var(--sh-azul);border-radius:4px;width:12px;height:12px}
+.lateral .marca small{color:var(--sh-tenue);font-weight:500}
+.nav{padding:8px 10px 16px!important}
+.nav h3{color:var(--sh-tenue)!important;font:600 11px/1 "Inter",sans-serif!important;letter-spacing:.02em;text-transform:none;margin:18px 10px 6px!important;padding:0!important;border:0!important}
+.nav a{color:#3F3F46!important;border-radius:8px!important;padding:7px 10px!important;margin:1px 0;font-weight:500;font-size:13.5px;border:0!important;box-shadow:none!important;background:transparent!important;transition:background .12s}
+.nav a:hover{background:var(--sh-hover)!important;color:var(--sh-tinta)!important}
+.nav a[aria-current="page"]{background:#fff!important;color:var(--sh-tinta)!important;font-weight:600;box-shadow:0 0 0 1px var(--sh-borde),0 1px 2px rgba(0,0,0,.04)!important}
+.nav a .cuenta{color:var(--sh-tenue)!important;font-weight:500;font-size:12px}
+.nav a.sub{font-size:13px;padding-left:22px!important;color:var(--sh-tenue)!important}
+.nav a.sub small{color:#A1A1AA!important}
+.nav a.sub.activo{color:var(--sh-tinta)!important;background:var(--sh-hover)!important}
+.nav a.destacado{font-weight:600}
+.resumen-lat{border-top:1px solid var(--sh-borde)!important;margin:0 10px;padding:12px 8px!important}
+.resumen-lat div{color:var(--sh-tenue)!important;border:0!important;font-size:12.5px}
+.resumen-lat b{color:var(--sh-tinta)!important;font-weight:600}
+
+/* Área de trabajo */
+.centro{background:var(--sh-fondo)}
+.centro .vista{padding:28px 32px!important}
+.cabeza h2,.centro h2{font-family:"Inter",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.03em;color:var(--sh-tinta)}
+.centro h3{font-family:"Inter",system-ui,sans-serif!important;letter-spacing:-.01em}
+.exp,.titulares,.reg,.kpis div,.mapa-full,.mapa-ar,.tabla-caja,.conexion,.ramas-grilla .rama,.resumen-fuentes div{background:#fff!important;border:1px solid var(--sh-borde)!important;border-radius:var(--sh-radio)!important;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.btn,.btn-admin,button.btn{border-radius:8px!important;font-family:"Inter",system-ui,sans-serif!important;font-weight:500!important}
+.btn.primario{background:var(--sh-tinta)!important;border-color:var(--sh-tinta)!important;color:#fff!important}
+
+/* Pantallas que se abren a la derecha sin salir de la Central */
+.vista-marco{padding:0!important;height:100%}
+.vista-marco iframe{display:block;width:100%;height:100%;min-height:calc(100vh - 40px);border:0;background:#fff}
+body.con-marco .centro{overflow:hidden}
+
+/* Celular: el panel se vuelve una barra con botón ☰ */
+@media (max-width:960px){
+  .app{height:auto}
+  .lateral{position:sticky!important;top:0;z-index:20;border-right:0!important;border-bottom:1px solid var(--sh-borde)!important}
+  .lateral .marca{display:flex;align-items:center;gap:10px;padding:10px 14px!important;border-bottom:0!important}
+  .btn-menu{background:var(--sh-tinta)!important;border:0!important;border-radius:8px!important}
+  body.menu-abierto #nav{background:var(--sh-panel)}
+  .centro .vista{padding:18px 14px!important}
+  .vista-marco iframe{height:calc(100vh - 100px);min-height:0}
+  body.con-marco .centro{overflow:visible}
+}
+
+/* Una sola familia de letra, sobria */
+.centro, .centro *:not(code):not(pre):not(.mono){font-family:"Inter",system-ui,sans-serif!important}
+.centro [class*="volanta"], .centro .kicker{letter-spacing:.06em}
