@@ -1,7 +1,112 @@
 {
- "generado": "2026-12-03T13:25:54+00:00",
+ "generado": "2026-12-03T19:02:28+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T17:04+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-de-makro-giga-en-vicente-lopez-y-destaco-la-inversion-de-cencosud/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T17:04:00+00:00"
+    },
+    {
+     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T18:01:34+00:00"
+    },
+    {
+     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
+     "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T18:11:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-03T15:28+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
+     "url": "https://www.lagaceta.com.ar/nota/1165498/deportes/imputaron-federico-beligoy-presunto-lavado-dinero-justicia-investiga-patrimonio.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-03T15:28:00+00:00"
+    },
+    {
+     "titulo": "Federico Beligoy, imputado por presunto lavado de dinero en la AFA: las propiedades bajo investigación",
+     "url": "https://www.rionegro.com.ar/justicia/federico-beligoy-imputado-por-presunto-lavado-de-dinero-en-la-afa-las-propiedades-bajo-investigacion-4824755/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-03T17:54:32+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Argentina ante Croacia",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-12-03T03:43+00:00",
+   "medios_regionales": [
+    "La Arena (La Pampa)",
+    "La Gaceta (Tucumán)",
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Argentina ante Croacia",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xTVNubGdhZ1BYTUZGY215R2hrRng4OVlxLVRkR3RIOWN3QWlQVTRma0pMZ044YzZQeGpWMy1xVTRqN0FHNHMtZndQeWRfZTFCOXJQNEFVeEZTSnAxVHJWZkNRLXlkNVJKNUtER3ozaHRlalN5bUpzaHFR?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-03T03:43:49+00:00"
+    },
+    {
+     "titulo": "Argentina dio vuelta un partidazo ante Croacia y se metió en los cuartos del Mundial Sub-17",
+     "url": "https://www.lagaceta.com.ar/nota/1165492/deportes/argentina-dio-vuelta-partidazo-ante-croacia-se-metio-cuartos-mundial-sub17.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-03T14:42:00+00:00"
+    },
+    {
+     "titulo": "Argentina se lo dio vuelta 4-2 a Croacia y se clasificó a los cuartos de final",
+     "url": "https://www.unoentrerios.com.ar/ovacion/argentina-se-lo-dio-vuelta-4-2-croacia-y-se-clasifico-los-cuartos-final-n10295607.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-03T16:05:41+00:00"
+    },
+    {
+     "titulo": "Argentina se lo dio vuelta a Croacia y se metió en los Cuartos del Mundial Sub 17",
+     "url": "https://www.diarionorte.com/337745-argentina-se-lo-dio-vuelta-a-croacia-y-se-metio-en-los-cuartos-del-mundial-sub-17",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T16:32:27+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
    "region": "norte-grande",
@@ -14,8 +119,7 @@
    "primera_hora": "2026-12-02T22:59+00:00",
    "medios_regionales": [
     "Nueva Rioja (La Rioja)",
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "El Litoral (Corrientes)"
    ],
    "notas": [
     {
@@ -29,129 +133,6 @@
      "url": "https://www.ellitoral.com.ar/nacional/2026-12-2-20-0-0-la-uca-estimo-que-la-pobreza-subio-en-el-tercer-trimestre-y-llego-al-43-4",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-02T23:00:00+00:00"
-    },
-    {
-     "titulo": "La pobreza subió en el tercer trimestre del año un 7,1%",
-     "url": "https://www.diarionorte.com/337700-la-pobreza-subio-en-el-tercer-trimestre-del-ano-un-71",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:00:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-03T01:54+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
-     "url": "https://www.unoentrerios.com.ar/escenario/larroque-celebro-su-117-aniversario-una-gran-fiesta-n10295392.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-03T01:54:37+00:00"
-    },
-    {
-     "titulo": "Ricardo Rojas celebró su 68° aniversario con una multitudinaria fiesta junto a Julio Zamora",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/ricardo-rojas-celebro-su-68-aniversario-con-una-multitudinaria-fiesta-junto-a-julio-zamora/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T11:06:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "energia",
-    "internacional"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T22:00+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Ignacio Devitt recibió a una delegación del EXIM Bank y analizó inversiones estratégicas en la Argentina",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/ignacio-devitt-recibio-a-una-delegacion-del-exim-bank-y-analizo-inversiones-estrategicas-en-la-argentina/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T22:00:59+00:00"
-    },
-    {
-     "titulo": "Ignacio Devitt recibió a autoridades del EXIM Bank para avanzar en inversiones estadounidenses en Argentina",
-     "url": "https://www.infoban.com.ar/02/12/2026/ignacio-devitt-recibio-a-autoridades-del-exim-bank-para-avanzar-en-inversiones-estadounidenses-en-argentina/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T01:27:21+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
-   "region": "buenos-aires",
-   "tema": "Energía",
-   "ejes": [
-    "energia",
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T20:48+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Escobar: Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de Genneia",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/escobar-sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-genneia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T20:48:00+00:00"
-    },
-    {
-     "titulo": "Sujarchuk se reunió con vecinos de Maschwitz tras la suspensión del proyecto de almacenaje de energía",
-     "url": "https://www.infoban.com.ar/02/12/2026/sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-almacenaje-de-energia/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T20:56:58+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-03T07:30+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://www.diarionorte.com/337705-reunion-virtual-sobre-vigilancia-epidemiologica-del-dengue-en-formosa",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:30:03+00:00"
-    },
-    {
-     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-03T07:32:07+00:00"
     }
    ],
    "avisado": false
@@ -176,6 +157,70 @@
  ],
  "seguimiento": [
   {
+   "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T17:04+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-de-makro-giga-en-vicente-lopez-y-destaco-la-inversion-de-cencosud/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T17:04:00+00:00"
+    },
+    {
+     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T18:01:34+00:00"
+    },
+    {
+     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
+     "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T18:11:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-03T15:28+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
+     "url": "https://www.lagaceta.com.ar/nota/1165498/deportes/imputaron-federico-beligoy-presunto-lavado-dinero-justicia-investiga-patrimonio.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-03T15:28:00+00:00"
+    },
+    {
+     "titulo": "Federico Beligoy, imputado por presunto lavado de dinero en la AFA: las propiedades bajo investigación",
+     "url": "https://www.rionegro.com.ar/justicia/federico-beligoy-imputado-por-presunto-lavado-de-dinero-en-la-afa-las-propiedades-bajo-investigacion-4824755/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-03T17:54:32+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
    "region": "norte-grande",
    "tema": "General",
@@ -198,6 +243,47 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-03T07:32:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Argentina ante Croacia",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-12-03T03:43+00:00",
+   "medios_regionales": [
+    "La Arena (La Pampa)",
+    "La Gaceta (Tucumán)",
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Argentina ante Croacia",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xTVNubGdhZ1BYTUZGY215R2hrRng4OVlxLVRkR3RIOWN3QWlQVTRma0pMZ044YzZQeGpWMy1xVTRqN0FHNHMtZndQeWRfZTFCOXJQNEFVeEZTSnAxVHJWZkNRLXlkNVJKNUtER3ozaHRlalN5bUpzaHFR?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-03T03:43:49+00:00"
+    },
+    {
+     "titulo": "Argentina dio vuelta un partidazo ante Croacia y se metió en los cuartos del Mundial Sub-17",
+     "url": "https://www.lagaceta.com.ar/nota/1165492/deportes/argentina-dio-vuelta-partidazo-ante-croacia-se-metio-cuartos-mundial-sub17.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-03T14:42:00+00:00"
+    },
+    {
+     "titulo": "Argentina se lo dio vuelta 4-2 a Croacia y se clasificó a los cuartos de final",
+     "url": "https://www.unoentrerios.com.ar/ovacion/argentina-se-lo-dio-vuelta-4-2-croacia-y-se-clasifico-los-cuartos-final-n10295607.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-03T16:05:41+00:00"
+    },
+    {
+     "titulo": "Argentina se lo dio vuelta a Croacia y se metió en los Cuartos del Mundial Sub 17",
+     "url": "https://www.diarionorte.com/337745-argentina-se-lo-dio-vuelta-a-croacia-y-se-metio-en-los-cuartos-del-mundial-sub-17",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T16:32:27+00:00"
     }
    ],
    "avisado": false
@@ -273,8 +359,7 @@
    "primera_hora": "2026-12-02T22:59+00:00",
    "medios_regionales": [
     "Nueva Rioja (La Rioja)",
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "El Litoral (Corrientes)"
    ],
    "notas": [
     {
@@ -288,12 +373,6 @@
      "url": "https://www.ellitoral.com.ar/nacional/2026-12-2-20-0-0-la-uca-estimo-que-la-pobreza-subio-en-el-tercer-trimestre-y-llego-al-43-4",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-02T23:00:00+00:00"
-    },
-    {
-     "titulo": "La pobreza subió en el tercer trimestre del año un 7,1%",
-     "url": "https://www.diarionorte.com/337700-la-pobreza-subio-en-el-tercer-trimestre-del-ano-un-71",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:00:03+00:00"
     }
    ],
    "avisado": false
@@ -868,129 +947,6 @@
      "url": "https://www.diarionorte.com/337574-incorporaron-el-numero-135-como-linea-telefonica-para-la-prevencion-del-suicidio",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-11-30T20:55:30+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-30T17:42+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Ituzaingó abre la inscripción para sus colonias de verano 2027",
-     "url": "https://www.infoban.com.ar/30/11/2026/ituzaingo-abre-la-inscripcion-para-sus-colonias-de-verano-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-30T17:42:06+00:00"
-    },
-    {
-     "titulo": "San Fernando abrió la inscripción a las Colonias de Verano 2027: fechas, sedes y requisitos",
-     "url": "https://www.zonanortediario.com.ar/30/11/2026/san-fernando-abrio-la-inscripcion-a-las-colonias-de-verano-2027-fechas-sedes-y-requisitos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-01T00:45:59+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-11-30T16:44+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Circuito Malvinas reunió a más de 11 mil personas y Nardini propuso replicarlo en toda la provincia",
-     "url": "https://www.zonanortediario.com.ar/30/11/2026/circuito-malvinas-reunio-a-mas-de-11-mil-personas-y-nardini-propuso-replicarlo-en-toda-la-provincia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-30T16:44:55+00:00"
-    },
-    {
-     "titulo": "Nardini propuso llevar a escala provincial las políticas deportivas desarrolladas en Malvinas Argentinas",
-     "url": "https://www.infoban.com.ar/30/11/2026/nardini-propuso-llevar-a-escala-provincial-las-politicas-deportivas-desarrolladas-en-malvinas-argentinas/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-30T16:54:23+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Misiones se prepara para un diciembre lluvioso y advierten por tormentas severas ante la intensidad del fenómeno de El Niño",
-   "region": "buenos-aires",
-   "tema": "Agro y clima",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-11-30T15:30+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Misiones se prepara para un diciembre lluvioso y advierten por tormentas severas ante la intensidad del fenómeno de El Niño",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVUtlc1h2eENLTXFTWFpDakN5MGlsbm0yR283WkZKdDdyQ1Y0bmp2dTh2TEhQelg5U1FnYnZPT3BUNld4MTBZYVVoQzZsZWV4b2FXVVYwalloRzY3NHFQR0FOcDc4eGdZS1hfdU5ZZER4dUVCaUJvalQ0anZoT2ZsMHhrM2VwQVhTV0hmMk5ZQWYzanBwLUtqQ0N4eHdsOFZGS3JNaGpRZDhPN0ZObHhlUFhxdHRiSnBVSzROSUJRV2xfdjBSUVczc1J5MjRJN1locGZjekJBTThzUHdvT3RmdXFlRlVPSzdoaWFsUHAzT3NFMTBGVXlaMTVGQmhhaUdGUUdWWWVhR3ZwYWJyYlRF0gGUAkFVX3lxTE8yLUdBU2lDSEJyOVZYTlpFMVV6c0lPT1NnWmpwMXpHRzJVLWVWbHdiek44YmlKUUowZGQ0NTdLT3dsemxCRXFZN3M3NkxPMk0zYXRGRjBBTTNPM3NUd2ktWFl2Vl9QMDRzWmtWZ3pTcEdvaFZBNTFQeTVjWVI2OVNKbktDUU9FbW5yY0M0Wk9GUmtBdnRJOFlFOHVjLV8xdTF6SnlFY3ZHc1VLUks0cFZkb1RfQXJJY0V1STM4eVRXSExrQ0E4WndqeElSS2RmTzlfRkx4RjRtMWZKSWI3Uk1UT0dodzlUSG9TR1Y0UGRUYmdaN3poNjJvVjR5RUlQVkJ4bkczUUhIVm1YWmt4U3VMeUp6dA?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-11-30T15:30:32+00:00"
-    },
-    {
-     "titulo": "San Isidro prepara a las escuelas ante posibles tormentas y crecidas por el fenómeno de El Niño",
-     "url": "https://www.zonanortediario.com.ar/30/11/2026/san-isidro-prepara-a-las-escuelas-ante-posibles-tormentas-y-crecidas-por-el-fenomeno-de-el-nino/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-30T20:15:23+00:00"
-    },
-    {
-     "titulo": "San Isidro capacitó a directivos de escuelas sobre prevención ante tormentas fuertes y crecidas por el fenómeno de El Niño",
-     "url": "https://www.infoban.com.ar/30/11/2026/san-isidro-capacito-a-directivos-de-escuelas-sobre-prevencion-ante-tormentas-fuertes-y-crecidas-por-el-fenomeno-de-el-nino/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-30T20:45:07+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-11-30T15:11+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Una multitud disfrutó del Escobar Vuela 2026",
-     "url": "https://www.infoban.com.ar/30/11/2026/una-multitud-disfruto-del-escobar-vuela-2026/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-11-30T15:11:07+00:00"
-    },
-    {
-     "titulo": "Más de 40 mil personas disfrutaron del festival aeronáutico Escobar Vuela",
-     "url": "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-11-30T16:06:48+00:00"
     }
    ],
    "avisado": false
