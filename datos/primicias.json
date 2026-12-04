@@ -1,13 +1,144 @@
 {
- "generado": "2026-12-03T21:33:14+00:00",
+ "generado": "2026-12-04T08:01:25+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-03T17:01+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario",
+    "El Territorio (Misiones)"
+   ],
+   "notas": [
+    {
+     "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
+     "url": "https://www.infoban.com.ar/03/12/2026/massa-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-en-misiones/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T17:01:11+00:00"
+    },
+    {
+     "titulo": "Sergio Massa recorrió Misiones: escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T17:15:26+00:00"
+    },
+    {
+     "titulo": "Massa fue recibido por Passalacqua y también se reunió con jóvenes de la provincia",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVml0NlZqc3R3MW5jb3J3cGF1UDhPRmlqUlJCU2VmVVRwVEdqSkRIUmdlTUlfSDZhQVNFSTYyUTNPd2ROeGVHdWZBbEE3MDVfMzhFVWNWSGxPZXVubXJRWVdDajFWY3RpZEt6R2d6cjRNZFdYNlk4RGwxZG5qLUhfcnZBU1QyVlNEWm1CalJycXR6YUVZM3pYVm5lVVhpV1ZQNmFwQnhMRHhlNzBRdnFPUEJNRVJzY0lNbkxGN2d3cHJTUERNVENoSUowWmVuSEhXN0tIaElkeFfSAd4BQVVfeXFMT2drLTJtQUZheFVuaVZxTWpoY090WEo0M3c0OUpoNjVKOU1hNlVtOXREWTVYWGN2dkhjSFM5ZHJYWk9KRHhDT1ltZUN0bDRJRnlucDlMRXMyaFkyM1lSeWh3V1cwQmRfZXNjTHFzSFdlUWRPRUdBazJyOC0wbnEwTjEtTVFJNFZSRHYzXzVUQ1RUWDBzWVJYMjdtZ3BreF95YXJ3ZnFLQzRxNGhYNzZXZFh3aUFmaExqc1ZDTnUtbUl5Y0dOSHQ0UUcwamVWNXN1TEM3QjhIdjQ4WVhoSjNR?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-03T21:11:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
+   "region": "patagonia",
+   "tema": "Política",
+   "ejes": [
+    "brasil",
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-04T01:45+00:00",
+   "medios_regionales": [
+    "Río Negro",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
+     "url": "https://www.rionegro.com.ar/politica/cumbre-del-mercosur-milei-y-lula-frente-a-frente-en-un-evento-atravesado-por-la-tension/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-04T01:45:00+00:00"
+    },
+    {
+     "titulo": "Tensión en el Mercosur: Lula amenaza con pegar el portazo y Milei toma el bastón de mando",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-3-23-27-0-tension-en-el-mercosur-lula-amenaza-con-pegar-el-portazo-y-milei-toma-el-baston-de-mando",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-04T02:27:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-03T20:46+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+     "url": "https://www.diarionorte.com/337749-entregaron-diplomas-a-136-egresados-de-las-carreras-que-se-dictan-en-la-extension-aulica",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T20:46:18+00:00"
+    },
+    {
+     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1REZndNUmJFajM3NWxZaXEyXy1tcEQzM25VdUMyUkJSWmotLXRzaWVpWnN0U0pnWjZneXNjQldiVjNuTEFMME1MMGkwZUQ3cnF0S2xVTkE0YUxFMWV0Q2NkS0RUcEc3TWxTQTN2Rm42SzhvZFhBcFNHanU1WGt1c3hDXzFxVGV6RDNPbWNGdEdpQnN5ZFl2RzRNU0lxSTNlR1NpdXVFNWJhZENGNENDQ3U0VDdfS2FKcXlPNEl4YjQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T20:49:27+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "economia",
+    "estadisticas",
+    "industria",
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T19:02+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-isidro-reunio-a-80-empresas-para-impulsar-inversiones-y-generar-empleo-local/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T19:02:10+00:00"
+    },
+    {
+     "titulo": "Conecta Pyme: 80 empresas de San Isidro se reunieron para potenciar la actividad económica y el empleo local",
+     "url": "https://www.infoban.com.ar/03/12/2026/conecta-pyme-80-empresas-de-san-isidro-se-reunieron-para-potenciar-la-actividad-economica-y-el-empleo-local/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T20:11:37+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local"
+    "local",
+    "politica"
    ],
    "primer_medio": "Zona Norte Diario",
    "primera_hora": "2026-12-03T17:04+00:00",
@@ -33,106 +164,93 @@
      "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-03T18:11:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-03T15:28+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
-     "url": "https://www.lagaceta.com.ar/nota/1165498/deportes/imputaron-federico-beligoy-presunto-lavado-dinero-justicia-investiga-patrimonio.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-03T15:28:00+00:00"
     },
     {
-     "titulo": "Federico Beligoy, imputado por presunto lavado de dinero en la AFA: las propiedades bajo investigación",
-     "url": "https://www.rionegro.com.ar/justicia/federico-beligoy-imputado-por-presunto-lavado-de-dinero-en-la-afa-las-propiedades-bajo-investigacion-4824755/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-03T17:54:32+00:00"
+     "titulo": "Ignacio Devitt participó de la inauguración del nuevo Makro Giga",
+     "url": "https://www.infoban.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-del-nuevo-makro-giga/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T19:28:23+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Argentina ante Croacia",
+   "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-03T03:43+00:00",
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-04T07:30+00:00",
    "medios_regionales": [
-    "La Arena (La Pampa)",
-    "La Gaceta (Tucumán)",
-    "Uno Entre Ríos",
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://www.diarionorte.com/337765-se-llevo-a-cabo-una-reunion-virtual-destinada-a-intensificar-la-vigilancia-epidemiologica-del-dengue-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-04T07:30:05+00:00"
+    },
+    {
+     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnRZQXVUdnRHZDBoZjdrbUI2dzVWYmFrdlBfN0xpRi1IRVY3bHdBVzRaNzRNNE5qRmNFcTFtSFpaVmJTeVZGWGgycFZRaVJKSFdKMEtlSzhFYWpYajBZcC1vek5uanZFZlZKZExyTnVCNTAyWkR6eXl0aG5MeC1pQW5WMFBoZFB3V0xzOXZDYmNvY2pTV2lVaWFCa3FvOTNqWUdXTVB1Ykw4b1dsaC1QWHJmOGRLNGRncWhWSEpQZ1c5SzliSVAyMjlJMTZQeWhVeExYUUZjdjdDT0Z4a0Ew?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-04T07:33:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T18:37+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T18:37:00+00:00"
+    },
+    {
+     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+     "url": "https://www.infoban.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T21:07:04+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-03T16:10+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
     "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "Argentina ante Croacia",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xTVNubGdhZ1BYTUZGY215R2hrRng4OVlxLVRkR3RIOWN3QWlQVTRma0pMZ044YzZQeGpWMy1xVTRqN0FHNHMtZndQeWRfZTFCOXJQNEFVeEZTSnAxVHJWZkNRLXlkNVJKNUtER3ozaHRlalN5bUpzaHFR?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-03T03:43:49+00:00"
+     "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HRC0yZkJtSHZnTGxCSUVyOUFidlV6eFdEd1lsVkRhQ01zUF9kTC1GN0F3Y1ZsUmVBZ3VobG85ZG1QT0FuM3I1Zng4MndvMlkxT0E?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T16:10:47+00:00"
     },
     {
-     "titulo": "Argentina dio vuelta un partidazo ante Croacia y se metió en los cuartos del Mundial Sub-17",
-     "url": "https://www.lagaceta.com.ar/nota/1165492/deportes/argentina-dio-vuelta-partidazo-ante-croacia-se-metio-cuartos-mundial-sub17.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-03T14:42:00+00:00"
-    },
-    {
-     "titulo": "Argentina se lo dio vuelta 4-2 a Croacia y se clasificó a los cuartos de final",
-     "url": "https://www.unoentrerios.com.ar/ovacion/argentina-se-lo-dio-vuelta-4-2-croacia-y-se-clasifico-los-cuartos-final-n10295607.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-03T16:05:41+00:00"
-    },
-    {
-     "titulo": "Argentina se lo dio vuelta a Croacia y se metió en los Cuartos del Mundial Sub 17",
-     "url": "https://www.diarionorte.com/337745-argentina-se-lo-dio-vuelta-a-croacia-y-se-metio-en-los-cuartos-del-mundial-sub-17",
+     "titulo": "Alumnos de San Martín Dos incorporaron el hábito del cepillado dental diario en la escuela",
+     "url": "https://www.diarionorte.com/337747-alumnos-de-san-martin-dos-incorporaron-el-habito-del-cepillado-dental-diario-en-la-escuela",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T16:32:27+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
-   "region": "norte-grande",
-   "tema": "Sociedad",
-   "ejes": [
-    "bolsillo",
-    "estadisticas"
-   ],
-   "primer_medio": "Nueva Rioja (La Rioja)",
-   "primera_hora": "2026-12-02T22:59+00:00",
-   "medios_regionales": [
-    "Nueva Rioja (La Rioja)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "La pobreza subió en el tercer trimestre del año, según datos de la Universidad Católica",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVBURk1TN25FVUxuN2pKbUNQZ1RHQ1hySkpZMDN1Z3YtcldNLWpoWVFoY3RORDRXbHZzNHVZS1VIQWRmd2ZmVWhYZWplY3dQcVlQYmpnMmdHak1USW95aUh0eFF2TVdvd2U2aldmUVBtZG5BNmYyaEV6SVdBOThKZTY0ZnVpUlhQWFViSGtnbnRHNklHRkJObmZ0V0IwU2R1SU1GTDZwUm9TZWkwVjg1dlN2TkJpUElScDhXZHNNQzV2UThr0gG-AUFVX3lxTE9CMnZkU1RiSHY2U0NrdERnWEpPSHdVNWtPQm5jY1F3TVp0RDd4dWlRbExuSlNWeUkySDZhT0szOHdMRkxwdzJyMlN1bVVIeDN3MVpHNXd5Yzlad3NqTURRSzFzTWtVWGpXLVJuLWUxUkxpZC1vR3pFQnF1RWoyRGFGd0E1dUcxVUhYQWxjVWs0Q01fZ2JxNDUwWDlPSXI0TUdFSFA4NVZreVZKbmVFMmdWLVFyb1R3Y3dnNFlQRGc?oc=5",
-     "medio": "Nueva Rioja (La Rioja)",
-     "fecha": "2026-12-02T22:59:00+00:00"
-    },
-    {
-     "titulo": "La UCA estimó que la pobreza subió en el tercer trimestre y llegó al 43,4%",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-2-20-0-0-la-uca-estimo-que-la-pobreza-subio-en-el-tercer-trimestre-y-llego-al-43-4",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-02T23:00:00+00:00"
+     "fecha": "2026-12-03T20:46:18+00:00"
     }
    ],
    "avisado": false
@@ -157,6 +275,126 @@
  ],
  "seguimiento": [
   {
+   "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
+   "region": "patagonia",
+   "tema": "Política",
+   "ejes": [
+    "brasil",
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-04T01:45+00:00",
+   "medios_regionales": [
+    "Río Negro",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
+     "url": "https://www.rionegro.com.ar/politica/cumbre-del-mercosur-milei-y-lula-frente-a-frente-en-un-evento-atravesado-por-la-tension/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-04T01:45:00+00:00"
+    },
+    {
+     "titulo": "Tensión en el Mercosur: Lula amenaza con pegar el portazo y Milei toma el bastón de mando",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-3-23-27-0-tension-en-el-mercosur-lula-amenaza-con-pegar-el-portazo-y-milei-toma-el-baston-de-mando",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-04T02:27:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-03T20:46+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+     "url": "https://www.diarionorte.com/337749-entregaron-diplomas-a-136-egresados-de-las-carreras-que-se-dictan-en-la-extension-aulica",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T20:46:18+00:00"
+    },
+    {
+     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1REZndNUmJFajM3NWxZaXEyXy1tcEQzM25VdUMyUkJSWmotLXRzaWVpWnN0U0pnWjZneXNjQldiVjNuTEFMME1MMGkwZUQ3cnF0S2xVTkE0YUxFMWV0Q2NkS0RUcEc3TWxTQTN2Rm42SzhvZFhBcFNHanU1WGt1c3hDXzFxVGV6RDNPbWNGdEdpQnN5ZFl2RzRNU0lxSTNlR1NpdXVFNWJhZENGNENDQ3U0VDdfS2FKcXlPNEl4YjQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T20:49:27+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "economia",
+    "estadisticas",
+    "industria",
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T19:02+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-isidro-reunio-a-80-empresas-para-impulsar-inversiones-y-generar-empleo-local/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T19:02:10+00:00"
+    },
+    {
+     "titulo": "Conecta Pyme: 80 empresas de San Isidro se reunieron para potenciar la actividad económica y el empleo local",
+     "url": "https://www.infoban.com.ar/03/12/2026/conecta-pyme-80-empresas-de-san-isidro-se-reunieron-para-potenciar-la-actividad-economica-y-el-empleo-local/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T20:11:37+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-03T18:37+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T18:37:00+00:00"
+    },
+    {
+     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
+     "url": "https://www.infoban.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T21:07:04+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
    "region": "buenos-aires",
    "tema": "General",
@@ -187,6 +425,76 @@
      "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-03T18:11:03+00:00"
+    },
+    {
+     "titulo": "Ignacio Devitt participó de la inauguración del nuevo Makro Giga",
+     "url": "https://www.infoban.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-del-nuevo-makro-giga/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T19:28:23+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-03T17:01+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario",
+    "El Territorio (Misiones)"
+   ],
+   "notas": [
+    {
+     "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
+     "url": "https://www.infoban.com.ar/03/12/2026/massa-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-en-misiones/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-03T17:01:11+00:00"
+    },
+    {
+     "titulo": "Sergio Massa recorrió Misiones: escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
+     "url": "https://www.zonanortediario.com.ar/03/12/2026/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-03T17:15:26+00:00"
+    },
+    {
+     "titulo": "Massa fue recibido por Passalacqua y también se reunió con jóvenes de la provincia",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVml0NlZqc3R3MW5jb3J3cGF1UDhPRmlqUlJCU2VmVVRwVEdqSkRIUmdlTUlfSDZhQVNFSTYyUTNPd2ROeGVHdWZBbEE3MDVfMzhFVWNWSGxPZXVubXJRWVdDajFWY3RpZEt6R2d6cjRNZFdYNlk4RGwxZG5qLUhfcnZBU1QyVlNEWm1CalJycXR6YUVZM3pYVm5lVVhpV1ZQNmFwQnhMRHhlNzBRdnFPUEJNRVJzY0lNbkxGN2d3cHJTUERNVENoSUowWmVuSEhXN0tIaElkeFfSAd4BQVVfeXFMT2drLTJtQUZheFVuaVZxTWpoY090WEo0M3c0OUpoNjVKOU1hNlVtOXREWTVYWGN2dkhjSFM5ZHJYWk9KRHhDT1ltZUN0bDRJRnlucDlMRXMyaFkyM1lSeWh3V1cwQmRfZXNjTHFzSFdlUWRPRUdBazJyOC0wbnEwTjEtTVFJNFZSRHYzXzVUQ1RUWDBzWVJYMjdtZ3BreF95YXJ3ZnFLQzRxNGhYNzZXZFh3aUFmaExqc1ZDTnUtbUl5Y0dOSHQ0UUcwamVWNXN1TEM3QjhIdjQ4WVhoSjNR?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-03T21:11:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-03T16:10+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HRC0yZkJtSHZnTGxCSUVyOUFidlV6eFdEd1lsVkRhQ01zUF9kTC1GN0F3Y1ZsUmVBZ3VobG85ZG1QT0FuM3I1Zng4MndvMlkxT0E?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-03T16:10:47+00:00"
+    },
+    {
+     "titulo": "Alumnos de San Martín Dos incorporaron el hábito del cepillado dental diario en la escuela",
+     "url": "https://www.diarionorte.com/337747-alumnos-de-san-martin-dos-incorporaron-el-habito-del-cepillado-dental-diario-en-la-escuela",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-03T20:46:18+00:00"
     }
    ],
    "avisado": false
@@ -233,16 +541,16 @@
    ],
    "notas": [
     {
-     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://www.diarionorte.com/337705-reunion-virtual-sobre-vigilancia-epidemiologica-del-dengue-en-formosa",
+     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://www.diarionorte.com/337765-se-llevo-a-cabo-una-reunion-virtual-destinada-a-intensificar-la-vigilancia-epidemiologica-del-dengue-en-formosa",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:30:03+00:00"
+     "fecha": "2026-12-04T07:30:05+00:00"
     },
     {
-     "titulo": "Reunión virtual sobre vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2RENWdJTW45Nk90aF9DSGF1MGc1cVRUa0cxY2Z4dV9PN2VrZUFCNmJSX0FER2NCU0l0UklXa0hBMXN4eFIyaDcySmVuUERRTFFPR2dYNkVkUGVKLWRhRnpYTmxsUmdVTzN6ZC1tb0JVdXhxN0lVVzN2V3ViQ3lsQ1BMOUZtNEZGOHBYUDRCM0tDUmY1QXg2a05NUVRmeFdYa2NJbGlYWQ?oc=5",
+     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnRZQXVUdnRHZDBoZjdrbUI2dzVWYmFrdlBfN0xpRi1IRVY3bHdBVzRaNzRNNE5qRmNFcTFtSFpaVmJTeVZGWGgycFZRaVJKSFdKMEtlSzhFYWpYajBZcC1vek5uanZFZlZKZExyTnVCNTAyWkR6eXl0aG5MeC1pQW5WMFBoZFB3V0xzOXZDYmNvY2pTV2lVaWFCa3FvOTNqWUdXTVB1Ykw4b1dsaC1QWHJmOGRLNGRncWhWSEpQZ1c5SzliSVAyMjlJMTZQeWhVeExYUUZjdjdDT0Z4a0Ew?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-03T07:32:07+00:00"
+     "fecha": "2026-12-04T07:33:54+00:00"
     }
    ],
    "avisado": false
