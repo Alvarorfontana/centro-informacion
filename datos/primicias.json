@@ -1,143 +1,33 @@
 {
- "generado": "2026-12-04T11:04:12+00:00",
+ "generado": "2026-12-04T17:29:27+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-03T17:01+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario",
-    "El Territorio (Misiones)"
-   ],
-   "notas": [
-    {
-     "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
-     "url": "https://www.infoban.com.ar/03/12/2026/massa-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-en-misiones/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T17:01:11+00:00"
-    },
-    {
-     "titulo": "Sergio Massa recorrió Misiones: escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T17:15:26+00:00"
-    },
-    {
-     "titulo": "Massa fue recibido por Passalacqua y también se reunió con jóvenes de la provincia",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVml0NlZqc3R3MW5jb3J3cGF1UDhPRmlqUlJCU2VmVVRwVEdqSkRIUmdlTUlfSDZhQVNFSTYyUTNPd2ROeGVHdWZBbEE3MDVfMzhFVWNWSGxPZXVubXJRWVdDajFWY3RpZEt6R2d6cjRNZFdYNlk4RGwxZG5qLUhfcnZBU1QyVlNEWm1CalJycXR6YUVZM3pYVm5lVVhpV1ZQNmFwQnhMRHhlNzBRdnFPUEJNRVJzY0lNbkxGN2d3cHJTUERNVENoSUowWmVuSEhXN0tIaElkeFfSAd4BQVVfeXFMT2drLTJtQUZheFVuaVZxTWpoY090WEo0M3c0OUpoNjVKOU1hNlVtOXREWTVYWGN2dkhjSFM5ZHJYWk9KRHhDT1ltZUN0bDRJRnlucDlMRXMyaFkyM1lSeWh3V1cwQmRfZXNjTHFzSFdlUWRPRUdBazJyOC0wbnEwTjEtTVFJNFZSRHYzXzVUQ1RUWDBzWVJYMjdtZ3BreF95YXJ3ZnFLQzRxNGhYNzZXZFh3aUFmaExqc1ZDTnUtbUl5Y0dOSHQ0UUcwamVWNXN1TEM3QjhIdjQ4WVhoSjNR?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-03T21:11:11+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-03T20:46+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-     "url": "https://www.diarionorte.com/337749-entregaron-diplomas-a-136-egresados-de-las-carreras-que-se-dictan-en-la-extension-aulica",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T20:46:18+00:00"
-    },
-    {
-     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1REZndNUmJFajM3NWxZaXEyXy1tcEQzM25VdUMyUkJSWmotLXRzaWVpWnN0U0pnWjZneXNjQldiVjNuTEFMME1MMGkwZUQ3cnF0S2xVTkE0YUxFMWV0Q2NkS0RUcEc3TWxTQTN2Rm42SzhvZFhBcFNHanU1WGt1c3hDXzFxVGV6RDNPbWNGdEdpQnN5ZFl2RzRNU0lxSTNlR1NpdXVFNWJhZENGNENDQ3U0VDdfS2FKcXlPNEl4YjQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-03T20:49:27+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "economia",
-    "estadisticas",
-    "industria",
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-03T19:02+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-isidro-reunio-a-80-empresas-para-impulsar-inversiones-y-generar-empleo-local/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T19:02:10+00:00"
-    },
-    {
-     "titulo": "Conecta Pyme: 80 empresas de San Isidro se reunieron para potenciar la actividad económica y el empleo local",
-     "url": "https://www.infoban.com.ar/03/12/2026/conecta-pyme-80-empresas-de-san-isidro-se-reunieron-para-potenciar-la-actividad-economica-y-el-empleo-local/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T20:11:37+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
+   "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
     "local",
-    "politica"
+    "pj"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-03T17:04+00:00",
+   "primera_hora": "2026-12-04T11:51+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-de-makro-giga-en-vicente-lopez-y-destaco-la-inversion-de-cencosud/",
+     "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/tigre-180-estudiantes-completaron-sus-practicas-profesionales-en-dependencias-municipales/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T17:04:00+00:00"
+     "fecha": "2026-12-04T11:51:59+00:00"
     },
     {
-     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T18:01:34+00:00"
-    },
-    {
-     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
-     "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
+     "titulo": "Estudiantes de Tigre finalizaron prácticas profesionales en el municipio",
+     "url": "https://www.infoban.com.ar/04/12/2026/estudiantes-de-tigre-finalizaron-practicas-profesionales-en-el-municipio/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T18:11:03+00:00"
-    },
-    {
-     "titulo": "Ignacio Devitt participó de la inauguración del nuevo Makro Giga",
-     "url": "https://www.infoban.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-del-nuevo-makro-giga/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T19:28:23+00:00"
+     "fecha": "2026-12-04T13:05:22+00:00"
     }
    ],
    "avisado": false
@@ -168,33 +58,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-03T18:37+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T18:37:00+00:00"
-    },
-    {
-     "titulo": "San Miguel realizó una Maratón por el Día Internacional de las Personas con Discapacidad",
-     "url": "https://www.infoban.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T21:07:04+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -220,6 +83,36 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-04T11:51+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/tigre-180-estudiantes-completaron-sus-practicas-profesionales-en-dependencias-municipales/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-04T11:51:59+00:00"
+    },
+    {
+     "titulo": "Estudiantes de Tigre finalizaron prácticas profesionales en el municipio",
+     "url": "https://www.infoban.com.ar/04/12/2026/estudiantes-de-tigre-finalizaron-practicas-profesionales-en-el-municipio/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T13:05:22+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
    "region": "patagonia",
@@ -1062,127 +955,6 @@
     "fecha": "2026-12-02T16:25+00:00",
     "horas_despues": 21.2
    }
-  },
-  {
-   "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-01T16:00+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Ruta 12: volcó un camión a causa de un espejo de agua",
-     "url": "https://www.unoentrerios.com.ar/policiales/ruta-12-volco-un-camion-causa-un-espejo-agua-n10295191.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-01T16:00:01+00:00"
-    },
-    {
-     "titulo": "Volcó un camión jaula que transportaba vacunos por ruta 16",
-     "url": "https://www.diarionorte.com/337643-volco-un-camion-jaula-que-transportaba-vacunos-por-ruta-16",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T23:22:37+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-01T14:34+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDZxWlJaZU5rRXIzOVBVWGw0dUYwN3VpcDNBOTVyeWFhc1lPcnptS1JtYXBHTXZRRFpMaVB5QnpwNUFjUUJNYVN1NnZVTXNJdmkyM0NLYnVNVEc2OV9FclI3Ti1jVmFDajd0Zm54QWMySjl1QWdWZnpOYWptcFBaTDRWSUc5ZTJvNnNpbm00NzlONWFpXzZKVjFtU0J4UGJoUWNvdmxNVTNKLXlwNUFpcEZtNA?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T14:34:33+00:00"
-    },
-    {
-     "titulo": "Se realizó el décimo sorteo de 205 viviendas sociales del barrio La Nueva Formosa",
-     "url": "https://www.diarionorte.com/337636-se-realizo-el-decimo-sorteo-de-205-viviendas-sociales-del-barrio-la-nueva-formosa",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T21:07:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [
-    "latinoamerica",
-    "politica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-01T12:01+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de la evolución de los niveles de los ríos de la provincia de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHZUOWFLVHM3Tm5VSURZTnBpY2pZNmYtVFRKdk5Zekk2MmdobEZNZnUzNWt1V2o5ajc3b3JmT0tkaE1YN2hYY2dsZlZVS2lkRkkzQzk2QkFxNkRhd0l3XzdyaDFuVDhkVGdHZFhIN3hxOElYOEp5S2RfTGktdVgzaDgzLVNEMUloY3NzX0IyV0N4bkU0WDhLdkFvTFRxR0tmODBRLWt0dE83Mkx4QTFISVlZWTVmajBheXRfZFp6LUoyNnZOaGdvMFFEZHhSc2llRl83RFprc0xXd0hzNENVNWZ3ZGFBeXNEVmlMNHpZamg?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T12:01:55+00:00"
-    },
-    {
-     "titulo": "➡ En el marco del fenómeno climático de El Niño y ante las precipitaciones registradas en la cuenca alta del río Paraguay, el Gobierno de la provincia de Formosa, a través del Comando de Emergencia, informó que se mantiene un monitoreo permanente de",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iMTFLbmlWWmhXblVzWUk4S0hVaGMwTVN2amdoVEl0UVdGZXhKY3dreEttVjQ1RThYYVowc1lLbC0tZjc4bno4MlZSR09sR3hCcHc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T14:50:21+00:00"
-    },
-    {
-     "titulo": "El Comando de Emergencia mantiene el monitoreo permanente de los ríos",
-     "url": "https://www.diarionorte.com/337635-el-comando-de-emergencia-mantiene-el-monitoreo-permanente-de-los-rios",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T21:07:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Caída de la coparticipación: Chaco recibió en noviembre $ 30.907 millones menos que octubre",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "economia"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-01T11:28+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Caída de la coparticipación: Chaco recibió en noviembre $ 30.907 millones menos que octubre",
-     "url": "https://www.diarionorte.com/337605-caida-de-la-coparticipacion-chaco-recibio-en-noviembre-30907-millones-menos-que-octubre",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T11:28:39+00:00"
-    },
-    {
-     "titulo": "Formosa perdió $27.680 millones por la caída de la coparticipación: qué pasó con los fondos en noviembre",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMk0tOGVrMnFNWkk0S2Jtbm9vSEprMl8tem92OVoyaHRCamkxNFBCbUttWVVNekxBclNET09GcHlmSkhSSEs3OFlmVVNqRWdzdlFaTkM5YzJCSmFTOVI3d0tYYkhhS3NTeUZ3TU9YXzVBTnBnMzBfZkJrSFBEWEJxZE12aDVKVmhUbWVaYUU0cW5xeGZQaExyR0VidzZhcF9PRGxKOG9HeVFiZ2tGUVBucjdEU2xfRjRfS1BFRFZvWFlDLXlyZHgwalhkdi1nYk45YmVjT3NBOVR0LV9mRE5adUg0SlFudw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T16:54:47+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
