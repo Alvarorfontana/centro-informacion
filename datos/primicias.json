@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:02:24+00:00",
+ "generado": "2026-12-04T19:43:58+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -75,11 +75,6 @@
    "medio": "Diario Norte (Chaco)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 5.7
-  },
-  {
-   "medio": "El Litoral (Corrientes)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 21.2
   }
  ],
  "seguimiento": [
@@ -922,39 +917,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-01T19:11+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Murió Michael Caine, el legendario actor de “Batman”",
-     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-1-16-11-0-murio-michael-caine-el-legendario-actor-de-batman",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-01T19:11:00+00:00"
-    },
-    {
-     "titulo": "A los 93 años murió el actor británico Michael Caine",
-     "url": "https://www.diarionorte.com/337640-a-los-93-anos-murio-el-actor-britanico-michael-caine",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T22:07:26+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Página/12",
-    "url": "https://www.pagina12.com.ar/2026/12/02/murio-sir-michael-caine-el-adios-a-una-leyenda-del-cine-britanico-y-mundial/",
-    "fecha": "2026-12-02T16:25+00:00",
-    "horas_despues": 21.2
-   }
   }
  ]
 }
