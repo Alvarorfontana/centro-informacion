@@ -233,4 +233,5 @@ if(new URLSearchParams(location.search).get('compartido')&&window.caches){caches
 // Agregado: mejoras rápidas con IA (un toque arma el pedido y reformula)
 const IA_RAPIDAS=["Corregí ortografía, gramática y puntuación sin cambiar el contenido ni el estilo.", "Proponé un título más claro y atractivo, una volanta y una bajada mejores; el cuerpo dejalo casi igual.", "Reescribila más clara y ordenada: primero el dato principal, párrafos cortos, sin repetir.", "Acortala a la mitad conservando los datos, las cifras y las fuentes.", "Sumá contexto y antecedentes verificables, indicando el período de los datos; no inventes cifras.", "Revisá que cada dato tenga su fuente citada en el texto; marcá entre corchetes [FALTA FUENTE] donde no la tenga.", "Sacá adjetivos y frases de opinión: que quede una nota periodística con datos."];
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ia-rapida]');if(!b)return;const p=$('iaPedido');if(!p)return;p.value=IA_RAPIDAS[+b.getAttribute('data-ia-rapida')];reformular()});
-</script></body></html>
+</script><script src="nav.js" defer></script>
+</body></html>

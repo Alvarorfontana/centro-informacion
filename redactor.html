@@ -416,5 +416,6 @@ var pedida=new URLSearchParams(location.search).get('nota');
 if(pedida){history.replaceState(null,'',location.pathname);var np=notasMesa().find(function(x){return x.id===pedida});if(np)cargarNota(np);else toast('No encontré esa nota en la Mesa.')}
 })();
 </script>
+<script src="nav.js" defer></script>
 </body>
 </html>

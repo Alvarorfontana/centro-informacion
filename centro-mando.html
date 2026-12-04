@@ -194,5 +194,6 @@ renderNotas();addEventListener("storage",renderNotas);
 async function cargarPropuestas(){const box=$("#propuestasList");if(!box)return;try{const r=await fetch("./datos/redaccion.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);const d=await r.json();const menu=Array.isArray(d.menu)?d.menu:[];const cuando=d.generado?new Date(d.generado).toLocaleString("es-AR",{hourCycle:"h23",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"";$("#propuestasCount").textContent=menu.length+" · "+(d.edicion||"").toUpperCase()+" "+cuando;box.innerHTML=menu.length?menu.map(x=>{const t=(x.titulos&&x.titulos[0])||x.titulo_tema||x.tema||"Propuesta";return '<a class="queue-item" style="display:block" href="mesa-redaccion-operativa.html"><b>'+escapeHTML(t)+'</b><small>'+escapeHTML([x.firma,x.tema,x.prioridad&&("prioridad "+x.prioridad)].filter(Boolean).join(" · "))+'</small></a>'}).join(""):'<div class="queue-item"><b>Los periodistas todavía no mandaron propuestas en esta edición</b></div>'}catch(e){box.innerHTML='<div class="queue-item"><b>No se pudieron leer las propuestas</b><small>'+escapeHTML(e.message)+'</small></div>'}}
 cargarPropuestas();addEventListener("focus",renderNotas);
 </script>
+<script src="nav.js" defer></script>
 </body>
 </html>
