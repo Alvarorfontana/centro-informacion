@@ -1,25 +1,42 @@
 {
- "generado": "2026-12-04T18:26:03+00:00",
+ "generado": "2026-12-04T19:02:24+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "Cuba denuncia una violación de su espacio aéreo tras el sobrevuelo de una avioneta sobre La Habana",
-   "n_medios": 5,
+   "n_medios": 6,
    "paises": [
     "Argentina",
-    "España",
     "Francia",
     "Rusia"
    ],
    "region": null,
-   "tema": "General",
+   "tema": "Política",
    "ejes": [
     "politica"
    ],
    "desde": "2026-12-04T17:29:27+00:00",
    "avisado": false,
    "notas": [
+    {
+     "titulo": "Presidente de Cuba denuncia violación de espacio aéreo de la isla caribeña",
+     "url": "https://noticiasargentinas.com/internacionales/presidente-de-cuba-denuncia-violacion-de-espacio-aereo-de-la-isla-caribena_a6b12ff0a32f95e28b443b0a7",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-04T17:58:30+00:00"
+    },
+    {
+     "titulo": "Cuba denuncia la \"violación del espacio aéreo\" por una avioneta que sobrevoló La Habana y tiró panfletos que exigen \"libertad\"",
+     "url": "https://www.clarin.com/mundo/cuba-denuncia-violacion-espacio-aereo-avioneta-sobrevolo-habana-tiro-panfletos-exigen-libertad_0_Yv199jssJ5.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-04T17:52:59+00:00"
+    },
+    {
+     "titulo": "Así entró la avioneta que sobrevoló La Habana y lanzó panfletos por la libertad de Cuba",
+     "url": "https://www.infobae.com/cuba/2026/12/04/asi-entro-la-avioneta-que-sobrevolo-la-habana-y-lanzo-panfletos-por-la-libertad-de-cuba/",
+     "medio": "Infobae América",
+     "fecha": "2026-12-04T17:30:52+00:00"
+    },
     {
      "titulo": "Cuba: Miguel Díaz Canel denunció la violación del espacio aéreo de la isla",
      "url": "https://www.pagina12.com.ar/2026/12/04/cuba-miguel-diaz-canel-denuncio-la-violacion-del-espacio-aereo-de-la-isla/",
@@ -27,130 +44,16 @@
      "fecha": "2026-12-04T17:24:55+00:00"
     },
     {
-     "titulo": "Cuba denuncia una \"violación\" de su espacio aéreo",
-     "url": "https://www.infobae.com/america/agencias/2026/12/04/cuba-denuncia-una-violacion-de-su-espacio-aereo/",
-     "medio": "Infobae",
-     "fecha": "2026-12-04T17:16:57+00:00"
-    },
-    {
      "titulo": "Cuba denuncia una violación de su espacio aéreo tras el sobrevuelo de una avioneta sobre La Habana",
      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
      "medio": "France 24 Español",
      "fecha": "2026-12-04T17:07:51+00:00"
-    },
-    {
-     "titulo": "Díaz-Canel denuncia que una avioneta violó el espacio aéreo de Cuba y lanzó panfletos sobre La Habana",
-     "url": "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-04T16:37:37+00:00"
-    },
-    {
-     "titulo": "\"Clara provocación contrarrevolucionaria\": Díaz-Canel denuncia violación del espacio aéreo de Cuba por avioneta lanzando volantes",
-     "url": "https://noticiaslatam.lat/20261204/clara-provocacion-contrarrevolucionaria-diaz-canel-denuncia-violacion-del-espacio-aereo-de-cuba-por-1176146856.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-12-04T16:12:37+00:00"
     }
    ]
   },
   {
-   "titulo": "Javier Milei asumió la presidencia del Mercosur y propuso flexibilizar las reglas comerciales",
-   "n_medios": 6,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "industria",
-    "internacional",
-    "latinoamerica",
-    "mercosur",
-    "politica"
-   ],
-   "desde": "2026-12-04T17:29:27+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la presidencia del Mercosur",
-     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-04T17:05:00+00:00"
-    },
-    {
-     "titulo": "Javier Milei asumió la presidencia del Mercosur y propuso flexibilizar las reglas comerciales",
-     "url": "https://www.rionegro.com.ar/politica/javier-milei-asumio-el-mercosur-y-prometio-trabajar-y-transformar-el-bloque-4826093/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-04T17:01:14+00:00"
-    },
-    {
-     "titulo": "Milei llega a la presidencia del Mercosur con una apertura comercial a contramano del proteccionismo del mundo",
-     "url": "https://www.perfil.com/economia/milei-al-frente-del-mercosur-apertura-comercial-frente-al-proteccionismo-mundial-a40-aDYxj8v2X1Wn",
-     "medio": "Perfil",
-     "fecha": "2026-12-04T16:00:00+00:00"
-    },
-    {
-     "titulo": "Mercosur: Javier Milei pide más flexibilización",
-     "url": "https://www.unoentrerios.com.ar/el-mundo/mercosur-javier-milei-pide-mas-flexibilizacion-n10295824.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-04T15:47:14+00:00"
-    },
-    {
-     "titulo": "🔴 Javier Milei EN VIVO: anuncios y medidas del Gobierno minuto a minuto del 4 de diciembre de 2026",
-     "url": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-4-de-diciembre-de-2026_a6b1288df32f95e28b43dc64f",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-04T15:31:25+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Lula advierte a Milei de que los acuerdos comerciales unilaterales cruzan una \"línea roja\" en Mercosur",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Cuba",
-    "Francia"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "brasil",
-    "internacional",
-    "latinoamerica",
-    "mercosur",
-    "politica"
-   ],
-   "desde": "2026-12-04T17:29:27+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Dura réplica de Lula a Milei: “Se está cruzando una línea roja”",
-     "url": "https://www.pagina12.com.ar/2026/12/04/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja/",
-     "medio": "Página/12",
-     "fecha": "2026-12-04T17:24:28+00:00"
-    },
-    {
-     "titulo": "Lula advierte a Milei de que los acuerdos comerciales unilaterales cruzan una \"línea roja\" en Mercosur",
-     "url": "https://es.euronews.com/2026/12/04/lula-milei-tensiones-mercosur-acuerdos-comerciales",
-     "medio": "Euronews Español",
-     "fecha": "2026-12-04T17:02:13+00:00"
-    },
-    {
-     "titulo": "Lula cuestiona acuerdos unilaterales que debilitan al Mercosur",
-     "url": "https://www.prensa-latina.cu/2026/12/04/lula-cuestiona-acuerdos-unilaterales-que-debilitan-al-mercosur/",
-     "medio": "Prensa Latina",
-     "fecha": "2026-12-04T16:24:47+00:00"
-    },
-    {
-     "titulo": "Lula apuntó contra la estrategia de Milei en el Mercosur: “Se está cruzando una línea roja”",
-     "url": "https://www.perfil.com/internacional/lula-apunto-contra-la-estrategia-de-milei-en-el-mercosur-se-esta-cruzando-una-linea-roja-aEGsR0X1RgJD",
-     "medio": "Perfil",
-     "fecha": "2026-12-04T16:07:14+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Se desató un incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
-   "n_medios": 4,
+   "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
+   "n_medios": 5,
    "paises": [
     "Argentina"
    ],
@@ -164,16 +67,22 @@
    "avisado": false,
    "notas": [
     {
-     "titulo": "Parque Industrial Garín: incendio en una fábrica química y evacuación de las empresas linderas",
-     "url": "https://noticiasargentinas.com/sociedad/malvinas-argentinas--incendio-en-una-fabrica-y-evacuacion_a6b12d42932f95e28b441c843",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-04T17:19:14+00:00"
-    },
-    {
      "titulo": "Qué se sabe del incendio de gran magnitud en una fábrica de productos químicos en Malvinas Argentinas",
      "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-del-incendio-de-gran-magnitud-en-el-parque-industrial-de-garin-nid04122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-04T17:03:48+00:00"
+     "fecha": "2026-12-04T18:24:00+00:00"
+    },
+    {
+     "titulo": "Parque Industrial Garín: controlaron incendio en una fábrica química y evacuaron de las empresas linderas",
+     "url": "https://noticiasargentinas.com/sociedad/malvinas-argentinas--incendio-en-una-fabrica-y-evacuacion_a6b12d42932f95e28b441c843",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-04T18:21:14+00:00"
+    },
+    {
+     "titulo": "Así fue el feroz incendio en una planta química de Garín: evacuaron fábricas cercanas por riesgo de explosión",
+     "url": "https://www.ambito.com/informacion-general/asi-fue-el-feroz-incendio-una-planta-quimica-garin-evacuaron-fabricas-cercanas-riesgo-explosion-n6352711",
+     "medio": "Ámbito",
+     "fecha": "2026-12-04T18:09:00+00:00"
     },
     {
      "titulo": "Voraz incendio en una planta química de Malvinas Argentinas",
@@ -182,7 +91,7 @@
      "fecha": "2026-12-04T16:59:52+00:00"
     },
     {
-     "titulo": "Se desató un incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
+     "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
      "url": "https://www.pagina12.com.ar/2026/12/04/incendio-en-una-fabrica-quimica-del-parque-industrial-garin/",
      "medio": "Página/12",
      "fecha": "2026-12-04T16:43:29+00:00"
