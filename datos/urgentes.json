@@ -1,6 +1,57 @@
 {
- "generado": "2026-12-04T10:26:35+00:00",
+ "generado": "2026-12-04T11:04:12+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al menos cinco muertos",
+   "n_medios": 8,
+   "paises": [
+    "Argentina",
+    "Brasil",
+    "España",
+    "Turquía"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "industria",
+    "internacional"
+   ],
+   "desde": "2026-12-04T11:04:12+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Emergencia e incendio en el principal centro de investigación nuclear de Rusia: cinco muertos",
+     "url": "https://www.lanacion.com.ar/el-mundo/emergencia-e-incendio-en-el-principal-centro-de-investigacion-nuclear-de-rusia-cinco-muertos-nid04122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-04T10:45:02+00:00"
+    },
+    {
+     "titulo": "Un incendio en el principal centro de investigación de armas nucleares de Rusia dejó al menos cinco muertos",
+     "url": "https://www.infobae.com/america/mundo/2026/12/04/rusia-confirmo-una-emergencia-con-consecuencias-graves-en-su-principal-centro-de-investigacion-de-armas-nucleares/",
+     "medio": "Infobae América",
+     "fecha": "2026-12-04T10:42:29+00:00"
+    },
+    {
+     "titulo": "Incendio en el centro de investigación de armas nucleares de Rusia: cinco trabajadores muertos",
+     "url": "https://noticiasargentinas.com/internacionales/incendio-en-el-centro-de-investigacion-de-armas-nucleares-de-rusia--cinco-trabajadores-muertos_a6b12929632f95e28b43e0661",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-04T10:42:02+00:00"
+    },
+    {
+     "titulo": "Al menos cinco muertos en un incendio en el principal centro de armas nucleares de Rusia",
+     "url": "https://www.ellitoral.com.ar/internacional/2026-12-4-7-32-0-al-menos-cinco-muertos-en-un-incendio-en-el-principal-centro-de-armas-nucleares-de-rusia",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-04T10:32:00+00:00"
+    },
+    {
+     "titulo": "Al menos 5 muertos en un incidente en un centro nuclear ruso en la ciudad de Sarov",
+     "url": "https://www.aa.com.tr/es/mundo/al-menos-5-muertos-en-un-incidente-en-un-centro-nuclear-ruso-en-la-ciudad-de-sarov/4147717",
+     "medio": "Anadolu (castellano)",
+     "fecha": "2026-12-04T10:13:31+00:00"
+    }
+   ]
+  }
+ ]
 }
