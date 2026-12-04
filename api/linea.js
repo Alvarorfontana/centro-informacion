@@ -12,6 +12,14 @@ function firmaPara(texto) {
   return 'Redacción Federal';
 }
 
+function seccionPara(texto) {
+  const t = texto.toLowerCase();
+  if (/(econom|inflaci|d[oó]lar|fmi|salari|precio|tarifa|bolsillo|industria|energ|combustib|bonos|reservas)/.test(t)) return 'Economía';
+  if (/(mercosur|brasil|lula|eeuu|estados unidos|trump|guerra|internacional|pro tempore|cumbre|latinoam|china|europa)/.test(t)) return 'Internacional';
+  if (/(cine|cultura|libro|teatro|m[uú]sica)/.test(t)) return 'Cultura';
+  return 'Argentina';
+}
+
 async function ia(prompt, temperatura) {
   const json = { type: 'json_object' };
   const compatible = async (url, clave, modelos, nombre) => {
@@ -179,7 +187,7 @@ module.exports = async function handler(req, res) {
       const fotos = leidos.filter(m => m.foto).map(m => ({ url: m.foto, fuente: m.medio, credito: 'Foto: ' + (m.medio || 'gentileza') }));
       return res.status(200).json({
         ok: true, ia: cual,
-        nota: { volanta: j.volanta || '', titulo: j.titulo || tema, bajada: j.bajada || '', cuerpo_html: j.cuerpo_html, epigrafe: j.epigrafe || '', firma: firmaPara(tema + ' ' + (b.enfoque || '')), fotos, fuentes: material.map(m => ({ medio: m.medio, titulo: m.titulo, url: m.url, fecha: m.fecha })) }
+        nota: { volanta: j.volanta || '', titulo: j.titulo || tema, bajada: j.bajada || '', cuerpo_html: j.cuerpo_html, epigrafe: j.epigrafe || '', firma: firmaPara(tema + ' ' + (b.enfoque || '')), seccion: seccionPara(tema + ' ' + (b.enfoque || '')), fotos, fuentes: material.map(m => ({ medio: m.medio, titulo: m.titulo, url: m.url, fecha: m.fecha })) }
       });
     }
     return res.status(400).json({ ok: false, error: 'Acción desconocida.' });
