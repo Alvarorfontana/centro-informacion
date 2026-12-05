@@ -1,48 +1,6 @@
 {
- "generado": "2026-12-05T18:26:45+00:00",
+ "generado": "2026-12-05T19:01:56+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Ucrania recurre a la guerra radioelectrónica para repeler los ataques aéreos rusos",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Francia"
-   ],
-   "region": null,
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional"
-   ],
-   "desde": "2026-12-05T17:32:33+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Ucrania recurre a la guerra radioelectrónica para repeler los ataques aéreos rusos",
-     "url": "https://www.infobae.com/america/agencias/2026/12/05/ucrania-recurre-a-la-guerra-radioelectronica-para-repeler-los-ataques-aereos-rusos/",
-     "medio": "Infobae",
-     "fecha": "2026-12-05T17:17:12+00:00"
-    },
-    {
-     "titulo": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos",
-     "url": "https://www.france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-05T16:51:49+00:00"
-    },
-    {
-     "titulo": "La UE dice que los ataques rusos en Ucrania podrían ser crímenes de guerra tras matar a 4 personas",
-     "url": "https://es.euronews.com/2026/12/05/la-ue-dice-que-los-ataques-rusos-en-ucrania-podrian-ser-crimenes-de-guerra-tras-matar-a-4-",
-     "medio": "Euronews Español",
-     "fecha": "2026-12-05T15:56:42+00:00"
-    },
-    {
-     "titulo": "Ucrania: al menos seis muertos por una nueva ola de ataques rusos con misiles y drones",
-     "url": "https://noticiasargentinas.com/internacionales/ucrania--al-menos-seis-muertos-por-una-nueva-ola-de-ataques-rusos-con-misiles-y-drones_a6b1422a4201e707c67148c2c",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-05T14:43:33+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
