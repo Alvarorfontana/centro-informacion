@@ -1,48 +1,86 @@
 {
- "generado": "2026-12-05T08:01:32+00:00",
+ "generado": "2026-12-05T17:32:33+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+   "titulo": "Ucrania recurre a la guerra radioelectrónica para repeler los ataques aéreos rusos",
    "n_medios": 4,
    "paises": [
-    "Alemania",
     "Argentina",
-    "España",
-    "Italia"
+    "Francia"
    ],
    "region": null,
    "tema": "Geopolítica",
    "ejes": [
     "internacional"
    ],
-   "desde": "2026-12-05T08:01:32+00:00",
+   "desde": "2026-12-05T17:32:33+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Trump nomina Mike Waltz nuovo portavoce della Casa Bianca",
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
-     "medio": "ANSA Latina",
-     "fecha": "2026-12-05T07:27:11+00:00"
+     "titulo": "Ucrania recurre a la guerra radioelectrónica para repeler los ataques aéreos rusos",
+     "url": "https://www.infobae.com/america/agencias/2026/12/05/ucrania-recurre-a-la-guerra-radioelectronica-para-repeler-los-ataques-aereos-rusos/",
+     "medio": "Infobae",
+     "fecha": "2026-12-05T17:17:12+00:00"
     },
     {
-     "titulo": "Mike Waltz es nombrado nuevo portavoz de la Casa Blanca",
-     "url": "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-xml-mrss",
-     "medio": "DW Español",
-     "fecha": "2026-12-05T06:16:00+00:00"
+     "titulo": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos",
+     "url": "https://www.france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-05T16:51:49+00:00"
     },
     {
-     "titulo": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-     "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-05T05:29:38+00:00"
+     "titulo": "La UE dice que los ataques rusos en Ucrania podrían ser crímenes de guerra tras matar a 4 personas",
+     "url": "https://es.euronews.com/2026/12/05/la-ue-dice-que-los-ataques-rusos-en-ucrania-podrian-ser-crimenes-de-guerra-tras-matar-a-4-",
+     "medio": "Euronews Español",
+     "fecha": "2026-12-05T15:56:42+00:00"
     },
     {
-     "titulo": "Donald Trump nombró a Michael Waltz como el nuevo secretario de prensa de la Casa Blanca",
-     "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-nombro-a-michael-waltz-como-el-nuevo-secretario-de-prensa-de-la-casa-blanca-nid05122026/",
+     "titulo": "Ucrania: al menos seis muertos por una nueva ola de ataques rusos con misiles y drones",
+     "url": "https://noticiasargentinas.com/internacionales/ucrania--al-menos-seis-muertos-por-una-nueva-ola-de-ataques-rusos-con-misiles-y-drones_a6b1422a4201e707c67148c2c",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-05T14:43:33+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Agostina Hein hizo historia en Beijing: medalla de bronce y nuevo récord sudamericano en el Mundial de pileta corta",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional"
+   ],
+   "desde": "2026-12-05T17:32:33+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Agostina Hein ganó el bronce con récord sudamericano en el Mundial de pileta corta",
+     "url": "https://www.rionegro.com.ar/deportes/agostina-hein-gano-el-bronce-con-record-sudamericano-en-el-mundial-de-pileta-corta-4827051/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-05T17:01:55+00:00"
+    },
+    {
+     "titulo": "Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combinados y no para de reescribir su historia",
+     "url": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-descomunal-en-el-mundial-de-beijing-gano-la-medalla-de-bronce-en-400-combinados-y-no-nid05122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-05T05:19:24+00:00"
+     "fecha": "2026-12-05T14:55:32+00:00"
+    },
+    {
+     "titulo": "Mundial de Natación: Agostina Hein hizo historia y consiguió la medalla de bronce en los 400 metros combinados",
+     "url": "https://noticiasargentinas.com/deportes/mundial-de-natacion--agostina-hein-hizo-historia-y-consiguio-la-medalla-de-bronce-en-los-400-metros-combinados_a6b1417b1201e707c67141964",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-05T14:12:52+00:00"
+    },
+    {
+     "titulo": "Agostina Hein hizo historia en Beijing: medalla de bronce y nuevo récord sudamericano en el Mundial de pileta corta",
+     "url": "https://www.perfil.com/deportes/agostina-hein-gano-la-medalla-de-bronce-en-el-mundial-de-pileta-corta-y-rompio-otro-record-a3ulK8H4eNzL",
+     "medio": "Perfil",
+     "fecha": "2026-12-05T13:38:19+00:00"
     }
    ]
   }

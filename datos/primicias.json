@@ -1,62 +1,67 @@
 {
- "generado": "2026-12-05T08:01:32+00:00",
+ "generado": "2026-12-05T17:32:33+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
+   "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local"
+    "industria",
+    "local",
+    "pj"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-04T19:06+00:00",
+   "primera_hora": "2026-12-05T13:17+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/vicente-lopez-detuvieron-a-dos-bandas-de-falsos-recolectores-de-residuos-que-pedian-dinero-a-los-vecinos/",
+     "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
+     "url": "https://www.zonanortediario.com.ar/05/12/2026/novax-inauguro-una-nueva-planta-industrial-en-tigre-que-generara-alrededor-de-100-puestos-de-trabajo/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-04T19:06:23+00:00"
+     "fecha": "2026-12-05T13:17:55+00:00"
     },
     {
-     "titulo": "Vicente López: desarticularon dos bandas de falsos recolectores de basura que estafaban a los vecinos",
-     "url": "https://www.infoban.com.ar/04/12/2026/vicente-lopez-desarticularon-dos-bandas-de-falsos-recolectores-de-basura-que-estafaban-a-los-vecinos/",
+     "titulo": "Inauguraron una nueva planta industrial en Tigre que generará 100 puestos de trabajo",
+     "url": "https://www.infoban.com.ar/05/12/2026/inauguraron-una-nueva-planta-industrial-en-tigre-que-generara-100-puestos-de-trabajo/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T19:54:53+00:00"
+     "fecha": "2026-12-05T14:59:48+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
-   "region": "buenos-aires",
+   "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
+   "region": "norte-grande",
    "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-04T18:44+00:00",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-04T22:43+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "El Litoral (Corrientes)",
+    "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-04T18:44:00+00:00"
+     "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-4-19-43-0-rige-alerta-amarilla-por-tormentas-fuertes-para-este-fin-de-semana-en-corrientes",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-04T22:43:00+00:00"
     },
     {
-     "titulo": "Sebastián Galmarini visitó un emprendimiento familiar de Villa Adelina",
-     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T20:03:53+00:00"
+     "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjJSeVpRcTdoZlJEZC01VF91V0RYdklUQ2U5cDkyMmJ0RXZMS1ZIRVVKeG9EZXNxNTRjMjkxR1BncVkxUDJ2cW9RcUdCMGQxWFZQSTNMcUx3RTBXMzNmLUx4V2JFWTdhYzFhUEoyNlc5bEZrYm55TUhpRDlaRzRtbm1UU3NJQkZrSlltWDAwclNPRGU3N3RZcHJUVmR5V0dFWmhRYlJobFNJdmRwUzBtTnBESjdlZW9xVTFMcm1FNE1LeE5qemNpZDJNSXAwR2RPMEZzeFhKWdIB6wFBVV95cUxQR09Va1FIQ013UC1LWEtza3kydjJRMFFDc0FkUmlSOTU1d29PV1VKOGZiOHZTUWdRVno2bldYSm1ZRE02aUhyMDVCT19yX2kwSHlLbjRKNWxPU0NPS3BiV05XTERqSmdZRVJWMTZSRm5PY2VzV1F0STB0RkZmQTgyUjl3alRRUGxIdHg5b3EzRF9BcDhsYnJ0UU5HckVpVVB0aC1PY252UW5nZVFqSlQ4b1g0N0taTlFBQU8yU2toT3ZHSFlhYUsyenY2TTdCemo2dHgxOVJSbW1ZZ0RQNnpvcG0yNkdlWmg5QlJN?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-05T03:00:57+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas fuertes este sábado en gran parte de la provincia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFhYNXVGelk1TERnbVJaZ3B4cldNM3RtUlgzNG5SdERyckFLa2hOaWFrX1ZmeXprM2o4NjVsVkJMQTIyQ2oyMENBc19ST25aRzViWVNaSXQwLWVXX0cxVDZ6TnNxNFFFLVd6VkFtNDRfY2F4MEZpcTFIclRkNlNNenNqTTdLQmdWa3lkWXZUUXZta0pqcWgtbmNHYzNvZVNrSVNXb0FKWHNyZHRvLWhOdEI3amlRZnlndlN0ZzI1TnAzNFdM?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-05T16:05:58+00:00"
     }
    ],
    "avisado": false
@@ -75,6 +80,70 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "industria",
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-05T13:17+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
+     "url": "https://www.zonanortediario.com.ar/05/12/2026/novax-inauguro-una-nueva-planta-industrial-en-tigre-que-generara-alrededor-de-100-puestos-de-trabajo/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-05T13:17:55+00:00"
+    },
+    {
+     "titulo": "Inauguraron una nueva planta industrial en Tigre que generará 100 puestos de trabajo",
+     "url": "https://www.infoban.com.ar/05/12/2026/inauguraron-una-nueva-planta-industrial-en-tigre-que-generara-100-puestos-de-trabajo/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-05T14:59:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-04T22:43+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-4-19-43-0-rige-alerta-amarilla-por-tormentas-fuertes-para-este-fin-de-semana-en-corrientes",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-04T22:43:00+00:00"
+    },
+    {
+     "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjJSeVpRcTdoZlJEZC01VF91V0RYdklUQ2U5cDkyMmJ0RXZMS1ZIRVVKeG9EZXNxNTRjMjkxR1BncVkxUDJ2cW9RcUdCMGQxWFZQSTNMcUx3RTBXMzNmLUx4V2JFWTdhYzFhUEoyNlc5bEZrYm55TUhpRDlaRzRtbm1UU3NJQkZrSlltWDAwclNPRGU3N3RZcHJUVmR5V0dFWmhRYlJobFNJdmRwUzBtTnBESjdlZW9xVTFMcm1FNE1LeE5qemNpZDJNSXAwR2RPMEZzeFhKWdIB6wFBVV95cUxQR09Va1FIQ013UC1LWEtza3kydjJRMFFDc0FkUmlSOTU1d29PV1VKOGZiOHZTUWdRVno2bldYSm1ZRE02aUhyMDVCT19yX2kwSHlLbjRKNWxPU0NPS3BiV05XTERqSmdZRVJWMTZSRm5PY2VzV1F0STB0RkZmQTgyUjl3alRRUGxIdHg5b3EzRF9BcDhsYnJ0UU5HckVpVVB0aC1PY252UW5nZVFqSlQ4b1g0N0taTlFBQU8yU2toT3ZHSFlhYUsyenY2TTdCemo2dHgxOVJSbW1ZZ0RQNnpvcG0yNkdlWmg5QlJN?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-05T03:00:57+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas fuertes este sábado en gran parte de la provincia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFhYNXVGelk1TERnbVJaZ3B4cldNM3RtUlgzNG5SdERyckFLa2hOaWFrX1ZmeXprM2o4NjVsVkJMQTIyQ2oyMENBc19ST25aRzViWVNaSXQwLWVXX0cxVDZ6TnNxNFFFLVd6VkFtNDRfY2F4MEZpcTFIclRkNlNNenNqTTdLQmdWa3lkWXZUUXZta0pqcWgtbmNHYzNvZVNrSVNXb0FKWHNyZHRvLWhOdEI3amlRZnlndlN0ZzI1TnAzNFdM?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-05T16:05:58+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
    "region": "buenos-aires",
@@ -699,152 +768,6 @@
      "url": "https://www.infoban.com.ar/02/12/2026/sujarchuk-se-reunio-con-vecinos-de-maschwitz-tras-la-suspension-del-proyecto-de-almacenaje-de-energia/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-02T20:56:58+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Vicente López renovó dos quirófanos de la Maternidad Santa Rosa para incorporar cirugías generales",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T16:33+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Vicente López renovó dos quirófanos de la Maternidad Santa Rosa para incorporar cirugías generales",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/vicente-lopez-renovo-dos-quirofanos-de-la-maternidad-santa-rosa-para-incorporar-cirugias-generales/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T16:33:12+00:00"
-    },
-    {
-     "titulo": "Vicente López pone a nuevo dos quirófanos de la Maternidad Santa Rosa",
-     "url": "https://www.infoban.com.ar/02/12/2026/vicente-lopez-pone-a-nuevo-dos-quirofanos-de-la-maternidad-santa-rosa/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T17:45:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Segundo Cernadas acompañó a Patricia Bullrich en la cena anual de Apertura Republicana",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T15:55+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Segundo Cernadas acompañó a Patricia Bullrich en la cena anual de Apertura Republicana",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/segundo-cernadas-acompano-a-patricia-bullrich-en-la-cena-anual-de-apertura-republicana/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T15:55:35+00:00"
-    },
-    {
-     "titulo": "Cernadas acompañó a Patricia Bullrich en la cena de Apertura Republicana",
-     "url": "https://www.infoban.com.ar/02/12/2026/cernadas-acompano-a-patricia-bullrich-en-la-cena-de-apertura-republicana/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T16:41:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Le robaron la bicicleta en Benavídez, pidió ayuda desde un tótem de seguridad y detuvieron a dos sospechosos",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-02T11:36+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Le robaron la bicicleta en Benavídez, pidió ayuda desde un tótem de seguridad y detuvieron a dos sospechosos",
-     "url": "https://www.infoban.com.ar/02/12/2026/le-robaron-la-bicicleta-en-benavidez-pidio-ayuda-desde-un-totem-de-seguridad-y-detuvieron-a-dos-sospechosos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T11:36:06+00:00"
-    },
-    {
-     "titulo": "Benavídez: denunció el robo de su bicicleta a través de un tótem de seguridad y detuvieron a dos sospechosos",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/benavidez-denuncio-el-robo-de-su-bicicleta-a-traves-de-un-totem-de-seguridad-y-detuvieron-a-dos-sospechosos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T13:12:39+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Tigre: proponen crear cajas de atención pausada en supermercados para reducir el estrés y favorecer la inclusión",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-02T11:04+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre: proponen crear cajas de atención pausada en supermercados para reducir el estrés y favorecer la inclusión",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/tigre-proponen-crear-cajas-de-atencion-pausada-en-supermercados-para-reducir-el-estres-y-favorecer-la-inclusion/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T11:04:21+00:00"
-    },
-    {
-     "titulo": "Proponen crear “cajas lentas” en los supermercados de Tigre para reducir el estrés y promover la inclusión",
-     "url": "https://www.infoban.com.ar/02/12/2026/proponen-crear-cajas-lentas-en-los-supermercados-de-tigre-para-reducir-el-estres-y-promover-la-inclusion/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T13:13:17+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Cayeron casi 70 milímetros en Tucumán, pero ¿dónde se registraron las lluvias más intensas?",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-02T10:26+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "El Territorio (Misiones)"
-   ],
-   "notas": [
-    {
-     "titulo": "Cayeron casi 70 milímetros en Tucumán, pero ¿dónde se registraron las lluvias más intensas?",
-     "url": "https://www.lagaceta.com.ar/nota/1165283/sociedad/cayeron-casi-70-milimetros-tucuman-pero-donde-se-registraron-lluvias-mas-intensas.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-02T10:26:00+00:00"
-    },
-    {
-     "titulo": "Oberá registró un récord de lluvia con 43 milímetros en apenas una hora",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZE9FNEE4Z3Ywbk1pMHpVcTJobEFfdGUwSlRfSmRjX0czbVZUd3FlR2g3S2FNdS12NDkxRVdXTjBtZ0VKY09pY3RVX1BRSVVHNHFOZFZ2SEJsNTAxWkVPLWFuMHk2VlRWamxLbW81VjdFMElMV0Raa0xiRzhIWFBxUDhRbzBMU3Z5cUd5bWVYeUhxUTIzUzhxLWRPbWtfZm9JNGVlUjZkNk9MemtuNlBVXzN0SUZ1bUFGdmJwOUZLOXl1NHdpQXMtQkcyVEJMdWfSAc8BQVVfeXFMT2RPRTRBOGd2MG5NaTB6VXEyaGxBX3RlMEpUX0pkY19HM21WVHdxZUdoN0thTXUtdjQ5MUVXV04wbWdFSmNPaWN0VV9QUUlVRzRxTmRWdkhCbDUwMVpFTy1hbjB5NlZUVmpsS21vNVY3RTBJTFdEWmtMYkc4SFhQcVA4UW8wTFN2eXFHeW1lWHlIcVEyM1M4cS1kT21rX2ZvSTRlZVI2ZDZPTHprbjZQVV8zdElGdW1BRnZicDlGSzl5dTR3aUFzLUJHMlRCTHVn?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-02T13:45:31+00:00"
     }
    ],
    "avisado": false
