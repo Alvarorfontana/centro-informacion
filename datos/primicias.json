@@ -1,9 +1,38 @@
 {
- "generado": "2026-12-04T19:43:58+00:00",
+ "generado": "2026-12-05T02:07:15+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
+   "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-04T19:06+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/vicente-lopez-detuvieron-a-dos-bandas-de-falsos-recolectores-de-residuos-que-pedian-dinero-a-los-vecinos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-04T19:06:23+00:00"
+    },
+    {
+     "titulo": "Vicente López: desarticularon dos bandas de falsos recolectores de basura que estafaban a los vecinos",
+     "url": "https://www.infoban.com.ar/04/12/2026/vicente-lopez-desarticularon-dos-bandas-de-falsos-recolectores-de-basura-que-estafaban-a-los-vecinos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T19:54:53+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
@@ -11,50 +40,52 @@
     "pj"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-04T11:51+00:00",
+   "primera_hora": "2026-12-04T18:44+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/tigre-180-estudiantes-completaron-sus-practicas-profesionales-en-dependencias-municipales/",
+     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-04T11:51:59+00:00"
+     "fecha": "2026-12-04T18:44:00+00:00"
     },
     {
-     "titulo": "Estudiantes de Tigre finalizaron prácticas profesionales en el municipio",
-     "url": "https://www.infoban.com.ar/04/12/2026/estudiantes-de-tigre-finalizaron-practicas-profesionales-en-el-municipio/",
+     "titulo": "Sebastián Galmarini visitó un emprendimiento familiar de Villa Adelina",
+     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T13:05:22+00:00"
+     "fecha": "2026-12-04T20:03:53+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
-   "region": "norte-grande",
+   "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
+   "region": "patagonia",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-04T07:30+00:00",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-12-04T11:54+00:00",
    "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
+    "La Arena (La Pampa)",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://www.diarionorte.com/337765-se-llevo-a-cabo-una-reunion-virtual-destinada-a-intensificar-la-vigilancia-epidemiologica-del-dengue-en-formosa",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-04T07:30:05+00:00"
+     "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0lWVVc5a29WdGxWRnJLZFN2QUg3VDhnS3ZfQUZtSGRtaXdkeUVZSGhOY25wQzNzcWxaakVITmdRdHBNMWM1TTdSWmI0U3B2Z25JQ3JYLWhKanZfZVpEcHBVc0RVYjFaT3NuQTcxS29LMEZrb0NoMG9oN3lNZTBkT3VnUkplNmpOVDBUVVdIR1g4UU53UjlJYUhVcmVyZktJQVZnTlBRNTUtbzBmTWc?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-04T11:54:11+00:00"
     },
     {
-     "titulo": "Se llevó a cabo una reunión virtual destinada a intensificar la vigilancia epidemiológica del dengue en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnRZQXVUdnRHZDBoZjdrbUI2dzVWYmFrdlBfN0xpRi1IRVY3bHdBVzRaNzRNNE5qRmNFcTFtSFpaVmJTeVZGWGgycFZRaVJKSFdKMEtlSzhFYWpYajBZcC1vek5uanZFZlZKZExyTnVCNTAyWkR6eXl0aG5MeC1pQW5WMFBoZFB3V0xzOXZDYmNvY2pTV2lVaWFCa3FvOTNqWUdXTVB1Ykw4b1dsaC1QWHJmOGRLNGRncWhWSEpQZ1c5SzliSVAyMjlJMTZQeWhVeExYUUZjdjdDT0Z4a0Ew?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-04T07:33:54+00:00"
+     "titulo": "Cómo funcionarán los servicios de San Isidro el 7 y 8 de diciembre?",
+     "url": "https://www.infoban.com.ar/04/12/2026/como-funcionaran-los-servicios-de-san-isidro-el-7-y-8-de-diciembre/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T20:33:00+00:00"
     }
    ],
    "avisado": false
@@ -65,19 +96,97 @@
    "medio": "Río Negro",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 9.1
-  },
-  {
-   "medio": "Formosa (prensa local)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 29.2
-  },
-  {
-   "medio": "Diario Norte (Chaco)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 5.7
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-04T19:06+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Vicente López: Detuvieron a dos bandas de falsos recolectores de residuos que pedían dinero a los vecinos",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/vicente-lopez-detuvieron-a-dos-bandas-de-falsos-recolectores-de-residuos-que-pedian-dinero-a-los-vecinos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-04T19:06:23+00:00"
+    },
+    {
+     "titulo": "Vicente López: desarticularon dos bandas de falsos recolectores de basura que estafaban a los vecinos",
+     "url": "https://www.infoban.com.ar/04/12/2026/vicente-lopez-desarticularon-dos-bandas-de-falsos-recolectores-de-basura-que-estafaban-a-los-vecinos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T19:54:53+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-04T18:44+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-04T18:44:00+00:00"
+    },
+    {
+     "titulo": "Sebastián Galmarini visitó un emprendimiento familiar de Villa Adelina",
+     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T20:03:53+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
+   "region": "patagonia",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "La Arena (La Pampa)",
+   "primera_hora": "2026-12-04T11:54+00:00",
+   "medios_regionales": [
+    "La Arena (La Pampa)",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0lWVVc5a29WdGxWRnJLZFN2QUg3VDhnS3ZfQUZtSGRtaXdkeUVZSGhOY25wQzNzcWxaakVITmdRdHBNMWM1TTdSWmI0U3B2Z25JQ3JYLWhKanZfZVpEcHBVc0RVYjFaT3NuQTcxS29LMEZrb0NoMG9oN3lNZTBkT3VnUkplNmpOVDBUVVdIR1g4UU53UjlJYUhVcmVyZktJQVZnTlBRNTUtbzBmTWc?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-04T11:54:11+00:00"
+    },
+    {
+     "titulo": "Cómo funcionarán los servicios de San Isidro el 7 y 8 de diciembre?",
+     "url": "https://www.infoban.com.ar/04/12/2026/como-funcionaran-los-servicios-de-san-isidro-el-7-y-8-de-diciembre/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-04T20:33:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
    "region": "buenos-aires",
@@ -754,166 +863,6 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZE9FNEE4Z3Ywbk1pMHpVcTJobEFfdGUwSlRfSmRjX0czbVZUd3FlR2g3S2FNdS12NDkxRVdXTjBtZ0VKY09pY3RVX1BRSVVHNHFOZFZ2SEJsNTAxWkVPLWFuMHk2VlRWamxLbW81VjdFMElMV0Raa0xiRzhIWFBxUDhRbzBMU3Z5cUd5bWVYeUhxUTIzUzhxLWRPbWtfZm9JNGVlUjZkNk9MemtuNlBVXzN0SUZ1bUFGdmJwOUZLOXl1NHdpQXMtQkcyVEJMdWfSAc8BQVVfeXFMT2RPRTRBOGd2MG5NaTB6VXEyaGxBX3RlMEpUX0pkY19HM21WVHdxZUdoN0thTXUtdjQ5MUVXV04wbWdFSmNPaWN0VV9QUUlVRzRxTmRWdkhCbDUwMVpFTy1hbjB5NlZUVmpsS21vNVY3RTBJTFdEWmtMYkc4SFhQcVA4UW8wTFN2eXFHeW1lWHlIcVEyM1M4cS1kT21rX2ZvSTRlZVI2ZDZPTHprbjZQVV8zdElGdW1BRnZicDlGSzl5dTR3aUFzLUJHMlRCTHVn?oc=5",
      "medio": "El Territorio (Misiones)",
      "fecha": "2026-12-02T13:45:31+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
-   "region": "buenos-aires",
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-02T00:28+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Javier Milei cerrará en Pilar el Congreso bonaerense de La Libertad Avanza",
-     "url": "https://www.infoban.com.ar/01/12/2026/javier-milei-cerrara-en-pilar-el-congreso-bonaerense-de-la-libertad-avanza/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-02T00:28:35+00:00"
-    },
-    {
-     "titulo": "Javier Milei encabezará en Pilar el lanzamiento del plan de gobierno bonaerense de La Libertad Avanza para 2027",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/javier-milei-encabezara-en-pilar-el-lanzamiento-del-plan-de-gobierno-bonaerense-de-la-libertad-avanza-para-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-02T03:17:44+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Se eleva a juicio la causa por el choque múltiple en el Puente",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-01T23:39+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Se eleva a juicio la causa por el choque múltiple en el Puente",
-     "url": "https://www.diarionorte.com/337644-se-eleva-a-juicio-la-causa-por-el-choque-multiple-en-el-puente",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T23:39:56+00:00"
-    },
-    {
-     "titulo": "A más de un año del múltiple choque en el puente Chaco-Corrientes, la causa irá a juicio",
-     "url": "https://www.ellitoral.com.ar/policiales/2026-12-2-7-23-0-a-mas-de-un-ano-del-multiple-choque-en-el-puente-chaco-corrientes-la-causa-ira-a-juicio",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-02T10:23:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Hay alerta naranja por tormentas para este martes 1 de diciembre en Formosa: las zonas afectadas",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-01T22:33+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Nueva Rioja (La Rioja)"
-   ],
-   "notas": [
-    {
-     "titulo": "Hay alerta naranja por tormentas para este martes 1 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcWV6MlQwWmhCRHVyNERtOGQ0c0lKVXpheHZLZ2xMZG5PTDNKOG9UMmxtVjI1blV1UDVwTk5qZXFDZVNJcGxpS0g0dF9maENUbFR1elllUkNzM2tyT3VqeTFqMHcyelhFZEpYdDI0UklZazc2QjQ4YlZOS2NYZXE2ckRQVFRXMjFnZGlCZzBGd2o1dS1HSHNQUld3N2ZZVWJFZTktcDNlb0toZVNkR2VYUFFUTmp2dlkxQzN1cVg0UlRpY0RUTDFYQVB0eVJ6bmhtTWFhUTlR0gHqAUFVX3lxTE9JTU5wTHY2YnlHbGdxbFE5QlA2U1lCMDNUMFhsRE9wVWpGbkxHX0lNWkQwRm1fVWtPX3pfNUFLZDJxc21LZExlQkpCX0NVNVV4eFFLTlhxMG5acWN5X0VMRFlTZ0VOWVFadmVHdEFwM3ZEU3J1Ujh1VGJMZ0FkYlAzbEpGTE9ybmdkcU14Rjg5Y1YtY2lqTU9yY3pGXzE1NlJQbDVJTmFodS1WX0hwX0p6NXEwSTFGVTJQRDM2bDlxU2MxblJSN2VWdjliQURHYmN5Wll5b3BFQ1NOV1h1Z2g4OE5YdFJDOE9EZw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-01T22:33:18+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas para este miércoles 2 de diciembre en la ciudad de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmxJNDB3UDNXalVqZlVsT3pLeXZrYURYdnlwRk1Cck1QcXVzNkdyU0xlcWxWS19BMkd2clBHbXhtQ2Z2T2gxUVFWZXQ3a0U3Ny1maTd0aVpHY0ZZbHR5R0RPNHBaS1RWRVhhQjBKM0d3Y3U3U0FMNjZ4OXFDSlE4YkJ0Q2hZU0V3SnIyUzEzNWQ2QjdTV0NYQ1E3WENpN0NpRHdOQ01lZl9RcmpQbkgwbEVIcGhlcFBDWXdYa2hQSVB2OVpUbUNXU1Ayd9IB3wFBVV95cUxNTF9IQTJHQ1YwN3I5Vl9kcWJrUVdUc2psZU5HendoZnNWa3c5SFl0SVdQSVZwUTN6Z3B4N2ZTRVEzRGpvRzJ2SGNWTUx4VExYMnktRnc3TFc5RkJPbzkxcW1WN2NKSWY0cFhDcEVMT3hDZHAzU0tDaW9FR2xJRWhBcktEeU44aEltemZiN0NYTG0xOHRadUFjSi04Z0dBQS0zOGhTcEs3ell5azZDYTVNRG1qU3ZVNDlUVFllM1pzdjNNS2Iwckt6YmhFOHVhNkhRRk1RRlNIczBPdnYtZTRv?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-02T09:30:22+00:00"
-    },
-    {
-     "titulo": "Tras la tormenta, despliegan operativos para asistir a las zonas afectadas en La Rioja",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUJ4Q19kY3Npc0cybWdtSTRpYmlzUjNuSkZfMlB6bHZDeXNiWnNPajRZT0hzZVd2azZxWnJCZEFBTXBuVmZPeXVOeGwyc3NSR2FWVzhwdHliNUN1dFZVMlFUemg4WWQwY0Uyek5aT3JNV1Rmai1UMWJvSDFKa3hEcWl2LTZFU2JwNm5kV2lyb1laOWdkSXh5eURDc21zMHgycGNCWFNsUlFHaHJXS1p0LUQycjcwMGU5UW1YX3BLV1JVZ9IBuwFBVV95cUxOU2pJbDRrWjZwLTR2V05sTzZ3NmRnX0N0dk5XdXEtTXNxdVY5WGFaQ2w4MGluMkE5Uk9hS0hqenFJNE04N3lrd3BzRVhYNFQ1bDg0eG1KcUlRSXg2M3JaOU5sN1BacTY3QmZsVUVjTVFTdEk4Y19jNW04ejFCSExpZERreXRDdk1mNmVfcjdkelQwdERIbDlkajlTNTdQWUY4eUVnaS0wcGNsNzZSSWxRcE5YMk1IU1NWbXVR?oc=5",
-     "medio": "Nueva Rioja (La Rioja)",
-     "fecha": "2026-12-02T13:15:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/",
-    "fecha": "2026-12-03T03:47+00:00",
-    "horas_despues": 29.2
-   }
-  },
-  {
-   "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "latinoamerica",
-    "mercosur"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-01T21:21+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por el colapso de Ueno Bank",
-     "url": "https://www.diarionorte.com/337637-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-el-colapso-de-ueno-bank",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-01T21:21:27+00:00"
-    },
-    {
-     "titulo": "Detuvieron a la esposa del expresidente Santiago Peña por presunto lavado de dinero",
-     "url": "https://www.ellitoral.com.ar/internacional/2026-12-1-18-29-0-paraguay-detuvieron-a-la-esposa-del-expresidente-santiago-pena-por-presunto-lavado-de-dinero",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-01T21:29:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Página/12",
-    "url": "https://www.pagina12.com.ar/2026/12/01/detienen-en-paraguay-a-la-esposa-del-expresidente-santiago-pena-por-el-caso-ueno-bank/",
-    "fecha": "2026-12-02T03:01+00:00",
-    "horas_despues": 5.7
-   }
-  },
-  {
-   "titulo": "Santo Tomé vendió 100 toneladas de material reciclado en lo que va del año",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-01T20:03+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Santo Tomé vendió 100 toneladas de material reciclado en lo que va del año",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeUZTZGhrZFJKZkVyaFlCMVNJdGowcnFsc19IeVJHWlNQalQ4ZjB5QWtmSHFibGRzelVkWHBOYXlYTXVoU0RWanVRQ295Mm9hU1ROb0x1Mng0ZnZiWmRXN2RudmZFbjVpZjFwVmJpQS0teTJRWldfeHFKMkJmbEhVTGZMQmo0YVpfc3psd3U3MkZGX3VHSEJYVk9wUzFBd0Jab01hMk5ndExCODdpTWEzMm42UWFZWkVsNTFmM3htdEszUjBmcEJlN205ZTAwQdIB0wFBVV95cUxNUy02Q2d3ckRzQ2R2bzdKZUdrS0pNa2JBeVFnWXZfWVluZWt2Z1haS2pheGRxLXBGR0pyVGVJcGFNRV9JVVNxbWJFQW90bUJkbnR4OGhvVWs1MzJWMnd4UEl5YzFfRzJneVJ3LUtXMHo4SmVtYzRxMzRGNEl3eUx5X0VyY1dSa29ING5NdU5QNmstTU9kWVFXY09Wc1NCWldtY0piQ2U3U1FjN3RQcTVnQWttRkhVZUEydzdzQnZQLWV3b1pQZGNJcWVwY3JvdXk4X2dz?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-01T20:03:11+00:00"
-    },
-    {
-     "titulo": "Una ciudad correntina vendió 100 toneladas de materiales reciclados",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-2-8-43-0-una-ciudad-correntina-vendio-100-toneladas-de-materiales-reciclados",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-02T11:43:00+00:00"
     }
    ],
    "avisado": false
