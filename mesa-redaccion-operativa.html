@@ -50,7 +50,7 @@
 </div></div>
 <div class="toast" id="toast"></div>
 <script>
-const FIRMAS=["Emilio Lahitte", "Ramiro De la Puente", "Claudio Vila", "Mariano Miranda", "Ulises Gastón González", "Camilo Fernández", "Carlos Mendes", "Roberto Bonetti", "Prof. Dr. Miguel Ángel Barrios", "Redacción Federal", "Mesa Internacional", "Redacción"];
+const FIRMAS=["Emilio Lahitte", "Ramiro De la Puente", "Claudio Vila", "Mariano Miranda", "Ulises Gastón González", "Camilo Fernández", "Carlos Mendes", "Roberto Bonetti", "Alberto González","Prof. Dr. Miguel Ángel Barrios", "Redacción Federal", "Mesa Internacional", "Redacción"];
 function opcionesFirma(a){a=String(a||"Emilio Lahitte").trim();const l=FIRMAS.includes(a)?FIRMAS:[a,...FIRMAS];return l.map(f=>'<option'+(f===a?' selected':'')+'>'+f.replace(/[<&]/g,"")+'</option>').join("")}
 document.addEventListener("DOMContentLoaded",()=>{const m=document.getElementById("miFirma");if(m)m.innerHTML=opcionesFirma("Emilio Lahitte")});
 </script>
