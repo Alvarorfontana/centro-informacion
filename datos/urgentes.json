@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:32:33+00:00",
+ "generado": "2026-12-05T18:26:45+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
@@ -41,46 +41,6 @@
      "url": "https://noticiasargentinas.com/internacionales/ucrania--al-menos-seis-muertos-por-una-nueva-ola-de-ataques-rusos-con-misiles-y-drones_a6b1422a4201e707c67148c2c",
      "medio": "Noticias Argentinas",
      "fecha": "2026-12-05T14:43:33+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Agostina Hein hizo historia en Beijing: medalla de bronce y nuevo récord sudamericano en el Mundial de pileta corta",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "internacional"
-   ],
-   "desde": "2026-12-05T17:32:33+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Agostina Hein ganó el bronce con récord sudamericano en el Mundial de pileta corta",
-     "url": "https://www.rionegro.com.ar/deportes/agostina-hein-gano-el-bronce-con-record-sudamericano-en-el-mundial-de-pileta-corta-4827051/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-05T17:01:55+00:00"
-    },
-    {
-     "titulo": "Agostina Hein, descomunal en el Mundial de Beijing: ganó la medalla de bronce en 400 combinados y no para de reescribir su historia",
-     "url": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-descomunal-en-el-mundial-de-beijing-gano-la-medalla-de-bronce-en-400-combinados-y-no-nid05122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-05T14:55:32+00:00"
-    },
-    {
-     "titulo": "Mundial de Natación: Agostina Hein hizo historia y consiguió la medalla de bronce en los 400 metros combinados",
-     "url": "https://noticiasargentinas.com/deportes/mundial-de-natacion--agostina-hein-hizo-historia-y-consiguio-la-medalla-de-bronce-en-los-400-metros-combinados_a6b1417b1201e707c67141964",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-05T14:12:52+00:00"
-    },
-    {
-     "titulo": "Agostina Hein hizo historia en Beijing: medalla de bronce y nuevo récord sudamericano en el Mundial de pileta corta",
-     "url": "https://www.perfil.com/deportes/agostina-hein-gano-la-medalla-de-bronce-en-el-mundial-de-pileta-corta-y-rompio-otro-record-a3ulK8H4eNzL",
-     "medio": "Perfil",
-     "fecha": "2026-12-05T13:38:19+00:00"
     }
    ]
   }
