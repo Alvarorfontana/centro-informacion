@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-05T03:38:32+00:00",
+ "generado": "2026-12-05T08:01:32+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+   "n_medios": 4,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "España",
+    "Italia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional"
+   ],
+   "desde": "2026-12-05T08:01:32+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Trump nomina Mike Waltz nuovo portavoce della Casa Bianca",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
+     "medio": "ANSA Latina",
+     "fecha": "2026-12-05T07:27:11+00:00"
+    },
+    {
+     "titulo": "Mike Waltz es nombrado nuevo portavoz de la Casa Blanca",
+     "url": "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-05T06:16:00+00:00"
+    },
+    {
+     "titulo": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+     "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-05T05:29:38+00:00"
+    },
+    {
+     "titulo": "Donald Trump nombró a Michael Waltz como el nuevo secretario de prensa de la Casa Blanca",
+     "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-nombro-a-michael-waltz-como-el-nuevo-secretario-de-prensa-de-la-casa-blanca-nid05122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-05T05:19:24+00:00"
+    }
+   ]
+  }
+ ]
 }

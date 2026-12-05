@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T03:38:32+00:00",
+ "generado": "2026-12-05T08:01:32+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -60,38 +60,14 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
-   "region": "patagonia",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-04T11:54+00:00",
-   "medios_regionales": [
-    "La Arena (La Pampa)",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0lWVVc5a29WdGxWRnJLZFN2QUg3VDhnS3ZfQUZtSGRtaXdkeUVZSGhOY25wQzNzcWxaakVITmdRdHBNMWM1TTdSWmI0U3B2Z25JQ3JYLWhKanZfZVpEcHBVc0RVYjFaT3NuQTcxS29LMEZrb0NoMG9oN3lNZTBkT3VnUkplNmpOVDBUVVdIR1g4UU53UjlJYUhVcmVyZktJQVZnTlBRNTUtbzBmTWc?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-04T11:54:11+00:00"
-    },
-    {
-     "titulo": "Cómo funcionarán los servicios de San Isidro el 7 y 8 de diciembre?",
-     "url": "https://www.infoban.com.ar/04/12/2026/como-funcionaran-los-servicios-de-san-isidro-el-7-y-8-de-diciembre/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T20:33:00+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "La Arena (La Pampa)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 19.0
+  },
   {
    "medio": "Río Negro",
    "levantadas": 1,
@@ -185,7 +161,13 @@
      "fecha": "2026-12-04T20:33:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Infobae",
+    "url": "https://www.infobae.com/sociedad/2026/12/05/como-funcionaran-el-transporte-y-los-servicios-publicos-durante-el-feriado-del-8-de-diciembre-en-el-amba/",
+    "fecha": "2026-12-05T06:52+00:00",
+    "horas_despues": 19.0
+   }
   },
   {
    "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
