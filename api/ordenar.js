@@ -353,7 +353,14 @@ function busquedasDesde(titulo, bajada, cuerpo) {
   if (/\bcasa rosada\b/i.test(t)) q.push('Casa Rosada Buenos Aires');
   const nombres = t.match(/\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?:\s+(?:de\s+la\s+|de\s+|del\s+)?[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)+/g) || [];
   for (const n of nombres) if (!/^(El|La|Los|Las|Un|Una|En|Si|Con|Por|Diario Federal|Monitor)\b/.test(n) && !q.some(x => quitarAcentos(x).includes(quitarAcentos(n)))) q.push(n);
-  return q.slice(0, 4);
+  // Siglas y palabras sueltas con mayúscula (AfD, Ucrania, Berlín, Bundestag): también sirven para buscar
+  const sueltas = (t.match(/(?<=[a-záéíóúñ,;:]\s)[A-ZÁÉÍÓÚÑ][A-Za-záéíóúñ]{2,}\b/g) || []).filter(w => !/^(El|La|Los|Las|Un|Una|En|Si|Con|Por|Pero|Para|Según)$/.test(w));
+  const siglas = t.match(/\b[A-ZÁÉÍÓÚÑ][a-z]?[A-Z]{1,4}\b/g) || [];
+  // Siglas conocidas: se buscan por el nombre completo, que es como están las fotos
+  const SIGLAS = { AfD: 'Alternative für Deutschland', CDU: 'Christlich Demokratische Union Deutschlands', SPD: 'Sozialdemokratische Partei Deutschlands', PP: 'Partido Popular España', PSOE: 'Partido Socialista Obrero Español', OTAN: 'NATO', ONU: 'United Nations', FMI: 'International Monetary Fund', UE: 'European Union', PJ: 'Partido Justicialista', LLA: 'La Libertad Avanza', PRO: 'Propuesta Republicana', UCR: 'Unión Cívica Radical', PT: 'Partido dos Trabalhadores', FPÖ: 'Freiheitliche Partei Österreichs' };
+  for (const k of Object.keys(SIGLAS)) if (new RegExp('\\b' + k + '\\b').test(t)) q.unshift(SIGLAS[k]);
+  for (const w of siglas.concat(sueltas)) if (!q.some(x => quitarAcentos(x).includes(quitarAcentos(w)))) q.push(w);
+  return q.slice(0, 7);
 }
 
 // Junta fotos para una nota. Si la búsqueda estricta no trae nada, afloja el filtro
@@ -389,6 +396,7 @@ function genericas(t) {
   if (/econom|inflaci|dolar|precio|salari|fmi|bolsillo/.test(x)) return ['Banco Central de la República Argentina', 'Buenos Aires Microcentro'];
   if (/peronis|justicialista|kicillof|\bpj\b/.test(x)) return ['Partido Justicialista sede Buenos Aires', 'Juan Domingo Perón'];
   if (/provincia|gobernador|intendente/.test(x)) return ['Casa de Gobierno provincia Argentina', 'Plaza de Mayo Buenos Aires'];
+  if (/internacional|ucrania|rusia|alemania|europa|estados unidos|brasil|china|israel|gaza|otan/.test(x)) return ['Parlamento Europeo', 'Bundestag Reichstag Berlin', 'Naciones Unidas Asamblea General'];
   return ['Casa Rosada Buenos Aires', 'Plaza de Mayo Buenos Aires'];
 }
 
