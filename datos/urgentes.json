@@ -1,6 +1,56 @@
 {
- "generado": "2026-12-06T18:18:37+00:00",
+ "generado": "2026-12-06T19:01:56+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Milei redobló las críticas contra Lula da Silva: lo acusó de perjudicar al Mercosur y apuntó contra su vínculo con Irán",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "brasil",
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "desde": "2026-12-06T19:01:56+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "«Política proteccionista»: Javier Milei redobló sus críticas a Lula Da Silva por el Mercosur y su reunión con Irán",
+     "url": "https://www.rionegro.com.ar/politica/politica-proteccionista-javier-milei-redoblo-sus-criticas-a-lula-da-silva-por-el-mercosur-y-su-reunion-con-iran-4827987/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-06T18:31:01+00:00"
+    },
+    {
+     "titulo": "Milei apuntó contra Lula por sus vínculos con Irán: \"Se abrazó con los que nos pusieron dos bombas\"",
+     "url": "https://www.perfil.com/internacional/milei-apunto-contra-lula-por-sus-vinculos-con-iran-se-abrazo-con-los-que-nos-pusieron-dos-bombas-aqazo6i8kpP0",
+     "medio": "Perfil",
+     "fecha": "2026-12-06T18:25:58+00:00"
+    },
+    {
+     "titulo": "Milei redobló las críticas contra Lula da Silva: lo acusó de perjudicar al Mercosur y apuntó contra su vínculo con Irán",
+     "url": "https://www.cronista.com/economia-politica/milei-redoblo-las-criticas-contra-lula-da-silva-lo-acuso-de-perjudicar-al-mercosur-y-apunto-contra-su-vinculo-con-iran/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-06T17:42:52+00:00"
+    },
+    {
+     "titulo": "Javier Milei escala las críticas contra Lula da Silva y tensa aún más la relación con Brasil por el futuro del Mercosur",
+     "url": "https://www.ambito.com/politica/javier-milei-escala-las-criticas-lula-da-silva-y-tensa-aun-mas-la-relacion-brasil-el-futuro-del-mercosur-n6353094",
+     "medio": "Ámbito",
+     "fecha": "2026-12-06T17:06:00+00:00"
+    },
+    {
+     "titulo": "Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con el presidente de Irán",
+     "url": "https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-06T16:57:56+00:00"
+    }
+   ]
+  }
+ ]
 }
