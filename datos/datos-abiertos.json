@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-06T14:33:12+00:00",
+ "generado": "2026-12-06T14:43:40+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
    "ok": true,
-   "segundos": 1.8,
+   "segundos": 0.4,
    "datos": {
     "series": [
      {
@@ -75,7 +75,7 @@
   "banco_mundial": {
    "nombre": "Banco Mundial",
    "ok": true,
-   "segundos": 2.6,
+   "segundos": 1.8,
    "datos": [
     {
      "indicador": "SI.POV.NAHC",
@@ -140,7 +140,7 @@
   "open_meteo": {
    "nombre": "Open-Meteo (clima)",
    "ok": true,
-   "segundos": 0.7,
+   "segundos": 0.6,
    "datos": [
     {
      "ciudad": "Corrientes",
@@ -239,7 +239,7 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.5,
+   "segundos": 0.2,
    "datos": {
     "periodo": "2026-11-06 a 2026-12-06",
     "cantidad": 44,
@@ -275,7 +275,7 @@
   "wikidata": {
    "nombre": "Wikidata",
    "ok": true,
-   "segundos": 2.0,
+   "segundos": 1.9,
    "datos": [
     {
      "buscado": "Axel Kicillof",
