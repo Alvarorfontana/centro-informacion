@@ -189,7 +189,16 @@ function mandarAMesa(i){
   toast('Mandando a la Mesa: corrijo, ordeno y busco foto…');
   document.querySelectorAll('.acciones button').forEach(function(b){b.disabled=true});
   var base=aNota(m.texto);
-  var listo=function(n){mandando=false;if(reemplazar)guardarReemplazo(n);else guardarNueva(n)};
+  var guardarYa=function(n){mandando=false;if(reemplazar)guardarReemplazo(n);else guardarNueva(n)};
+  // Nunca a la Mesa sin foto: si no vino ninguna, la busca aparte antes de guardar
+  var listo=function(n){
+    if(n.image){guardarYa(n);return}
+    postApi('/api/ordenar',{solo_fotos:true,titulo:n.title,texto:m.texto}).then(function(x){
+      var f=(x.j&&x.j.fotos)||[]; if(f.length){n.photos=f;n.image=f[0].url;n.caption=f[0].credito}
+      else toast('No encontré foto libre: elegila en la Mesa');
+      guardarYa(n);
+    }).catch(function(){guardarYa(n)});
+  };
   if(m.texto.length<120){listo(base);return}
   postApi('/api/ordenar',{texto:m.texto,pedido:''}).then(function(x){
     var j=x.j||{}; if(!x.ok||!j.ok)throw new Error(j.error||'');

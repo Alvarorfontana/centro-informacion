@@ -318,7 +318,7 @@ const VACIAS = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'y', 'en', 'a', '
 const palabras = s => quitarAcentos(s).split(/[^a-z0-9ñ]+/).filter(w => w.length >= 3 && !VACIAS.has(w));
 
 // Fotos libres de Wikimedia Commons, con autor y licencia. Solo se quedan las que nombran lo que se buscó.
-async function wikimedia(consulta, maximo) {
+async function wikimedia(consulta, maximo, flojo) {
   const params = new URLSearchParams({ action: 'query', format: 'json', origin: '*', generator: 'search', gsrnamespace: '6',
     gsrsearch: consulta + ' filetype:bitmap', gsrlimit: '12', prop: 'imageinfo|categories', cllimit: 'max', iiprop: 'url|extmetadata', iiurlwidth: '1200' });
   try {
@@ -326,7 +326,7 @@ async function wikimedia(consulta, maximo) {
     if (!r.ok) return [];
     const d = await r.json();
     const claves = palabras(consulta);
-    const necesarias = Math.min(claves.length, claves.length >= 2 ? 2 : 1);
+    const necesarias = flojo ? 1 : Math.min(claves.length, claves.length >= 2 ? 2 : 1);
     return Object.values((d.query || {}).pages || {}).map(p => {
       const ii = (p.imageinfo || [])[0] || {}; const md = ii.extmetadata || {};
       const val = k => sinEtiquetas((md[k] || {}).value);
@@ -356,6 +356,24 @@ function busquedasDesde(titulo, bajada, cuerpo) {
   return q.slice(0, 4);
 }
 
+// Junta fotos para una nota. Si la búsqueda estricta no trae nada, afloja el filtro
+// y al final prueba con lugares generales, para que la nota nunca llegue a la Mesa sin foto.
+async function juntarFotos(busquedas, flojas) {
+  const fotos = [], vistas = new Set();
+  const sumar = l => { for (const f of l) if (!vistas.has(f.url) && fotos.length < 6) { vistas.add(f.url); fotos.push(f); } };
+  for (const l of await Promise.all(busquedas.map(q => wikimedia(q, 3)))) sumar(l);
+  if (!fotos.length && busquedas.length) for (const l of await Promise.all(busquedas.map(q => wikimedia(q, 3, true)))) sumar(l);
+  if (!fotos.length) for (const l of await Promise.all((flojas || []).map(q => wikimedia(q, 2, true)))) sumar(l);
+  return fotos;
+}
+function genericas(t) {
+  const x = quitarAcentos(t);
+  if (/econom|inflaci|dolar|precio|salari|fmi|bolsillo/.test(x)) return ['Banco Central de la República Argentina', 'Buenos Aires Microcentro'];
+  if (/peronis|justicialista|kicillof|\bpj\b/.test(x)) return ['Partido Justicialista sede Buenos Aires', 'Juan Domingo Perón'];
+  if (/provincia|gobernador|intendente/.test(x)) return ['Casa de Gobierno provincia Argentina', 'Plaza de Mayo Buenos Aires'];
+  return ['Casa Rosada Buenos Aires', 'Plaza de Mayo Buenos Aires'];
+}
+
 // ---------- Handler ----------
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -370,6 +388,13 @@ module.exports = async function handler(req, res) {
   }
   const b = req.body && typeof req.body === 'object' ? req.body : {};
   const original = String(b.texto || '').trim().slice(0, 30000);
+  // Solo fotos: para notas cortas o cuando el ordenador falló. Igual la nota sale con foto.
+  if (b.solo_fotos) {
+    const titulo = String(b.titulo || '').slice(0, 300);
+    const qs = busquedasDesde(titulo, '', original.slice(0, 2000));
+    const fotos = await juntarFotos(qs, genericas(titulo + ' ' + original.slice(0, 2000)));
+    return res.status(200).json({ ok: true, fotos, busquedas: qs });
+  }
   const pedido = String(b.pedido || '').trim().slice(0, 400);
   if (original.length < 120) return res.status(400).json({ ok: false, error: 'Pegá la nota completa (es muy corta para ordenarla).' });
 
@@ -422,9 +447,7 @@ async function ordenar(original, pedido) {
   if (nota.foto && /^https:/.test(String(nota.foto))) {
     fotos = [{ url: String(nota.foto), credito: sinEtiquetas(nota.epigrafe) || 'Foto: indicar fuente', fuente: 'enviada con la nota', libre: false }];
   } else {
-    const listas = await Promise.all(busquedas.map(q => wikimedia(q, 3)));
-    const vistas = new Set();
-    for (const l of listas) for (const f of l) if (!vistas.has(f.url) && fotos.length < 6) { vistas.add(f.url); fotos.push(f); }
+    fotos = await juntarFotos(busquedas, genericas([nota.titulo, nota.bajada, nota.seccion, sinEtiquetas(cuerpo_html).slice(0, 1500)].join(' ')));
   }
 
   const lista = x => (Array.isArray(x) ? x : String(x || '').split(/[,;\n]/)).map(sinEtiquetas).filter(Boolean);
