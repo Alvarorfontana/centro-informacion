@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:01:56+00:00",
+ "generado": "2026-12-06T19:16:30+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -634,38 +634,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1REZndNUmJFajM3NWxZaXEyXy1tcEQzM25VdUMyUkJSWmotLXRzaWVpWnN0U0pnWjZneXNjQldiVjNuTEFMME1MMGkwZUQ3cnF0S2xVTkE0YUxFMWV0Q2NkS0RUcEc3TWxTQTN2Rm42SzhvZFhBcFNHanU1WGt1c3hDXzFxVGV6RDNPbWNGdEdpQnN5ZFl2RzRNU0lxSTNlR1NpdXVFNWJhZENGNENDQ3U0VDdfS2FKcXlPNEl4YjQ?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-03T20:49:27+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "economia",
-    "estadisticas",
-    "industria",
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-03T19:02+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro reunió a 80 empresas para impulsar inversiones y generar empleo local",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/san-isidro-reunio-a-80-empresas-para-impulsar-inversiones-y-generar-empleo-local/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T19:02:10+00:00"
-    },
-    {
-     "titulo": "Conecta Pyme: 80 empresas de San Isidro se reunieron para potenciar la actividad económica y el empleo local",
-     "url": "https://www.infoban.com.ar/03/12/2026/conecta-pyme-80-empresas-de-san-isidro-se-reunieron-para-potenciar-la-actividad-economica-y-el-empleo-local/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T20:11:37+00:00"
     }
    ],
    "avisado": false
