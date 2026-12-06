@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos abiertos · Central de noticias</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+  :root { --tinta:#151515; --gris:#6b6b6b; --linea:#e4e4e4; --fondo:#F6F4EF; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font-family:Manrope, system-ui, sans-serif; }
+  header { padding:18px 20px; border-bottom:1px solid var(--linea); background:#fff; display:flex; align-items:center; gap:12px; }
+  header a { color:var(--gris); text-decoration:none; font-size:14px; }
+  h1 { font-family:Newsreader, serif; font-size:26px; margin:0; flex:1; }
+  main { max-width:820px; margin:0 auto; padding:20px; }
+  .meta { color:var(--gris); font-size:14px; margin-bottom:18px; }
+  .item { background:#fff; border:1px solid var(--linea); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+  .chip { display:inline-block; font-size:12px; font-weight:700; padding:3px 8px; border-radius:20px; margin-right:6px; }
+  .copia { background:#E3EBFB; color:#a11; } .fragmento { background:#fff0d6; color:#8a5300; } .revisar { background:#e7eefc; color:#1d4ea8; }
+  .sitio { font-weight:700; }
+  .nota { font-family:Newsreader, serif; font-size:17px; margin:8px 0 4px; }
+  .item a { color:#1d6fb8; word-break:break-all; font-size:14px; }
+  .vacio { color:var(--gris); text-align:center; padding:40px 0; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--gris); margin:28px 0 10px; }
+  li { font-size:14px; margin-bottom:6px; }
+  header { flex-wrap:wrap; background:#FBFAF7; border-bottom-color:#DEDAD2; }
+  header .marca-nav a { font-size:12px; }
+</style>
+<link rel="stylesheet" href="marca.css">
+<script>if(window.top!==window.self){document.documentElement.classList.add("embebido");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(/^index\.html/.test(h)){a.target="_top"}else if(/^https?:/.test(h)){a.target="_blank"}var m=h.match(/^([a-z0-9-]+\.html)(\?.*)?$/);if(m&&m[1]!=="index.html"){e.preventDefault();window.top.location.hash="#p/"+h}},true)}</script>
+<style>
+  .grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}
+  .dato{background:#FBFAF7;border:1px solid var(--linea);border-radius:8px;padding:10px}
+  .num{font-family:Newsreader,serif;font-size:26px;font-weight:700}
+  .peq{font-size:12px;color:var(--gris)}
+  .ok{background:#e3f4e6;color:#1b6b2a}.falla{background:#fde4e4;color:#a11}
+  .item h3{font-family:Newsreader,serif;font-size:19px;margin:6px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px}td{padding:5px 4px;border-bottom:1px solid #f0eee9}td:last-child{text-align:right}
+</style>
+</head>
+<body>
+<header><a class="marca-logo" href="index.html#central"><span class="marca-cuad" aria-hidden="true"></span>EL DIARIO<span class="marca-sep" aria-hidden="true"></span><span class="marca-nombre">Datos abiertos</span></a><nav class="marca-nav" aria-label="Pantallas de la Central"><a href="index.html#edicion">Hoy</a><a href="mesa-redaccion-operativa.html">Mesa</a><a href="redactor.html">Redactor IA</a><a href="pj.html">PJ</a><a href="mundo.html">Mundo</a><a href="index.html#mapa">Mapa</a><a href="datos.html" aria-current="page">Datos</a><a href="vigia.html">Vigía</a><a href="centro-mando.html">Tablero</a></nav></header>
+<main style="padding-bottom:0"><h1>Datos abiertos</h1></main>
+<main>
+  <div class="meta" id="meta">Cargando…</div>
+  <div id="lista"></div>
+</main>
+<script>
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const n=(v,d=1)=>Number(v).toLocaleString('es-AR',{maximumFractionDigits:d});
+const mes=s=>{const[a,m]=s.split('-');return ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][m-1]+'-'+a.slice(2)};
+const caja=(num,txt)=>`<div class="dato"><div class="num">${num}</div><div class="peq">${txt}</div></div>`;
+const FUENTE={datos_gob_ar:'https://datos.gob.ar/',banco_mundial:'https://data.worldbank.org/country/argentina',open_meteo:'https://open-meteo.com/',nasa_power:'https://power.larc.nasa.gov/',usgs_sismos:'https://earthquake.usgs.gov/',wikidata:'https://www.wikidata.org/',opensanctions:'https://www.opensanctions.org/'};
+const VISTA={
+ datos_gob_ar:d=>{const ipc=d.series[0].ultimos,tc=d.series[1].ultimos;return `<div class="grilla">${caja(n(d.inflacion_interanual_pct)+'%','Inflación interanual · '+mes(d.periodo.slice(0,7))+' a '+mes(d.periodo.slice(13,20))+' (IPC INDEC)')}${caja('$'+n(tc.at(-1)[1],0),'Dólar mayorista promedio · '+mes(tc.at(-1)[0]))}</div>
+  <table>${ipc.map((x,i)=>i?`<tr><td>Inflación mensual ${mes(x[0])}</td><td>${n((x[1]/ipc[i-1][1]-1)*100)}%</td></tr>`:'').join('')}</table>`},
+ banco_mundial:d=>d.map(i=>`<b style="font-size:14px">${esc(i.nombre)}</b><table>${i.datos.map(x=>`<tr><td>${esc(x.pais)} (${x.anio})</td><td>${i.indicador.startsWith('NY')?'US$ '+n(x.valor,0):n(x.valor)+'%'}</td></tr>`).join('')}</table>`).join('<br>'),
+ open_meteo:d=>`<div class="peq">Pronóstico ${esc(d[0].desde)} a ${esc(d[0].hasta)}</div><div class="grilla">${d.map(c=>caja(n(c.lluvia_total_mm,0)+' mm',esc(c.ciudad)+' · máx '+n(c.max_c,0)+'° / mín '+n(c.min_c,0)+'°')).join('')}</div>`,
+ nasa_power:d=>`<div class="grilla">${caja(n(d.total_anual_mm,0)+' mm','Lluvia total '+d.anio+' · '+esc(d.lugar))}</div><table>${d.meses.map(m=>`<tr><td>${mes(m.mes)}</td><td>${n(m.lluvia_mm,0)} mm</td></tr>`).join('')}</table>`,
+ usgs_sismos:d=>`<div class="grilla">${caja(d.cantidad,'Sismos de magnitud 4 o más · '+esc(d.periodo))}</div><table>${d.mas_fuertes.map(s=>`<tr><td>${esc(s.lugar)}<br><span class="peq">${esc(s.fecha)}</span></td><td>${n(s.magnitud)}</td></tr>`).join('')}</table>`,
+ wikidata:d=>`<table>${d.map(p=>`<tr><td><a href="https://www.wikidata.org/wiki/${esc(p.id)}" target="_blank" rel="noopener">${esc(p.buscado)}</a><br><span class="peq">${esc(p.descripcion)}</span></td><td>${esc(p.id)}</td></tr>`).join('')}</table>`
+};
+fetch('datos/datos-abiertos.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{
+ if(!d){meta.textContent='Todavía no hay datos.';return}
+ const f=Object.entries(d.fuentes),ok=f.filter(x=>x[1].ok).length;
+ meta.textContent='Actualizado: '+new Date(d.generado).toLocaleString('es-AR',{dateStyle:'medium',timeStyle:'short'})+' · '+ok+' de '+f.length+' fuentes respondieron. Se actualiza todos los días a las 7:17.';
+ lista.innerHTML=f.map(([k,v])=>`<div class="item"><span class="chip ${v.ok?'ok':'falla'}">${v.ok?'Responde':'Falla'}</span><a href="${FUENTE[k]}" target="_blank" rel="noopener" style="font-size:13px">${esc(v.nombre)}</a>
+  ${v.ok&&VISTA[k]?VISTA[k](v.datos):`<div class="peq" style="margin-top:6px">${esc(v.error||'')}${k==='opensanctions'?' — pide una clave gratuita.':''}</div>`}</div>`).join('');
+}).catch(()=>meta.textContent='No se pudieron leer los datos.');
+</script>
+<script src="nav.js" defer></script>
+</body>
+</html>

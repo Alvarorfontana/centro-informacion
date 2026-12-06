@@ -1,0 +1,303 @@
+{
+ "generado": "2026-12-06T14:33:12+00:00",
+ "fuentes": {
+  "datos_gob_ar": {
+   "nombre": "datos.gob.ar (Estado argentino)",
+   "ok": true,
+   "segundos": 1.8,
+   "datos": {
+    "series": [
+     {
+      "id": "148.3_INIVELNAL_DICI_M_26",
+      "nombre": "IPC nacional, nivel general (INDEC, base dic-2016=100)",
+      "ultimos": [
+       [
+        "2026-05-01",
+        11607.3937
+       ],
+       [
+        "2026-06-01",
+        11826.4103
+       ],
+       [
+        "2026-07-01",
+        12076.3937
+       ],
+       [
+        "2026-08-01",
+        12276.766
+       ],
+       [
+        "2026-09-01",
+        12514.1508
+       ],
+       [
+        "2026-10-01",
+        12785.9321
+       ]
+      ]
+     },
+     {
+      "id": "168.1_T_CAMBIOR_D_0_0_26",
+      "nombre": "Tipo de cambio mayorista BCRA Com. A 3500 ($ por US$)",
+      "ultimos": [
+       [
+        "2026-04-01",
+        1406.1666666666667
+       ],
+       [
+        "2026-05-01",
+        1420.483870967742
+       ],
+       [
+        "2026-06-01",
+        1469.5
+       ],
+       [
+        "2026-07-01",
+        1508.5483870967741
+       ],
+       [
+        "2026-08-01",
+        1520.1612903225807
+       ],
+       [
+        "2026-09-01",
+        1535.1666666666667
+       ]
+      ]
+     }
+    ],
+    "inflacion_interanual_pct": 33.1,
+    "periodo": "2025-10-01 a 2026-10-01"
+   }
+  },
+  "banco_mundial": {
+   "nombre": "Banco Mundial",
+   "ok": true,
+   "segundos": 2.6,
+   "datos": [
+    {
+     "indicador": "SI.POV.NAHC",
+     "nombre": "Pobreza (línea nacional, % de la población)",
+     "datos": [
+      {
+       "pais": "Argentina",
+       "anio": "2025",
+       "valor": 28.2
+      }
+     ]
+    },
+    {
+     "indicador": "FP.CPI.TOTL.ZG",
+     "nombre": "Inflación anual (% , precios al consumidor)",
+     "datos": [
+      {
+       "pais": "Brazil",
+       "anio": "2025",
+       "valor": 5.01675279604836
+      },
+      {
+       "pais": "Chile",
+       "anio": "2025",
+       "valor": 4.21294031801535
+      },
+      {
+       "pais": "Uruguay",
+       "anio": "2025",
+       "valor": 4.65032720433323
+      }
+     ]
+    },
+    {
+     "indicador": "NY.GDP.PCAP.CD",
+     "nombre": "PBI per cápita (US$ corrientes)",
+     "datos": [
+      {
+       "pais": "Argentina",
+       "anio": "2025",
+       "valor": 14898.0885943842
+      },
+      {
+       "pais": "Brazil",
+       "anio": "2025",
+       "valor": 10713.2856869511
+      },
+      {
+       "pais": "Chile",
+       "anio": "2025",
+       "valor": 17994.5911957485
+      },
+      {
+       "pais": "Uruguay",
+       "anio": "2025",
+       "valor": 25215.8238152781
+      }
+     ]
+    }
+   ]
+  },
+  "open_meteo": {
+   "nombre": "Open-Meteo (clima)",
+   "ok": true,
+   "segundos": 0.7,
+   "datos": [
+    {
+     "ciudad": "Corrientes",
+     "desde": "2026-12-06",
+     "hasta": "2026-12-12",
+     "lluvia_total_mm": 110.7,
+     "max_c": 31.9,
+     "min_c": 20.8
+    },
+    {
+     "ciudad": "Resistencia",
+     "desde": "2026-12-06",
+     "hasta": "2026-12-12",
+     "lluvia_total_mm": 125.4,
+     "max_c": 32.6,
+     "min_c": 20.4
+    },
+    {
+     "ciudad": "Posadas",
+     "desde": "2026-12-06",
+     "hasta": "2026-12-12",
+     "lluvia_total_mm": 151.2,
+     "max_c": 32.2,
+     "min_c": 22.1
+    },
+    {
+     "ciudad": "Formosa",
+     "desde": "2026-12-06",
+     "hasta": "2026-12-12",
+     "lluvia_total_mm": 124.0,
+     "max_c": 32.6,
+     "min_c": 21.3
+    }
+   ]
+  },
+  "nasa_power": {
+   "nombre": "NASA POWER (agro)",
+   "ok": true,
+   "segundos": 0.3,
+   "datos": {
+    "lugar": "Corrientes",
+    "anio": 2025,
+    "meses": [
+     {
+      "mes": "2025-01",
+      "lluvia_mm": 67.0
+     },
+     {
+      "mes": "2025-02",
+      "lluvia_mm": 47.3
+     },
+     {
+      "mes": "2025-03",
+      "lluvia_mm": 60.1
+     },
+     {
+      "mes": "2025-04",
+      "lluvia_mm": 17.7
+     },
+     {
+      "mes": "2025-05",
+      "lluvia_mm": 221.3
+     },
+     {
+      "mes": "2025-06",
+      "lluvia_mm": 225.9
+     },
+     {
+      "mes": "2025-07",
+      "lluvia_mm": 56.7
+     },
+     {
+      "mes": "2025-08",
+      "lluvia_mm": 54.9
+     },
+     {
+      "mes": "2025-09",
+      "lluvia_mm": 181.8
+     },
+     {
+      "mes": "2025-10",
+      "lluvia_mm": 188.8
+     },
+     {
+      "mes": "2025-11",
+      "lluvia_mm": 125.7
+     },
+     {
+      "mes": "2025-12",
+      "lluvia_mm": 399.0
+     }
+    ],
+    "total_anual_mm": 1646.2
+   }
+  },
+  "usgs_sismos": {
+   "nombre": "USGS (sismos)",
+   "ok": true,
+   "segundos": 0.5,
+   "datos": {
+    "periodo": "2026-11-06 a 2026-12-06",
+    "cantidad": 44,
+    "mas_fuertes": [
+     {
+      "magnitud": 5.2,
+      "lugar": "93 km W of San Antonio de los Cobres, Argentina",
+      "fecha": "2026-11-28 02:25 UTC"
+     },
+     {
+      "magnitud": 5.1,
+      "lugar": "99 km WSW of Illapel, Chile",
+      "fecha": "2026-11-19 18:09 UTC"
+     },
+     {
+      "magnitud": 4.9,
+      "lugar": "84 km WNW of El Aguilar, Argentina",
+      "fecha": "2026-11-21 19:03 UTC"
+     },
+     {
+      "magnitud": 4.8,
+      "lugar": "24 km ESE of Calingasta, Argentina",
+      "fecha": "2026-11-20 02:57 UTC"
+     },
+     {
+      "magnitud": 4.8,
+      "lugar": "25 km WSW of Calama, Chile",
+      "fecha": "2026-11-11 11:36 UTC"
+     }
+    ]
+   }
+  },
+  "wikidata": {
+   "nombre": "Wikidata",
+   "ok": true,
+   "segundos": 2.0,
+   "datos": [
+    {
+     "buscado": "Axel Kicillof",
+     "id": "Q3754443",
+     "descripcion": "Argentine economist and politician (born 1971)"
+    },
+    {
+     "buscado": "Javier Milei",
+     "id": "Q52395487",
+     "descripcion": "economist, politician and president of Argentina since 2023"
+    },
+    {
+     "buscado": "Gustavo Valdés",
+     "id": "Q21856293",
+     "descripcion": "Argentine politician"
+    }
+   ]
+  },
+  "opensanctions": {
+   "nombre": "OpenSanctions",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
+  }
+ }
+}

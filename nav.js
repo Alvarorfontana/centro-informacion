@@ -9,7 +9,7 @@
     ['mesa-redaccion-operativa.html', 'Mesa', '🗂️', 'mesa-redaccion-operativa.html'],
     ['redactor.html', 'Redactor', '✍️', 'redactor.html']
   ];
-  var otras = [['pj.html', 'Partido Justicialista'], ['mundo.html', 'Mundo'], ['index.html#mapa', 'Mapa'], ['vigia.html', 'Vigía de copias'], ['centro-mando.html', 'Tablero general'], ['https://www.diariofederal.com.ar/admin/', 'Administrador del diario ↗']];
+  var otras = [['pj.html', 'Partido Justicialista'], ['mundo.html', 'Mundo'], ['datos.html', 'Datos abiertos'], ['index.html#mapa', 'Mapa'], ['vigia.html', 'Vigía de copias'], ['centro-mando.html', 'Tablero general'], ['https://www.diariofederal.com.ar/admin/', 'Administrador del diario ↗']];
 
   // 1) "Línea" en el menú de arriba de todas las pantallas
   document.querySelectorAll('nav[aria-label="Pantallas de la Central"]').forEach(function (nav) {
