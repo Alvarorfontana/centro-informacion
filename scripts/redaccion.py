@@ -89,8 +89,30 @@ def leer(ruta, defecto=None):
         return defecto
 
 
+ORDENES_USADAS = {}
+
+
+def ordenes_para(nombre):
+    """Órdenes vigentes del director (agentes/ordenes.json) para este agente o para todos."""
+    hoy = time.strftime("%Y-%m-%d")
+    out = []
+    for o in (leer(AGENTES / "ordenes.json", {}) or {}).get("ordenes", []):
+        if not o.get("activa", True) or (o.get("hasta") and o["hasta"] < hoy):
+            continue
+        if o.get("para", "todos") in ("todos", nombre) or (nombre == "jefe" and o.get("para") == "monitores"):
+            out.append(o)
+    return out
+
+
 def instruccion(nombre, **campos):
     t = (AGENTES / "instrucciones" / f"{nombre}.md").read_text(encoding="utf-8")
+    ords = ordenes_para(nombre)
+    if ords:
+        for o in ords:
+            ORDENES_USADAS.setdefault(o.get("id", o["texto"][:20]), set()).add(nombre)
+        t = ("ÓRDENES DEL DIRECTOR (cumplilas primero; están por encima de las instrucciones de abajo, "
+             "salvo que pidan inventar datos o publicar sin fuente):\n" +
+             "\n".join(f"- {o['texto']}" for o in ords) + "\n\n") + t
     # Guías editoriales (guias/): un resumen para quien redacta y otro para quien verifica.
     extra = {"estilo": "guia-redaccion", "verificador": "guia-verificacion"}.get(nombre)
     if extra:
@@ -979,7 +1001,8 @@ def main():
     salida = {"generado": ahora(), "edicion": edicion, "noticias_de": noticias.get("generado"), "eleccion": como,
               "ia": {"disponible": ia.disponible, "usado": ia.usado, "llamadas": ia.llamadas},
               "diario": {"notas": len(diario), "desde": ruta_diario},
-              "agentes": reg.lista(), "menu": borradores, "reserva": reserva, "agenda": ag or [], "seguimiento": sg or []}
+              "agentes": reg.lista(), "menu": borradores, "reserva": reserva, "agenda": ag or [], "seguimiento": sg or [],
+              "ordenes_aplicadas": {k: sorted(v) for k, v in ORDENES_USADAS.items()}}
     if "whatsapp" in reg.estado and reg.prendido("whatsapp"):
         try:
             import avisar

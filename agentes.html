@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes · Central de noticias</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+  :root { --tinta:#151515; --gris:#6b6b6b; --linea:#e4e4e4; --fondo:#F6F4EF; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font-family:Manrope, system-ui, sans-serif; }
+  header { padding:18px 20px; border-bottom:1px solid var(--linea); background:#fff; display:flex; align-items:center; gap:12px; }
+  header a { color:var(--gris); text-decoration:none; font-size:14px; }
+  h1 { font-family:Newsreader, serif; font-size:26px; margin:0; flex:1; }
+  main { max-width:820px; margin:0 auto; padding:20px; }
+  .meta { color:var(--gris); font-size:14px; margin-bottom:18px; }
+  .item { background:#fff; border:1px solid var(--linea); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+  .chip { display:inline-block; font-size:12px; font-weight:700; padding:3px 8px; border-radius:20px; margin-right:6px; }
+  .copia { background:#E3EBFB; color:#a11; } .fragmento { background:#fff0d6; color:#8a5300; } .revisar { background:#e7eefc; color:#1d4ea8; }
+  .sitio { font-weight:700; }
+  .nota { font-family:Newsreader, serif; font-size:17px; margin:8px 0 4px; }
+  .item a { color:#1d6fb8; word-break:break-all; font-size:14px; }
+  .vacio { color:var(--gris); text-align:center; padding:40px 0; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--gris); margin:28px 0 10px; }
+  li { font-size:14px; margin-bottom:6px; }
+  header { flex-wrap:wrap; background:#FBFAF7; border-bottom-color:#DEDAD2; }
+  header .marca-nav a { font-size:12px; }
+</style>
+<link rel="stylesheet" href="marca.css">
+<script>if(window.top!==window.self){document.documentElement.classList.add("embebido");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(/^index\.html/.test(h)){a.target="_top"}else if(/^https?:/.test(h)){a.target="_blank"}var m=h.match(/^([a-z0-9-]+\.html)(\?.*)?$/);if(m&&m[1]!=="index.html"){e.preventDefault();window.top.location.hash="#p/"+h}},true)}</script>
+<style>
+  main{max-width:860px}
+  .resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:14px}
+  .res{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:10px}
+  .res b{display:block;font-family:Newsreader,serif;font-size:24px}
+  .res span{font-size:12px;color:var(--gris)}
+  .etapa{margin:18px 0 0;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--gris);font-weight:700}
+  .fila{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+  .nodo{flex:1 1 150px;max-width:260px;background:#fff;border:1px solid var(--linea);border-left:5px solid #2e7d32;border-radius:10px;padding:9px 11px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+  .nodo.ia{border-left-color:#1d4ed8}.nodo.apagado{opacity:.5;border-left-color:#999}.nodo.falla{border-left-color:#b91c1c;background:#fff5f5}
+  .nodo .nom{font-weight:700;font-size:14px}.nodo .det{font-size:12px;color:var(--gris);margin-top:3px}
+  .nodo .cifra{float:right;font-family:Newsreader,serif;font-size:20px;font-weight:700}
+  .flecha{text-align:center;color:#9a958b;font-size:20px;line-height:1;margin:6px 0}
+  .bucle{border:2px dashed #c99a2e;border-radius:12px;padding:6px 8px 10px;margin-top:8px;position:relative}
+  .bucle .nota{font-size:12px;color:#8a6510;text-align:center;margin-top:6px}
+  .vos{background:#151515;color:#fff;border-radius:12px;padding:12px;text-align:center;margin-top:8px}
+  .vos small{color:#bbb;display:block}
+  .leyenda{font-size:12px;color:var(--gris);display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
+  .leyenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  .panel{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:14px;margin-top:22px}
+  .panel h3{font-family:Newsreader,serif;margin:0 0 8px;font-size:20px}
+  textarea,select,input{font:inherit;font-size:15px;border:1px solid #cfcac0;border-radius:8px;padding:8px;width:100%;background:#fff}
+  textarea{min-height:76px}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+  .btn{background:#151515;color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}
+  .btn.claro{background:#efece6;color:#151515}
+  .orden{border-top:1px solid #eee;padding:8px 0;font-size:14px;display:flex;gap:8px;align-items:flex-start}
+  .orden div{flex:1}.orden small{color:var(--gris)}
+  .sugs button{font-size:12px;margin:3px 4px 0 0;padding:5px 8px;border:1px solid #ddd;border-radius:14px;background:#faf9f6;cursor:pointer}
+  .ficha{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:50}
+  .ficha.abierta{display:flex}
+  .ficha>div{background:#fff;width:100%;max-width:560px;border-radius:16px 16px 0 0;padding:18px 18px 96px;max-height:85vh;overflow:auto}
+  .ficha h3{font-family:Newsreader,serif;margin:0 0 6px;font-size:22px}
+  .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#151515;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:60}
+  .robots .nodo{border-left-color:#7c3aed}
+</style>
+</head>
+<body>
+<header><a class="marca-logo" href="index.html#central"><span class="marca-cuad" aria-hidden="true"></span>EL DIARIO<span class="marca-sep" aria-hidden="true"></span><span class="marca-nombre">Agentes</span></a><nav class="marca-nav" aria-label="Pantallas de la Central"><a href="index.html#edicion">Hoy</a><a href="mesa-redaccion-operativa.html">Mesa</a><a href="redactor.html">Redactor IA</a><a href="agentes.html" aria-current="page">Agentes</a><a href="pj.html">PJ</a><a href="mundo.html">Mundo</a><a href="datos.html">Datos</a><a href="vigia.html">Vigía</a><a href="centro-mando.html">Tablero</a></nav></header>
+<main style="padding-bottom:0"><h1>Agentes</h1></main>
+<main>
+  <div class="meta" id="meta">Cargando…</div>
+  <div class="resumen" id="resumen"></div>
+  <div class="leyenda"><span><i style="background:#2e7d32"></i>trabaja sin IA</span><span><i style="background:#1d4ed8"></i>usa IA</span><span><i style="background:#b91c1c"></i>falló o falta algo</span><span><i style="background:#c99a2e"></i>se corrigen entre ellos</span><span>Tocá un agente para ver más.</span></div>
+
+  <div id="circuito"></div>
+
+  <div class="panel" id="ordenar">
+    <h3>Darles una orden</h3>
+    <div class="meta" style="margin:0 0 8px">Se guarda y la cumplen desde la próxima vuelta, por encima de sus instrucciones de siempre. Nunca pueden inventar datos ni publicar sin fuente.</div>
+    <textarea id="txt" placeholder="Ej.: Esta semana priorizá las lluvias en el NEA y buscá datos del SMN."></textarea>
+    <div class="sugs" id="sugs"></div>
+    <div class="dos">
+      <select id="para"></select>
+      <input id="hasta" type="date" aria-label="Vale hasta (opcional)">
+    </div>
+    <button class="btn" id="enviar">Guardar orden</button>
+    <div id="ordenes" style="margin-top:10px"></div>
+  </div>
+
+  <div class="panel">
+    <h3>Ajustes</h3>
+    <div class="meta" style="margin:0 0 8px">Cuántos temas elige el jefe por sección en cada vuelta.</div>
+    <div class="dos" id="cupos"></div>
+    <button class="btn claro" id="gcupos">Guardar cupos</button>
+    <button class="btn" id="correr" style="margin-left:6px">Correr una vuelta ahora</button>
+  </div>
+</main>
+<div class="ficha" id="ficha"><div id="fichain"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hora=iso=>iso?new Date(iso).toLocaleString('es-AR',{dateStyle:'short',timeStyle:'short'}):'—';
+const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',3500)};
+const TOKENKEY='df_mesa_token';
+const tok=()=>{try{return localStorage.getItem(TOKENKEY)||''}catch{return ''}};
+async function api(cuerpo){
+  let r=await fetch('api/agentes',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':tok()},body:JSON.stringify(cuerpo)});
+  if(r.status===401){const t=prompt('Clave de la mesa:');if(!t)throw new Error('Sin clave');try{localStorage.setItem(TOKENKEY,t)}catch{}
+    r=await fetch('api/agentes',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':t},body:JSON.stringify(cuerpo)})}
+  const d=await r.json().catch(()=>({}));if(!r.ok||!d.ok)throw new Error(d.error||('Error '+r.status));return d}
+
+let CONF,RED,ORD,AG={};
+const FLUJO=[
+ {t:'1 · Recolección',n:'Dos veces por día se juntan los titulares de los medios del país y del mundo.',ids:['recolector']},
+ {t:'2 · Selección',n:'Cuatro monitores y la agenda miran al mismo tiempo; el jefe junta todo y arma el menú.',ids:['monitor-argentina','monitor-local','monitor-mercosur','monitor-mundo','agenda']},
+ {t:'',ids:['jefe']},
+ {t:'3 · Producción (por cada tema del menú)',n:'',ids:['fuentes','redactor','verificador'],bucle:'Si el verificador encuentra un dato sin fuente, lo marca en amarillo o rojo y el borrador no avanza como seguro: el redactor lo tiene que respaldar.'},
+ {t:'4 · Edición',ids:['corrector','titulador','fotos','enlazador']},
+ {t:'5 · Aviso',ids:['seguimiento','whatsapp']}
+];
+function estado(a){if(a.prendido===false)return'apagado';if(a.resultado&&!/funcion/i.test(a.resultado))return'falla';return a.ia?'ia':''}
+function nodo(id){
+  const a=AG[id];if(!a)return'';
+  return `<button class="nodo ${estado(a)}" data-id="${esc(id)}"><span class="cifra">${a.produjo??''}</span><div class="nom">${esc(a.nombre)}</div><div class="det">${esc(a.detalle||a.hace||'')}</div></button>`}
+function pintar(){
+  const n=RED.noticias||{};
+  AG.recolector={id:'recolector',nombre:'Recolector',hace:'Trae titulares de GDELT y de los RSS de los medios. No guarda el texto de las notas, solo título, medio, fecha y enlace.',detalle:'Última recolección: '+hora(RED.noticias_de),ia:false,prendido:true,resultado:'funcionó',produjo:''};
+  $('meta').textContent='Última vuelta: '+hora(RED.generado)+' · edición de la '+(RED.edicion||'')+' · IA usada: '+((RED.ia||{}).usado||'ninguna')+' ('+((RED.ia||{}).llamadas||0)+' consultas)';
+  const ok=(RED.agentes||[]).filter(a=>/funcion/i.test(a.resultado||'')).length;
+  const ver=(AG.verificador||{}).detalle||'';
+  $('resumen').innerHTML=[[`${ok}/${(RED.agentes||[]).length}`,'agentes funcionaron'],[(RED.menu||[]).length,'temas en el menú'],[(AG.redactor||{}).produjo??0,'borradores'],[ver.split('·')[0]||'—','verificados en verde'],[Object.keys(RED.ordenes_aplicadas||{}).length,'órdenes cumplidas en la vuelta']]
+    .map(([b,s])=>`<div class="res"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  $('circuito').innerHTML=FLUJO.map((e,i)=>{
+    const fila=`<div class="fila">${e.ids.map(nodo).join('')}</div>`;
+    return (i?'<div class="flecha">↓</div>':'')+(e.t?`<div class="etapa">${esc(e.t)}</div>`:'')+(e.n?`<div class="meta" style="margin:2px 0 0">${esc(e.n)}</div>`:'')+
+      (e.bucle?`<div class="bucle">${e.ids.map((id,j)=>(j?'<div class="flecha">↓</div>':'')+`<div class="fila">${nodo(id)}</div>`).join('')}<div class="flecha" style="color:#c99a2e">↺ vuelve al redactor si falta respaldo</div><div class="nota">${esc(e.bucle)}</div></div>`:fila)}).join('')+
+    `<div class="flecha">↓</div><div class="vos"><b>Vos, en la Mesa</b><small>Elegís, corregís o descartás. Nada se publica sin tu OK.</small></div>
+     <div class="flecha">↺</div><div class="bucle"><div class="nota" style="margin:0"><b>Cómo aprende:</b> los temas ya publicados quedan en el historial (${(RED._hist||0)} temas) y el jefe no los repite; lo que se clasifica por tema y región se guarda como ejemplos de entrenamiento; y tus órdenes de abajo cambian lo que hacen desde la próxima vuelta.</div></div>`;
+  document.querySelectorAll('.nodo').forEach(b=>b.onclick=()=>ficha(b.dataset.id));
+  // órdenes
+  const ops=[['todos','Todos los agentes'],['jefe','Jefe de redacción (qué temas elige)'],...(CONF.agentes||[]).filter(a=>a.ia&&a.id!=='jefe').map(a=>[a.id,a.nombre])];
+  $('para').innerHTML=ops.map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('');
+  $('sugs').innerHTML=['Priorizá temas con datos oficiales y período claro','Buscá más noticias de provincias del NEA','No uses La Política Online como fuente','Titulá sin adjetivos'].map(s=>`<button type="button">${esc(s)}</button>`).join('');
+  $('sugs').querySelectorAll('button').forEach(b=>b.onclick=()=>$('txt').value=b.textContent);
+  pintarOrdenes();
+  $('cupos').innerHTML=Object.entries(CONF.cupos||{}).map(([k,v])=>`<label style="font-size:13px">${esc(k)}<input type="number" min="0" max="20" data-k="${k}" value="${v}"></label>`).join('');
+}
+function pintarOrdenes(){
+  const os=(ORD.ordenes||[]).slice().reverse(),aplic=RED.ordenes_aplicadas||{};
+  $('ordenes').innerHTML=os.length?'<div class="etapa" style="margin-top:6px">Órdenes vigentes</div>'+os.map(o=>`<div class="orden"><div>${esc(o.texto)}<br><small>Para: ${esc(o.para)} · desde ${esc(o.desde)}${o.hasta?' hasta '+esc(o.hasta):''} · ${aplic[o.id]?'✓ la cumplieron: '+esc(aplic[o.id].join(', ')):'todavía no corrió una vuelta con esta orden'}</small></div><button class="btn claro" data-q="${esc(o.id)}">Quitar</button></div>`).join(''):'<div class="meta">No hay órdenes vigentes.</div>';
+  $('ordenes').querySelectorAll('[data-q]').forEach(b=>b.onclick=async()=>{try{await api({accion:'quitar-orden',id:b.dataset.q});ORD.ordenes=ORD.ordenes.filter(o=>o.id!==b.dataset.q);pintarOrdenes();toast('Orden quitada')}catch(e){toast(e.message)}});
+}
+function ficha(id){
+  const a=AG[id],c=(CONF.agentes||[]).find(x=>x.id===id);
+  const dur=a.inicio&&a.fin?Math.round((new Date(a.fin)-new Date(a.inicio))/1000)+' s':'';
+  $('fichain').innerHTML=`<h3>${esc(a.nombre)}</h3><div class="meta">${a.ia?'Usa IA':'Trabaja sin IA'} · ${esc(a.etapa||'')} ${dur?'· tardó '+dur:''}</div>
+   <p><b>Qué hace:</b> ${esc(a.hace)}</p><p><b>Última vuelta:</b> ${esc(a.resultado||'')} — ${esc(a.detalle||'')}</p>
+   ${c?`<label style="display:flex;gap:8px;align-items:center;font-weight:700"><input type="checkbox" id="pr" style="width:auto" ${c.prendido!==false?'checked':''}> Prendido</label>`:''}
+   ${a.ia?`<button class="btn claro" id="dar" style="margin-top:10px">Darle una orden a este agente</button>`:''}
+   <button class="btn" style="margin-top:10px" onclick="document.getElementById('ficha').classList.remove('abierta')">Cerrar</button>`;
+  $('ficha').classList.add('abierta');
+  if($('pr'))$('pr').onchange=async e=>{try{await api({accion:'prender',id,valor:e.target.checked});c.prendido=e.target.checked;toast(e.target.checked?'Prendido desde la próxima vuelta':'Apagado desde la próxima vuelta')}catch(er){e.target.checked=!e.target.checked;toast(er.message)}};
+  if($('dar'))$('dar').onclick=()=>{$('ficha').classList.remove('abierta');$('para').value=id;$('txt').focus();$('ordenar').scrollIntoView({behavior:'smooth'})};
+}
+$('ficha').onclick=e=>{if(e.target.id==='ficha')$('ficha').classList.remove('abierta')};
+$('enviar').onclick=async()=>{const texto=$('txt').value.trim();if(texto.length<5)return toast('Escribí la orden');
+  try{const d=await api({accion:'orden',texto,para:$('para').value,hasta:$('hasta').value});ORD.ordenes=[...(ORD.ordenes||[]),d.orden];$('txt').value='';pintarOrdenes();toast('Orden guardada. La cumplen desde la próxima vuelta.')}catch(e){toast(e.message)}};
+$('gcupos').onclick=async()=>{const cupos={};document.querySelectorAll('#cupos input').forEach(i=>cupos[i.dataset.k]=i.value);try{await api({accion:'cupos',cupos});toast('Cupos guardados')}catch(e){toast(e.message)}};
+$('correr').onclick=async()=>{if(!confirm('¿Correr una vuelta de los agentes ahora?'))return;try{const d=await api({accion:'correr'});toast(d.aviso)}catch(e){toast(e.message)}};
+const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([j('agentes/config.json'),j('datos/redaccion.json'),j('agentes/ordenes.json'),j('datos/redaccion-historial.json')]).then(([c,r,o,h])=>{
+  if(!c||!r){$('meta').textContent='No se pudieron leer los agentes.';return}
+  CONF=c;RED=r;ORD=o||{ordenes:[]};RED._hist=(h||[]).length;
+  (c.agentes||[]).forEach(a=>AG[a.id]=Object.assign({},a));(r.agentes||[]).forEach(a=>AG[a.id]=Object.assign(AG[a.id]||{},a,{prendido:(AG[a.id]||{}).prendido}));
+  pintar()});
+</script>
+<script src="nav.js" defer></script>
+</body>
+</html>

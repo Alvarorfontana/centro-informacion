@@ -1,0 +1,4 @@
+{
+  "_ayuda": "Órdenes del director para los agentes. Se cargan desde la pantalla Agentes (agentes.html). Cada vuelta, los agentes leen las órdenes vigentes dirigidas a ellos (o a 'todos') y las cumplen antes que sus instrucciones de siempre.",
+  "ordenes": []
+}
