@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T01:17:57+00:00",
+ "generado": "2026-12-06T01:54:01+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -799,65 +799,6 @@
      "url": "https://www.diarionorte.com/337745-argentina-se-lo-dio-vuelta-a-croacia-y-se-metio-en-los-cuartos-del-mundial-sub-17",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-03T16:32:27+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-03T01:54+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Larroque celebró su 117° aniversario con una gran fiesta",
-     "url": "https://www.unoentrerios.com.ar/escenario/larroque-celebro-su-117-aniversario-una-gran-fiesta-n10295392.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-03T01:54:37+00:00"
-    },
-    {
-     "titulo": "Ricardo Rojas celebró su 68° aniversario con una multitudinaria fiesta junto a Julio Zamora",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/ricardo-rojas-celebro-su-68-aniversario-con-una-multitudinaria-fiesta-junto-a-julio-zamora/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T11:06:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-   "region": "patagonia",
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-03T01:45+00:00",
-   "medios_regionales": [
-    "Río Negro",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-03T01:45:00+00:00"
-    },
-    {
-     "titulo": "El gobierno consiguió dictamen para la reforma electoral y la ley de biocombustibles",
-     "url": "https://www.diarionorte.com/337698-el-gobierno-consiguio-dictamen-para-la-reforma-electoral-y-la-ley-de-biocombustibles",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T07:00:03+00:00"
     }
    ],
    "avisado": false

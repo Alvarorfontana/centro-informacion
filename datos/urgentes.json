@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-06T01:17:57+00:00",
+ "generado": "2026-12-06T01:54:01+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años",
-   "n_medios": 8,
+   "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y expresidente del Conicet",
+   "n_medios": 7,
    "paises": [
     "Argentina"
    ],
@@ -51,8 +51,8 @@
    ]
   },
   {
-   "titulo": "Javier Milei, en Rosario, arengó a los jóvenes: \"No vamos a volver al pasado\"",
-   "n_medios": 6,
+   "titulo": "Javier Milei en Rosario: “Vamos a hundir y enterrar ese pasado decadente”",
+   "n_medios": 5,
    "paises": [
     "Argentina"
    ],
@@ -78,12 +78,6 @@
      "fecha": "2026-12-06T00:07:00+00:00"
     },
     {
-     "titulo": "«Hoy la alegría es liberal»: el mensaje de Javier Milei a jóvenes libertarios en Rosario",
-     "url": "https://www.rionegro.com.ar/politica/la-libertad-avanza-en-rosario-el-mensaje-de-javier-y-karina-milei-a-jovenes-4827347/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-05T23:54:11+00:00"
-    },
-    {
      "titulo": "Javier Milei habla en el Congreso de la Juventud de La Libertad Avanza: \"Vuelven para ser más chorros y más corruptos\"",
      "url": "https://www.perfil.com/politica/javier-milei-habla-congreso-nacional-juventud-libertad-avanza-rosario-ab8Ng2h0In4X",
      "medio": "Perfil",
@@ -94,6 +88,12 @@
      "url": "https://noticiasargentinas.com/politica/la-juventud-libertaria-movilizo-micros-y-aparato-para-el-acto-de-milei-en-rosario_a6b149301201e707c6717adb5",
      "medio": "Noticias Argentinas",
      "fecha": "2026-12-05T22:44:57+00:00"
+    },
+    {
+     "titulo": "Milei en Rosario: La Libertad Avanza busca fortalecer su armado juvenil en medio de las polémicas",
+     "url": "https://www.rionegro.com.ar/politica/milei-en-rosario-la-libertad-avanza-busca-fortalecer-su-armado-juvenil-en-medio-de-las-polemicas/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-05T21:55:00+00:00"
     }
    ]
   }
