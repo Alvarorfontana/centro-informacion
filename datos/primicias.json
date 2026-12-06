@@ -1,7 +1,37 @@
 {
- "generado": "2026-12-06T08:01:25+00:00",
+ "generado": "2026-12-06T17:29:40+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "brasil",
+    "mercosur"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-06T10:10+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTI4RXlENEZVaFdobnNmaGotR1ZDSmw0ZWZNWHduWW1pZWtpdWlUOVZGNTJpSzQ5SnJpVGg0SkhfbXRFNzFLbDdudlVyVVc3OVNfdlBoajlUZXhhdW9ZSzZRb2RpbEtsTndacWRScFBtOWV6cndKNFExemp2NV82RnVWb1I1Rm9UaXlnSEtuT2xMNlNKMWRiOWdSU282bVh1YmlwalZJbDJxZGJvMEpvMmgwNUxmNnkzM2Zn?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-06T10:10:38+00:00"
+    },
+    {
+     "titulo": "Brasil: Lula fue operado de cáncer de piel y sus párpados",
+     "url": "https://www.ellitoral.com.ar/internacional/2026-12-6-11-40-0-brasil-lula-fue-operado-de-cancer-de-piel-y-sus-parpados",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T14:40:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "➡️ Con una importante convocatoria y la participación de representantes de distintos puntos del país y del exterior, se realizó este sábado 5, en Pozo del Tigre, la primera edición del Festival Provincial del Chivito Formoseño, una iniciativa impulsada por el G",
    "region": "norte-grande",
@@ -32,59 +62,89 @@
    "avisado": false
   },
   {
-   "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "industria",
-    "local",
-    "pj"
+   "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
+   "region": "cuyo",
+   "tema": "Política",
+   "ejes": [],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-05T23:36+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "La Arena (La Pampa)",
+    "La Gaceta (Tucumán)"
    ],
+   "notas": [
+    {
+     "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmtEd3lMOEp5cUo4V281SVlSMzdqQlBIc3JlcUxBZ044cDF6b0NGZkxrRWpHaEcxVWd0QWJMRGR2S2txcWZHUTNaRjFqV2tJY3RJc21nb3pCXzVUSl9xTmRlUlBnRm51VTdfNzh6WWhXTkdNdVZOc2Z1R0tYQkJYdl9lSDZJTkRZWElTakdqSUxqeVRZbVlJWXk2T083eUFJenJjb3ZGUkZiZ1l0OG9yM2dkV1NOTVJnRUs0czF4ZmZyVE9uX25PU2otVkM2OTBWMkRubktCMmJ5UGJ1SkE?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-05T23:36:25+00:00"
+    },
+    {
+     "titulo": "Murió Roberto Salvarezza",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2VGVSNGxvb0xNWHNzSTd5TERRd21NWVE2T2lUNFVOR0MyRUhHQ2czeENxN2dFaXVCWExnVm5hWjc1QllOU0RCbkpLU09saXd6RHM4YVNJX0JGdlllNmdjMENZRTlQNFdaSWIwcmMxdmdiZnRRUm5hU3pB?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-06T03:09:39+00:00"
+    },
+    {
+     "titulo": "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y pionero de la nanotecnología en el país",
+     "url": "https://www.lagaceta.com.ar/nota/1165835/sociedad/murio-74-anos-roberto-salvarezza-ex-ministro-ciencia-pionero-nanotecnologia-pais.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-06T08:34:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-05T13:17+00:00",
+   "primera_hora": "2026-12-06T11:22+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
-     "url": "https://www.zonanortediario.com.ar/05/12/2026/novax-inauguro-una-nueva-planta-industrial-en-tigre-que-generara-alrededor-de-100-puestos-de-trabajo/",
+     "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
+     "url": "https://www.zonanortediario.com.ar/06/12/2026/malvinas-argentinas-derribaron-un-presunto-bunker-narco-y-secuestraron-drogas-en-tierras-altas/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-05T13:17:55+00:00"
+     "fecha": "2026-12-06T11:22:14+00:00"
     },
     {
-     "titulo": "Inauguraron una nueva planta industrial en Tigre que generará 100 puestos de trabajo",
-     "url": "https://www.infoban.com.ar/05/12/2026/inauguraron-una-nueva-planta-industrial-en-tigre-que-generara-100-puestos-de-trabajo/",
+     "titulo": "Megaoperativo en Malvinas Argentinas: secuestraron drogas y derribaron un búnker narco",
+     "url": "https://www.infoban.com.ar/06/12/2026/megaoperativo-en-malvinas-argentinas-secuestraron-drogas-y-derribaron-un-bunker-narco/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-05T14:59:48+00:00"
+     "fecha": "2026-12-06T13:46:43+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Colapinto largará decimotercero en Abu Dabi",
+   "titulo": "Franco Colapinto largará 13° en la última carrera del año",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-05T20:31+00:00",
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-06T00:58+00:00",
    "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
    ],
    "notas": [
-    {
-     "titulo": "Colapinto largará decimotercero en Abu Dabi",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-5-17-31-0-colapinto-largara-decimotercero-en-abu-dabi",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-05T20:31:00+00:00"
-    },
     {
      "titulo": "Franco Colapinto largará 13° en la última carrera del año",
      "url": "https://www.diarionorte.com/337867-franco-colapinto-largara-13-en-la-ultima-carrera-del-ano",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-06T00:58:56+00:00"
+    },
+    {
+     "titulo": "Gp de Abu Dhabi: Colapinto cerró la última carrera del año sin sumar puntos",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-12-55-0-gp-de-abu-dhabi-colapinto-cerro-la-ultima-carrera-del-ano-sin-sumar-puntos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T15:55:00+00:00"
     }
    ],
    "avisado": false
@@ -114,6 +174,90 @@
  ],
  "seguimiento": [
   {
+   "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-06T11:22+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
+     "url": "https://www.zonanortediario.com.ar/06/12/2026/malvinas-argentinas-derribaron-un-presunto-bunker-narco-y-secuestraron-drogas-en-tierras-altas/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-06T11:22:14+00:00"
+    },
+    {
+     "titulo": "Megaoperativo en Malvinas Argentinas: secuestraron drogas y derribaron un búnker narco",
+     "url": "https://www.infoban.com.ar/06/12/2026/megaoperativo-en-malvinas-argentinas-secuestraron-drogas-y-derribaron-un-bunker-narco/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-06T13:46:43+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "brasil",
+    "mercosur"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-06T10:10+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTI4RXlENEZVaFdobnNmaGotR1ZDSmw0ZWZNWHduWW1pZWtpdWlUOVZGNTJpSzQ5SnJpVGg0SkhfbXRFNzFLbDdudlVyVVc3OVNfdlBoajlUZXhhdW9ZSzZRb2RpbEtsTndacWRScFBtOWV6cndKNFExemp2NV82RnVWb1I1Rm9UaXlnSEtuT2xMNlNKMWRiOWdSU282bVh1YmlwalZJbDJxZGJvMEpvMmgwNUxmNnkzM2Zn?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-06T10:10:38+00:00"
+    },
+    {
+     "titulo": "Brasil: Lula fue operado de cáncer de piel y sus párpados",
+     "url": "https://www.ellitoral.com.ar/internacional/2026-12-6-11-40-0-brasil-lula-fue-operado-de-cancer-de-piel-y-sus-parpados",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T14:40:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Franco Colapinto largará 13° en la última carrera del año",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-06T00:58+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Franco Colapinto largará 13° en la última carrera del año",
+     "url": "https://www.diarionorte.com/337867-franco-colapinto-largara-13-en-la-ultima-carrera-del-ano",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T00:58:56+00:00"
+    },
+    {
+     "titulo": "Gp de Abu Dhabi: Colapinto cerró la última carrera del año sin sumar puntos",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-12-55-0-gp-de-abu-dhabi-colapinto-cerro-la-ultima-carrera-del-ano-sin-sumar-puntos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T15:55:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "➡️ Con una importante convocatoria y la participación de representantes de distintos puntos del país y del exterior, se realizó este sábado 5, en Pozo del Tigre, la primera edición del Festival Provincial del Chivito Formoseño, una iniciativa impulsada por el G",
    "region": "norte-grande",
    "tema": "General",
@@ -138,6 +282,40 @@
      "url": "https://www.diarionorte.com/337861-pozo-del-tigre-fue-sede-de-la-primera-edicion-del-festival-provincial-del-chivito-formoseno",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-06T03:22:32+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
+   "region": "cuyo",
+   "tema": "Política",
+   "ejes": [],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-05T23:36+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "La Arena (La Pampa)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmtEd3lMOEp5cUo4V281SVlSMzdqQlBIc3JlcUxBZ044cDF6b0NGZkxrRWpHaEcxVWd0QWJMRGR2S2txcWZHUTNaRjFqV2tJY3RJc21nb3pCXzVUSl9xTmRlUlBnRm51VTdfNzh6WWhXTkdNdVZOc2Z1R0tYQkJYdl9lSDZJTkRZWElTakdqSUxqeVRZbVlJWXk2T083eUFJenJjb3ZGUkZiZ1l0OG9yM2dkV1NOTVJnRUs0czF4ZmZyVE9uX25PU2otVkM2OTBWMkRubktCMmJ5UGJ1SkE?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-05T23:36:25+00:00"
+    },
+    {
+     "titulo": "Murió Roberto Salvarezza",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2VGVSNGxvb0xNWHNzSTd5TERRd21NWVE2T2lUNFVOR0MyRUhHQ2czeENxN2dFaXVCWExnVm5hWjc1QllOU0RCbkpLU09saXd6RHM4YVNJX0JGdlllNmdjMENZRTlQNFdaSWIwcmMxdmdiZnRRUm5hU3pB?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-06T03:09:39+00:00"
+    },
+    {
+     "titulo": "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y pionero de la nanotecnología en el país",
+     "url": "https://www.lagaceta.com.ar/nota/1165835/sociedad/murio-74-anos-roberto-salvarezza-ex-ministro-ciencia-pionero-nanotecnologia-pais.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-06T08:34:00+00:00"
     }
    ],
    "avisado": false
@@ -578,140 +756,6 @@
      "url": "https://www.infoban.com.ar/03/12/2026/san-miguel-realizo-una-maraton-por-el-dia-internacional-de-las-personas-con-discapacidad/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-03T21:07:04+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-03T17:04+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Ignacio Devitt participó de la inauguración de Makro Giga en Vicente López y destacó la inversión de Cencosud",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-de-makro-giga-en-vicente-lopez-y-destaco-la-inversion-de-cencosud/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T17:04:00+00:00"
-    },
-    {
-     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T18:01:34+00:00"
-    },
-    {
-     "titulo": "Soledad Martínez participó de la inauguración del primer Makro Giga del país en Vicente López",
-     "url": "https://www.infoban.com.ar/03/12/2026/soledad-martinez-participo-de-la-inauguracion-del-primer-makro-giga-del-pais-en-vicente-lopez/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T18:11:03+00:00"
-    },
-    {
-     "titulo": "Ignacio Devitt participó de la inauguración del nuevo Makro Giga",
-     "url": "https://www.infoban.com.ar/03/12/2026/ignacio-devitt-participo-de-la-inauguracion-del-nuevo-makro-giga/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T19:28:23+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-03T17:01+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario",
-    "El Territorio (Misiones)"
-   ],
-   "notas": [
-    {
-     "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
-     "url": "https://www.infoban.com.ar/03/12/2026/massa-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-en-misiones/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-03T17:01:11+00:00"
-    },
-    {
-     "titulo": "Sergio Massa recorrió Misiones: escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
-     "url": "https://www.zonanortediario.com.ar/03/12/2026/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-03T17:15:26+00:00"
-    },
-    {
-     "titulo": "Massa fue recibido por Passalacqua y también se reunió con jóvenes de la provincia",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVml0NlZqc3R3MW5jb3J3cGF1UDhPRmlqUlJCU2VmVVRwVEdqSkRIUmdlTUlfSDZhQVNFSTYyUTNPd2ROeGVHdWZBbEE3MDVfMzhFVWNWSGxPZXVubXJRWVdDajFWY3RpZEt6R2d6cjRNZFdYNlk4RGwxZG5qLUhfcnZBU1QyVlNEWm1CalJycXR6YUVZM3pYVm5lVVhpV1ZQNmFwQnhMRHhlNzBRdnFPUEJNRVJzY0lNbkxGN2d3cHJTUERNVENoSUowWmVuSEhXN0tIaElkeFfSAd4BQVVfeXFMT2drLTJtQUZheFVuaVZxTWpoY090WEo0M3c0OUpoNjVKOU1hNlVtOXREWTVYWGN2dkhjSFM5ZHJYWk9KRHhDT1ltZUN0bDRJRnlucDlMRXMyaFkyM1lSeWh3V1cwQmRfZXNjTHFzSFdlUWRPRUdBazJyOC0wbnEwTjEtTVFJNFZSRHYzXzVUQ1RUWDBzWVJYMjdtZ3BreF95YXJ3ZnFLQzRxNGhYNzZXZFh3aUFmaExqc1ZDTnUtbUl5Y0dOSHQ0UUcwamVWNXN1TEM3QjhIdjQ4WVhoSjNR?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-03T21:11:11+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-03T16:10+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ En la EPEP N°110 “José María Paz” de la localidad de San Martín Dos, alumnos de todos los grados incorporaron el hábito de cepillarse los dientes diariamente en la escuela, después del desayuno, como resultado de un trabajo de prevención y promoc",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HRC0yZkJtSHZnTGxCSUVyOUFidlV6eFdEd1lsVkRhQ01zUF9kTC1GN0F3Y1ZsUmVBZ3VobG85ZG1QT0FuM3I1Zng4MndvMlkxT0E?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-03T16:10:47+00:00"
-    },
-    {
-     "titulo": "Alumnos de San Martín Dos incorporaron el hábito del cepillado dental diario en la escuela",
-     "url": "https://www.diarionorte.com/337747-alumnos-de-san-martin-dos-incorporaron-el-habito-del-cepillado-dental-diario-en-la-escuela",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T20:46:18+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-03T15:28+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Imputaron a Federico Beligoy por presunto lavado de dinero: la Justicia investiga su patrimonio",
-     "url": "https://www.lagaceta.com.ar/nota/1165498/deportes/imputaron-federico-beligoy-presunto-lavado-dinero-justicia-investiga-patrimonio.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-03T15:28:00+00:00"
-    },
-    {
-     "titulo": "Federico Beligoy, imputado por presunto lavado de dinero en la AFA: las propiedades bajo investigación",
-     "url": "https://www.rionegro.com.ar/justicia/federico-beligoy-imputado-por-presunto-lavado-de-dinero-en-la-afa-las-propiedades-bajo-investigacion-4824755/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-03T17:54:32+00:00"
     }
    ],
    "avisado": false
