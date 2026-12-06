@@ -243,8 +243,8 @@ $('gcupos').onclick=async()=>{const cupos={};document.querySelectorAll('#cupos i
 $('correr').onclick=async()=>{if(!confirm('¿Correr una vuelta de los agentes ahora?'))return;try{const d=await api({accion:'correr'});toast(d.aviso)}catch(e){toast(e.message)}};
 const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?(u.endsWith('.csv')?r.text():r.json()):null).catch(()=>null);
 Promise.all([j('agentes/config.json'),j('datos/redaccion.json'),j('agentes/ordenes.json'),j('datos/redaccion-historial.json'),j('datos/entrenamiento.csv')]).then(([c,r,o,h,csv])=>{
-  if(!c||!r){$('hero').children[1].innerHTML='<h2>No se pudieron leer los agentes.</h2>';return}
-  CONF=c;RED=r;ORD=o||{ordenes:[]};RED._hist=(h||[]).length;RED._ent=csv?Math.max(0,(csv.match(/\n"/g)||[]).length):0;
+  if(!r){$('hero').children[1].innerHTML='<h2>No se pudieron leer los agentes.</h2>';return}
+  CONF=c||{agentes:(r.agentes||[]).map(a=>({id:a.id,n:a.n,nombre:a.nombre,ia:a.ia,prendido:a.prendido})),cupos:r.cupos||{argentina:9,local:2,mercosur:2,mundo:2},_sinConfig:true};RED=r;ORD=o||{ordenes:[]};RED._hist=(h||[]).length;RED._ent=csv?Math.max(0,(csv.match(/\n"/g)||[]).length):0;
   (c.agentes||[]).forEach(a=>AG[a.id]=Object.assign({},a));(r.agentes||[]).forEach(a=>AG[a.id]=Object.assign(AG[a.id]||{},a,{prendido:(AG[a.id]||{}).prendido}));
   AG.recolector={id:'recolector',nombre:'Recolector',etapa:'Recolección',hace:'Trae titulares de GDELT y de los RSS de los medios argentinos y del mundo. Guarda solo título, medio, fecha y enlace, nunca el texto.',detalle:'Última recolección: '+hora(r.noticias_de),ia:false,prendido:true,resultado:'funcionó',produjo:''};
   pintar()});
