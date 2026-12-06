@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-05T19:14:59+00:00",
+ "generado": "2026-12-06T01:17:57+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años",
+   "n_medios": 8,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-06T01:17:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años",
+     "url": "https://www.lanacion.com.ar/politica/murio-el-exministro-de-ciencia-y-tecnologia-roberto-salvarezza-a-los-74-anos-nid05122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-06T00:04:44+00:00"
+    },
+    {
+     "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de la Nación",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-5-20-39-0-murio-roberto-salvarezza-exministro-de-ciencia-y-tecnologia-de-la-nacion",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-05T23:39:00+00:00"
+    },
+    {
+     "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y expresidente del Conicet",
+     "url": "https://www.diarionorte.com/337857-murio-roberto-salvarezza-exministro-de-ciencia-y-expresidente-del-conicet",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-05T23:21:05+00:00"
+    },
+    {
+     "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de Alberto Fernández",
+     "url": "https://www.clarin.com/politica/murio-roberto-salvarezza-exministro-ciencia-tecnologia-alberto-fernandez_0_tr73TC7P58.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-05T23:17:33+00:00"
+    },
+    {
+     "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
+     "url": "https://noticiasargentinas.com/politica/murio-a-los-74-anos-roberto-salvarezza--exministro-de-ciencia-y-extitular-del-conicet_a6b149541201e707c6717bd28",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-05T22:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Javier Milei, en Rosario, arengó a los jóvenes: \"No vamos a volver al pasado\"",
+   "n_medios": 6,
+   "paises": [
+    "Argentina"
+   ],
+   "region": "centro",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-06T01:17:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en Rosario: “No vamos a volver al pasado”",
+     "url": "https://www.lanacion.com.ar/politica/milei-arengo-a-una-multitud-de-jovenes-en-rosario-hoy-la-alegria-es-liberal-nid05122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-06T01:07:33+00:00"
+    },
+    {
+     "titulo": "Javier Milei en Rosario: “Vamos a hundir y enterrar ese pasado decadente”",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-5-21-7-0-javier-milei-en-rosario-vamos-a-hundir-y-enterrar-ese-pasado-decadente",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T00:07:00+00:00"
+    },
+    {
+     "titulo": "«Hoy la alegría es liberal»: el mensaje de Javier Milei a jóvenes libertarios en Rosario",
+     "url": "https://www.rionegro.com.ar/politica/la-libertad-avanza-en-rosario-el-mensaje-de-javier-y-karina-milei-a-jovenes-4827347/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-05T23:54:11+00:00"
+    },
+    {
+     "titulo": "Javier Milei habla en el Congreso de la Juventud de La Libertad Avanza: \"Vuelven para ser más chorros y más corruptos\"",
+     "url": "https://www.perfil.com/politica/javier-milei-habla-congreso-nacional-juventud-libertad-avanza-rosario-ab8Ng2h0In4X",
+     "medio": "Perfil",
+     "fecha": "2026-12-05T23:21:57+00:00"
+    },
+    {
+     "titulo": "La juventud libertaria movilizó micros y aparato para el acto de Milei en Rosario",
+     "url": "https://noticiasargentinas.com/politica/la-juventud-libertaria-movilizo-micros-y-aparato-para-el-acto-de-milei-en-rosario_a6b149301201e707c6717adb5",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-05T22:44:57+00:00"
+    }
+   ]
+  }
+ ]
 }
