@@ -110,7 +110,9 @@ async function leer(item) {
   if (!r) return item;
   let html = r.html;
   const meta = n => { const m = html.match(new RegExp('<meta[^>]+(?:property|name)=["\']' + n + '["\'][^>]*>', 'i')); const c = m && m[0].match(/content=["']([^"']*)["']/i); return c ? limpiar(c[1]) : ''; };
-  const foto = meta('og:image');
+  let foto = meta('og:image');
+  // Muchos medios ponen su logo como og:image (Infobae, por ejemplo): eso no es una foto.
+  if (foto && (!/^https:\/\//i.test(foto) || /logo|default|placeholder|fallback|favicon|sprite|brand|share[-_]?image|og[-_]?image|\.svg(\?|$)/i.test(foto))) foto = '';
   html = html.replace(/<(script|style|noscript|svg|nav|footer|aside|form)[\s\S]*?<\/\1>/gi, ' ');
   const zona = (html.match(/<article[\s\S]*?<\/article>/i) || [html])[0];
   const texto = (zona.match(/<p[\s>][\s\S]*?<\/p>/gi) || []).map(limpiar).filter(p => p.length > 40).join('\n').slice(0, 3500);
@@ -185,10 +187,11 @@ module.exports = async function handler(req, res) {
       const { j, ia: cual } = await ia(promptNota(tema, b.enfoque, material, hoy), 0.4);
       if (!j.cuerpo_html) throw new Error('La IA no devolvió el texto. Probá de nuevo.');
       // Opciones de foto para que elija el director: primero libres (Wikimedia), después las de los medios
-      const deMedios = leidos.filter(m => m.foto).map(m => ({ url: m.foto, fuente: m.medio, credito: 'Foto: ' + (m.medio || 'gentileza'), libre: false }));
+      const repetidas = {}; leidos.forEach(m => { if (m.foto) repetidas[m.foto] = (repetidas[m.foto] || 0) + 1; });
+      const deMedios = leidos.filter(m => m.foto && repetidas[m.foto] === 1).map(m => ({ url: m.foto, fuente: m.medio, credito: 'Foto: ' + (m.medio || 'gentileza'), libre: false }));
       let libres = [];
       try { const o = require('./ordenar.js'); const txt = (j.titulo || tema) + '. ' + (j.bajada || '') + '. ' + j.cuerpo_html; libres = await o.juntarFotos(o.busquedasDesde(j.titulo || tema, j.bajada || '', j.cuerpo_html), o.genericas(txt)); } catch {}
-      const vistas = new Set(); const fotos = [...libres.slice(0, 4), ...deMedios].filter(f => f.url && !vistas.has(f.url) && vistas.add(f.url)).slice(0, 8);
+      const vistas = new Set(); const fotos = [...libres, ...deMedios].filter(f => f.url && !vistas.has(f.url) && vistas.add(f.url)).slice(0, 20);
       return res.status(200).json({
         ok: true, ia: cual,
         nota: { volanta: j.volanta || '', titulo: j.titulo || tema, bajada: j.bajada || '', cuerpo_html: j.cuerpo_html, epigrafe: j.epigrafe || '', firma: firmaPara(tema + ' ' + (b.enfoque || '')), seccion: seccionPara(tema + ' ' + (b.enfoque || '')), fotos, fuentes: material.map(m => ({ medio: m.medio, titulo: m.titulo, url: m.url, fecha: m.fecha })) }

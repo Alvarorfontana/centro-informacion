@@ -358,12 +358,30 @@ function busquedasDesde(titulo, bajada, cuerpo) {
 
 // Junta fotos para una nota. Si la búsqueda estricta no trae nada, afloja el filtro
 // y al final prueba con lugares generales, para que la nota nunca llegue a la Mesa sin foto.
+// Fotos libres de Openverse (Flickr y otros bancos con licencia Creative Commons), sin clave.
+async function openverse(consulta, maximo) {
+  try {
+    const r = await fetch('https://api.openverse.org/v1/images/?' + new URLSearchParams({ q: consulta, page_size: '10', mature: 'false' }), { headers: { 'User-Agent': 'CentralDeNoticias-DiarioFederal/1.0 (contacto@diariofederal.com.ar)' } });
+    if (!r.ok) return [];
+    const d = await r.json();
+    return (d.results || []).filter(x => /^https:/.test(x.url || '')).slice(0, maximo || 4).map(x => ({ url: x.url, pagina: x.foreign_landing_url || '', fuente: (x.source || 'Openverse'), libre: true,
+      licencia: ('CC ' + (x.license || '').toUpperCase() + ' ' + (x.license_version || '')).trim(), descripcion: String(x.title || '').slice(0, 200), busqueda: consulta,
+      credito: 'Foto: ' + (x.creator || 'autor') + ' / ' + (x.source || 'Openverse') + ' (CC ' + (x.license || '').toUpperCase() + ')' }));
+  } catch { return []; }
+}
+
+// Junta muchas fotos para elegir: Wikimedia estricto, Wikimedia flojo y Openverse,
+// por cada nombre propio de la nota. Siempre suma de todas las fuentes hasta 16 opciones.
 async function juntarFotos(busquedas, flojas) {
-  const fotos = [], vistas = new Set();
-  const sumar = l => { for (const f of l) if (!vistas.has(f.url) && fotos.length < 6) { vistas.add(f.url); fotos.push(f); } };
-  for (const l of await Promise.all(busquedas.map(q => wikimedia(q, 3)))) sumar(l);
-  if (!fotos.length && busquedas.length) for (const l of await Promise.all(busquedas.map(q => wikimedia(q, 3, true)))) sumar(l);
-  if (!fotos.length) for (const l of await Promise.all((flojas || []).map(q => wikimedia(q, 2, true)))) sumar(l);
+  const fotos = [], vistas = new Set(), TOPE = 16;
+  const sumar = l => { for (const f of l) if (!vistas.has(f.url) && fotos.length < TOPE) { vistas.add(f.url); fotos.push(f); } };
+  const qs = Array.from(new Set((busquedas || []).concat(flojas || []))).slice(0, 8);
+  const [estrictas, flojasW, abiertas] = await Promise.all([
+    Promise.all((busquedas || []).map(q => wikimedia(q, 4))),
+    Promise.all(qs.map(q => wikimedia(q, 3, true))),
+    Promise.all(qs.map(q => openverse(q, 4)))
+  ]);
+  estrictas.forEach(sumar); abiertas.forEach(sumar); flojasW.forEach(sumar);
   return fotos;
 }
 function genericas(t) {
