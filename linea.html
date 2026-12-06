@@ -58,6 +58,7 @@ ol#prios .acciones{margin-top:6px}
 .vacio{color:var(--tinta-3);font-size:14px;text-align:center;padding:18px 0}
 .ejemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .ejemplos button{background:#F8FAFC;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:var(--tinta-2)}
+.elegir-foto{margin-top:8px}.fotos-op{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.fotos-op button{flex:0 0 auto;border:2px solid transparent;border-radius:8px;padding:0;background:#fff;cursor:pointer;width:112px}.fotos-op button.elegida{border-color:var(--azul,#1d4ed8)}.fotos-op img{width:108px;height:72px;object-fit:cover;border-radius:6px;display:block}.fotos-op small{display:block;font-size:11px;padding:2px}
 </style>
 </head>
 <body>
@@ -115,15 +116,22 @@ async function orden(){const t=$('orden').value.trim();if(!t)return;$('enviar').
 
 async function sacar(i){const p=st.prioridades[i];if(!p||p.trabajando)return;p.trabajando=true;p.estado='✍️ Los gestores están escribiendo la nota y buscando la foto…';pintarPrios();
  try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'nota',tema:p.tema,enfoque:p.enfoque})});const d=await r.json();if(!d.ok)throw new Error(d.error);
-  const n=d.nota, foto=(n.fotos||[])[0]||{};
+  const n=d.nota, foto={};
   let db={notes:[],assets:[]};try{const x=JSON.parse(localStorage.getItem(MESA)||'null');if(x&&Array.isArray(x.notes))db=x}catch{}
   const id='L'+Date.now().toString(36);const ahora=new Date().toISOString();
   db.notes.unshift({id,sourceId:'linea-'+id,title:n.titulo,summary:n.bajada,body:n.cuerpo_html,section:n.seccion||'Argentina',author:n.firma,status:'Borrador IA',assignee:'',due:'',image:foto.url||'',caption:[n.epigrafe,foto.credito].filter(Boolean).join(' · '),volanta:n.volanta,tags:['línea del día'],sources:n.fuentes||[],photos:n.fotos||[],verification:null,agentMeta:{why:'Pedido del director: '+(p.enfoque||p.tema),priority:'Línea del día',generated:ahora},altTitles:[n.titulo],versions:[],created:ahora,updated:ahora,updatedBy:'Línea del día'});
   if(!Array.isArray(db.assets))db.assets=[];localStorage.setItem(MESA,JSON.stringify(db));
-  p.estado='✅ Nota lista en la Mesa: «'+esc(n.titulo)+'» · firma '+esc(n.firma)+(foto.url?' · con foto':' · sin foto, elegila en la Mesa')+' · <a href="mesa-redaccion-operativa.html?nota=linea-'+id+'">Abrir</a>';
+  const fs=n.fotos||[];
+  p.estado='✅ Nota lista en la Mesa: «'+esc(n.titulo)+'» · firma '+esc(n.firma)+' · <a href="mesa-redaccion-operativa.html?nota=linea-'+id+'">Abrir</a>'+
+   (fs.length?'<div class="elegir-foto"><b>Elegí la foto:</b><div class="fotos-op">'+fs.map((f,k)=>'<button type="button" data-foto="'+id+'|'+k+'" title="'+esc(f.credito||'')+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+(f.libre?'Libre':esc(f.fuente||'Medio'))+'</small></button>').join('')+'</div></div>':' · no encontré fotos, elegila en la Mesa');
   decir('jefe','Lista la nota sobre «'+p.tema+'». Está en la Mesa para que la revises.');
  }catch(e){p.estado='⚠️ '+esc(e.message)}finally{p.trabajando=false;guardar();pintarPrios()}}
 
+// Elegir foto entre las opciones: se la pone a la nota en la Mesa
+document.addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if(!b)return;const [id,k]=b.dataset.foto.split('|');
+ let db;try{db=JSON.parse(localStorage.getItem(MESA)||'null')}catch{}const n=db&&db.notes&&db.notes.find(x=>x.id===id);if(!n)return alert('Esa nota ya no está en la Mesa.');
+ const f=(n.photos||[])[+k];if(!f)return;n.image=f.url;n.caption=f.credito||'';n.updated=new Date().toISOString();localStorage.setItem(MESA,JSON.stringify(db));
+ b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('elegida',x===b))});
 $('enviar').onclick=orden;
 $('orden').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))orden()});
 $('borrarChat').onclick=()=>{st.mensajes=[];guardar();pintarChat()};

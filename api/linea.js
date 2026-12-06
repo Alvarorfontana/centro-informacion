@@ -184,7 +184,11 @@ module.exports = async function handler(req, res) {
       const hoy = new Date().toLocaleDateString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', day: 'numeric', month: 'long', year: 'numeric' });
       const { j, ia: cual } = await ia(promptNota(tema, b.enfoque, material, hoy), 0.4);
       if (!j.cuerpo_html) throw new Error('La IA no devolvió el texto. Probá de nuevo.');
-      const fotos = leidos.filter(m => m.foto).map(m => ({ url: m.foto, fuente: m.medio, credito: 'Foto: ' + (m.medio || 'gentileza') }));
+      // Opciones de foto para que elija el director: primero libres (Wikimedia), después las de los medios
+      const deMedios = leidos.filter(m => m.foto).map(m => ({ url: m.foto, fuente: m.medio, credito: 'Foto: ' + (m.medio || 'gentileza'), libre: false }));
+      let libres = [];
+      try { const o = require('./ordenar.js'); const txt = (j.titulo || tema) + '. ' + (j.bajada || '') + '. ' + j.cuerpo_html; libres = await o.juntarFotos(o.busquedasDesde(j.titulo || tema, j.bajada || '', j.cuerpo_html), o.genericas(txt)); } catch {}
+      const vistas = new Set(); const fotos = [...libres.slice(0, 4), ...deMedios].filter(f => f.url && !vistas.has(f.url) && vistas.add(f.url)).slice(0, 8);
       return res.status(200).json({
         ok: true, ia: cual,
         nota: { volanta: j.volanta || '', titulo: j.titulo || tema, bajada: j.bajada || '', cuerpo_html: j.cuerpo_html, epigrafe: j.epigrafe || '', firma: firmaPara(tema + ' ' + (b.enfoque || '')), seccion: seccionPara(tema + ' ' + (b.enfoque || '')), fotos, fuentes: material.map(m => ({ medio: m.medio, titulo: m.titulo, url: m.url, fecha: m.fecha })) }

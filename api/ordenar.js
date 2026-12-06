@@ -494,4 +494,5 @@ ${JSON.stringify(original)}`;
   return null;
 }
 
+module.exports.juntarFotos = juntarFotos; module.exports.busquedasDesde = busquedasDesde; module.exports.genericas = genericas;
 module.exports._prueba = { ordenar, leerCodigo, leerRotulos, quitarCharla, ordenBasico, aHtml, separarFuentes, busquedasDesde, leerJson };
