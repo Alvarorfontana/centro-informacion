@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T01:54:01+00:00",
+ "generado": "2026-12-06T03:15:08+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -115,23 +115,17 @@
    "avisado": false
   },
   {
-   "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
+   "titulo": "Formosa entre las provincias con alerta amarilla por fuertes tormentas el fin de semana",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
    "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-05T03:00+00:00",
+   "primera_hora": "2026-12-05T13:08+00:00",
    "medios_regionales": [
     "Formosa (prensa local)",
     "El Litoral (Corrientes)"
    ],
    "notas": [
-    {
-     "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjJSeVpRcTdoZlJEZC01VF91V0RYdklUQ2U5cDkyMmJ0RXZMS1ZIRVVKeG9EZXNxNTRjMjkxR1BncVkxUDJ2cW9RcUdCMGQxWFZQSTNMcUx3RTBXMzNmLUx4V2JFWTdhYzFhUEoyNlc5bEZrYm55TUhpRDlaRzRtbm1UU3NJQkZrSlltWDAwclNPRGU3N3RZcHJUVmR5V0dFWmhRYlJobFNJdmRwUzBtTnBESjdlZW9xVTFMcm1FNE1LeE5qemNpZDJNSXAwR2RPMEZzeFhKWdIB6wFBVV95cUxQR09Va1FIQ013UC1LWEtza3kydjJRMFFDc0FkUmlSOTU1d29PV1VKOGZiOHZTUWdRVno2bldYSm1ZRE02aUhyMDVCT19yX2kwSHlLbjRKNWxPU0NPS3BiV05XTERqSmdZRVJWMTZSRm5PY2VzV1F0STB0RkZmQTgyUjl3alRRUGxIdHg5b3EzRF9BcDhsYnJ0UU5HckVpVVB0aC1PY252UW5nZVFqSlQ4b1g0N0taTlFBQU8yU2toT3ZHSFlhYUsyenY2TTdCemo2dHgxOVJSbW1ZZ0RQNnpvcG0yNkdlWmg5QlJN?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T03:00:57+00:00"
-    },
     {
      "titulo": "Formosa entre las provincias con alerta amarilla por fuertes tormentas el fin de semana",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUpLNERkSFdBMFBvbmtDak1GWlk4ZUdxVHRqRmplLUE4YXdnTndHRFlPVE9UMjdjYkl6YlE3aUdTSk40WFRLY2xwTGwyVU9rRzA5aHRXRTU1X2pwVnRXci1XMWRJNUQ5emNYSG9XTXdJTjNPa3hBdGlIdlp3UVlUVGtDSjFQTWd2aGhmZkt4eEp3eDhocDhvbVpuLWJiQzhQalBYRlphRXJJVG9fbW5hYm5Ndk1CMk1KakVqaFU2bDNJdw?oc=5",
@@ -291,12 +285,6 @@
     "El Litoral (Corrientes)"
    ],
    "notas": [
-    {
-     "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjJSeVpRcTdoZlJEZC01VF91V0RYdklUQ2U5cDkyMmJ0RXZMS1ZIRVVKeG9EZXNxNTRjMjkxR1BncVkxUDJ2cW9RcUdCMGQxWFZQSTNMcUx3RTBXMzNmLUx4V2JFWTdhYzFhUEoyNlc5bEZrYm55TUhpRDlaRzRtbm1UU3NJQkZrSlltWDAwclNPRGU3N3RZcHJUVmR5V0dFWmhRYlJobFNJdmRwUzBtTnBESjdlZW9xVTFMcm1FNE1LeE5qemNpZDJNSXAwR2RPMEZzeFhKWdIB6wFBVV95cUxQR09Va1FIQ013UC1LWEtza3kydjJRMFFDc0FkUmlSOTU1d29PV1VKOGZiOHZTUWdRVno2bldYSm1ZRE02aUhyMDVCT19yX2kwSHlLbjRKNWxPU0NPS3BiV05XTERqSmdZRVJWMTZSRm5PY2VzV1F0STB0RkZmQTgyUjl3alRRUGxIdHg5b3EzRF9BcDhsYnJ0UU5HckVpVVB0aC1PY252UW5nZVFqSlQ4b1g0N0taTlFBQU8yU2toT3ZHSFlhYUsyenY2TTdCemo2dHgxOVJSbW1ZZ0RQNnpvcG0yNkdlWmg5QlJN?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T03:00:57+00:00"
-    },
     {
      "titulo": "Formosa entre las provincias con alerta amarilla por fuertes tormentas el fin de semana",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUpLNERkSFdBMFBvbmtDak1GWlk4ZUdxVHRqRmplLUE4YXdnTndHRFlPVE9UMjdjYkl6YlE3aUdTSk40WFRLY2xwTGwyVU9rRzA5aHRXRTU1X2pwVnRXci1XMWRJNUQ5emNYSG9XTXdJTjNPa3hBdGlIdlp3UVlUVGtDSjFQTWd2aGhmZkt4eEp3eDhocDhvbVpuLWJiQzhQalBYRlphRXJJVG9fbW5hYm5Ndk1CMk1KakVqaFU2bDNJdw?oc=5",
