@@ -1,0 +1,40 @@
+name: Datos abiertos
+
+# Prueba y trae fuentes gratis (datos.gob.ar, Banco Mundial, Open-Meteo, NASA POWER, USGS,
+# Wikidata, OpenSanctions). Corre a mano, una vez por día y al subir cambios al script.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 * * *'
+  push:
+    paths:
+      - 'scripts/datos_abiertos.py'
+      - '.github/workflows/datos-abiertos.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos-abiertos
+  cancel-in-progress: false
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Traer datos
+        run: python scripts/datos_abiertos.py
+      - name: Guardar
+        run: |
+          git config user.name "Alvarorfontana"
+          git config user.email "alvarorfontana@gmail.com"
+          git add datos/datos-abiertos.json
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -m "Datos abiertos actualizados"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 5; done
+          exit 1
