@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F6F4EF">
+<title>Montaje · Central de noticias</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/iconos/icon-192.png">
+<link rel="stylesheet" href="marca.css">
+<style>
+:root{--papel:#F4F6FB;--tinta:#0F172A;--tinta-2:#334155;--tinta-3:#64748B;--linea:#E2E8F0;--azul:#1D4ED8;--azul-suave:#EEF3FF;--verde:#15803D;--rojo:#B91C1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:15px/1.55 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+header.cab{background:#fff;border-bottom:1px solid var(--linea);padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;position:sticky;top:0;z-index:5}
+header.cab nav{display:flex;gap:14px;overflow:auto;font-size:13px;font-weight:600}
+header.cab nav a{color:var(--tinta-3);text-decoration:none;white-space:nowrap;padding:4px 0}
+header.cab nav a[aria-current]{color:var(--azul);border-bottom:2px solid var(--azul)}
+main{max-width:1120px;margin:0 auto;padding:22px 16px 70px;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:820px){main{grid-template-columns:1fr;padding-top:16px}}
+.encabezado{grid-column:1/-1}
+h1{font:600 32px/1.1 "Newsreader",Georgia,serif;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--tinta-3);margin:0;font-size:14px;max-width:640px}
+.fecha{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--azul);margin-bottom:6px}
+.caja{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:18px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.05)}
+.caja h2{font:600 12px "Inter";text-transform:uppercase;letter-spacing:.08em;color:var(--tinta-3);margin:0 0 14px}
+form{display:flex;gap:8px}
+input[type=url],input[type=password]{flex:1;min-width:0;border:1px solid var(--linea);border-radius:12px;padding:12px 14px;background:#F8FAFC;outline:none;min-height:48px}
+input:focus{border-color:var(--azul);background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--linea);background:#fff;font-weight:600;cursor:pointer;text-decoration:none;color:var(--tinta)}
+.btn.pri{background:var(--azul);border-color:var(--azul);color:#fff}
+.btn.chico{min-height:38px;padding:0 14px;font-size:14px}
+.redes{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.redes span{font-size:12px;font-weight:600;color:var(--tinta-2);background:var(--azul-suave);border-radius:999px;padding:4px 10px}
+ul.lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+ul.lista li{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--linea);border-radius:12px;font-size:14px}
+ul.lista li .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+ul.lista li small{color:var(--tinta-3)}
+ul.lista li.curso{border-color:var(--azul);background:var(--azul-suave)}
+ul.lista li.error{border-color:#FECACA;background:#FEF2F2;color:var(--rojo)}
+ol.pasos{margin:0;padding-left:20px;color:var(--tinta-2);font-size:14px}
+ol.pasos li{margin-bottom:6px}
+.vacio{color:var(--tinta-3);font-size:14px}
+#aviso{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+#aviso.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="cab">
+  <b>Central de noticias</b>
+  <nav aria-label="Pantallas de la Central"><a href="index.html#edicion">Hoy</a><a href="linea.html">Línea</a><a href="mesa-redaccion-operativa.html">Mesa</a><a href="redactor.html">Redactor IA</a><a href="montaje.html" aria-current="page">Montaje</a><a href="pj.html">PJ</a><a href="mundo.html">Mundo</a><a href="index.html#mapa">Mapa</a></nav>
+</header>
+<main>
+  <div class="encabezado">
+    <div class="fecha">Video</div>
+    <h1>Montaje</h1>
+    <p class="sub">Traé el video de una red, armalo como clip o documental y publicalo. Todo desde el celular.</p>
+  </div>
+
+  <section class="caja">
+    <h2>1 · Bajar un video</h2>
+    <form id="form">
+      <input id="url" type="url" inputmode="url" placeholder="Pegá el link del video" aria-label="Link del video" required>
+      <button class="btn pri" type="submit">Bajar</button>
+    </form>
+    <div class="redes"><span>Instagram</span><span>X / Twitter</span><span>YouTube</span><span>TikTok</span><span>Facebook</span><span>Senado y Diputados</span></div>
+    <p class="sub" style="margin-top:12px">Tarda uno o dos minutos. Se guardan los últimos 15 videos.</p>
+  </section>
+
+  <section class="caja">
+    <h2>2 · Videos bajados</h2>
+    <ul class="lista" id="lista"><li class="vacio">Cargando…</li></ul>
+  </section>
+
+  <section class="caja">
+    <h2>3 · Armar el video</h2>
+    <ol class="pasos">
+      <li><b>Clip de discurso</b> (30 a 60 s, vertical): cortes, encuadre de la cara y subtítulos automáticos.</li>
+      <li><b>Documental</b> (25 a 40 min): placas, clips, fotos, zócalos y música que baja sola cuando alguien habla.</li>
+      <li>El audio se limpia y queda con volumen parejo, listo para redes y WhatsApp.</li>
+    </ol>
+    <p style="margin:14px 0 0"><a class="btn" id="abrirPanel" href="https://df-montaje.vercel.app/" target="_blank" rel="noopener">Abrir el editor DF Montaje ↗</a></p>
+  </section>
+
+  <section class="caja" id="claveCaja" hidden>
+    <h2>Clave de la mesa</h2>
+    <form id="claveForm"><input id="clave" type="password" placeholder="Clave de la mesa" aria-label="Clave de la mesa"><button class="btn pri" type="submit">Guardar</button></form>
+  </section>
+</main>
+<div id="aviso" role="status"></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function aviso(t){ const a = $('aviso'); a.textContent = t; a.classList.add('on'); clearTimeout(aviso.h); aviso.h = setTimeout(() => a.classList.remove('on'), 2200); }
+function clave(){ try { return localStorage.getItem('df_mesa_token') || ''; } catch(e){ return ''; } }
+async function api(q, opt){
+  const r = await fetch('/api/montaje' + (q || ''), Object.assign({ headers: { 'Content-Type': 'application/json', 'x-mesa-token': clave() } }, opt || {}));
+  const d = await r.json().catch(() => ({}));
+  if (r.status === 401) { $('claveCaja').hidden = false; }
+  if (!r.ok) throw new Error(d.error || 'Error ' + r.status);
+  return d;
+}
+function nombreLindo(n){
+  const m = n.replace(/\.mp4$/, '').split('-');
+  const red = { Instagram:'Instagram', twitter:'X', Twitter:'X', youtube:'YouTube', Youtube:'YouTube', TikTok:'TikTok', facebook:'Facebook' }[m[0]] || m[0];
+  const f = m[1] && /^\d{8}$/.test(m[1]) ? `${m[1].slice(6)}/${m[1].slice(4,6)}/${m[1].slice(0,4)}` : '';
+  return `${red}${f ? ' · ' + f : ''}`;
+}
+async function listar(){
+  const ul = $('lista');
+  try {
+    const d = await api();
+    const enCurso = d.corridas.some(c => c.estado !== 'completed');
+    let h = enCurso ? '<li class="curso"><span class="n">Bajando…</span><small>un par de minutos</small></li>' : '';
+    if (!enCurso && d.corridas[0] && d.corridas[0].resultado === 'failure')
+      h += '<li class="error"><span class="n">El último no se pudo bajar</span><small>¿post privado o que pide login?</small></li>';
+    h += d.videos.map(v => `<li><span class="n" title="${esc(v.nombre)}">${esc(nombreLindo(v.nombre))}</span><small>${v.mb} MB</small><button class="btn chico" data-id="${v.id}">Abrir</button></li>`).join('');
+    ul.innerHTML = h || '<li class="vacio">Todavía no bajaste videos.</li>';
+    clearTimeout(listar.h); if (enCurso) listar.h = setTimeout(listar, 15000);
+  } catch(e){ ul.innerHTML = `<li class="error"><span class="n">${esc(e.message)}</span></li>`; }
+}
+$('form').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  try { await api('', { method: 'POST', body: JSON.stringify({ url: $('url').value.trim() }) }); $('url').value = ''; aviso('Listo, ya lo está bajando'); setTimeout(listar, 4000); }
+  catch(e){ aviso(e.message); }
+});
+$('lista').addEventListener('click', async ev => {
+  const b = ev.target.closest('[data-id]'); if (!b) return;
+  try { const d = await api('?id=' + b.dataset.id); window.open(d.link, '_blank'); } catch(e){ aviso(e.message); }
+});
+$('claveForm').addEventListener('submit', ev => { ev.preventDefault(); try { localStorage.setItem('df_mesa_token', $('clave').value); } catch(e){} $('claveCaja').hidden = true; listar(); });
+// Desde la Mesa se puede abrir montaje.html?url=LINK para mandar un video directo
+const pedido = new URLSearchParams(location.search).get('url');
+if (pedido) $('url').value = pedido;
+listar();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
