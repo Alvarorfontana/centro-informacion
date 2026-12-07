@@ -1,7 +1,66 @@
 {
- "generado": "2026-12-07T08:01:17+00:00",
+ "generado": "2026-12-07T19:02:23+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "La industria textil cayó 18,6% en un año con récord de importaciones",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-07T03:27+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "La industria textil cayó 18,6% en un año con récord de importaciones",
+     "url": "https://www.diarionorte.com/337904-la-industria-textil-cayo-186-en-un-ano-con-record-de-importaciones",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-07T03:27:41+00:00"
+    },
+    {
+     "titulo": "Industria textil cayó 18,6% mientras la importación de indumentaria alcanza un récord",
+     "url": "https://www.unoentrerios.com.ar/economia/industria-textil-cayo-186-mientras-la-importacion-indumentaria-alcanza-un-record-n10296253.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-07T15:45:28+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "A partir de enero los senadores cobrarán $13 millones",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-07T03:27+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "A partir de enero los senadores cobrarán $13 millones",
+     "url": "https://www.diarionorte.com/337906-a-partir-de-enero-los-senadores-cobraran-13-millones",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-07T03:27:41+00:00"
+    },
+    {
+     "titulo": "Los senadores cobrarán cerca de $13 millones desde enero",
+     "url": "https://www.unoentrerios.com.ar/el-pais/los-senadores-cobraran-cerca-13-millones-enero-n10296207.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-07T13:07:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "La CGT respaldó el informe de pobreza de la UCA y fustigó al Gobierno",
    "region": "patagonia",
@@ -28,93 +87,7 @@
      "titulo": "La CGT respaldó el informe de pobreza de la UCA",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWtDTHkzVlh3NzBDTnpvNUVLd281c1ItUUMzYXFVcE5aTjFfdzBjbkE0d3BxREc0amJsaWpjYWVwaHhxYld1RDFZNmdDUmJIS2dPT1h1dHp1TEJBYlppU2NyQ0FIM1pOR0V2ODBFSEpfREp0aERZVTlvWkVKc0tSZQ?oc=5",
      "medio": "El Sureño (Tierra del Fuego)",
-     "fecha": "2026-12-07T03:00:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "bolsillo"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-06T16:47+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-     "url": "https://www.unoentrerios.com.ar/el-pais/las-ventas-minoristas-pyme-bajaron-12-interanual-noviembre-n10296103.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-06T16:47:00+00:00"
-    },
-    {
-     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-     "url": "https://www.diarionorte.com/337900-las-ventas-minoristas-pyme-bajaron-12-interanual-en-noviembre",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T23:30:59+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
-   "region": "cuyo",
-   "tema": "General",
-   "ejes": [
-    "brasil",
-    "mercosur"
-   ],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-06T10:10+00:00",
-   "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTI4RXlENEZVaFdobnNmaGotR1ZDSmw0ZWZNWHduWW1pZWtpdWlUOVZGNTJpSzQ5SnJpVGg0SkhfbXRFNzFLbDdudlVyVVc3OVNfdlBoajlUZXhhdW9ZSzZRb2RpbEtsTndacWRScFBtOWV6cndKNFExemp2NV82RnVWb1I1Rm9UaXlnSEtuT2xMNlNKMWRiOWdSU282bVh1YmlwalZJbDJxZGJvMEpvMmgwNUxmNnkzM2Zn?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-06T10:10:38+00:00"
-    },
-    {
-     "titulo": "Brasil: Lula fue operado de cáncer de piel y sus párpados",
-     "url": "https://www.ellitoral.com.ar/internacional/2026-12-6-11-40-0-brasil-lula-fue-operado-de-cancer-de-piel-y-sus-parpados",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-06T14:40:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-06T17:55+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Mno4VzBOV0hMcnA2ZFZtemRQdXhjQmpLUVd6ck00Q193Y1lnVnF2Uk1QSGdDTG14V3ZVcjZOSVBvTHRYVjBiQklITENwOUd0OFE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-06T17:55:39+00:00"
-    },
-    {
-     "titulo": "Variada agenda de actividades recreativas con entrada libre y gratuita",
-     "url": "https://www.diarionorte.com/337892-variada-agenda-de-actividades-recreativas-con-entrada-libre-y-gratuita",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T22:27:18+00:00"
+     "fecha": "2026-12-07T03:18:38+00:00"
     }
    ],
    "avisado": false
@@ -130,14 +103,68 @@
    "medio": "El Litoral (Corrientes)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 28.6
-  },
-  {
-   "medio": "La Arena (La Pampa)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 19.0
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "La industria textil cayó 18,6% en un año con récord de importaciones",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-07T03:27+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "La industria textil cayó 18,6% en un año con récord de importaciones",
+     "url": "https://www.diarionorte.com/337904-la-industria-textil-cayo-186-en-un-ano-con-record-de-importaciones",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-07T03:27:41+00:00"
+    },
+    {
+     "titulo": "Industria textil cayó 18,6% mientras la importación de indumentaria alcanza un récord",
+     "url": "https://www.unoentrerios.com.ar/economia/industria-textil-cayo-186-mientras-la-importacion-indumentaria-alcanza-un-record-n10296253.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-07T15:45:28+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "A partir de enero los senadores cobrarán $13 millones",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-07T03:27+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "A partir de enero los senadores cobrarán $13 millones",
+     "url": "https://www.diarionorte.com/337906-a-partir-de-enero-los-senadores-cobraran-13-millones",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-07T03:27:41+00:00"
+    },
+    {
+     "titulo": "Los senadores cobrarán cerca de $13 millones desde enero",
+     "url": "https://www.unoentrerios.com.ar/el-pais/los-senadores-cobraran-cerca-13-millones-enero-n10296207.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-07T13:07:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "La CGT respaldó el informe de pobreza de la UCA y fustigó al Gobierno",
    "region": "patagonia",
@@ -164,7 +191,7 @@
      "titulo": "La CGT respaldó el informe de pobreza de la UCA",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWtDTHkzVlh3NzBDTnpvNUVLd281c1ItUUMzYXFVcE5aTjFfdzBjbkE0d3BxREc0amJsaWpjYWVwaHhxYld1RDFZNmdDUmJIS2dPT1h1dHp1TEJBYlppU2NyQ0FIM1pOR0V2ODBFSEpfREp0aERZVTlvWkVKc0tSZQ?oc=5",
      "medio": "El Sureño (Tierra del Fuego)",
-     "fecha": "2026-12-07T03:00:03+00:00"
+     "fecha": "2026-12-07T03:18:38+00:00"
     }
    ],
    "avisado": false
@@ -587,101 +614,6 @@
      "url": "https://www.infoban.com.ar/04/12/2026/vicente-lopez-desarticularon-dos-bandas-de-falsos-recolectores-de-basura-que-estafaban-a-los-vecinos/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-04T19:54:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-04T18:44+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-04T18:44:00+00:00"
-    },
-    {
-     "titulo": "Sebastián Galmarini visitó un emprendimiento familiar de Villa Adelina",
-     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T20:03:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
-   "region": "patagonia",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-04T11:54+00:00",
-   "medios_regionales": [
-    "La Arena (La Pampa)",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Cómo funcionarán los servicios durante el fin de semana largo",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0lWVVc5a29WdGxWRnJLZFN2QUg3VDhnS3ZfQUZtSGRtaXdkeUVZSGhOY25wQzNzcWxaakVITmdRdHBNMWM1TTdSWmI0U3B2Z25JQ3JYLWhKanZfZVpEcHBVc0RVYjFaT3NuQTcxS29LMEZrb0NoMG9oN3lNZTBkT3VnUkplNmpOVDBUVVdIR1g4UU53UjlJYUhVcmVyZktJQVZnTlBRNTUtbzBmTWc?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-04T11:54:11+00:00"
-    },
-    {
-     "titulo": "Cómo funcionarán los servicios de San Isidro el 7 y 8 de diciembre?",
-     "url": "https://www.infoban.com.ar/04/12/2026/como-funcionaran-los-servicios-de-san-isidro-el-7-y-8-de-diciembre/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T20:33:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Infobae",
-    "url": "https://www.infobae.com/sociedad/2026/12/05/como-funcionaran-el-transporte-y-los-servicios-publicos-durante-el-feriado-del-8-de-diciembre-en-el-amba/",
-    "fecha": "2026-12-05T06:52+00:00",
-    "horas_despues": 19.0
-   }
-  },
-  {
-   "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-04T11:51+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre: 180 estudiantes completaron sus prácticas profesionales en dependencias municipales",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/tigre-180-estudiantes-completaron-sus-practicas-profesionales-en-dependencias-municipales/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-04T11:51:59+00:00"
-    },
-    {
-     "titulo": "Estudiantes de Tigre finalizaron prácticas profesionales en el municipio",
-     "url": "https://www.infoban.com.ar/04/12/2026/estudiantes-de-tigre-finalizaron-practicas-profesionales-en-el-municipio/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-04T13:05:22+00:00"
     }
    ],
    "avisado": false
