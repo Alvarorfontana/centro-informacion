@@ -1,53 +1,6 @@
 {
- "generado": "2026-12-07T03:29:36+00:00",
+ "generado": "2026-12-07T08:01:17+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "River goleó a Independiente y se metió en la final",
-   "n_medios": 5,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "desde": "2026-12-07T01:31:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "River se metió en la final con el mensaje que le faltó todo el año: esta vez va en serio",
-     "url": "https://www.lanacion.com.ar/deportes/futbol/river-se-metio-en-la-final-con-el-mensaje-que-le-falto-todo-el-ano-esta-vez-va-en-serio-nid06122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-07T01:24:26+00:00"
-    },
-    {
-     "titulo": "Con un Correa excepcional, River apabulló a Independiente y se instaló en la final",
-     "url": "https://www.unoentrerios.com.ar/ovacion/con-un-correa-excepcional-river-apabullo-independiente-y-se-instalo-la-final-n10296158.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-07T00:41:00+00:00"
-    },
-    {
-     "titulo": "River goleó 6-1 a Independiente: dónde queda entre las mayores victorias del Millonario en el clásico",
-     "url": "https://www.perfil.com/deportes/river-goleo-6-1-a-independiente-donde-queda-entre-las-mayores-victorias-del-millonario-en-el-clasico-aSQqb2Y79Gev",
-     "medio": "Perfil",
-     "fecha": "2026-12-07T00:11:40+00:00"
-    },
-    {
-     "titulo": "River pasó por arriba a Independiente con un Correa iluminado",
-     "url": "https://www.pagina12.com.ar/2026/12/07/river-paso-por-arriba-a-independiente-con-un-correa-iluminado/",
-     "medio": "Página/12",
-     "fecha": "2026-12-07T00:07:49+00:00"
-    },
-    {
-     "titulo": "River goleó a Independiente y se metió en la final",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-20-51-0-river-goleo-a-independiente-y-se-metio-en-la-final",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-06T23:51:00+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
