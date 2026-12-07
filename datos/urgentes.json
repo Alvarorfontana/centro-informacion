@@ -1,43 +1,144 @@
 {
- "generado": "2026-12-07T19:02:23+00:00",
+ "generado": "2026-12-07T22:10:57+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Argentina perdió contra España por penales y quedó eliminada del Mundial Sub 17",
+   "titulo": "Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno",
+   "n_medios": 5,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "España",
+    "Francia",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-07T22:10:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Trump amenaza con retirar tropas y recortar ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+     "url": "https://es.euronews.com/2026/12/07/trump-amenaza-retirar-tropas-recortar-ayuda-ucrania-democratas-fuerzan-cierre-gobierno",
+     "medio": "Euronews Español",
+     "fecha": "2026-12-07T21:17:59+00:00"
+    },
+    {
+     "titulo": "Trump amenaza con reducción de tropas y de ayuda a Ucrania",
+     "url": "https://www.dw.com/es/trump-amenaza-con-reducción-de-tropas-y-de-ayuda-a-ucrania/a-80163365?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-07T20:50:00+00:00"
+    },
+    {
+     "titulo": "Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno",
+     "url": "https://www.clarin.com/estados-unidos/trump-amenaza-con-reduccion-de-tropas-y-de-ayuda-a-ucrania-si-hay-cierre-del-gobierno_0_0LAA0FBkOq.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-07T20:10:17+00:00"
+    },
+    {
+     "titulo": "Trump advierte que un cierre del Gobierno de EEUU podría detener ayuda a Ucrania",
+     "url": "https://noticiaslatam.lat/20261207/trump-advierte-que-un-cierre-del-gobierno-de-eeuu-podria-detener-ayuda-a-ucrania-1176188144.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-12-07T20:00:00+00:00"
+    },
+    {
+     "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+     "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-07T18:56:31+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Luis Miguel anunció sus fechas en Argentina y regresará a Vélez",
+   "n_medios": 6,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "latinoamerica"
+   ],
+   "desde": "2026-12-07T22:10:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Luis Miguel volverá a Argentina en 2027 con su nueva gira mundial: dónde, cuándo será y cómo conseguir las entradas",
+     "url": "https://www.perfil.com/entretenimiento/luis-miguel-volvera-a-argentina-en-2027-con-su-nueva-gira-mundial-donde-cuando-sera-y-como-conseguir-las-entradas-abSdT5w7cY7n",
+     "medio": "Perfil",
+     "fecha": "2026-12-07T21:24:32+00:00"
+    },
+    {
+     "titulo": "Luis Miguel anunció sus próximos shows en la Argentina",
+     "url": "https://www.pagina12.com.ar/2026/12/07/luis-miguel-anuncio-sus-proximos-shows-en-la-argentina/",
+     "medio": "Página/12",
+     "fecha": "2026-12-07T20:58:09+00:00"
+    },
+    {
+     "titulo": "Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo conseguir las entradas",
+     "url": "https://www.lanacion.com.ar/espectaculos/personajes/luis-miguel-regresa-a-la-argentina-con-su-nuevo-tour-cuando-y-donde-seran-sus-shows-y-como-conseguir-nid07122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-07T20:57:41+00:00"
+    },
+    {
+     "titulo": "Luis Miguel anunció sus fechas en Argentina y regresará a Vélez",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-7-17-43-0-luis-miguel-anuncio-sus-fechas-en-argentina-y-regresara-a-velez",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-07T20:43:00+00:00"
+    },
+    {
+     "titulo": "Luis Miguel vuelve a la Argentina: ¿cómo conseguir las entradas?",
+     "url": "https://www.clarin.com/espectaculos/luis-miguel-vuelve-argentina-conseguir-entradas_0_AvhSBdjRz3.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-07T20:29:53+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Ciudadela: una banda de falsos gendarmes intentó asaltar una fábrica de sahumerios",
    "n_medios": 4,
    "paises": [
     "Argentina"
    ],
    "region": null,
    "tema": "General",
-   "ejes": [],
-   "desde": "2026-12-07T19:02:23+00:00",
+   "ejes": [
+    "industria"
+   ],
+   "desde": "2026-12-07T22:10:57+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "El Sub 17 argentino perdió ante España tras los penales y quedó eliminado del Mundial de la categoría",
-     "url": "https://www.lanacion.com.ar/deportes/futbol/la-seleccion-sub-17-de-argentina-vs-espana-en-el-mundial-de-qatar-en-vivo-nid07122026/",
+     "titulo": "Ciudadela: encontraron los vehículos usados en el intento de robo a una fábrica por falsos gendarmes",
+     "url": "https://noticiasargentinas.com/sociedad/ciudadela--encontraron-los-vehiculos-usados-en-el-intento-de-robo-a-una-fabrica-por-falsos-gendarmes_a6b172676c216abdc0cf35eb2",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-07T21:36:59+00:00"
+    },
+    {
+     "titulo": "Ciudadela: una banda de falsos gendarmes intentó asaltar una fábrica de sahumerios",
+     "url": "https://www.zonanortediario.com.ar/07/12/2026/ciudadela-una-banda-de-falsos-gendarmes-intento-asaltar-una-fabrica-de-sahumerios/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-07T21:23:54+00:00"
+    },
+    {
+     "titulo": "Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fábrica en Ciudadela",
+     "url": "https://www.lanacion.com.ar/seguridad/una-banda-disfrazada-de-gendarmes-y-agentes-de-arca-orquesto-un-golpe-comando-contra-una-fabrica-en-nid07122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-07T18:48:15+00:00"
+     "fecha": "2026-12-07T20:54:17+00:00"
     },
     {
-     "titulo": "Los puntajes de Argentina ante España: los puntos altos en la eliminación del Mundial sub 17",
-     "url": "https://www.perfil.com/deportes/los-puntajes-de-argentina-ante-espana-los-puntos-altos-en-la-eliminacion-del-mundial-sub-17-a3nBa3e2eEXM",
-     "medio": "Perfil",
-     "fecha": "2026-12-07T18:40:23+00:00"
-    },
-    {
-     "titulo": "La Selección Argentina cayó por penales ante España y quedó eliminada del Mundial Sub 17",
-     "url": "https://www.rionegro.com.ar/deportes/la-seleccion-argentina-cayo-por-penales-ante-espana-y-quedo-eliminada-del-mundial-sub-17-4828953/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-07T18:07:32+00:00"
-    },
-    {
-     "titulo": "Argentina perdió contra España por penales y quedó eliminada del Mundial Sub 17",
-     "url": "https://www.lagaceta.com.ar/nota/1166022/deportes/argentina-perdio-contra-espana-penales-quedo-eliminada-mundial-sub-17.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-07T15:26:00+00:00"
+     "titulo": "Vestidos de gendarmes y agentes de ARCA intentaron asaltar una fábrica de sahumerios en Ciudadela",
+     "url": "https://www.infoban.com.ar/07/12/2026/vestidos-de-gendarmes-y-agentes-de-arca-intentaron-asaltar-una-fabrica-de-sahumerios-en-ciudadela/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-07T18:55:21+00:00"
     }
    ]
   }
