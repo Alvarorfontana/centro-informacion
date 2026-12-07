@@ -1,7 +1,36 @@
 {
- "generado": "2026-12-06T19:16:30+00:00",
+ "generado": "2026-12-07T01:31:11+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [
+    "bolsillo"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-06T16:47+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+     "url": "https://www.unoentrerios.com.ar/el-pais/las-ventas-minoristas-pyme-bajaron-12-interanual-noviembre-n10296103.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-06T16:47:00+00:00"
+    },
+    {
+     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+     "url": "https://www.diarionorte.com/337900-las-ventas-minoristas-pyme-bajaron-12-interanual-en-noviembre",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T23:30:59+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
    "region": "cuyo",
@@ -33,6 +62,33 @@
    "avisado": false
   },
   {
+   "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-06T17:55+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Mno4VzBOV0hMcnA2ZFZtemRQdXhjQmpLUVd6ck00Q193Y1lnVnF2Uk1QSGdDTG14V3ZVcjZOSVBvTHRYVjBiQklITENwOUd0OFE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-06T17:55:39+00:00"
+    },
+    {
+     "titulo": "Variada agenda de actividades recreativas con entrada libre y gratuita",
+     "url": "https://www.diarionorte.com/337892-variada-agenda-de-actividades-recreativas-con-entrada-libre-y-gratuita",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T22:27:18+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
    "region": "buenos-aires",
    "tema": "Energía",
@@ -55,33 +111,6 @@
      "url": "https://www.infoban.com.ar/06/12/2026/megaoperativo-en-malvinas-argentinas-secuestraron-drogas-y-derribaron-un-bunker-narco/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-06T13:46:43+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Franco Colapinto largará 13° en la última carrera del año",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-06T00:58+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Franco Colapinto largará 13° en la última carrera del año",
-     "url": "https://www.diarionorte.com/337867-franco-colapinto-largara-13-en-la-ultima-carrera-del-ano",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T00:58:56+00:00"
-    },
-    {
-     "titulo": "Gp de Abu Dhabi: Colapinto cerró la última carrera del año sin sumar puntos",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-12-55-0-gp-de-abu-dhabi-colapinto-cerro-la-ultima-carrera-del-ano-sin-sumar-puntos",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-06T15:55:00+00:00"
     }
    ],
    "avisado": false
@@ -110,6 +139,62 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-06T17:55+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Mno4VzBOV0hMcnA2ZFZtemRQdXhjQmpLUVd6ck00Q193Y1lnVnF2Uk1QSGdDTG14V3ZVcjZOSVBvTHRYVjBiQklITENwOUd0OFE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-06T17:55:39+00:00"
+    },
+    {
+     "titulo": "Variada agenda de actividades recreativas con entrada libre y gratuita",
+     "url": "https://www.diarionorte.com/337892-variada-agenda-de-actividades-recreativas-con-entrada-libre-y-gratuita",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T22:27:18+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [
+    "bolsillo"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-06T16:47+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+     "url": "https://www.unoentrerios.com.ar/el-pais/las-ventas-minoristas-pyme-bajaron-12-interanual-noviembre-n10296103.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-06T16:47:00+00:00"
+    },
+    {
+     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
+     "url": "https://www.diarionorte.com/337900-las-ventas-minoristas-pyme-bajaron-12-interanual-en-noviembre",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T23:30:59+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
    "region": "buenos-aires",
@@ -608,35 +693,6 @@
     "fecha": "2026-12-04T10:50+00:00",
     "horas_despues": 9.1
    }
-  },
-  {
-   "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-03T20:46+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-     "url": "https://www.diarionorte.com/337749-entregaron-diplomas-a-136-egresados-de-las-carreras-que-se-dictan-en-la-extension-aulica",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-03T20:46:18+00:00"
-    },
-    {
-     "titulo": "Entregaron diplomas a 136 egresados de las carreras que se dictan en la extensión áulica",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1REZndNUmJFajM3NWxZaXEyXy1tcEQzM25VdUMyUkJSWmotLXRzaWVpWnN0U0pnWjZneXNjQldiVjNuTEFMME1MMGkwZUQ3cnF0S2xVTkE0YUxFMWV0Q2NkS0RUcEc3TWxTQTN2Rm42SzhvZFhBcFNHanU1WGt1c3hDXzFxVGV6RDNPbWNGdEdpQnN5ZFl2RzRNU0lxSTNlR1NpdXVFNWJhZENGNENDQ3U0VDdfS2FKcXlPNEl4YjQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-03T20:49:27+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }

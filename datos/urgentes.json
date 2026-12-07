@@ -1,54 +1,176 @@
 {
- "generado": "2026-12-06T19:16:30+00:00",
+ "generado": "2026-12-07T01:31:11+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Milei redobló las críticas contra Lula da Silva: lo acusó de perjudicar al Mercosur y apuntó contra su vínculo con Irán",
+   "titulo": "Quién es Gadi Eisenkot, el opositor de Netanyahu que reunió las mayorías para ser gobierno en Israel",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "Francia",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-12-07T01:31:11+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Israel: Eisenkot informó al presidente Herzog que logró un acuerdo para la formación de gobierno",
+     "url": "https://www.france24.com/es/video/20261207-israel-eisenkot-inform%C3%B3-al-presidente-herzog-que-logr%C3%B3-un-acuerdo-para-la-formaci%C3%B3n-de-gobierno",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-07T00:36:40+00:00"
+    },
+    {
+     "titulo": "Quién es Gadi Eisenkot, el opositor de Netanyahu que reunió las mayorías para ser gobierno en Israel",
+     "url": "https://www.pagina12.com.ar/2026/12/06/quien-es-gadi-eisenkot-el-opositor-de-netanyahu-que-reunio-las-mayorias-para-ser-gobierno-en-israel/",
+     "medio": "Página/12",
+     "fecha": "2026-12-06T23:24:21+00:00"
+    },
+    {
+     "titulo": "\"El mayor fraude en la historia de Israel\": Netanyahu descalifica formación de gobierno de Eisenkot",
+     "url": "https://noticiaslatam.lat/20261206/el-mayor-fraude-en-la-historia-de-israel-netanyahu-descalifica-formacion-de-gobierno-de-eisenkot-1176178611.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-12-06T22:35:00+00:00"
+    },
+    {
+     "titulo": "Gadi Eisenkot logró los apoyos parlamentarios y pone fin a la era de Benjamin Netanyahu en Israel",
+     "url": "https://www.ambito.com/mundo/israel-eisenkot-tiene-la-medianoche-intentar-desplazar-netanyahu-del-poder-n6353077",
+     "medio": "Ámbito",
+     "fecha": "2026-12-06T22:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
+   "n_medios": 4,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "Francia"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional"
+   ],
+   "desde": "2026-12-07T01:31:11+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Eisenkot al anunciar un pacto para formar gobierno: es hora de \"cambiar el rumbo\"",
+     "url": "https://www.france24.com/es/medio-oriente/20261207-eisenkot-al-anunciar-un-pacto-para-formar-gobierno-es-hora-de-cambiar-el-rumbo",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-07T01:08:21+00:00"
+    },
+    {
+     "titulo": "Eisenkot anunció un nuevo Gobierno y busca desplazar a Netanyahu",
+     "url": "https://www.diarionorte.com/337898-eisenkot-anuncio-un-nuevo-gobierno-y-busca-desplazar-a-netanyahu",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-06T22:55:45+00:00"
+    },
+    {
+     "titulo": "Indignación de Netanyahu tras el acuerdo de Eisenkot para formar gobierno: \"Gobierno de la catástrofe\"",
+     "url": "https://www.perfil.com/internacional/indignacion-de-netanyahu-tras-el-acuerdo-de-eisenkot-para-formar-gobierno-gobierno-de-la-catastrofe-a3AI97z4pkvr",
+     "medio": "Perfil",
+     "fecha": "2026-12-06T22:18:33+00:00"
+    },
+    {
+     "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
+     "url": "https://www.dw.com/es/eisenkot-anuncia-que-formará-un-gobierno-de-emergencia-en-minoría/a-80154177?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-06T22:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "River goleó a Independiente y se metió en la final",
    "n_medios": 5,
    "paises": [
     "Argentina"
    ],
    "region": null,
-   "tema": "Política",
+   "tema": "General",
    "ejes": [
-    "brasil",
-    "internacional",
-    "mercosur",
     "politica"
    ],
-   "desde": "2026-12-06T19:01:56+00:00",
+   "desde": "2026-12-07T01:31:11+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "«Política proteccionista»: Javier Milei redobló sus críticas a Lula Da Silva por el Mercosur y su reunión con Irán",
-     "url": "https://www.rionegro.com.ar/politica/politica-proteccionista-javier-milei-redoblo-sus-criticas-a-lula-da-silva-por-el-mercosur-y-su-reunion-con-iran-4827987/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-06T18:31:01+00:00"
-    },
-    {
-     "titulo": "Milei apuntó contra Lula por sus vínculos con Irán: \"Se abrazó con los que nos pusieron dos bombas\"",
-     "url": "https://www.perfil.com/internacional/milei-apunto-contra-lula-por-sus-vinculos-con-iran-se-abrazo-con-los-que-nos-pusieron-dos-bombas-aqazo6i8kpP0",
-     "medio": "Perfil",
-     "fecha": "2026-12-06T18:25:58+00:00"
-    },
-    {
-     "titulo": "Milei redobló las críticas contra Lula da Silva: lo acusó de perjudicar al Mercosur y apuntó contra su vínculo con Irán",
-     "url": "https://www.cronista.com/economia-politica/milei-redoblo-las-criticas-contra-lula-da-silva-lo-acuso-de-perjudicar-al-mercosur-y-apunto-contra-su-vinculo-con-iran/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-06T17:42:52+00:00"
-    },
-    {
-     "titulo": "Javier Milei escala las críticas contra Lula da Silva y tensa aún más la relación con Brasil por el futuro del Mercosur",
-     "url": "https://www.ambito.com/politica/javier-milei-escala-las-criticas-lula-da-silva-y-tensa-aun-mas-la-relacion-brasil-el-futuro-del-mercosur-n6353094",
-     "medio": "Ámbito",
-     "fecha": "2026-12-06T17:06:00+00:00"
-    },
-    {
-     "titulo": "Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con el presidente de Irán",
-     "url": "https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/",
+     "titulo": "River se metió en la final con el mensaje que le faltó todo el año: esta vez va en serio",
+     "url": "https://www.lanacion.com.ar/deportes/futbol/river-se-metio-en-la-final-con-el-mensaje-que-le-falto-todo-el-ano-esta-vez-va-en-serio-nid06122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-06T16:57:56+00:00"
+     "fecha": "2026-12-07T01:24:26+00:00"
+    },
+    {
+     "titulo": "Con un Correa excepcional, River apabulló a Independiente y se instaló en la final",
+     "url": "https://www.unoentrerios.com.ar/ovacion/con-un-correa-excepcional-river-apabullo-independiente-y-se-instalo-la-final-n10296158.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-07T00:41:00+00:00"
+    },
+    {
+     "titulo": "River goleó 6-1 a Independiente: dónde queda entre las mayores victorias del Millonario en el clásico",
+     "url": "https://www.perfil.com/deportes/river-goleo-6-1-a-independiente-donde-queda-entre-las-mayores-victorias-del-millonario-en-el-clasico-aSQqb2Y79Gev",
+     "medio": "Perfil",
+     "fecha": "2026-12-07T00:11:40+00:00"
+    },
+    {
+     "titulo": "River pasó por arriba a Independiente con un Correa iluminado",
+     "url": "https://www.pagina12.com.ar/2026/12/07/river-paso-por-arriba-a-independiente-con-un-correa-iluminado/",
+     "medio": "Página/12",
+     "fecha": "2026-12-07T00:07:49+00:00"
+    },
+    {
+     "titulo": "River goleó a Independiente y se metió en la final",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-20-51-0-river-goleo-a-independiente-y-se-metio-en-la-final",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-06T23:51:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Alerta amarilla por tormentas fuertes, granizo y ráfagas de hasta 90 km/h en el AMBA y cinco provincias",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Energía",
+   "ejes": [
+    "local"
+   ],
+   "desde": "2026-12-07T01:31:11+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Hay alerta naranja y amarilla por tormentas para este lunes 7 de diciembre: las provincias afectadas",
+     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-07T00:18:18+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas fuertes, granizo y ráfagas de hasta 90 km/h en el AMBA y cinco provincias",
+     "url": "https://www.perfil.com/clima/alerta-amarilla-por-tormentas-hoy-que-zonas-de-buenos-aires-estan-en-riesgo-a50-bgd-aZIjo6N5J1x9",
+     "medio": "Perfil",
+     "fecha": "2026-12-06T23:41:57+00:00"
+    },
+    {
+     "titulo": "Una fuerte tormenta azotó la Costa Atlántica con ráfagas y granizo en Necochea y Pinamar",
+     "url": "https://noticiasargentinas.com/sociedad/una-fuerte-tormenta-azoto-la-costa-atlantica-con-rafagas-y-granizo-en-necochea-y-pinamar_a6b15e8975586ca2e46fc8dda",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-06T23:02:41+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas y calor extremo: cuáles son las provincias afectadas este domingo y cómo seguirá el clima en el AMBA",
+     "url": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-calor-extremo-cuales-son-las-provincias-afectadas-este-domingo-y-como-seguira-el-clima-el-amba-n6353035",
+     "medio": "Ámbito",
+     "fecha": "2026-12-06T21:38:00+00:00"
     }
    ]
   }
