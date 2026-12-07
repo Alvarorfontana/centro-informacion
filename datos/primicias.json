@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:10:57+00:00",
+ "generado": "2026-12-07T23:21:41+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -130,11 +130,6 @@
    "medio": "Formosa (prensa local)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 24.3
-  },
-  {
-   "medio": "El Litoral (Corrientes)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 28.6
   }
  ],
  "seguimiento": [
@@ -671,45 +666,6 @@
     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/",
     "fecha": "2026-12-06T03:20+00:00",
     "horas_despues": 24.3
-   }
-  },
-  {
-   "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-04T22:43+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Rige alerta amarilla por tormentas fuertes para este fin de semana en Corrientes",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-4-19-43-0-rige-alerta-amarilla-por-tormentas-fuertes-para-este-fin-de-semana-en-corrientes",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-04T22:43:00+00:00"
-    },
-    {
-     "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjJSeVpRcTdoZlJEZC01VF91V0RYdklUQ2U5cDkyMmJ0RXZMS1ZIRVVKeG9EZXNxNTRjMjkxR1BncVkxUDJ2cW9RcUdCMGQxWFZQSTNMcUx3RTBXMzNmLUx4V2JFWTdhYzFhUEoyNlc5bEZrYm55TUhpRDlaRzRtbm1UU3NJQkZrSlltWDAwclNPRGU3N3RZcHJUVmR5V0dFWmhRYlJobFNJdmRwUzBtTnBESjdlZW9xVTFMcm1FNE1LeE5qemNpZDJNSXAwR2RPMEZzeFhKWdIB6wFBVV95cUxQR09Va1FIQ013UC1LWEtza3kydjJRMFFDc0FkUmlSOTU1d29PV1VKOGZiOHZTUWdRVno2bldYSm1ZRE02aUhyMDVCT19yX2kwSHlLbjRKNWxPU0NPS3BiV05XTERqSmdZRVJWMTZSRm5PY2VzV1F0STB0RkZmQTgyUjl3alRRUGxIdHg5b3EzRF9BcDhsYnJ0UU5HckVpVVB0aC1PY252UW5nZVFqSlQ4b1g0N0taTlFBQU8yU2toT3ZHSFlhYUsyenY2TTdCemo2dHgxOVJSbW1ZZ0RQNnpvcG0yNkdlWmg5QlJN?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T03:00:57+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas fuertes este sábado en gran parte de la provincia",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFhYNXVGelk1TERnbVJaZ3B4cldNM3RtUlgzNG5SdERyckFLa2hOaWFrX1ZmeXprM2o4NjVsVkJMQTIyQ2oyMENBc19ST25aRzViWVNaSXQwLWVXX0cxVDZ6TnNxNFFFLVd6VkFtNDRfY2F4MEZpcTFIclRkNlNNenNqTTdLQmdWa3lkWXZUUXZta0pqcWgtbmNHYzNvZVNrSVNXb0FKWHNyZHRvLWhOdEI3amlRZnlndlN0ZzI1TnAzNFdM?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T16:05:58+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/",
-    "fecha": "2026-12-06T03:20+00:00",
-    "horas_despues": 28.6
    }
   }
  ]

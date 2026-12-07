@@ -1,15 +1,14 @@
 {
- "generado": "2026-12-07T22:10:57+00:00",
+ "generado": "2026-12-07T23:21:41+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno",
-   "n_medios": 5,
+   "n_medios": 4,
    "paises": [
     "Alemania",
     "Argentina",
-    "España",
     "Francia",
     "Rusia"
    ],
@@ -46,12 +45,6 @@
      "url": "https://noticiaslatam.lat/20261207/trump-advierte-que-un-cierre-del-gobierno-de-eeuu-podria-detener-ayuda-a-ucrania-1176188144.html",
      "medio": "Sputnik Mundo",
      "fecha": "2026-12-07T20:00:00+00:00"
-    },
-    {
-     "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
-     "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-07T18:56:31+00:00"
     }
    ]
   },
@@ -99,46 +92,6 @@
      "url": "https://www.clarin.com/espectaculos/luis-miguel-vuelve-argentina-conseguir-entradas_0_AvhSBdjRz3.html",
      "medio": "Clarín",
      "fecha": "2026-12-07T20:29:53+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Ciudadela: una banda de falsos gendarmes intentó asaltar una fábrica de sahumerios",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "industria"
-   ],
-   "desde": "2026-12-07T22:10:57+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Ciudadela: encontraron los vehículos usados en el intento de robo a una fábrica por falsos gendarmes",
-     "url": "https://noticiasargentinas.com/sociedad/ciudadela--encontraron-los-vehiculos-usados-en-el-intento-de-robo-a-una-fabrica-por-falsos-gendarmes_a6b172676c216abdc0cf35eb2",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-07T21:36:59+00:00"
-    },
-    {
-     "titulo": "Ciudadela: una banda de falsos gendarmes intentó asaltar una fábrica de sahumerios",
-     "url": "https://www.zonanortediario.com.ar/07/12/2026/ciudadela-una-banda-de-falsos-gendarmes-intento-asaltar-una-fabrica-de-sahumerios/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-07T21:23:54+00:00"
-    },
-    {
-     "titulo": "Una banda disfrazada de gendarmes y agentes de ARCA orquestó un golpe comando contra una fábrica en Ciudadela",
-     "url": "https://www.lanacion.com.ar/seguridad/una-banda-disfrazada-de-gendarmes-y-agentes-de-arca-orquesto-un-golpe-comando-contra-una-fabrica-en-nid07122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-07T20:54:17+00:00"
-    },
-    {
-     "titulo": "Vestidos de gendarmes y agentes de ARCA intentaron asaltar una fábrica de sahumerios en Ciudadela",
-     "url": "https://www.infoban.com.ar/07/12/2026/vestidos-de-gendarmes-y-agentes-de-arca-intentaron-asaltar-una-fabrica-de-sahumerios-en-ciudadela/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-07T18:55:21+00:00"
     }
    ]
   }
