@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T01:31:11+00:00",
+ "generado": "2026-12-07T02:04:29+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -131,11 +131,6 @@
    "medio": "La Arena (La Pampa)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 19.0
-  },
-  {
-   "medio": "Río Negro",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 9.1
   }
  ],
  "seguimiento": [
@@ -655,44 +650,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
-   "region": "patagonia",
-   "tema": "Política",
-   "ejes": [
-    "brasil",
-    "internacional",
-    "mercosur",
-    "politica"
-   ],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-04T01:45+00:00",
-   "medios_regionales": [
-    "Río Negro",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Cumbre del Mercosur: Milei y Lula, frente a frente en un evento atravesado por la tensión",
-     "url": "https://www.rionegro.com.ar/politica/cumbre-del-mercosur-milei-y-lula-frente-a-frente-en-un-evento-atravesado-por-la-tension/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-04T01:45:00+00:00"
-    },
-    {
-     "titulo": "Tensión en el Mercosur: Lula amenaza con pegar el portazo y Milei toma el bastón de mando",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-3-23-27-0-tension-en-el-mercosur-lula-amenaza-con-pegar-el-portazo-y-milei-toma-el-baston-de-mando",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-04T02:27:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Infobae",
-    "url": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
-    "fecha": "2026-12-04T10:50+00:00",
-    "horas_despues": 9.1
-   }
   }
  ]
 }

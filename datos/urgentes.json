@@ -1,51 +1,8 @@
 {
- "generado": "2026-12-07T01:31:11+00:00",
+ "generado": "2026-12-07T02:04:29+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
-  {
-   "titulo": "Quién es Gadi Eisenkot, el opositor de Netanyahu que reunió las mayorías para ser gobierno en Israel",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Francia",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-12-07T01:31:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Israel: Eisenkot informó al presidente Herzog que logró un acuerdo para la formación de gobierno",
-     "url": "https://www.france24.com/es/video/20261207-israel-eisenkot-inform%C3%B3-al-presidente-herzog-que-logr%C3%B3-un-acuerdo-para-la-formaci%C3%B3n-de-gobierno",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-07T00:36:40+00:00"
-    },
-    {
-     "titulo": "Quién es Gadi Eisenkot, el opositor de Netanyahu que reunió las mayorías para ser gobierno en Israel",
-     "url": "https://www.pagina12.com.ar/2026/12/06/quien-es-gadi-eisenkot-el-opositor-de-netanyahu-que-reunio-las-mayorias-para-ser-gobierno-en-israel/",
-     "medio": "Página/12",
-     "fecha": "2026-12-06T23:24:21+00:00"
-    },
-    {
-     "titulo": "\"El mayor fraude en la historia de Israel\": Netanyahu descalifica formación de gobierno de Eisenkot",
-     "url": "https://noticiaslatam.lat/20261206/el-mayor-fraude-en-la-historia-de-israel-netanyahu-descalifica-formacion-de-gobierno-de-eisenkot-1176178611.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-12-06T22:35:00+00:00"
-    },
-    {
-     "titulo": "Gadi Eisenkot logró los apoyos parlamentarios y pone fin a la era de Benjamin Netanyahu en Israel",
-     "url": "https://www.ambito.com/mundo/israel-eisenkot-tiene-la-medianoche-intentar-desplazar-netanyahu-del-poder-n6353077",
-     "medio": "Ámbito",
-     "fecha": "2026-12-06T22:02:00+00:00"
-    }
-   ]
-  },
   {
    "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
    "n_medios": 4,
@@ -131,46 +88,6 @@
      "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-20-51-0-river-goleo-a-independiente-y-se-metio-en-la-final",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-06T23:51:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Alerta amarilla por tormentas fuertes, granizo y ráfagas de hasta 90 km/h en el AMBA y cinco provincias",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Energía",
-   "ejes": [
-    "local"
-   ],
-   "desde": "2026-12-07T01:31:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Hay alerta naranja y amarilla por tormentas para este lunes 7 de diciembre: las provincias afectadas",
-     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-07T00:18:18+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas fuertes, granizo y ráfagas de hasta 90 km/h en el AMBA y cinco provincias",
-     "url": "https://www.perfil.com/clima/alerta-amarilla-por-tormentas-hoy-que-zonas-de-buenos-aires-estan-en-riesgo-a50-bgd-aZIjo6N5J1x9",
-     "medio": "Perfil",
-     "fecha": "2026-12-06T23:41:57+00:00"
-    },
-    {
-     "titulo": "Una fuerte tormenta azotó la Costa Atlántica con ráfagas y granizo en Necochea y Pinamar",
-     "url": "https://noticiasargentinas.com/sociedad/una-fuerte-tormenta-azoto-la-costa-atlantica-con-rafagas-y-granizo-en-necochea-y-pinamar_a6b15e8975586ca2e46fc8dda",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-06T23:02:41+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas y calor extremo: cuáles son las provincias afectadas este domingo y cómo seguirá el clima en el AMBA",
-     "url": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-calor-extremo-cuales-son-las-provincias-afectadas-este-domingo-y-como-seguira-el-clima-el-amba-n6353035",
-     "medio": "Ámbito",
-     "fecha": "2026-12-06T21:38:00+00:00"
     }
    ]
   }
