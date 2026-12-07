@@ -1,50 +1,8 @@
 {
- "generado": "2026-12-07T02:04:29+00:00",
+ "generado": "2026-12-07T03:29:36+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
-  {
-   "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
-   "n_medios": 4,
-   "paises": [
-    "Alemania",
-    "Argentina",
-    "Francia"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "internacional"
-   ],
-   "desde": "2026-12-07T01:31:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Eisenkot al anunciar un pacto para formar gobierno: es hora de \"cambiar el rumbo\"",
-     "url": "https://www.france24.com/es/medio-oriente/20261207-eisenkot-al-anunciar-un-pacto-para-formar-gobierno-es-hora-de-cambiar-el-rumbo",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-07T01:08:21+00:00"
-    },
-    {
-     "titulo": "Eisenkot anunció un nuevo Gobierno y busca desplazar a Netanyahu",
-     "url": "https://www.diarionorte.com/337898-eisenkot-anuncio-un-nuevo-gobierno-y-busca-desplazar-a-netanyahu",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T22:55:45+00:00"
-    },
-    {
-     "titulo": "Indignación de Netanyahu tras el acuerdo de Eisenkot para formar gobierno: \"Gobierno de la catástrofe\"",
-     "url": "https://www.perfil.com/internacional/indignacion-de-netanyahu-tras-el-acuerdo-de-eisenkot-para-formar-gobierno-gobierno-de-la-catastrofe-a3AI97z4pkvr",
-     "medio": "Perfil",
-     "fecha": "2026-12-06T22:18:33+00:00"
-    },
-    {
-     "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
-     "url": "https://www.dw.com/es/eisenkot-anuncia-que-formará-un-gobierno-de-emergencia-en-minoría/a-80154177?maca=spa-rss-sp-all-1122-xml-mrss",
-     "medio": "DW Español",
-     "fecha": "2026-12-06T22:07:00+00:00"
-    }
-   ]
-  },
   {
    "titulo": "River goleó a Independiente y se metió en la final",
    "n_medios": 5,
