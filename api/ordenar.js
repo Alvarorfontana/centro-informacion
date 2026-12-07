@@ -382,13 +382,16 @@ async function openverse(consulta, maximo) {
 async function juntarFotos(busquedas, flojas) {
   const fotos = [], vistas = new Set(), TOPE = 16;
   const sumar = l => { for (const f of l) if (!vistas.has(f.url) && fotos.length < TOPE) { vistas.add(f.url); fotos.push(f); } };
-  const qs = Array.from(new Set((busquedas || []).concat(flojas || []))).slice(0, 8);
-  const [estrictas, flojasW, abiertas] = await Promise.all([
-    Promise.all((busquedas || []).map(q => wikimedia(q, 4))),
-    Promise.all(qs.map(q => wikimedia(q, 3, true))),
-    Promise.all(qs.map(q => openverse(q, 4)))
+  // Primero lo específico de la nota (personas, lugares del tema); las genéricas (Congreso, Parlamento…) quedan al final.
+  const esp = Array.from(new Set(busquedas || [])).slice(0, 6);
+  const gen = Array.from(new Set(flojas || [])).filter(q => !esp.includes(q)).slice(0, 3);
+  const [estrictas, flojasW, abiertas, genW] = await Promise.all([
+    Promise.all(esp.map(q => wikimedia(q, 4))),
+    Promise.all(esp.map(q => wikimedia(q, 3, true))),
+    Promise.all(esp.map(q => openverse(q, 4))),
+    Promise.all(gen.map(q => wikimedia(q, 2, true)))
   ]);
-  estrictas.forEach(sumar); abiertas.forEach(sumar); flojasW.forEach(sumar);
+  estrictas.forEach(sumar); flojasW.forEach(sumar); abiertas.forEach(sumar); genW.forEach(sumar);
   return fotos;
 }
 function genericas(t) {

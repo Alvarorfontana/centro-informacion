@@ -47,13 +47,14 @@ textarea:focus{border-color:var(--azul);background:#fff}
 .btn.fantasma{border:0;background:none;color:var(--tinta-3);padding:4px 6px;font-size:12px}
 .btn[disabled]{opacity:.5;cursor:wait}
 ol#prios{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-ol#prios li{border:1px solid var(--linea);border-radius:12px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;background:#fff}
+main>*{min-width:0}
+ol#prios li{border:1px solid var(--linea);border-radius:12px;padding:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;background:#fff}
 ol#prios li:first-child{border-color:#BFD0FA;background:var(--azul-suave)}
 .num{grid-row:span 3;width:34px;height:34px;line-height:34px;text-align:center;background:var(--azul);color:#fff;border-radius:50%;font-weight:700;font-size:15px}
 .tema{font:600 18px/1.3 "Newsreader",Georgia,serif}
 .enf{color:var(--tinta-2);font-size:13px}
 ol#prios .acciones{margin-top:6px}
-.estado{grid-column:2;font-size:13px;margin-top:6px;padding:8px 10px;border-radius:8px;background:#F8FAFC;color:var(--tinta-2)}
+.estado{grid-column:2;min-width:0;overflow:hidden;font-size:13px;margin-top:6px;padding:8px 10px;border-radius:8px;background:#F8FAFC;color:var(--tinta-2)}
 .estado a{color:var(--azul);font-weight:600}
 .vacio{color:var(--tinta-3);font-size:14px;text-align:center;padding:18px 0}
 .ejemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
@@ -111,19 +112,21 @@ async function orden(){const t=$('orden').value.trim();if(!t)return;$('enviar').
  try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'orden',orden:t,prioridades:st.prioridades.map(p=>({tema:p.tema,enfoque:p.enfoque})),menu})});const d=await r.json();if(!d.ok)throw new Error(d.error);
   const viejas=Object.fromEntries(st.prioridades.map(p=>[p.tema,p]));
   st.prioridades=d.prioridades.map(p=>({...p,estado:(viejas[p.tema]||{}).estado||''}));guardar();pintarPrios();decir('jefe',d.respuesta);
-  for(const s of d.sacar){const i=st.prioridades.findIndex(p=>p.tema===s||p.tema.toLowerCase().includes(String(s).toLowerCase().slice(0,20)));if(i>=0)sacar(i)}
+  const hechos=new Set();for(const s of d.sacar){const i=st.prioridades.findIndex(p=>p.tema===s||p.tema.toLowerCase().includes(String(s).toLowerCase().slice(0,20)));if(i>=0&&!hechos.has(i)&&!st.prioridades[i].notaId){hechos.add(i);sacar(i)}}
  }catch(e){decir('jefe','No pude tomar la orden: '+e.message)}finally{$('enviar').disabled=false}}
 
 async function sacar(i){const p=st.prioridades[i];if(!p||p.trabajando)return;p.trabajando=true;p.estado='✍️ Los gestores están escribiendo la nota y buscando la foto…';pintarPrios();
  try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'nota',tema:p.tema,enfoque:p.enfoque})});const d=await r.json();if(!d.ok)throw new Error(d.error);
-  const n=d.nota, foto={};
+  const n=d.nota, fs0=n.fotos||[], foto=fs0.find(f=>!f.libre)||fs0[0]||{};
   let db={notes:[],assets:[]};try{const x=JSON.parse(localStorage.getItem(MESA)||'null');if(x&&Array.isArray(x.notes))db=x}catch{}
-  const id='L'+Date.now().toString(36);const ahora=new Date().toISOString();
+  // Si ya había sacado esta nota, la reemplaza en vez de duplicarla en la Mesa
+  if(p.notaId)db.notes=db.notes.filter(x=>x.id!==p.notaId);
+  const id='L'+Date.now().toString(36);p.notaId=id;const ahora=new Date().toISOString();
   db.notes.unshift({id,sourceId:'linea-'+id,title:n.titulo,summary:n.bajada,body:n.cuerpo_html,section:n.seccion||'Argentina',author:n.firma,status:'Borrador IA',assignee:'',due:'',image:foto.url||'',caption:[n.epigrafe,foto.credito].filter(Boolean).join(' · '),volanta:n.volanta,tags:['línea del día'],sources:n.fuentes||[],photos:n.fotos||[],verification:null,agentMeta:{why:'Pedido del director: '+(p.enfoque||p.tema),priority:'Línea del día',generated:ahora},altTitles:[n.titulo],versions:[],created:ahora,updated:ahora,updatedBy:'Línea del día'});
   if(!Array.isArray(db.assets))db.assets=[];localStorage.setItem(MESA,JSON.stringify(db));
   const fs=n.fotos||[];
   p.estado='✅ Nota lista en la Mesa: «'+esc(n.titulo)+'» · firma '+esc(n.firma)+' · <a href="mesa-redaccion-operativa.html?nota=linea-'+id+'">Abrir</a>'+
-   (fs.length?'<div class="elegir-foto"><b>Elegí la foto:</b><div class="fotos-op">'+fs.map((f,k)=>'<button type="button" data-foto="'+id+'|'+k+'" title="'+esc(f.credito||'')+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+(f.libre?'Libre':esc(f.fuente||'Medio'))+'</small></button>').join('')+'</div></div>':' · no encontré fotos, elegila en la Mesa');
+   (fs.length?'<div class="elegir-foto"><b>Elegí la foto:</b><div class="fotos-op">'+fs.map((f,k)=>'<button type="button" class="'+(f.url===foto.url?'elegida':'')+'" data-foto="'+id+'|'+k+'" title="'+esc(f.credito||'')+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+(f.libre?'Libre':esc(f.fuente||'Medio'))+'</small></button>').join('')+'</div></div>':' · no encontré fotos, elegila en la Mesa');
   decir('jefe','Lista la nota sobre «'+p.tema+'». Está en la Mesa para que la revises.');
  }catch(e){p.estado='⚠️ '+esc(e.message)}finally{p.trabajando=false;guardar();pintarPrios()}}
 
