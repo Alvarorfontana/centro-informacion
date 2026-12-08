@@ -1,14 +1,13 @@
 {
- "generado": "2026-12-08T19:02:11+00:00",
+ "generado": "2026-12-08T20:55:44+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batman: el regreso del caballero oscuro’, ‘Sin City’ o ‘300’",
-   "n_medios": 6,
+   "titulo": "Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300",
+   "n_medios": 4,
    "paises": [
     "Argentina",
-    "España",
     "Francia",
     "Italia"
    ],
@@ -17,7 +16,7 @@
    "ejes": [
     "politica"
    ],
-   "desde": "2026-12-08T19:02:11+00:00",
+   "desde": "2026-12-08T20:55:44+00:00",
    "avisado": false,
    "notas": [
     {
@@ -43,18 +42,12 @@
      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_691353e0-b9db-460e-93a4-f91f9573fa21.html",
      "medio": "ANSA Latina",
      "fecha": "2026-12-08T17:54:14+00:00"
-    },
-    {
-     "titulo": "Muere Frank Miller, leyenda del cómic y autor de Sin City, 300 o Batman: El regreso del caballero oscuro, a los 69 años",
-     "url": "https://www.culturaocio.com/cine/noticia-muere-frank-miller-leyenda-comic-autor-city-300-batman-regreso-caballero-oscuro-69-anos-20261208175435.html",
-     "medio": "Europa Press",
-     "fecha": "2026-12-08T16:54:35+00:00"
     }
    ]
   },
   {
    "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista desaparecida en El Calafate",
-   "n_medios": 7,
+   "n_medios": 5,
    "paises": [
     "Argentina"
    ],
@@ -95,46 +88,6 @@
      "url": "https://www.perfil.com/sociedad/encontraron-muerta-a-romina-lescano-diaz-la-turista-desaparecida-en-el-calafate-aOdbw5i19iy1",
      "medio": "Perfil",
      "fecha": "2026-12-08T18:40:15+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Giro histórico en Alemania: la extrema derecha llegó al gobierno de un estado por primera vez desde 1945",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Estados Unidos",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [],
-   "desde": "2026-12-08T19:02:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "AfD llega por primera vez a la jefatura de un Gobierno regional en Alemania",
-     "url": "https://noticiaslatam.lat/20261208/afd-llega-por-primera-vez-a-la-jefatura-de-un-gobierno-regional-en-alemania-1176202259.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-12-08T18:41:00+00:00"
-    },
-    {
-     "titulo": "Giro histórico en Alemania: la extrema derecha llegó al gobierno de un estado por primera vez desde 1945",
-     "url": "https://www.ambito.com/mundo/giro-historico-alemania-la-extrema-derecha-llego-al-gobierno-un-estado-primera-vez-1945-n6353685",
-     "medio": "Ámbito",
-     "fecha": "2026-12-08T17:15:00+00:00"
-    },
-    {
-     "titulo": "La extrema derecha llega al poder en un estado de Alemania: lo que hay que saber",
-     "url": "https://www.nytimes.com/es/2026/12/08/espanol/mundo/alemania-derecha-sajonia.html",
-     "medio": "NYT en Español",
-     "fecha": "2026-12-08T15:48:58+00:00"
-    },
-    {
-     "titulo": "La ultraderecha llegó por primera vez al gobierno de una región de Alemania desde el fin del nazismo",
-     "url": "https://www.lagaceta.com.ar/nota/1166166/mundo/ultraderecha-llego-primera-vez-al-gobierno-region-alemania-desde-fin-nazismo.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-08T15:39:00+00:00"
     }
    ]
   }
