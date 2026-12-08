@@ -1,33 +1,33 @@
 {
- "generado": "2026-12-08T21:36:00+00:00",
+ "generado": "2026-12-08T22:25:23+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
-   "region": "norte-grande",
-   "tema": "Sociedad",
+   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+   "region": "buenos-aires",
+   "tema": "General",
    "ejes": [
     "local"
    ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-08T11:32+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-08T12:09+00:00",
    "medios_regionales": [
-    "El Litoral (Corrientes)",
     "InfoBAN (zona norte)",
+    "El Territorio (Misiones)",
     "Uno Entre Ríos"
    ],
    "notas": [
-    {
-     "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
-     "url": "https://www.ellitoral.com.ar/interior/2026-12-8-8-32-0-dia-de-la-inmaculada-concepcion-miles-de-fieles-saludaron-a-la-virgen-de-itati",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-08T11:32:00+00:00"
-    },
     {
      "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
      "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-08T12:09:52+00:00"
+    },
+    {
+     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-08T15:15:57+00:00"
     },
     {
      "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
@@ -39,30 +39,103 @@
    "avisado": false
   },
   {
-   "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
-   "region": "buenos-aires",
-   "tema": "General",
+   "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
+   "region": null,
+   "tema": "Política",
    "ejes": [
-    "local"
+    "politica"
    ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-07T21:41+00:00",
+   "primer_medio": "pregon.com.ar",
+   "primera_hora": "2026-12-08T17:15+00:00",
    "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
+    "pregon.com.ar",
+    "Río Negro"
    ],
    "notas": [
     {
-     "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
-     "url": "https://www.infoban.com.ar/07/12/2026/un-joven-de-tigre-murio-tras-ser-atropellado-en-escobar-el-conductor-huyo-y-dio-positivo-en-alcoholemia/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-07T21:41:53+00:00"
+     "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
+     "url": "https://www.pregon.com.ar/nota/-76167/2026/12/procesaron-a-un-joven-que-instigo-a-fusilar-a-javier-milei-y-otros-funcionarios",
+     "medio": "pregon.com.ar",
+     "fecha": "2026-12-08T17:15:00+00:00"
     },
     {
-     "titulo": "Atropelló y mató a un joven de Benavídez a la salida de un boliche en Garín: huyó y dio positivo en alcoholemia",
-     "url": "https://www.zonanortediario.com.ar/08/12/2026/atropello-y-mato-a-un-joven-de-benavidez-a-la-salida-de-un-boliche-en-garin-huyo-y-dio-positivo-en-alcoholemia/",
+     "titulo": "Procesaron a un joven por instigar a fusilar a Javier Milei y otros funcionarios durante una marcha universitaria",
+     "url": "https://www.rionegro.com.ar/justicia/procesaron-a-un-joven-por-instigar-a-fusilar-a-javier-milei-y-otros-funcionarios-durante-una-marcha-universitaria-4830152/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T21:46:10+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-08T12:26+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
+     "url": "https://www.zonanortediario.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-durante-la-primera-edicion-del-folkfest/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-08T16:03:26+00:00"
+     "fecha": "2026-12-08T12:26:44+00:00"
+    },
+    {
+     "titulo": "Tigre encendió su tradicional árbol navideño en el marco del primer FolkFest",
+     "url": "https://www.infoban.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-en-el-marco-del-primer-folkfest/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T21:29:26+00:00"
+    }
+   ],
+   "avisado": false
+  }
+ ],
+ "quien_se_adelanta": [
+  {
+   "medio": "Diario Norte (Chaco)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 9.9
+  },
+  {
+   "medio": "La Arena (La Pampa)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 41.8
+  }
+ ],
+ "seguimiento": [
+  {
+   "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "pregon.com.ar",
+   "primera_hora": "2026-12-08T17:15+00:00",
+   "medios_regionales": [
+    "pregon.com.ar",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
+     "url": "https://www.pregon.com.ar/nota/-76167/2026/12/procesaron-a-un-joven-que-instigo-a-fusilar-a-javier-milei-y-otros-funcionarios",
+     "medio": "pregon.com.ar",
+     "fecha": "2026-12-08T17:15:00+00:00"
+    },
+    {
+     "titulo": "Procesaron a un joven por instigar a fusilar a Javier Milei y otros funcionarios durante una marcha universitaria",
+     "url": "https://www.rionegro.com.ar/justicia/procesaron-a-un-joven-por-instigar-a-fusilar-a-javier-milei-y-otros-funcionarios-durante-una-marcha-universitaria-4830152/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T21:46:10+00:00"
     }
    ],
    "avisado": false
@@ -100,46 +173,69 @@
     }
    ],
    "avisado": false
-  }
- ],
- "quien_se_adelanta": [
+  },
   {
-   "medio": "La Arena (La Pampa)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 41.8
-  }
- ],
- "seguimiento": [
-  {
-   "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
-   "region": "norte-grande",
+   "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
+   "region": "buenos-aires",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-08T15:02+00:00",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-08T12:26+00:00",
    "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "El Litoral (Corrientes)",
-    "Río Negro"
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
-     "url": "https://www.lagaceta.com.ar/nota/1166164/deportes/furiosa-reaccion-ricardo-bochini-tras-goleada-river-independiente.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-08T15:02:00+00:00"
+     "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
+     "url": "https://www.zonanortediario.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-durante-la-primera-edicion-del-folkfest/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-08T12:26:44+00:00"
     },
     {
-     "titulo": "El duro mensaje de Bochini tras la goleada sufrida por Independiente ante River",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-8-13-0-0-el-duro-mensaje-de-bochini-tras-la-goleada-sufrida-por-independiente-ante-river",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-08T16:00:00+00:00"
+     "titulo": "Tigre encendió su tradicional árbol navideño en el marco del primer FolkFest",
+     "url": "https://www.infoban.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-en-el-marco-del-primer-folkfest/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T21:29:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-08T12:09+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "El Territorio (Misiones)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T12:09:52+00:00"
     },
     {
-     "titulo": "La furiosa reacción de Bochini por la goleada que sufrió Independiente ante River: “Nunca entré a una cancha sintiéndome inferior”",
-     "url": "https://www.rionegro.com.ar/deportes/la-furiosa-reaccion-de-bochini-por-la-goleada-que-sufrio-independiente-ante-river-nunca-entre-a-una-cancha-sintiendome-inferior-4829875/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-08T17:39:28+00:00"
+     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-08T15:15:57+00:00"
+    },
+    {
+     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-08T15:34:55+00:00"
     }
    ],
    "avisado": false
@@ -169,7 +265,13 @@
      "fecha": "2026-12-08T18:47:42+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Página/12",
+    "url": "https://www.pagina12.com.ar/2026/12/08/messi-me-costo-muchisimo-volver-a-encontrar-la-felicidad-dentro-de-una-cancha/",
+    "fecha": "2026-12-08T21:42+00:00",
+    "horas_despues": 9.9
+   }
   },
   {
    "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",

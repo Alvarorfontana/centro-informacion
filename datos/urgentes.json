@@ -1,52 +1,53 @@
 {
- "generado": "2026-12-08T21:36:00+00:00",
+ "generado": "2026-12-08T22:25:23+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300",
+   "titulo": "EE. UU. acusa a un ejecutivo de ayudar a Megaspeed a desviar chips de Nvidia a China",
    "n_medios": 4,
    "paises": [
-    "Argentina",
+    "Alemania",
+    "Estados Unidos",
     "Francia",
-    "Italia"
+    "Reino Unido"
    ],
    "region": null,
-   "tema": "General",
+   "tema": "Energía",
    "ejes": [
-    "politica"
+    "internacional"
    ],
-   "desde": "2026-12-08T20:55:44+00:00",
+   "desde": "2026-12-08T22:25:23+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300",
-     "url": "https://www.lanacion.com.ar/espectaculos/personajes/murio-frank-miller-el-creador-de-comics-como-batman-the-dark-knight-returns-sin-city-y-300-nid08122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-08T18:56:21+00:00"
+     "titulo": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+     "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-08T22:11:24+00:00"
     },
     {
-     "titulo": "Murió Frank Miller, el histórico creador de “Sin City” y “300”, a los 69 años",
-     "url": "https://noticiasargentinas.com/espectaculos/murio-frank-miller--el-historico-creador-de--sin-city--y--300---a-los-69-anos_a6b1850fc0511420b56c871cd",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-08T18:50:00+00:00"
+     "titulo": "EE.UU. acusa a tres sujetos de enviar chips de Nvidia a China",
+     "url": "https://www.dw.com/es/ee-uu-acusa-a-tres-sujetos-de-enviar-chips-de-nvidia-a-china/a-80173960?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-08T21:55:00+00:00"
     },
     {
-     "titulo": "Muere Frank Miller, el legendario creador de 'Sin City' y referente del cómic de Batman y Daredevil",
-     "url": "https://www.france24.com/es/cultura/20261208-muere-frank-miller-el-legendario-creador-de-sin-city-y-referente-del-c%C3%B3mic-de-batman-y-daredevil",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-08T17:54:21+00:00"
+     "titulo": "EE. UU. acusa a un ejecutivo de ayudar a Megaspeed a desviar chips de Nvidia a China",
+     "url": "https://www.nytimes.com/es/2026/12/08/espanol/estados-unidos/china-espionaje-nvidia-acusacion.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-12-08T18:58:32+00:00"
     },
     {
-     "titulo": "È morto Frank Miller, il disegnatore che rivoluzionò Batman e Daredevil",
-     "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_691353e0-b9db-460e-93a4-f91f9573fa21.html",
-     "medio": "ANSA Latina",
-     "fecha": "2026-12-08T17:54:14+00:00"
+     "titulo": "EE.UU. acusa a un ejecutivo de Megaspeed de desviar a China servidores con chips de Nvidia",
+     "url": "https://es.euronews.com/2026/12/08/acusan-al-ceo-vinculado-a-megaspeed-de-conspirar-para-desviar-chips-de-nvidia-a-china",
+     "medio": "Euronews Español",
+     "fecha": "2026-12-08T18:39:56+00:00"
     }
    ]
   },
   {
-   "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista desaparecida en El Calafate",
+   "titulo": "Encontraron muerta a la turista desaparecida en El Calafate",
    "n_medios": 5,
    "paises": [
     "Argentina"
@@ -60,34 +61,75 @@
    "avisado": false,
    "notas": [
     {
-     "titulo": "Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Calafate",
-     "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-de-romina-la-turista-argentina-desaparecida-en-el-calafate-nid07122026/",
+     "titulo": "Quién era Romina, la turista hallada muerta en El Calafate tras desaparecer el 30 de noviembre",
+     "url": "https://www.lanacion.com.ar/sociedad/quien-era-romina-la-turista-hallada-muerta-en-el-calafate-tras-desaparecer-el-30-de-noviembre-nid08122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-08T18:58:46+00:00"
+     "fecha": "2026-12-08T22:12:32+00:00"
     },
     {
-     "titulo": "Encontraron el cuerpo de Romina Lescano Díaz, la turista desaparecida en El Calafate",
+     "titulo": "Encontraron muerta a la turista desaparecida en El Calafate",
+     "url": "https://www.diarionorte.com/337996-encontraron-muerta-a-la-turista-desaparecida-en-el-calafate",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T21:36:18+00:00"
+    },
+    {
+     "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista que buscaban en Santa Cruz",
+     "url": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707",
+     "medio": "Ámbito",
+     "fecha": "2026-12-08T20:11:00+00:00"
+    },
+    {
+     "titulo": "Encontraron el cuerpo sin vida de la turista desaparecida en El Calafate",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-8-16-3-0-encontraron-el-cuerpo-sin-vida-de-la-turista-desaparecida-en-el-calafate",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-08T19:03:00+00:00"
+    },
+    {
+     "titulo": "Encontraron el cuerpo de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
      "url": "https://www.rionegro.com.ar/sociedad/encontraron-el-cuerpo-de-romina-lescano-diaz-la-turista-desaparecida-en-el-calafate-4829995/",
      "medio": "Río Negro",
      "fecha": "2026-12-08T18:57:15+00:00"
-    },
+    }
+   ]
+  },
+  {
+   "titulo": "Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-08T22:25:23+00:00",
+   "avisado": false,
+   "notas": [
     {
-     "titulo": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-     "url": "https://noticiasargentinas.com/sociedad/encontraron-muerta-a-romina-soledad-lescano-diaz--la-turista-desaparecida-en-el-calafate_a6b1849c50511420b56c7f3fc",
+     "titulo": "Alerta por un motín en el Instituto de Menores de Lomas de Zamora: un juez y un fiscal negocian con los implicados",
+     "url": "https://noticiasargentinas.com/sociedad/alerta-por-un-motin-en-el-instituto-de-menores-de-lomas-de-zamora_a6b18633b0511420b56c9760f",
      "medio": "Noticias Argentinas",
-     "fecha": "2026-12-08T18:56:58+00:00"
+     "fecha": "2026-12-08T22:20:58+00:00"
     },
     {
-     "titulo": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-     "url": "https://www.infobae.com/sociedad/policiales/2026/12/08/encontraron-muerta-a-la-turista-de-38-anos-que-habia-desaparecido-en-el-calafate/",
+     "titulo": "Tensión por la toma de dos módulos en un instituto de menores de Lomas de Zamora: dos jóvenes intentaron fugarse",
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/08/tension-por-la-toma-de-modulos-en-un-instituto-de-menores-de-lomas-de-zamora/",
      "medio": "Infobae",
-     "fecha": "2026-12-08T18:50:18+00:00"
+     "fecha": "2026-12-08T22:20:51+00:00"
     },
     {
-     "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista desaparecida en El Calafate",
-     "url": "https://www.perfil.com/sociedad/encontraron-muerta-a-romina-lescano-diaz-la-turista-desaparecida-en-el-calafate-aOdbw5i19iy1",
+     "titulo": "Motín en un instituto de menores de Lomas de Zamora: hay dos detenidos",
+     "url": "https://www.lanacion.com.ar/seguridad/motin-en-un-instituto-de-menores-de-lomas-de-zamora-hay-dos-detenidos-nid08122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-08T21:35:49+00:00"
+    },
+    {
+     "titulo": "Motín en el Instituto de Menores de Lomas de Zamora: hay dos detenidos",
+     "url": "https://www.perfil.com/sociedad/motin-en-el-instituto-de-menores-de-lomas-de-zamora-hay-dos-detenidos-aZ7b17g1ML3i",
      "medio": "Perfil",
-     "fecha": "2026-12-08T18:40:15+00:00"
+     "fecha": "2026-12-08T21:14:51+00:00"
     }
    ]
   }
