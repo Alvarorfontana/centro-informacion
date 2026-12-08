@@ -1,94 +1,239 @@
 {
- "generado": "2026-12-08T08:02:59+00:00",
+ "generado": "2026-12-08T19:02:11+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "En una rueda acotada, el dólar y el riesgo país volvieron a subir",
-   "region": "patagonia",
-   "tema": "Economía",
+   "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
+   "region": "norte-grande",
+   "tema": "Sociedad",
    "ejes": [
-    "economia",
-    "fmi"
+    "local"
    ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-07T17:29+00:00",
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-08T11:32+00:00",
    "medios_regionales": [
-    "La Arena (La Pampa)",
+    "El Litoral (Corrientes)",
+    "InfoBAN (zona norte)",
     "Uno Entre Ríos"
    ],
    "notas": [
     {
-     "titulo": "En una rueda acotada, el dólar y el riesgo país volvieron a subir",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenBJRHlURmd4WTdsTE9DV2NWRHJRbWU3SmFMUUZ5RXprcXlqTHIwM182azhNV0M1LUg3WDI4WkJrZmI0OWJtZUd0LVVnNW5CSE5kT3p0eFBjbS13bUNoTXZWemYzUVZhbDdENDJjb1VBUEYwZXF1WmFkR0VLV0FFalItU1EtQjRWRlZXT2E5Um12VUpJdEwxQk85N3puOTA1eGxXMmZ3SnpIWE5OYnpXdzdn?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-07T17:29:43+00:00"
+     "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
+     "url": "https://www.ellitoral.com.ar/interior/2026-12-8-8-32-0-dia-de-la-inmaculada-concepcion-miles-de-fieles-saludaron-a-la-virgen-de-itati",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-08T11:32:00+00:00"
     },
     {
-     "titulo": "Hubo leves subas en el riesgo país y el dólar en rueda acotada",
-     "url": "https://www.unoentrerios.com.ar/economia/hubo-leves-subas-el-riesgo-pais-y-el-dolar-rueda-acotada-n10296315.html",
+     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T12:09:52+00:00"
+    },
+    {
+     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
      "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-07T21:49:00+00:00"
+     "fecha": "2026-12-08T15:34:55+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
-   "region": "centro",
-   "tema": "Energía",
-   "ejes": [],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-08T00:45+00:00",
+   "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-07T21:41+00:00",
    "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/el-smn-emitio-una-alerta-tormentas-fuertes-rios-n10296346.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-08T00:45:00+00:00"
+     "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
+     "url": "https://www.infoban.com.ar/07/12/2026/un-joven-de-tigre-murio-tras-ser-atropellado-en-escobar-el-conductor-huyo-y-dio-positivo-en-alcoholemia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-07T21:41:53+00:00"
     },
     {
-     "titulo": "Alerta naranja en el Chaco por tormentas fuertes, lluvias intensas y ráfagas",
-     "url": "https://www.diarionorte.com/337955-alerta-naranja-en-el-chaco-por-tormentas-fuertes-lluvias-intensas-y-rafagas",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-08T07:00:04+00:00"
+     "titulo": "Atropelló y mató a un joven de Benavídez a la salida de un boliche en Garín: huyó y dio positivo en alcoholemia",
+     "url": "https://www.zonanortediario.com.ar/08/12/2026/atropello-y-mato-a-un-joven-de-benavidez-a-la-salida-de-un-boliche-en-garin-huyo-y-dio-positivo-en-alcoholemia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-08T16:03:26+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
+   "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-07T21:21+00:00",
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-08T15:02+00:00",
    "medios_regionales": [
+    "La Gaceta (Tucumán)",
     "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "Río Negro"
    ],
    "notas": [
     {
-     "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-7-18-21-0-la-camara-federal-confirmo-el-procesamiento-del-sargento-manader-por-la-desaparicion-de-tres-militantes-politicos-en-1976",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-07T21:21:00+00:00"
+     "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
+     "url": "https://www.lagaceta.com.ar/nota/1166164/deportes/furiosa-reaccion-ricardo-bochini-tras-goleada-river-independiente.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-08T15:02:00+00:00"
     },
     {
-     "titulo": "Confirman el procesamiento de Manader por la desaparición de tres personas en 1976",
-     "url": "https://www.diarionorte.com/337941-confirman-el-procesamiento-de-manader-por-la-desaparicion-de-tres-personas-en-1976",
+     "titulo": "El duro mensaje de Bochini tras la goleada sufrida por Independiente ante River",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-8-13-0-0-el-duro-mensaje-de-bochini-tras-la-goleada-sufrida-por-independiente-ante-river",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-08T16:00:00+00:00"
+    },
+    {
+     "titulo": "La furiosa reacción de Bochini por la goleada que sufrió Independiente ante River: “Nunca entré a una cancha sintiéndome inferior”",
+     "url": "https://www.rionegro.com.ar/deportes/la-furiosa-reaccion-de-bochini-por-la-goleada-que-sufrio-independiente-ante-river-nunca-entre-a-una-cancha-sintiendome-inferior-4829875/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T17:39:28+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-08T11:48+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
+     "url": "https://www.diarionorte.com/337965-me-costo-muchisimo-volver-a-encontrar-esa-felicidad-y-alegria-adentro-de-la-cancha",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-07T21:57:53+00:00"
+     "fecha": "2026-12-08T11:48:36+00:00"
+    },
+    {
+     "titulo": "La cruda confesión de Lionel Messi: «Me costó muchísimo volver y encontrar esa felicidad»",
+     "url": "https://www.rionegro.com.ar/deportes/futbol/la-cruda-confesion-de-lionel-messi-me-costo-muchisimo-volver-y-encontrar-esa-felicidad-4829971/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T18:47:42+00:00"
     }
    ],
    "avisado": false
   }
  ],
- "quien_se_adelanta": [],
+ "quien_se_adelanta": [
+  {
+   "medio": "La Arena (La Pampa)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 41.8
+  }
+ ],
  "seguimiento": [
+  {
+   "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-08T15:02+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "El Litoral (Corrientes)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
+     "url": "https://www.lagaceta.com.ar/nota/1166164/deportes/furiosa-reaccion-ricardo-bochini-tras-goleada-river-independiente.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-08T15:02:00+00:00"
+    },
+    {
+     "titulo": "El duro mensaje de Bochini tras la goleada sufrida por Independiente ante River",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-8-13-0-0-el-duro-mensaje-de-bochini-tras-la-goleada-sufrida-por-independiente-ante-river",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-08T16:00:00+00:00"
+    },
+    {
+     "titulo": "La furiosa reacción de Bochini por la goleada que sufrió Independiente ante River: “Nunca entré a una cancha sintiéndome inferior”",
+     "url": "https://www.rionegro.com.ar/deportes/la-furiosa-reaccion-de-bochini-por-la-goleada-que-sufrio-independiente-ante-river-nunca-entre-a-una-cancha-sintiendome-inferior-4829875/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T17:39:28+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-08T11:48+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
+     "url": "https://www.diarionorte.com/337965-me-costo-muchisimo-volver-a-encontrar-esa-felicidad-y-alegria-adentro-de-la-cancha",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T11:48:36+00:00"
+    },
+    {
+     "titulo": "La cruda confesión de Lionel Messi: «Me costó muchísimo volver y encontrar esa felicidad»",
+     "url": "https://www.rionegro.com.ar/deportes/futbol/la-cruda-confesion-de-lionel-messi-me-costo-muchisimo-volver-y-encontrar-esa-felicidad-4829971/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-08T18:47:42+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-08T11:32+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "InfoBAN (zona norte)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
+     "url": "https://www.ellitoral.com.ar/interior/2026-12-8-8-32-0-dia-de-la-inmaculada-concepcion-miles-de-fieles-saludaron-a-la-virgen-de-itati",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-08T11:32:00+00:00"
+    },
+    {
+     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T12:09:52+00:00"
+    },
+    {
+     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-08T15:34:55+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
    "region": "centro",
@@ -112,6 +257,35 @@
      "url": "https://www.diarionorte.com/337955-alerta-naranja-en-el-chaco-por-tormentas-fuertes-lluvias-intensas-y-rafagas",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-08T07:00:04+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-07T21:41+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
+     "url": "https://www.infoban.com.ar/07/12/2026/un-joven-de-tigre-murio-tras-ser-atropellado-en-escobar-el-conductor-huyo-y-dio-positivo-en-alcoholemia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-07T21:41:53+00:00"
+    },
+    {
+     "titulo": "Atropelló y mató a un joven de Benavídez a la salida de un boliche en Garín: huyó y dio positivo en alcoholemia",
+     "url": "https://www.zonanortediario.com.ar/08/12/2026/atropello-y-mato-a-un-joven-de-benavidez-a-la-salida-de-un-boliche-en-garin-huyo-y-dio-positivo-en-alcoholemia/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-08T16:03:26+00:00"
     }
    ],
    "avisado": false
@@ -322,7 +496,13 @@
      "fecha": "2026-12-07T03:18:38+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/politica/informe-sobre-pobreza-quien-es-el-sociologo-de-la-uca-al-que-el-gobierno-pide-echar-awDoy2b6eHla",
+    "fecha": "2026-12-08T17:16+00:00",
+    "horas_despues": 41.8
+   }
   },
   {
    "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
@@ -604,37 +784,6 @@
      "url": "https://www.diarionorte.com/337867-franco-colapinto-largara-13-en-la-ultima-carrera-del-ano",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-06T00:58:56+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "industria",
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-05T13:17+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Novax inauguró una nueva planta industrial en Tigre que generará alrededor de 100 puestos de trabajo",
-     "url": "https://www.zonanortediario.com.ar/05/12/2026/novax-inauguro-una-nueva-planta-industrial-en-tigre-que-generara-alrededor-de-100-puestos-de-trabajo/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-05T13:17:55+00:00"
-    },
-    {
-     "titulo": "Inauguraron una nueva planta industrial en Tigre que generará 100 puestos de trabajo",
-     "url": "https://www.infoban.com.ar/05/12/2026/inauguraron-una-nueva-planta-industrial-en-tigre-que-generara-100-puestos-de-trabajo/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-05T14:59:48+00:00"
     }
    ],
    "avisado": false
