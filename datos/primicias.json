@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T07:41:00+00:00",
+ "generado": "2026-12-08T08:02:59+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -33,6 +33,33 @@
    "avisado": false
   },
   {
+   "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
+   "region": "centro",
+   "tema": "Energía",
+   "ejes": [],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-08T00:45+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/el-smn-emitio-una-alerta-tormentas-fuertes-rios-n10296346.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-08T00:45:00+00:00"
+    },
+    {
+     "titulo": "Alerta naranja en el Chaco por tormentas fuertes, lluvias intensas y ráfagas",
+     "url": "https://www.diarionorte.com/337955-alerta-naranja-en-el-chaco-por-tormentas-fuertes-lluvias-intensas-y-rafagas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T07:00:04+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
    "region": "norte-grande",
    "tema": "General",
@@ -58,37 +85,37 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "➡️ En el marco del Día Internacional de las Personas con Discapacidad, que se conmemoró el jueves 3 de diciembre, en la Casa del Estudiante del Interior se llevó a cabo el conversatorio “El Modelo Formoseño garantiza derechos”, un espacio de intercam",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-07T19:15+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ En el marco del Día Internacional de las Personas con Discapacidad, que se conmemoró el jueves 3 de diciembre, en la Casa del Estudiante del Interior se llevó a cabo el conversatorio “El Modelo Formoseño garantiza derechos”, un espacio de intercam",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CT2ViSVp6TnNFMkNfVHhGS3Fnb1QzTTF2MWh6UFFjaDd4N09WRmRUeGRVQ3hZMFRxTUQwT2pyNnB5angtZUVSdy1mcVpDdk5DRHc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-07T19:15:23+00:00"
-    },
-    {
-     "titulo": "La Casa del Estudiante del Interior fue sede del conversatorio \"El Modelo Formoseño garantiza derechos\"",
-     "url": "https://www.diarionorte.com/337932-la-casa-del-estudiante-del-interior-fue-sede-del-conversatorio-el-modelo-formoseno-garantiza-derechos",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-07T21:14:50+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [],
  "seguimiento": [
+  {
+   "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
+   "region": "centro",
+   "tema": "Energía",
+   "ejes": [],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-08T00:45+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/el-smn-emitio-una-alerta-tormentas-fuertes-rios-n10296346.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-08T00:45:00+00:00"
+    },
+    {
+     "titulo": "Alerta naranja en el Chaco por tormentas fuertes, lluvias intensas y ráfagas",
+     "url": "https://www.diarionorte.com/337955-alerta-naranja-en-el-chaco-por-tormentas-fuertes-lluvias-intensas-y-rafagas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T07:00:04+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
    "region": "norte-grande",
