@@ -1,48 +1,6 @@
 {
- "generado": "2026-12-08T00:31:09+00:00",
+ "generado": "2026-12-08T06:35:40+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo conseguir las entradas",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "internacional",
-    "latinoamerica"
-   ],
-   "desde": "2026-12-07T22:10:57+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Luis Miguel volverá a Argentina en 2027 con su nueva gira mundial: dónde, cuándo será y cómo conseguir las entradas",
-     "url": "https://www.perfil.com/entretenimiento/luis-miguel-volvera-a-argentina-en-2027-con-su-nueva-gira-mundial-donde-cuando-sera-y-como-conseguir-las-entradas-abSdT5w7cY7n",
-     "medio": "Perfil",
-     "fecha": "2026-12-07T21:24:32+00:00"
-    },
-    {
-     "titulo": "Luis Miguel anunció sus próximos shows en la Argentina",
-     "url": "https://www.pagina12.com.ar/2026/12/07/luis-miguel-anuncio-sus-proximos-shows-en-la-argentina/",
-     "medio": "Página/12",
-     "fecha": "2026-12-07T20:58:09+00:00"
-    },
-    {
-     "titulo": "Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo conseguir las entradas",
-     "url": "https://www.lanacion.com.ar/espectaculos/personajes/luis-miguel-regresa-a-la-argentina-con-su-nuevo-tour-cuando-y-donde-seran-sus-shows-y-como-conseguir-nid07122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-07T20:57:41+00:00"
-    },
-    {
-     "titulo": "Luis Miguel anunció sus fechas en Argentina y regresará a Vélez",
-     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-7-17-43-0-luis-miguel-anuncio-sus-fechas-en-argentina-y-regresara-a-velez",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-07T20:43:00+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }

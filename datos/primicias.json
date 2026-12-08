@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T00:31:09+00:00",
+ "generado": "2026-12-08T06:35:40+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -33,24 +33,17 @@
    "avisado": false
   },
   {
-   "titulo": "El regreso a Cipolletti de una joven desaparecida durante la dictadura militar: actos por «Marita» Salto",
+   "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-07T20:43+00:00",
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-07T21:21+00:00",
    "medios_regionales": [
-    "Río Negro",
     "El Litoral (Corrientes)",
     "Diario Norte (Chaco)"
    ],
    "notas": [
-    {
-     "titulo": "El regreso a Cipolletti de una joven desaparecida durante la dictadura militar: actos por «Marita» Salto",
-     "url": "https://www.rionegro.com.ar/justicia/el-regreso-a-cipolletti-de-una-joven-desaparecida-durante-la-dictadura-militar-actos-por-marita-salto-4829270/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-07T20:43:52+00:00"
-    },
     {
      "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
      "url": "https://www.ellitoral.com.ar/sociedad/2026-12-7-18-21-0-la-camara-federal-confirmo-el-procesamiento-del-sargento-manader-por-la-desaparicion-de-tres-militantes-politicos-en-1976",
@@ -94,14 +87,35 @@
    "avisado": false
   }
  ],
- "quien_se_adelanta": [
-  {
-   "medio": "Formosa (prensa local)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 24.3
-  }
- ],
+ "quien_se_adelanta": [],
  "seguimiento": [
+  {
+   "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-07T21:21+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-7-18-21-0-la-camara-federal-confirmo-el-procesamiento-del-sargento-manader-por-la-desaparicion-de-tres-militantes-politicos-en-1976",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-07T21:21:00+00:00"
+    },
+    {
+     "titulo": "Confirman el procesamiento de Manader por la desaparición de tres personas en 1976",
+     "url": "https://www.diarionorte.com/337941-confirman-el-procesamiento-de-manader-por-la-desaparicion-de-tres-personas-en-1976",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-07T21:57:53+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El regreso a Cipolletti de una joven desaparecida durante la dictadura militar: actos por «Marita» Salto",
    "region": "norte-grande",
@@ -597,45 +611,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Hay alerta amarilla por tormentas para este sábado 5 de diciembre en Formosa: las zonas afectadas",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-05T03:00+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Formosa entre las provincias con alerta amarilla por fuertes tormentas el fin de semana",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUpLNERkSFdBMFBvbmtDak1GWlk4ZUdxVHRqRmplLUE4YXdnTndHRFlPVE9UMjdjYkl6YlE3aUdTSk40WFRLY2xwTGwyVU9rRzA5aHRXRTU1X2pwVnRXci1XMWRJNUQ5emNYSG9XTXdJTjNPa3hBdGlIdlp3UVlUVGtDSjFQTWd2aGhmZkt4eEp3eDhocDhvbVpuLWJiQzhQalBYRlphRXJJVG9fbW5hYm5Ndk1CMk1KakVqaFU2bDNJdw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T13:08:00+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas fuertes este sábado en gran parte de la provincia",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFhYNXVGelk1TERnbVJaZ3B4cldNM3RtUlgzNG5SdERyckFLa2hOaWFrX1ZmeXprM2o4NjVsVkJMQTIyQ2oyMENBc19ST25aRzViWVNaSXQwLWVXX0cxVDZ6TnNxNFFFLVd6VkFtNDRfY2F4MEZpcTFIclRkNlNNenNqTTdLQmdWa3lkWXZUUXZta0pqcWgtbmNHYzNvZVNrSVNXb0FKWHNyZHRvLWhOdEI3amlRZnlndlN0ZzI1TnAzNFdM?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-05T16:05:58+00:00"
-    },
-    {
-     "titulo": "Hasta cuándo se extiende la alerta amarilla por tormentas fuertes en Corrientes",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-5-16-11-0-hasta-cuando-se-extiende-la-alerta-amarilla-por-tormentas-fuertes-en-corrientes",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-05T19:11:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/",
-    "fecha": "2026-12-06T03:20+00:00",
-    "horas_despues": 24.3
-   }
   }
  ]
 }
