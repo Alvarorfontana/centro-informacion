@@ -1,45 +1,6 @@
 {
- "generado": "2026-12-09T04:21:50+00:00",
+ "generado": "2026-12-09T05:04:39+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Murió Vitico, histórico bajista de Riff y emblema del rock pesado argentino",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [],
-   "desde": "2026-12-09T04:21:50+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Murió Víctor \"Vitico\" Bereciartúa, histórico bajista de Riff y emblema del rock pesado argentino, a los 78 años",
-     "url": "https://www.perfil.com/entretenimiento/murio-victor-vitico-bereciartua-historico-bajista-de-riff-y-emblema-del-rock-pesado-argentino-a-los-78-anos-aLBeN6E16HSB",
-     "medio": "Perfil",
-     "fecha": "2026-12-09T02:12:04+00:00"
-    },
-    {
-     "titulo": "Murió Vitico, histórico bajista de Riff y compañero de Pappo",
-     "url": "https://www.ambito.com/espectaculos/murio-vitico-historico-bajista-riff-y-companero-pappo-n6353813",
-     "medio": "Ámbito",
-     "fecha": "2026-12-09T01:43:00+00:00"
-    },
-    {
-     "titulo": "Murió Vitico, histórico bajista de Riff y emblema del rock pesado argentino",
-     "url": "https://www.unoentrerios.com.ar/escenario/murio-vitico-historico-bajista-riff-y-emblema-del-rock-pesado-argentino-n10296499.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-09T01:19:52+00:00"
-    },
-    {
-     "titulo": "Murió Vitico, histórico bajista de Riff y emblema del rock pesado argentino",
-     "url": "https://noticiasargentinas.com/cultura/murio-vitico--historico-bajista-de-riff-y-emblema-del-rock-pesado-argentino_a6b18a0240511420b56cdfc14",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-09T00:28:25+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
