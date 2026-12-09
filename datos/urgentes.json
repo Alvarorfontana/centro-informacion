@@ -1,88 +1,53 @@
 {
- "generado": "2026-12-09T19:02:28+00:00",
+ "generado": "2026-12-09T23:43:57+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "El icónico \"vestido de la venganza\" de la princesa Diana de Gales se vende por US$5,8 millones en una subasta en Nueva York",
-   "n_medios": 4,
-   "paises": [
-    "Alemania",
-    "España",
-    "Francia",
-    "Reino Unido"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [],
-   "desde": "2026-12-09T19:02:28+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Vestido de la princesa Diana se vende en subasta por USD 7,2 millones",
-     "url": "https://www.dw.com/es/vestido-de-la-princesa-diana-se-vende-en-subasta-por-usd-7-2-millones/a-80184681?maca=spa-rss-sp-all-1122-xml-mrss",
-     "medio": "DW Español",
-     "fecha": "2026-12-09T18:42:00+00:00"
-    },
-    {
-     "titulo": "El vestido de la 'venganza' de Diana se vende por más de 6,5 millones de euros",
-     "url": "https://es.euronews.com/2026/12/09/el-vestido-de-la-venganza-de-diana-se-vende-por-mas-de-65-millones-de-euros",
-     "medio": "Euronews Español",
-     "fecha": "2026-12-09T18:23:09+00:00"
-    },
-    {
-     "titulo": "El icónico \"vestido de la venganza\" de la princesa Diana de Gales se vende por US$5,8 millones en una subasta en Nueva York",
-     "url": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
-     "medio": "BBC Mundo",
-     "fecha": "2026-12-09T17:36:20+00:00"
-    },
-    {
-     "titulo": "El icónico vestido de la venganza de Diana de Gales se subasta por un precio récord de 5,3 millones de euros",
-     "url": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-09T17:35:09+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Un nuevo motín en un instituto de menores de Lomas de Zamora: reclaman agua, gas y más comunicación",
-   "n_medios": 4,
+   "titulo": "Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará",
+   "n_medios": 5,
    "paises": [
     "Argentina"
    ],
    "region": null,
-   "tema": "Energía",
+   "tema": "Política",
    "ejes": [
-    "energia",
+    "economia",
     "pj",
     "politica"
    ],
-   "desde": "2026-12-09T19:02:28+00:00",
+   "desde": "2026-12-09T23:43:57+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Nuevo motín en el instituto de menores de Lomas de Zamora: 15 involucrados, un incendio y tensión en el pabellón 1",
-     "url": "https://www.lanacion.com.ar/seguridad/nuevo-motin-en-el-instituto-de-menores-de-lomas-de-zamora-15-involucrados-un-incendio-y-tension-en-nid09122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-09T18:56:06+00:00"
-    },
-    {
-     "titulo": "Nuevo motín en el Instituto de Menores de Lomas de Zamora: el fiscal Juan Colazo se encuentra en el lugar",
-     "url": "https://noticiasargentinas.com/sociedad/nuevo-motin-en-el-instituto-de-menores-de-lomas-de-zamora--habria-un-incendio-en-el-modulo-1_a6b19870a4c6370a7601e89b4",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-09T18:48:00+00:00"
-    },
-    {
-     "titulo": "Segundo motín en 24 horas en el instituto de menores de Lomas de Zamora: qué pasó y cuáles son los reclamos",
-     "url": "https://www.perfil.com/sociedad/segundo-motin-en-24-horas-en-el-instituto-de-menores-de-lomas-de-zamora-alcta3f7XZdr",
-     "medio": "Perfil",
-     "fecha": "2026-12-09T18:39:26+00:00"
-    },
-    {
-     "titulo": "Un nuevo motín en un instituto de menores de Lomas de Zamora: reclaman agua, gas y más comunicación",
-     "url": "https://www.rionegro.com.ar/policiales/lomas-de-zamora-segundo-motin-en-24-horas-en-un-instituto-de-menores-4831044/",
+     "titulo": "Qué decía el cartel que modificó el kirchnerismo y que Milei retiró del hall del Banco Central",
+     "url": "https://www.rionegro.com.ar/politica/que-decia-el-cartel-que-modifico-el-kirchnerismo-y-que-milei-retiro-del-hall-del-banco-central-4831482/",
      "medio": "Río Negro",
-     "fecha": "2026-12-09T17:36:14+00:00"
+     "fecha": "2026-12-09T23:39:47+00:00"
+    },
+    {
+     "titulo": "Las perlitas del acto de Milei en el Banco Central: del pogo entre los funcionarios al “look” mojado por la lluvia",
+     "url": "https://www.lanacion.com.ar/politica/las-perlitas-del-acto-de-milei-en-el-banco-central-del-pogo-entre-los-funcionarios-al-look-mojado-nid09122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-09T23:07:41+00:00"
+    },
+    {
+     "titulo": "Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará",
+     "url": "https://www.cronista.com/economia-politica/que-decia-el-cartel-que-milei-retiro-del-banco-central-y-que-frase-lo-reemplazara/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-09T22:29:28+00:00"
+    },
+    {
+     "titulo": "El presidente Milei invitó a las Fuerzas del Cielo al acto en el Banco Central",
+     "url": "https://noticiasargentinas.com/politica/el-presidente-milei-invito-a-las-fuerzas-del-cielo-al-acto-en-el-banco-central_a6b19d5574c6370a76025fe67",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-09T22:26:00+00:00"
+    },
+    {
+     "titulo": "Milei retiró el cartel del Banco Central y afirmó: \"Le ponemos un cepo a la decadencia\"",
+     "url": "https://www.lagaceta.com.ar/nota/1166368/politica/milei-retiro-cartel-banco-central-afirmo-le-ponemos-cepo-decadencia.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-09T20:39:00+00:00"
     }
    ]
   }
