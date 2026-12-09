@@ -1,72 +1,7 @@
 {
- "generado": "2026-12-08T22:25:23+00:00",
+ "generado": "2026-12-09T04:21:50+00:00",
  "ventana_horas": 24,
  "primicias": [
-  {
-   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-08T12:09+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "El Territorio (Misiones)",
-    "Uno Entre Ríos"
-   ],
-   "notas": [
-    {
-     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T12:09:52+00:00"
-    },
-    {
-     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-08T15:15:57+00:00"
-    },
-    {
-     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-08T15:34:55+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "pregon.com.ar",
-   "primera_hora": "2026-12-08T17:15+00:00",
-   "medios_regionales": [
-    "pregon.com.ar",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
-     "url": "https://www.pregon.com.ar/nota/-76167/2026/12/procesaron-a-un-joven-que-instigo-a-fusilar-a-javier-milei-y-otros-funcionarios",
-     "medio": "pregon.com.ar",
-     "fecha": "2026-12-08T17:15:00+00:00"
-    },
-    {
-     "titulo": "Procesaron a un joven por instigar a fusilar a Javier Milei y otros funcionarios durante una marcha universitaria",
-     "url": "https://www.rionegro.com.ar/justicia/procesaron-a-un-joven-por-instigar-a-fusilar-a-javier-milei-y-otros-funcionarios-durante-una-marcha-universitaria-4830152/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-08T21:46:10+00:00"
-    }
-   ],
-   "avisado": false
-  },
   {
    "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
    "region": "buenos-aires",
@@ -96,6 +31,62 @@
     }
    ],
    "avisado": false
+  },
+  {
+   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-08T12:09+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "El Territorio (Misiones)"
+   ],
+   "notas": [
+    {
+     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
+     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-08T12:09:52+00:00"
+    },
+    {
+     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-08T15:15:57+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-08T21:18+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
+     "url": "https://www.diarionorte.com/337995-el-vaticano-encendio-el-arbol-de-navidad-de-la-plaza-de-san-pedro",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T21:18:02+00:00"
+    },
+    {
+     "titulo": "Una multitud acompañó el encendido del árbol de Navidad en Bariloche",
+     "url": "https://www.rionegro.com.ar/sociedad/una-multitud-acompano-el-encendido-del-arbol-de-navidad-en-bariloche-4830239/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-09T02:48:08+00:00"
+    }
+   ],
+   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -105,12 +96,44 @@
    "mediana_horas_de_ventaja": 9.9
   },
   {
+   "medio": "Uno Entre Ríos",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 26.2
+  },
+  {
    "medio": "La Arena (La Pampa)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 41.8
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-08T21:18+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
+     "url": "https://www.diarionorte.com/337995-el-vaticano-encendio-el-arbol-de-navidad-de-la-plaza-de-san-pedro",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-08T21:18:02+00:00"
+    },
+    {
+     "titulo": "Una multitud acompañó el encendido del árbol de Navidad en Bariloche",
+     "url": "https://www.rionegro.com.ar/sociedad/una-multitud-acompano-el-encendido-del-arbol-de-navidad-en-bariloche-4830239/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-09T02:48:08+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
    "region": null,
@@ -215,8 +238,7 @@
    "primera_hora": "2026-12-08T12:09+00:00",
    "medios_regionales": [
     "InfoBAN (zona norte)",
-    "El Territorio (Misiones)",
-    "Uno Entre Ríos"
+    "El Territorio (Misiones)"
    ],
    "notas": [
     {
@@ -230,12 +252,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
      "medio": "El Territorio (Misiones)",
      "fecha": "2026-12-08T15:15:57+00:00"
-    },
-    {
-     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-08T15:34:55+00:00"
     }
    ],
    "avisado": false
@@ -334,7 +350,13 @@
      "fecha": "2026-12-08T07:00:04+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/clima/clima-en-el-amba-pronostico-de-tormentas-para-este-miercoles-9-de-diciembre-a50-bgd-ac83O0c01bhw",
+    "fecha": "2026-12-09T02:55+00:00",
+    "horas_despues": 26.2
+   }
   },
   {
    "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
@@ -688,96 +710,6 @@
      "url": "https://www.ellitoral.com.ar/internacional/2026-12-6-11-40-0-brasil-lula-fue-operado-de-cancer-de-piel-y-sus-parpados",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-06T14:40:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Franco Colapinto largará 13° en la última carrera del año",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-06T00:58+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Franco Colapinto largará 13° en la última carrera del año",
-     "url": "https://www.diarionorte.com/337867-franco-colapinto-largara-13-en-la-ultima-carrera-del-ano",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T00:58:56+00:00"
-    },
-    {
-     "titulo": "Gp de Abu Dhabi: Colapinto cerró la última carrera del año sin sumar puntos",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-6-12-55-0-gp-de-abu-dhabi-colapinto-cerro-la-ultima-carrera-del-ano-sin-sumar-puntos",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-06T15:55:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ Con una importante convocatoria y la participación de representantes de distintos puntos del país y del exterior, se realizó este sábado 5, en Pozo del Tigre, la primera edición del Festival Provincial del Chivito Formoseño, una iniciativa impulsada por el G",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-06T00:10+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ Con una importante convocatoria y la participación de representantes de distintos puntos del país y del exterior, se realizó este sábado 5, en Pozo del Tigre, la primera edición del Festival Provincial del Chivito Formoseño, una iniciativa impulsada por el G",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RY0ZvNDRXU0lIaFlXOFBNLW1sY19ZZFQ3N3cxUU00dHozb1VvUEZpTUp4VmtOd1U4NFFPQkdhaGE0aFMxSkhFZE5vdWtYRWM4UlE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-06T00:10:33+00:00"
-    },
-    {
-     "titulo": "Pozo del Tigre fue sede de la primera edición del Festival Provincial del Chivito Formoseño",
-     "url": "https://www.diarionorte.com/337861-pozo-del-tigre-fue-sede-de-la-primera-edicion-del-festival-provincial-del-chivito-formoseno",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T03:22:32+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
-   "region": "cuyo",
-   "tema": "Política",
-   "ejes": [],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-05T23:36+00:00",
-   "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "La Arena (La Pampa)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Conicet",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmtEd3lMOEp5cUo4V281SVlSMzdqQlBIc3JlcUxBZ044cDF6b0NGZkxrRWpHaEcxVWd0QWJMRGR2S2txcWZHUTNaRjFqV2tJY3RJc21nb3pCXzVUSl9xTmRlUlBnRm51VTdfNzh6WWhXTkdNdVZOc2Z1R0tYQkJYdl9lSDZJTkRZWElTakdqSUxqeVRZbVlJWXk2T083eUFJenJjb3ZGUkZiZ1l0OG9yM2dkV1NOTVJnRUs0czF4ZmZyVE9uX25PU2otVkM2OTBWMkRubktCMmJ5UGJ1SkE?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-05T23:36:25+00:00"
-    },
-    {
-     "titulo": "Murió Roberto Salvarezza",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2VGVSNGxvb0xNWHNzSTd5TERRd21NWVE2T2lUNFVOR0MyRUhHQ2czeENxN2dFaXVCWExnVm5hWjc1QllOU0RCbkpLU09saXd6RHM4YVNJX0JGdlllNmdjMENZRTlQNFdaSWIwcmMxdmdiZnRRUm5hU3pB?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-06T03:09:39+00:00"
-    },
-    {
-     "titulo": "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y pionero de la nanotecnología en el país",
-     "url": "https://www.lagaceta.com.ar/nota/1165835/sociedad/murio-74-anos-roberto-salvarezza-ex-ministro-ciencia-pionero-nanotecnologia-pais.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-06T08:34:00+00:00"
     }
    ],
    "avisado": false
