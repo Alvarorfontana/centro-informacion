@@ -1,89 +1,93 @@
 {
- "generado": "2026-12-09T08:02:13+00:00",
+ "generado": "2026-12-09T19:02:28+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
+   "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-09T16:02+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "La Arena (La Pampa)"
+   ],
+   "notas": [
+    {
+     "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
+     "url": "https://www.diarionorte.com/338031-sin-acuerdo-en-diputados-otra-vez-sin-sesion-y-corren-los-tiempos-para-convocar-a-extraordinarias",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-09T16:02:52+00:00"
+    },
+    {
+     "titulo": "Ziliotto convocó a sesiones extraordinarias",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVBOLTBaQ0hXZS1hNjVMNXdQYUI3cVNiLVdGNk54Q0ZzVzZMNGV4Q2ticGV5MExUaHRJZ1RsMHlCMmc4a3RjU2RNUlUxMmx5UDdhSFFHQ1EydkxLcFppd0dZWU5IdVF6VGxudExobDZjZ2NuaG8yRzNtcWl1OTdvWXRBdDdHVzI0NUhIR3pSbmtKWFJJVGJJ?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-09T17:29:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-09T12:51+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUURSTXdjeUM0eFZvRkc3OS1yeVc5MG4wYmRJQmtQb2FfcVlvem1UaURTTEpSSXZtdXBxTG1kd1lJX2F0MHQyMGItZFZ5ZXdiYjFEeUs0YVpqQnU5ZVJIYTFvYUYwcldGa0E2Wjg4RUZwdXBxVlZHLUsxUmlIZWtJd1NmcjF1cUxDR0MtVktNRFpvWkc3ZVZvOU93U1B0SEhLOEdOQm94WDR1XzFBLV94cGNFbUh6MWo5TkJDc2JGdWNhaEJDbnZUT1E1RkxLVHJwS2hpeVlTRnRsYXNJaUlwQkdfV0lJVGJ1ME5YUTM3TGYxbXVMT25LZFdKbVE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-09T12:51:42+00:00"
+    },
+    {
+     "titulo": "La reelección de Jaldo: \"Este gobernador está muy tranquilo\"",
+     "url": "https://www.lagaceta.com.ar/nota/1166332/politica/reeleccion-jaldo-este-gobernador-esta-muy-tranquilo.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-09T13:56:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
     "local",
     "pj"
    ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-08T12:26+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
-     "url": "https://www.zonanortediario.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-durante-la-primera-edicion-del-folkfest/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-08T12:26:44+00:00"
-    },
-    {
-     "titulo": "Tigre encendió su tradicional árbol navideño en el marco del primer FolkFest",
-     "url": "https://www.infoban.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-en-el-marco-del-primer-folkfest/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T21:29:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
    "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-08T12:09+00:00",
+   "primera_hora": "2026-12-09T11:45+00:00",
    "medios_regionales": [
     "InfoBAN (zona norte)",
-    "El Territorio (Misiones)"
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
+     "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
+     "url": "https://www.infoban.com.ar/09/12/2026/julio-zamora-en-la-procesion-nautica-de-tigre-ningun-vecino-debe-estar-desamparado/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T12:09:52+00:00"
+     "fecha": "2026-12-09T11:45:48+00:00"
     },
     {
-     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-08T15:15:57+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-08T21:18+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
-     "url": "https://www.diarionorte.com/337995-el-vaticano-encendio-el-arbol-de-navidad-de-la-plaza-de-san-pedro",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-08T21:18:02+00:00"
-    },
-    {
-     "titulo": "Una multitud acompañó el encendido del árbol de Navidad en Bariloche",
-     "url": "https://www.rionegro.com.ar/sociedad/una-multitud-acompano-el-encendido-del-arbol-de-navidad-en-bariloche-4830239/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-09T02:48:08+00:00"
+     "titulo": "Julio Zamora en el Día de la Virgen: “Ningún vecino de Tigre debe estar desamparado”",
+     "url": "https://www.zonanortediario.com.ar/09/12/2026/julio-zamora-en-el-dia-de-la-virgen-ningun-vecino-de-tigre-debe-estar-desamparado/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-09T13:10:00+00:00"
     }
    ],
    "avisado": false
@@ -107,6 +111,96 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-09T16:02+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "La Arena (La Pampa)"
+   ],
+   "notas": [
+    {
+     "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
+     "url": "https://www.diarionorte.com/338031-sin-acuerdo-en-diputados-otra-vez-sin-sesion-y-corren-los-tiempos-para-convocar-a-extraordinarias",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-09T16:02:52+00:00"
+    },
+    {
+     "titulo": "Ziliotto convocó a sesiones extraordinarias",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVBOLTBaQ0hXZS1hNjVMNXdQYUI3cVNiLVdGNk54Q0ZzVzZMNGV4Q2ticGV5MExUaHRJZ1RsMHlCMmc4a3RjU2RNUlUxMmx5UDdhSFFHQ1EydkxLcFppd0dZWU5IdVF6VGxudExobDZjZ2NuaG8yRzNtcWl1OTdvWXRBdDdHVzI0NUhIR3pSbmtKWFJJVGJJ?oc=5",
+     "medio": "La Arena (La Pampa)",
+     "fecha": "2026-12-09T17:29:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-09T12:51+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUURSTXdjeUM0eFZvRkc3OS1yeVc5MG4wYmRJQmtQb2FfcVlvem1UaURTTEpSSXZtdXBxTG1kd1lJX2F0MHQyMGItZFZ5ZXdiYjFEeUs0YVpqQnU5ZVJIYTFvYUYwcldGa0E2Wjg4RUZwdXBxVlZHLUsxUmlIZWtJd1NmcjF1cUxDR0MtVktNRFpvWkc3ZVZvOU93U1B0SEhLOEdOQm94WDR1XzFBLV94cGNFbUh6MWo5TkJDc2JGdWNhaEJDbnZUT1E1RkxLVHJwS2hpeVlTRnRsYXNJaUlwQkdfV0lJVGJ1ME5YUTM3TGYxbXVMT25LZFdKbVE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-09T12:51:42+00:00"
+    },
+    {
+     "titulo": "La reelección de Jaldo: \"Este gobernador está muy tranquilo\"",
+     "url": "https://www.lagaceta.com.ar/nota/1166332/politica/reeleccion-jaldo-este-gobernador-esta-muy-tranquilo.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-09T13:56:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-09T11:45+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
+     "url": "https://www.infoban.com.ar/09/12/2026/julio-zamora-en-la-procesion-nautica-de-tigre-ningun-vecino-debe-estar-desamparado/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-09T11:45:48+00:00"
+    },
+    {
+     "titulo": "Julio Zamora en el Día de la Virgen: “Ningún vecino de Tigre debe estar desamparado”",
+     "url": "https://www.zonanortediario.com.ar/09/12/2026/julio-zamora-en-el-dia-de-la-virgen-ningun-vecino-de-tigre-debe-estar-desamparado/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-09T13:10:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El Vaticano encendió el árbol de Navidad de la plaza de San Pedro",
    "region": "norte-grande",
@@ -600,119 +694,6 @@
     "fecha": "2026-12-08T17:16+00:00",
     "horas_despues": 41.8
    }
-  },
-  {
-   "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-06T17:55+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ Durante el mes de diciembre, el Gobierno de Formosa pone a disposición de la comunidad una variada agenda de actividades recreativas y de promoción turística, con acceso libre y gratuito. ➡️ Las propuestas se desarrollan tanto en la ciudad capital c",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Mno4VzBOV0hMcnA2ZFZtemRQdXhjQmpLUVd6ck00Q193Y1lnVnF2Uk1QSGdDTG14V3ZVcjZOSVBvTHRYVjBiQklITENwOUd0OFE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-06T17:55:39+00:00"
-    },
-    {
-     "titulo": "Variada agenda de actividades recreativas con entrada libre y gratuita",
-     "url": "https://www.diarionorte.com/337892-variada-agenda-de-actividades-recreativas-con-entrada-libre-y-gratuita",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T22:27:18+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-   "region": "centro",
-   "tema": "General",
-   "ejes": [
-    "bolsillo"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-06T16:47+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-     "url": "https://www.unoentrerios.com.ar/el-pais/las-ventas-minoristas-pyme-bajaron-12-interanual-noviembre-n10296103.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-06T16:47:00+00:00"
-    },
-    {
-     "titulo": "Las ventas minoristas pyme bajaron 1,2% interanual en noviembre",
-     "url": "https://www.diarionorte.com/337900-las-ventas-minoristas-pyme-bajaron-12-interanual-en-noviembre",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-06T23:30:59+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
-   "region": "buenos-aires",
-   "tema": "Energía",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-06T11:22+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Malvinas Argentinas: derribaron un búnker narco y secuestraron drogas en Tierras Altas",
-     "url": "https://www.zonanortediario.com.ar/06/12/2026/malvinas-argentinas-derribaron-un-presunto-bunker-narco-y-secuestraron-drogas-en-tierras-altas/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-06T11:22:14+00:00"
-    },
-    {
-     "titulo": "Megaoperativo en Malvinas Argentinas: secuestraron drogas y derribaron un búnker narco",
-     "url": "https://www.infoban.com.ar/06/12/2026/megaoperativo-en-malvinas-argentinas-secuestraron-drogas-y-derribaron-un-bunker-narco/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-06T13:46:43+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
-   "region": "cuyo",
-   "tema": "General",
-   "ejes": [
-    "brasil",
-    "mercosur"
-   ],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-06T10:10+00:00",
-   "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Lula fue operado de una lesión en el brazo y de los párpados",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTI4RXlENEZVaFdobnNmaGotR1ZDSmw0ZWZNWHduWW1pZWtpdWlUOVZGNTJpSzQ5SnJpVGg0SkhfbXRFNzFLbDdudlVyVVc3OVNfdlBoajlUZXhhdW9ZSzZRb2RpbEtsTndacWRScFBtOWV6cndKNFExemp2NV82RnVWb1I1Rm9UaXlnSEtuT2xMNlNKMWRiOWdSU282bVh1YmlwalZJbDJxZGJvMEpvMmgwNUxmNnkzM2Zn?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-06T10:10:38+00:00"
-    },
-    {
-     "titulo": "Brasil: Lula fue operado de cáncer de piel y sus párpados",
-     "url": "https://www.ellitoral.com.ar/internacional/2026-12-6-11-40-0-brasil-lula-fue-operado-de-cancer-de-piel-y-sus-parpados",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-06T14:40:00+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
