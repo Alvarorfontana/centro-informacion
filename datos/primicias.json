@@ -1,98 +1,127 @@
 {
- "generado": "2026-12-10T10:23:17+00:00",
+ "generado": "2026-12-10T19:02:19+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Las Universidades nacionales rechazaron la oferta presupuestaria del Gobierno para 2027",
-   "region": "patagonia",
-   "tema": "Sociedad",
-   "ejes": [
-    "economia",
-    "politica"
-   ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-09T23:34+00:00",
-   "medios_regionales": [
-    "La Arena (La Pampa)",
-    "Diario Norte (Chaco)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Las Universidades nacionales rechazaron la oferta presupuestaria del Gobierno para 2027",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3h6blFPV0F5XzRuS3ZNMDVsS3otWm9WQW9XV19rQnJTSFdGQjNzaVp5OHNrZ1FucTBNM040NkZSaDhqUGt0V3c1NU5pS3VDcXRFWFFvY3ZqbG9WQ0w5UVVmbTdoNV81MEgyV05DU1VQWDRKWWJXcXAzVk8teDV4OGF4dER5MW5mS1dHR2F4dzB1T2hWRFA1ZVM0UWduckdiQzBIXzJ2Z0VBUkNta3ZBVFBTaGd1d19ldlR4dmZsbzU4UmtSWE5vdjNQUXNEeWty?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-09T23:34:56+00:00"
-    },
-    {
-     "titulo": "Los rectores rechazaron la oferta del gobierno sobre el presupuesto universitario",
-     "url": "https://www.diarionorte.com/338067-los-rectores-rechazaron-la-oferta-del-gobierno-sobre-el-presupuesto-universitario",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-10T01:30:52+00:00"
-    },
-    {
-     "titulo": "Universidades y Presupuesto 2027: la oferta de Milei no alcanza para cerrar el conflicto",
-     "url": "https://www.rionegro.com.ar/politica/universidades-y-presupuesto-2027-la-oferta-de-milei-no-alcanza-para-cerrar-el-conflicto/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-10T01:55:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Martínez: la Justicia levantó la cautelar que frenaba las obras en el ex predio de Cheeky",
+   "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
    "region": "buenos-aires",
-   "tema": "General",
+   "tema": "Economía",
    "ejes": [
     "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-09T21:03+00:00",
+   "primera_hora": "2026-12-10T18:17+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Martínez: la Justicia levantó la cautelar que frenaba las obras en el ex predio de Cheeky",
-     "url": "https://www.zonanortediario.com.ar/09/12/2026/martinez-la-justicia-levanto-la-cautelar-que-frenaba-las-obras-en-el-ex-predio-de-cheeky/",
+     "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/sujarchuk-encabezo-el-cierre-anual-del-copec-y-definio-los-desafios-de-la-economia-del-conocimiento-para-2027/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-09T21:03:18+00:00"
+     "fecha": "2026-12-10T18:17:15+00:00"
     },
     {
-     "titulo": "Martínez: La Justicia levantó la cautelar sobre el predio de la ex Cheeky",
-     "url": "https://www.infoban.com.ar/09/12/2026/martinez-la-justicia-levanto-la-cautelar-sobre-el-predio-de-la-ex-cheeky/",
+     "titulo": "Sujarchuk cerró el año del COPEC y planteó el desafío de desarrollar la Economía de Conocimiento en 2027",
+     "url": "https://www.infoban.com.ar/10/12/2026/sujarchuk-cerro-el-ano-del-copec-y-planteo-el-desafio-de-desarrollar-la-economia-de-conocimiento-en-2027/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-09T22:33:30+00:00"
+     "fecha": "2026-12-10T18:25:00+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "María Verónica Campo presidirá el STJ en el 2027",
-   "region": "patagonia",
+   "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "local",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T16:53+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/la-libertad-avanza-realizo-una-jornada-sobre-malvinas-en-tigre/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T16:53:00+00:00"
+    },
+    {
+     "titulo": "La Libertad Avanza realizó en Tigre un encuentro sobre Malvinas y homenajeó a excombatientes",
+     "url": "https://www.infoban.com.ar/10/12/2026/la-libertad-avanza-realizo-en-tigre-un-encuentro-sobre-malvinas-y-homenajeo-a-excombatientes/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-10T18:09:44+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T16:17+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T16:17:40+00:00"
+    },
+    {
+     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años con una sesión especial",
+     "url": "https://www.infoban.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos-con-una-sesion-especial/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-10T17:54:49+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
+   "region": "norte-grande",
    "tema": "Agro y clima",
    "ejes": [
-    "agro"
+    "latinoamerica"
    ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-09T15:59+00:00",
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-10T14:10+00:00",
    "medios_regionales": [
-    "La Arena (La Pampa)",
+    "Formosa (prensa local)",
     "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "María Verónica Campo presidirá el STJ en el 2027",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVFHS0NjMk9uMDZkQWJkOFVCLWZVSi1CVjJiRnhEX0xpU1JlR3V1NEpNTlY5ZE1Sb3NnSW8xelY0WVRXc3Q4al9yVVBMRUxCRlJZU3FlaDR5X0tDREF2RGU0MVZkTzVNb2FUSnpIUkcwNXpMcHZDYkEyLXpucjdTMDJBV0tzZXAzYlB5LTdhckZvZVlRcVpUbHlzVDRhZw?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-09T15:59:48+00:00"
+     "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQl9idmpHdm5RSE5wQ0NCN0FNVVVqV2VRd2VDRlZIMUx4Rl9YX3R6VWNMd1dTNThDWW1MbHdaMjVTdHJPZldtRXRXV1lseWdReVJ0V1N6b0JaZlVoZjVrOEFub1lqLVVieVVIS1V5cDM4OE1NczVwa25jUGRZUktxeWNYd1Qxd3NKcDNzQmpldzdGejlIaERtTWFiYXV3dUxKVEZLUmZTYS1ZdzlDbjM1WFVFTTlvb2M5YWx3bkVDcXVuTVU?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-10T14:10:30+00:00"
     },
     {
-     "titulo": "Iride Isabel María Grillo presidirá el STJ en 2027",
-     "url": "https://www.diarionorte.com/338053-iride-isabel-maria-grillo-presidira-el-stj-en-2027",
+     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
+     "url": "https://www.diarionorte.com/338090-por-la-crecida-del-paraguay-la-provincia-traslado-480-bovinos-en-la-zona-de-islas",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-09T22:15:28+00:00"
+     "fecha": "2026-12-10T14:54:33+00:00"
+    },
+    {
+     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHRkWVAyQk90SDY0b3lnQlltM3FIMHBrejNzay1NRHNha3lGOWY0N1lXdEJfVktfYzlDY0VtWGJQdmE1TjBEeU9yT0t4RDcyanA0QjhpN1VzZWhWd09Ea2JQaUNudWNuajduWmVDTkc3cGlPLWdTUHNQV1JvVUJmc1p3WmczSzVHeFpnSzdnQ3lJVEM2VjJhdnFJeWppSHVoRnFyT2dwRFhiX0ZWdWw0Y1pEMDVndVk?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-10T14:56:08+00:00"
     }
    ],
    "avisado": false
@@ -108,14 +137,133 @@
    "medio": "Uno Entre Ríos",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 26.2
-  },
-  {
-   "medio": "La Arena (La Pampa)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 57.0
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
+   "region": "buenos-aires",
+   "tema": "Economía",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T18:17+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/sujarchuk-encabezo-el-cierre-anual-del-copec-y-definio-los-desafios-de-la-economia-del-conocimiento-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T18:17:15+00:00"
+    },
+    {
+     "titulo": "Sujarchuk cerró el año del COPEC y planteó el desafío de desarrollar la Economía de Conocimiento en 2027",
+     "url": "https://www.infoban.com.ar/10/12/2026/sujarchuk-cerro-el-ano-del-copec-y-planteo-el-desafio-de-desarrollar-la-economia-de-conocimiento-en-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-10T18:25:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "local",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T16:53+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/la-libertad-avanza-realizo-una-jornada-sobre-malvinas-en-tigre/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T16:53:00+00:00"
+    },
+    {
+     "titulo": "La Libertad Avanza realizó en Tigre un encuentro sobre Malvinas y homenajeó a excombatientes",
+     "url": "https://www.infoban.com.ar/10/12/2026/la-libertad-avanza-realizo-en-tigre-un-encuentro-sobre-malvinas-y-homenajeo-a-excombatientes/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-10T18:09:44+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T16:17+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T16:17:40+00:00"
+    },
+    {
+     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años con una sesión especial",
+     "url": "https://www.infoban.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos-con-una-sesion-especial/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-10T17:54:49+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-10T14:10+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQl9idmpHdm5RSE5wQ0NCN0FNVVVqV2VRd2VDRlZIMUx4Rl9YX3R6VWNMd1dTNThDWW1MbHdaMjVTdHJPZldtRXRXV1lseWdReVJ0V1N6b0JaZlVoZjVrOEFub1lqLVVieVVIS1V5cDM4OE1NczVwa25jUGRZUktxeWNYd1Qxd3NKcDNzQmpldzdGejlIaERtTWFiYXV3dUxKVEZLUmZTYS1ZdzlDbjM1WFVFTTlvb2M5YWx3bkVDcXVuTVU?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-10T14:10:30+00:00"
+    },
+    {
+     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
+     "url": "https://www.diarionorte.com/338090-por-la-crecida-del-paraguay-la-provincia-traslado-480-bovinos-en-la-zona-de-islas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-10T14:54:33+00:00"
+    },
+    {
+     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHRkWVAyQk90SDY0b3lnQlltM3FIMHBrejNzay1NRHNha3lGOWY0N1lXdEJfVktfYzlDY0VtWGJQdmE1TjBEeU9yT0t4RDcyanA0QjhpN1VzZWhWd09Ea2JQaUNudWNuajduWmVDTkc3cGlPLWdTUHNQV1JvVUJmc1p3WmczSzVHeFpnSzdnQ3lJVEM2VjJhdnFJeWppSHVoRnFyT2dwRFhiX0ZWdWw0Y1pEMDVndVk?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-10T14:56:08+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Las Universidades nacionales rechazaron la oferta presupuestaria del Gobierno para 2027",
    "region": "patagonia",
@@ -760,42 +908,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "En una rueda acotada, el dólar y el riesgo país volvieron a subir",
-   "region": "patagonia",
-   "tema": "Economía",
-   "ejes": [
-    "economia",
-    "fmi"
-   ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-07T17:29+00:00",
-   "medios_regionales": [
-    "La Arena (La Pampa)",
-    "Uno Entre Ríos"
-   ],
-   "notas": [
-    {
-     "titulo": "En una rueda acotada, el dólar y el riesgo país volvieron a subir",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenBJRHlURmd4WTdsTE9DV2NWRHJRbWU3SmFMUUZ5RXprcXlqTHIwM182azhNV0M1LUg3WDI4WkJrZmI0OWJtZUd0LVVnNW5CSE5kT3p0eFBjbS13bUNoTXZWemYzUVZhbDdENDJjb1VBUEYwZXF1WmFkR0VLV0FFalItU1EtQjRWRlZXT2E5Um12VUpJdEwxQk85N3puOTA1eGxXMmZ3SnpIWE5OYnpXdzdn?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-07T17:29:43+00:00"
-    },
-    {
-     "titulo": "Hubo leves subas en el riesgo país y el dólar en rueda acotada",
-     "url": "https://www.unoentrerios.com.ar/economia/hubo-leves-subas-el-riesgo-pais-y-el-dolar-rueda-acotada-n10296315.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-07T21:49:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Ámbito",
-    "url": "https://www.ambito.com/finanzas/la-fed-volvio-subir-las-tasas-como-impactara-el-dolar-los-bonos-y-el-riesgo-pais-argentino-n6354261",
-    "fecha": "2026-12-10T02:27+00:00",
-    "horas_despues": 57.0
-   }
   }
  ]
 }

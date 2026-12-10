@@ -1,6 +1,136 @@
 {
- "generado": "2026-12-10T10:23:17+00:00",
+ "generado": "2026-12-10T19:02:18+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Murió el jefe del PAMI de Santa Cruz investigado por presuntas coimas",
+   "n_medios": 6,
+   "paises": [
+    "Argentina"
+   ],
+   "region": "patagonia",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "desde": "2026-12-10T19:02:18+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo",
+     "url": "https://www.infobae.com/politica/2026/12/10/hallaron-muerto-a-un-alto-funcionario-del-pami-de-santa-cruz-denunciado-por-coimas-en-el-organismo/",
+     "medio": "Infobae",
+     "fecha": "2026-12-10T18:59:11+00:00"
+    },
+    {
+     "titulo": "Murió el jefe del PAMI de Santa Cruz investigado por presuntas coimas",
+     "url": "https://www.pagina12.com.ar/2026/12/10/murio-el-jefe-del-pami-de-santa-cruz-investigado-por-presuntas-coimas/",
+     "medio": "Página/12",
+     "fecha": "2026-12-10T18:39:38+00:00"
+    },
+    {
+     "titulo": "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por presunta corrupción",
+     "url": "https://www.lanacion.com.ar/politica/murio-maximiliano-kruger-funcionario-del-pami-de-santa-cruz-estaba-investigado-por-corrupcion-nid10122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-10T18:23:26+00:00"
+    },
+    {
+     "titulo": "PAMI intervino la UGL Santa Cruz para garantizar su funcionamiento",
+     "url": "https://noticiasargentinas.com/politica/pami-intervino-la-ugl-santa-cruz-para-garantizar-su-funcionamiento_a6b1ae700326e2e861e406bd9",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-10T17:53:00+00:00"
+    },
+    {
+     "titulo": "Tras la muerte de Maximiliano Kruger, PAMI desplazó a la conducción local e intervino su sede en Santa Cruz",
+     "url": "https://www.rionegro.com.ar/politica/pami-intervino-la-sede-de-santa-cruz-tras-la-muerte-de-maximiliano-kruger-4832242/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-10T17:44:31+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "España",
+    "Francia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-12-10T19:02:18+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Así estaría conformado el Gobierno de Gadi Eisenkot en Israel",
+     "url": "https://www.france24.com/es/video/20261210-as%C3%AD-estar%C3%ADa-conformado-el-gobierno-de-gadi-eisenkot-en-israel",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-10T18:45:31+00:00"
+    },
+    {
+     "titulo": "Eisenkot presenta su nuevo Gobierno en una tensa sesión en la Knéset marcada por los ataques de Netanyahu",
+     "url": "https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu",
+     "medio": "Euronews Español",
+     "fecha": "2026-12-10T17:59:20+00:00"
+    },
+    {
+     "titulo": "Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”",
+     "url": "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/",
+     "medio": "Infobae América",
+     "fecha": "2026-12-10T17:39:02+00:00"
+    },
+    {
+     "titulo": "Eisenkot promete “cambiar el rumbo” de Israel antes de la votación de investidura para desbancar a Netanyahu",
+     "url": "https://elpais.com/internacional/2026-12-10/eisenkot-afronta-en-el-parlamento-de-israel-la-votacion-de-investidura-para-desbancar-a-netanyahu.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-10T15:44:10+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en sus más de tres siglos de historia",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "España",
+    "Francia"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [],
+   "desde": "2026-12-10T19:02:18+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Inés Fernández-Ordóñez es elegida como directora de la RAE y hace historia: ninguna mujer había estado al mando de la institución antes",
+     "url": "https://www.infobae.com/espana/cultura/2026/12/10/ines-fernandez-ordonez-es-elegida-como-directora-de-la-rae-y-hace-historia-ninguna-mujer-habia-estado-al-mando-de-la-institucion-antes/",
+     "medio": "Infobae",
+     "fecha": "2026-12-10T18:58:08+00:00"
+    },
+    {
+     "titulo": "La RAE rompe tres siglos de tradición masculina y elige a su primera directora: Inés Fernández-Ordóñez",
+     "url": "https://es.euronews.com/2026/12/10/la-rae-rompe-tres-siglos-de-tradicion-masculina-y-elige-a-su-primera-directora-ines-fernan",
+     "medio": "Euronews Español",
+     "fecha": "2026-12-10T18:31:32+00:00"
+    },
+    {
+     "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en sus más de tres siglos de historia",
+     "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html",
+     "medio": "Europa Press",
+     "fecha": "2026-12-10T18:22:10+00:00"
+    },
+    {
+     "titulo": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
+     "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-10T18:21:52+00:00"
+    }
+   ]
+  }
+ ]
 }
