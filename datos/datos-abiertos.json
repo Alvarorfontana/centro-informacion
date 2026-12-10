@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-08T21:57:27+00:00",
+ "generado": "2026-12-10T00:55:58+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
    "ok": false,
-   "error": "HTTPError: HTTP Error 521: <none>"
+   "error": "TimeoutError: The read operation timed out"
   },
   "banco_mundial": {
    "nombre": "Banco Mundial",
    "ok": true,
-   "segundos": 2.3,
+   "segundos": 3.3,
    "datos": [
     {
      "indicador": "SI.POV.NAHC",
@@ -78,42 +78,42 @@
    "datos": [
     {
      "ciudad": "Corrientes",
-     "desde": "2026-12-08",
-     "hasta": "2026-12-14",
-     "lluvia_total_mm": 159.8,
-     "max_c": 30.6,
-     "min_c": 20.3
+     "desde": "2026-12-09",
+     "hasta": "2026-12-15",
+     "lluvia_total_mm": 174.7,
+     "max_c": 30.4,
+     "min_c": 18.5
     },
     {
      "ciudad": "Resistencia",
-     "desde": "2026-12-08",
-     "hasta": "2026-12-14",
-     "lluvia_total_mm": 180.2,
-     "max_c": 31.0,
-     "min_c": 19.8
+     "desde": "2026-12-09",
+     "hasta": "2026-12-15",
+     "lluvia_total_mm": 151.8,
+     "max_c": 30.2,
+     "min_c": 18.1
     },
     {
      "ciudad": "Posadas",
-     "desde": "2026-12-08",
-     "hasta": "2026-12-14",
-     "lluvia_total_mm": 298.9,
-     "max_c": 31.2,
-     "min_c": 22.0
+     "desde": "2026-12-09",
+     "hasta": "2026-12-15",
+     "lluvia_total_mm": 237.4,
+     "max_c": 30.9,
+     "min_c": 19.3
     },
     {
      "ciudad": "Formosa",
-     "desde": "2026-12-08",
-     "hasta": "2026-12-14",
-     "lluvia_total_mm": 198.7,
-     "max_c": 32.0,
-     "min_c": 22.1
+     "desde": "2026-12-09",
+     "hasta": "2026-12-15",
+     "lluvia_total_mm": 196.6,
+     "max_c": 31.6,
+     "min_c": 20.5
     }
    ]
   },
   "nasa_power": {
    "nombre": "NASA POWER (agro)",
    "ok": true,
-   "segundos": 0.2,
+   "segundos": 0.3,
    "datos": {
     "lugar": "Corrientes",
     "anio": 2025,
@@ -173,10 +173,10 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 0.1,
    "datos": {
-    "periodo": "2026-11-08 a 2026-12-08",
-    "cantidad": 47,
+    "periodo": "2026-11-10 a 2026-12-10",
+    "cantidad": 48,
     "mas_fuertes": [
      {
       "magnitud": 5.2,
@@ -200,8 +200,8 @@
      },
      {
       "magnitud": 4.8,
-      "lugar": "25 km WSW of Calama, Chile",
-      "fecha": "2026-11-11 11:36 UTC"
+      "lugar": "24 km ESE of Calingasta, Argentina",
+      "fecha": "2026-11-20 02:57 UTC"
      }
     ]
    }
@@ -209,7 +209,7 @@
   "wikidata": {
    "nombre": "Wikidata",
    "ok": true,
-   "segundos": 1.9,
+   "segundos": 2.2,
    "datos": [
     {
      "buscado": "Axel Kicillof",
