@@ -1,49 +1,6 @@
 {
- "generado": "2026-12-10T01:30:31+00:00",
+ "generado": "2026-12-10T08:01:23+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "economia",
-    "pj",
-    "politica"
-   ],
-   "desde": "2026-12-09T23:43:57+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Qué decía el cartel que modificó el kirchnerismo y que Milei retiró del hall del Banco Central",
-     "url": "https://www.rionegro.com.ar/politica/que-decia-el-cartel-que-modifico-el-kirchnerismo-y-que-milei-retiro-del-hall-del-banco-central-4831482/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-09T23:39:47+00:00"
-    },
-    {
-     "titulo": "Las perlitas del acto de Milei en el Banco Central: del pogo entre los funcionarios al “look” mojado por la lluvia",
-     "url": "https://www.lanacion.com.ar/politica/las-perlitas-del-acto-de-milei-en-el-banco-central-del-pogo-entre-los-funcionarios-al-look-mojado-nid09122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-09T23:07:41+00:00"
-    },
-    {
-     "titulo": "Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará",
-     "url": "https://www.cronista.com/economia-politica/que-decia-el-cartel-que-milei-retiro-del-banco-central-y-que-frase-lo-reemplazara/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-09T22:29:28+00:00"
-    },
-    {
-     "titulo": "El presidente Milei invitó a las Fuerzas del Cielo al acto en el Banco Central",
-     "url": "https://noticiasargentinas.com/politica/el-presidente-milei-invito-a-las-fuerzas-del-cielo-al-acto-en-el-banco-central_a6b19d5574c6370a76025fe67",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-09T22:26:00+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
