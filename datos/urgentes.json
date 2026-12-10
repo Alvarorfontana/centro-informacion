@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-10T00:23:45+00:00",
+ "generado": "2026-12-10T01:30:31+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
    "titulo": "Qué decía el cartel que Milei retiró del Banco Central y qué frase lo reemplazará",
-   "n_medios": 5,
+   "n_medios": 4,
    "paises": [
     "Argentina"
    ],
@@ -42,12 +42,6 @@
      "url": "https://noticiasargentinas.com/politica/el-presidente-milei-invito-a-las-fuerzas-del-cielo-al-acto-en-el-banco-central_a6b19d5574c6370a76025fe67",
      "medio": "Noticias Argentinas",
      "fecha": "2026-12-09T22:26:00+00:00"
-    },
-    {
-     "titulo": "Milei retiró el cartel del Banco Central y afirmó: \"Le ponemos un cepo a la decadencia\"",
-     "url": "https://www.lagaceta.com.ar/nota/1166368/politica/milei-retiro-cartel-banco-central-afirmo-le-ponemos-cepo-decadencia.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-09T20:39:00+00:00"
     }
    ]
   }
