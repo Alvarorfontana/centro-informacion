@@ -1,55 +1,8 @@
 {
- "generado": "2026-12-11T02:03:35+00:00",
+ "generado": "2026-12-11T02:55:59+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
-  {
-   "titulo": "Javier Milei encabezó el Congreso de La Libertad Avanza en Pilar: “Hoy la Provincia es un baño de sangre”",
-   "n_medios": 7,
-   "paises": [
-    "Argentina"
-   ],
-   "region": "buenos-aires",
-   "tema": "Política",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "desde": "2026-12-11T02:03:35+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en el congreso bonaerense de LLA",
-     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-11T01:48:46+00:00"
-    },
-    {
-     "titulo": "Tensión en Pilar: detuvieron a una joven durante la llegada de Javier Milei a un acto libertario",
-     "url": "https://www.infoban.com.ar/10/12/2026/tension-en-pilar-detuvieron-a-una-joven-durante-la-llegada-de-javier-milei-a-un-acto-libertario/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T01:42:33+00:00"
-    },
-    {
-     "titulo": "Abucheos y cantos contra Milei en la previa del Congreso libertario en Pilar",
-     "url": "https://www.pagina12.com.ar/2026/12/11/abucheos-y-cantos-contra-milei-en-la-previa-del-congreso-libertario-en-pilar/",
-     "medio": "Página/12",
-     "fecha": "2026-12-11T00:23:49+00:00"
-    },
-    {
-     "titulo": "Javier Milei encabezó el congreso de LLA bonaerense en Pilar y prometió: \"Vamos a pintar la provincia de violeta\"",
-     "url": "https://www.clarin.com/politica/javier-milei-encabezo-congreso-lla-bonaerense-pilar-prometio-vamos-pintar-provincia-violeta_0_IK8jYmLw9r.html",
-     "medio": "Clarín",
-     "fecha": "2026-12-10T23:46:05+00:00"
-    },
-    {
-     "titulo": "Javier Milei encabezó el Congreso de La Libertad Avanza en Pilar: “Hoy la Provincia es un baño de sangre”",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/javier-milei-encabezo-el-congreso-de-la-libertad-avanza-en-pilar-hoy-la-provincia-es-un-bano-de-sangre/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T23:44:29+00:00"
-    }
-   ]
-  },
   {
    "titulo": "Fin de una era en Israel: Eisenkot es el nuevo primer ministro y echó a Netanyahu",
    "n_medios": 6,
@@ -96,6 +49,53 @@
      "url": "https://www.ellitoral.com.ar/internacional/2026-12-10-20-39-0-fin-de-una-era-en-israel-eisenkot-es-el-nuevo-primer-ministro-y-echo-a-netanyahu",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-10T23:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Javier Milei encabezó el Congreso de La Libertad Avanza en Pilar: “Hoy la Provincia es un baño de sangre”",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": "buenos-aires",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-11T02:03:35+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en el congreso bonaerense de LLA",
+     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-11T01:48:46+00:00"
+    },
+    {
+     "titulo": "Tensión en Pilar: detuvieron a una joven durante la llegada de Javier Milei a un acto libertario",
+     "url": "https://www.infoban.com.ar/10/12/2026/tension-en-pilar-detuvieron-a-una-joven-durante-la-llegada-de-javier-milei-a-un-acto-libertario/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T01:42:33+00:00"
+    },
+    {
+     "titulo": "Abucheos y cantos contra Milei en la previa del Congreso libertario en Pilar",
+     "url": "https://www.pagina12.com.ar/2026/12/11/abucheos-y-cantos-contra-milei-en-la-previa-del-congreso-libertario-en-pilar/",
+     "medio": "Página/12",
+     "fecha": "2026-12-11T00:23:49+00:00"
+    },
+    {
+     "titulo": "Javier Milei encabezó el congreso de LLA bonaerense en Pilar y prometió: \"Vamos a pintar la provincia de violeta\"",
+     "url": "https://www.clarin.com/politica/javier-milei-encabezo-congreso-lla-bonaerense-pilar-prometio-vamos-pintar-provincia-violeta_0_IK8jYmLw9r.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-10T23:46:05+00:00"
+    },
+    {
+     "titulo": "Javier Milei encabezó el Congreso de La Libertad Avanza en Pilar: “Hoy la Provincia es un baño de sangre”",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/javier-milei-encabezo-el-congreso-de-la-libertad-avanza-en-pilar-hoy-la-provincia-es-un-bano-de-sangre/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T23:44:29+00:00"
     }
    ]
   }
