@@ -204,3 +204,30 @@ module.exports = async function handler(req, res) {
 };
 
 module.exports.config = { maxDuration: 60 };
+
+// Fotos de la web para elegir a mano: las de las notas de medios sobre lo buscado,
+// o las de una página (p. ej. el sitio de la empresa) si se pega su enlace.
+const noEsFoto = /logo|icon|sprite|placeholder|default|avatar|banner|pixel|\.svg|\.gif/i;
+module.exports.fotosWeb = async function (consulta) {
+  if (/^https:\/\//i.test(consulta)) {
+    let host = ''; try { host = new URL(consulta).hostname; } catch { return []; }
+    if (!/[a-z]/i.test(host.split('.').pop() || '') || !host.includes('.') || /\.(local|internal)$/i.test(host) || BLOQUEADOS.some(b => host.endsWith(b))) return [];
+    const r = await traer(consulta, 9000);
+    if (!r) return [];
+    const urls = [];
+    for (const m of r.html.matchAll(/<meta[^>]+(?:og:image|twitter:image)[^>]*>|<img\b[^>]*>/gi)) {
+      const v = (m[0].match(/\s(?:content|data-src|src)=["']([^"']+)["']/i) || [])[1];
+      if (!v) continue;
+      try { const u = new URL(v.replace(/&amp;/g, '&'), r.url).href; if (u.startsWith('https:') && !noEsFoto.test(u) && !urls.includes(u)) urls.push(u); } catch {}
+    }
+    const de = host.replace(/^www\./, '');
+    return urls.slice(0, 16).map(url => ({ url, fuente: de, descripcion: de, credito: 'Foto: ' + de, libre: false }));
+  }
+  const rss = await traer('https://www.bing.com/news/search?q=' + encodeURIComponent(consulta) + '&format=rss&setlang=es-AR&cc=AR', 8000);
+  if (!rss) return [];
+  const items = rss.html.split('<item>').slice(1).map(deBing).filter(i => i.url && !BLOQUEADOS.some(b => (i.web + i.url).includes(b))).slice(0, 10);
+  const leidos = await Promise.all(items.map(leer));
+  const vistas = new Set();
+  return leidos.filter(m => m.foto && !vistas.has(m.foto) && vistas.add(m.foto))
+    .map(m => ({ url: m.foto, fuente: m.medio, descripcion: m.medio + ' · ' + m.titulo, credito: 'Foto: ' + (m.medio || 'gentileza'), libre: false }));
+};

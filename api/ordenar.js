@@ -419,7 +419,12 @@ module.exports = async function handler(req, res) {
   const original = String(b.texto || '').trim().slice(0, 30000);
   // Búsqueda escrita por el director: solo eso, sin fotos genéricas de relleno
   const consulta = String(b.consulta || '').trim().slice(0, 120);
-  if (consulta) return res.status(200).json({ ok: true, fotos: await juntarFotos([consulta], []) });
+  if (consulta) {
+    const web = require('./linea.js').fotosWeb;
+    // Primero la web (medios o la página pegada); después los bancos libres
+    const [deWeb, libres] = await Promise.all([web(String(b.consulta).trim().slice(0, 500)).catch(() => []), /^https:/i.test(consulta) ? [] : juntarFotos([consulta], [])]);
+    return res.status(200).json({ ok: true, fotos: [...deWeb, ...libres] });
+  }
   // Solo fotos: para notas cortas o cuando el ordenador falló. Igual la nota sale con foto.
   if (b.solo_fotos) {
     const titulo = String(b.titulo || '').slice(0, 300);

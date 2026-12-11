@@ -123,7 +123,7 @@ function limpiarHtml(h){const d=new DOMParser().parseFromString(String(h||''),'t
 function pintarLista(){const c=$('lista'),n=st.lista&&leerMesa().notes.find(x=>x.id===st.lista);c.hidden=!n;if(!n)return;
  c.innerHTML='<b>✅ Listo</b><p>'+esc(n.title)+'</p>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<div class="enf">Sin foto. Elegí una que corresponda o buscá otra.</div>')+
  '<div class="fotos-op">'+(n.photos||[]).map((f,k)=>'<button type="button" class="'+(f.url===n.image?'elegida':'')+'" data-elegir="'+k+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+esc(String(f.descripcion||f.busqueda||f.fuente||'').slice(0,60))+'</small></button>').join('')+'</div>'+
- '<div class="buscar-foto"><input id="queFoto" placeholder="Nombre o lugar, o pegá un enlace"><button type="button" class="btn" id="buscarOtra">Buscar</button></div>'+
+ '<div class="buscar-foto"><input id="queFoto" placeholder="Ej.: Liliana ventiladores"><button type="button" class="btn" id="buscarOtra">Buscar</button></div>'+
  '<div class="acciones"><button type="button" class="btn az grande" id="alDiario">Enviar al diario →</button><a class="btn" href="mesa-redaccion-operativa.html?nota=linea-'+esc(n.id)+'">Revisar</a></div>'}
 
 async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent='Procesando…';st.lista='';pintarLista();decir('yo','Te paso una nota ('+t.split(/\s+/).length+' palabras).');
@@ -137,7 +137,7 @@ async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent
 // La foto la elige el director: nunca se pone una sola
 function cambiarNota(fn){const db=leerMesa(),n=db.notes.find(x=>x.id===st.lista);if(!n)return;fn(n);n.updated=new Date().toISOString();localStorage.setItem(MESA,JSON.stringify(db));pintarLista()}
 async function buscarOtra(){const q=$('queFoto').value.trim();if(!q)return;
- if(https(q))return cambiarNota(n=>{n.image=q;n.caption='Foto: indicar fuente';n.photos=[{url:q,credito:n.caption,descripcion:'Tu enlace'},...(n.photos||[])]});
+ if(https(q)&&/\.(jpe?g|png|webp)(\?|$)/i.test(q))return cambiarNota(n=>{n.image=q;n.caption='Foto: indicar fuente';n.photos=[{url:q,credito:n.caption,descripcion:'Tu enlace'},...(n.photos||[])]});
  const b=$('buscarOtra');b.disabled=true;b.textContent='Buscando…';
  try{let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
   const j=await (await fetch('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({consulta:q})})).json();
