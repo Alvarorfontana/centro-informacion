@@ -1,62 +1,124 @@
 {
- "generado": "2026-12-11T11:35:22+00:00",
+ "generado": "2026-12-11T19:02:02+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
-   "region": "centro",
-   "tema": "Política",
+   "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
+   "region": "buenos-aires",
+   "tema": "General",
    "ejes": [
-    "economia",
     "fmi",
-    "pj",
-    "politica"
+    "local"
    ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-10T19:11+00:00",
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-11T14:05+00:00",
    "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/el-senado-entrerriano-aprobo-unanimidad-general-el-presupuesto-2027-n10296872.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-10T19:11:00+00:00"
+     "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-isidro-anularon-un-prestamo-de-17-millones-que-una-banda-de-estafadores-habia-sacado-a-nombre-de-un-jubilado/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T14:05:37+00:00"
     },
     {
-     "titulo": "Senado: hay dictamen sobre el Presupuesto 2027",
-     "url": "https://www.diarionorte.com/338112-senado-hay-dictamen-sobre-el-presupuesto-2027",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-10T23:20:07+00:00"
+     "titulo": "Defensa del Consumidor de San Isidro logró que se anule un préstamo fraudulento por más de $17 millones a un jubilado",
+     "url": "https://www.infoban.com.ar/11/12/2026/defensa-del-consumidor-de-san-isidro-logro-que-se-anule-un-prestamo-fraudulento-por-mas-de-17-millones-a-un-jubilado/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T14:07:07+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
-   "region": "norte-grande",
+   "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+   "region": "buenos-aires",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-10T20:45+00:00",
+   "ejes": [
+    "economia",
+    "industria",
+    "local",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-11T13:49+00:00",
    "medios_regionales": [
-    "El Territorio (Misiones)",
-    "El Litoral (Corrientes)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGRiVnRrRGN3UGF6RVIzNWVrZzFCUmoyRVNTVHpoVEhEQnFvVDNSUl90QndLRldWRnQtZlFFTVN2dkpiSl9zQ1FDLU80MDg5MzBHMkQzOWtrZGxvVW1oMDVLWU1GTnZYSTRvTWhLWDl6OTNpUXVEdDNxa3kzNzlaTmxzcWgxZzZ4SWl3LWVyR056T0NRV0Y5UVlHdTk5a0g0aHZhSkxWZUFiWnZFclFEcDhuUTg0TkNHWmJTb3lEY09ZNElmLTVQcXRHRERfcDBmYl9Hb3huak9OUdIB3wFBVV95cUxPelltSFAxQ2o4ZlNZa3Z0SVA2dG1aSU9fZWdRd0JkYVdKS2VLVzh5b3JoOGU2SC04VTFQdWYwWWhsS205STY1VElwOUlwcmRkM1hsY2RIZFRJS2JVQ0c2X3NGUUVTVTF6MWRqeWxnbERrWHBndS1OUkdDelk2RkdmeDl6bjBQNEM3UHJWX180ZlUzcERyTG5wenpHQkdjM1c1RmR1ZWhYWHY3ajVYaXJVbnVQNjExUXZNVjlPWGsxUS1vb1JPNzUzcVBiYlVtN1Jxb0hLdktZZDRodXBXODJ3?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-10T20:45:03+00:00"
+     "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+     "url": "https://www.infoban.com.ar/11/12/2026/el-concejo-de-san-fernando-aprobo-el-presupuesto-2027-y-las-ordenanzas-fiscal-e-impositiva/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T13:49:23+00:00"
     },
     {
-     "titulo": "El NEA registró más de la mitad de los casos de mordeduras de serpientes de todo el país",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-10-18-54-0-el-nea-registro-mas-de-la-mitad-de-los-casos-de-mordeduras-de-serpientes-de-todo-el-pais",
+     "titulo": "San Fernando aprobó el Presupuesto 2027 por $321.000 millones y las Ordenanzas Fiscal e Impositiva",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-fernando-aprobo-el-presupuesto-2027-por-321-000-millones-y-las-ordenanzas-fiscal-e-impositiva/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T14:09:33+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-11T13:12+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/la-division-canes-de-bomberos-de-la-policia-federal-realizo-una-demostracion-en-el-hcd-de-tigre/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T13:12:00+00:00"
+    },
+    {
+     "titulo": "Demostración de canes de la Federal en el HCD de Tigre",
+     "url": "https://www.infoban.com.ar/11/12/2026/demostracion-de-canes-de-la-federal-en-el-hcd-de-tigre/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T14:20:42+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "energia",
+    "politica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-11T10:31+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-11-7-31-0-el-gobierno-denunciara-penalmente-a-32-directivos-de-petroleras-por-operar-sin-autorizacion-en-malvinas",
      "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-10T21:54:00+00:00"
+     "fecha": "2026-12-11T10:31:00+00:00"
+    },
+    {
+     "titulo": "El gobierno de Milei denunciará penalmente a directivos de petroleras por operar en la plataforma continental argentina",
+     "url": "https://www.lagaceta.com.ar/nota/1166608/politica/gobierno-milei-denunciara-penalmente-directivos-petroleras-operar-plataforma-continental-argentina.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-11T12:43:00+00:00"
     }
    ],
    "avisado": false
@@ -67,14 +129,130 @@
    "medio": "La Arena (La Pampa)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 20.9
-  },
-  {
-   "medio": "Diario Norte (Chaco)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 9.9
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "fmi",
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-11T14:05+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-isidro-anularon-un-prestamo-de-17-millones-que-una-banda-de-estafadores-habia-sacado-a-nombre-de-un-jubilado/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T14:05:37+00:00"
+    },
+    {
+     "titulo": "Defensa del Consumidor de San Isidro logró que se anule un préstamo fraudulento por más de $17 millones a un jubilado",
+     "url": "https://www.infoban.com.ar/11/12/2026/defensa-del-consumidor-de-san-isidro-logro-que-se-anule-un-prestamo-fraudulento-por-mas-de-17-millones-a-un-jubilado/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T14:07:07+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "economia",
+    "industria",
+    "local",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-11T13:49+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+     "url": "https://www.infoban.com.ar/11/12/2026/el-concejo-de-san-fernando-aprobo-el-presupuesto-2027-y-las-ordenanzas-fiscal-e-impositiva/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T13:49:23+00:00"
+    },
+    {
+     "titulo": "San Fernando aprobó el Presupuesto 2027 por $321.000 millones y las Ordenanzas Fiscal e Impositiva",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-fernando-aprobo-el-presupuesto-2027-por-321-000-millones-y-las-ordenanzas-fiscal-e-impositiva/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T14:09:33+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-11T13:12+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/la-division-canes-de-bomberos-de-la-policia-federal-realizo-una-demostracion-en-el-hcd-de-tigre/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-11T13:12:00+00:00"
+    },
+    {
+     "titulo": "Demostración de canes de la Federal en el HCD de Tigre",
+     "url": "https://www.infoban.com.ar/11/12/2026/demostracion-de-canes-de-la-federal-en-el-hcd-de-tigre/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T14:20:42+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "energia",
+    "politica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-11T10:31+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-11-7-31-0-el-gobierno-denunciara-penalmente-a-32-directivos-de-petroleras-por-operar-sin-autorizacion-en-malvinas",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-11T10:31:00+00:00"
+    },
+    {
+     "titulo": "El gobierno de Milei denunciará penalmente a directivos de petroleras por operar en la plataforma continental argentina",
+     "url": "https://www.lagaceta.com.ar/nota/1166608/politica/gobierno-milei-denunciara-penalmente-directivos-petroleras-operar-plataforma-continental-argentina.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-11T12:43:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
    "region": "buenos-aires",
@@ -658,161 +836,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "pregon.com.ar",
-   "primera_hora": "2026-12-08T17:15+00:00",
-   "medios_regionales": [
-    "pregon.com.ar",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Procesaron a un joven que instigó a fusilar a Javier Milei y otros funcionarios",
-     "url": "https://www.pregon.com.ar/nota/-76167/2026/12/procesaron-a-un-joven-que-instigo-a-fusilar-a-javier-milei-y-otros-funcionarios",
-     "medio": "pregon.com.ar",
-     "fecha": "2026-12-08T17:15:00+00:00"
-    },
-    {
-     "titulo": "Procesaron a un joven por instigar a fusilar a Javier Milei y otros funcionarios durante una marcha universitaria",
-     "url": "https://www.rionegro.com.ar/justicia/procesaron-a-un-joven-por-instigar-a-fusilar-a-javier-milei-y-otros-funcionarios-durante-una-marcha-universitaria-4830152/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-08T21:46:10+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-08T15:02+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "El Litoral (Corrientes)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "La furiosa reacción de Ricardo Bochini tras la goleada de River a Independiente",
-     "url": "https://www.lagaceta.com.ar/nota/1166164/deportes/furiosa-reaccion-ricardo-bochini-tras-goleada-river-independiente.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-08T15:02:00+00:00"
-    },
-    {
-     "titulo": "El duro mensaje de Bochini tras la goleada sufrida por Independiente ante River",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-8-13-0-0-el-duro-mensaje-de-bochini-tras-la-goleada-sufrida-por-independiente-ante-river",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-08T16:00:00+00:00"
-    },
-    {
-     "titulo": "La furiosa reacción de Bochini por la goleada que sufrió Independiente ante River: “Nunca entré a una cancha sintiéndome inferior”",
-     "url": "https://www.rionegro.com.ar/deportes/la-furiosa-reaccion-de-bochini-por-la-goleada-que-sufrio-independiente-ante-river-nunca-entre-a-una-cancha-sintiendome-inferior-4829875/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-08T17:39:28+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-08T12:26+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre encendió su tradicional árbol navideño durante la primera edición del FolkFest",
-     "url": "https://www.zonanortediario.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-durante-la-primera-edicion-del-folkfest/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-08T12:26:44+00:00"
-    },
-    {
-     "titulo": "Tigre encendió su tradicional árbol navideño en el marco del primer FolkFest",
-     "url": "https://www.infoban.com.ar/08/12/2026/tigre-encendio-su-tradicional-arbol-navideno-en-el-marco-del-primer-folkfest/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T21:29:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-08T12:09+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "El Territorio (Misiones)"
-   ],
-   "notas": [
-    {
-     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T12:09:52+00:00"
-    },
-    {
-     "titulo": "Más de mil fieles peregrinaron en San Pedro en honor a la Inmaculada Concepción",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1SMkRnUW1yMjhGNjl1YndKUENHMDJfVDMyaTJsdGk5NDVfalpxYmEwZ1Z3WGNmcHZLTS1lT2JFY3BqS2pKeVhrM1F1VUt4Y2oxV29qdGF2cVJtdEdGMnhKSFpDb1FINkhaUGFUWnluMWt3alJ1czhFbjNZRUl4ZWk0Q183VDdvNHprTHM5TXBjcVBreVlGa0tfV1BkTXEyX2F1clpTZHZmRFc3WmEzWXN6b1hHRjRWcFFSYzE3SnFGODFUMWhFT1JkNEtiaUQwc2FObtIB2gFBVV95cUxPMW5BQkhUVEpWTUhEVXROalZQeHlLLWxlRE1xak5MTnVUcnhSb2g5ZkNzOXpHWTdxeFFKZjVYZjBzZXJHTktqQ2ZiaWhvWjVwRW5pbjV6OU9HLXA5bjI5alc4bnYyWWFBTWxtWEdCaE9hYVhHSDZCbXAtWlU3Snd4MldJamFlR2JyS241Mlpyb2tYTlU2ZnZndWEyOWY0X2FDVURFWk9OVHRvSy10OVg0a19Sam1hU2Y4UW5LaU5fdkdFbHRnc0JVQ2dxdFhrMzZVOGZLcUpQdFVJdw?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-08T15:15:57+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-08T11:48+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "\"Me costó muchísimo volver a encontrar esa felicidad y alegría adentro de la cancha\"",
-     "url": "https://www.diarionorte.com/337965-me-costo-muchisimo-volver-a-encontrar-esa-felicidad-y-alegria-adentro-de-la-cancha",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-08T11:48:36+00:00"
-    },
-    {
-     "titulo": "La cruda confesión de Lionel Messi: «Me costó muchísimo volver y encontrar esa felicidad»",
-     "url": "https://www.rionegro.com.ar/deportes/futbol/la-cruda-confesion-de-lionel-messi-me-costo-muchisimo-volver-y-encontrar-esa-felicidad-4829971/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-08T18:47:42+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Página/12",
-    "url": "https://www.pagina12.com.ar/2026/12/08/messi-me-costo-muchisimo-volver-a-encontrar-la-felicidad-dentro-de-una-cancha/",
-    "fecha": "2026-12-08T21:42+00:00",
-    "horas_despues": 9.9
-   }
   }
  ]
 }
