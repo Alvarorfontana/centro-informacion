@@ -1,15 +1,81 @@
 {
- "generado": "2026-12-10T00:55:58+00:00",
+ "generado": "2026-12-11T03:33:26+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "segundos": 1.9,
+   "datos": {
+    "series": [
+     {
+      "id": "148.3_INIVELNAL_DICI_M_26",
+      "nombre": "IPC nacional, nivel general (INDEC, base dic-2016=100)",
+      "ultimos": [
+       [
+        "2026-05-01",
+        11607.3937
+       ],
+       [
+        "2026-06-01",
+        11826.4103
+       ],
+       [
+        "2026-07-01",
+        12076.3937
+       ],
+       [
+        "2026-08-01",
+        12276.766
+       ],
+       [
+        "2026-09-01",
+        12514.1508
+       ],
+       [
+        "2026-10-01",
+        12785.9321
+       ]
+      ]
+     },
+     {
+      "id": "168.1_T_CAMBIOR_D_0_0_26",
+      "nombre": "Tipo de cambio mayorista BCRA Com. A 3500 ($ por US$)",
+      "ultimos": [
+       [
+        "2026-04-01",
+        1406.1666666666667
+       ],
+       [
+        "2026-05-01",
+        1420.483870967742
+       ],
+       [
+        "2026-06-01",
+        1469.5
+       ],
+       [
+        "2026-07-01",
+        1508.5483870967741
+       ],
+       [
+        "2026-08-01",
+        1520.1612903225807
+       ],
+       [
+        "2026-09-01",
+        1535.1666666666667
+       ]
+      ]
+     }
+    ],
+    "inflacion_interanual_pct": 33.1,
+    "periodo": "2025-10-01 a 2026-10-01"
+   }
   },
   "banco_mundial": {
    "nombre": "Banco Mundial",
    "ok": true,
-   "segundos": 3.3,
+   "segundos": 3.4,
    "datos": [
     {
      "indicador": "SI.POV.NAHC",
@@ -74,46 +140,46 @@
   "open_meteo": {
    "nombre": "Open-Meteo (clima)",
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 1.1,
    "datos": [
     {
      "ciudad": "Corrientes",
-     "desde": "2026-12-09",
-     "hasta": "2026-12-15",
-     "lluvia_total_mm": 174.7,
-     "max_c": 30.4,
-     "min_c": 18.5
+     "desde": "2026-12-11",
+     "hasta": "2026-12-17",
+     "lluvia_total_mm": 110.0,
+     "max_c": 32.6,
+     "min_c": 19.7
     },
     {
      "ciudad": "Resistencia",
-     "desde": "2026-12-09",
-     "hasta": "2026-12-15",
-     "lluvia_total_mm": 151.8,
-     "max_c": 30.2,
-     "min_c": 18.1
+     "desde": "2026-12-11",
+     "hasta": "2026-12-17",
+     "lluvia_total_mm": 93.4,
+     "max_c": 32.7,
+     "min_c": 19.7
     },
     {
      "ciudad": "Posadas",
-     "desde": "2026-12-09",
-     "hasta": "2026-12-15",
-     "lluvia_total_mm": 237.4,
-     "max_c": 30.9,
-     "min_c": 19.3
+     "desde": "2026-12-11",
+     "hasta": "2026-12-17",
+     "lluvia_total_mm": 150.0,
+     "max_c": 31.5,
+     "min_c": 20.7
     },
     {
      "ciudad": "Formosa",
-     "desde": "2026-12-09",
-     "hasta": "2026-12-15",
-     "lluvia_total_mm": 196.6,
-     "max_c": 31.6,
-     "min_c": 20.5
+     "desde": "2026-12-11",
+     "hasta": "2026-12-17",
+     "lluvia_total_mm": 140.4,
+     "max_c": 34.0,
+     "min_c": 19.5
     }
    ]
   },
   "nasa_power": {
    "nombre": "NASA POWER (agro)",
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 0.4,
    "datos": {
     "lugar": "Corrientes",
     "anio": 2025,
@@ -173,10 +239,10 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.1,
+   "segundos": 0.2,
    "datos": {
-    "periodo": "2026-11-10 a 2026-12-10",
-    "cantidad": 48,
+    "periodo": "2026-11-11 a 2026-12-11",
+    "cantidad": 49,
     "mas_fuertes": [
      {
       "magnitud": 5.2,
@@ -200,8 +266,8 @@
      },
      {
       "magnitud": 4.8,
-      "lugar": "24 km ESE of Calingasta, Argentina",
-      "fecha": "2026-11-20 02:57 UTC"
+      "lugar": "25 km WSW of Calama, Chile",
+      "fecha": "2026-11-11 11:36 UTC"
      }
     ]
    }
@@ -209,7 +275,7 @@
   "wikidata": {
    "nombre": "Wikidata",
    "ok": true,
-   "segundos": 2.2,
+   "segundos": 2.0,
    "datos": [
     {
      "buscado": "Axel Kicillof",
