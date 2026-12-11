@@ -58,6 +58,7 @@ ol#prios .acciones{margin-top:6px}
 .estado a{color:var(--azul);font-weight:600}
 .vacio{color:var(--tinta-3);font-size:14px;text-align:center;padding:18px 0}
 .lista{border:2px solid var(--verde);border-radius:14px;padding:14px;margin-top:12px;background:#F0FDF4}.lista[hidden]{display:none}.lista b{color:var(--verde);font-size:18px}.lista p{margin:6px 0 10px;font:600 17px/1.3 "Newsreader",Georgia,serif}.lista img{width:100%;max-height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px;display:block}
+.buscar-foto{display:flex;gap:6px;margin:4px 0 10px}.buscar-foto input{flex:1;min-width:0;border:1px solid var(--linea);border-radius:10px;padding:9px 10px;background:#fff}
 .ejemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .ejemplos button{background:#F8FAFC;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:var(--tinta-2)}
 .elegir-foto{margin-top:8px}.fotos-op{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.fotos-op button{flex:0 0 auto;border:2px solid transparent;border-radius:8px;padding:0;background:#fff;cursor:pointer;width:112px}.fotos-op button.elegida{border-color:var(--azul,#1d4ed8)}.fotos-op img{width:108px;height:72px;object-fit:cover;border-radius:6px;display:block}.fotos-op small{display:block;font-size:11px;padding:2px}
@@ -120,15 +121,28 @@ function limpiarHtml(h){const d=new DOMParser().parseFromString(String(h||''),'t
  d.querySelectorAll('*').forEach(x=>[...x.attributes].forEach(a=>{if(!(a.name==='href'&&/^https?:/i.test(a.value)))x.removeAttribute(a.name)}));return d.innerHTML}
 
 function pintarLista(){const c=$('lista'),n=st.lista&&leerMesa().notes.find(x=>x.id===st.lista);c.hidden=!n;if(!n)return;
- c.innerHTML='<b>✅ Listo</b><p>'+esc(n.title)+'</p>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<p class="enf">Sin foto: sumala en el editor.</p>')+'<div class="acciones"><button type="button" class="btn az grande" id="alDiario">Enviar al diario →</button><a class="btn" href="mesa-redaccion-operativa.html?nota=linea-'+esc(n.id)+'">Revisar</a></div>'}
+ c.innerHTML='<b>✅ Listo</b><p>'+esc(n.title)+'</p>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<div class="enf">Sin foto. Elegí una que corresponda o buscá otra.</div>')+
+ '<div class="fotos-op">'+(n.photos||[]).map((f,k)=>'<button type="button" class="'+(f.url===n.image?'elegida':'')+'" data-elegir="'+k+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+esc(String(f.descripcion||f.busqueda||f.fuente||'').slice(0,60))+'</small></button>').join('')+'</div>'+
+ '<div class="buscar-foto"><input id="queFoto" placeholder="Nombre o lugar, o pegá un enlace"><button type="button" class="btn" id="buscarOtra">Buscar</button></div>'+
+ '<div class="acciones"><button type="button" class="btn az grande" id="alDiario">Enviar al diario →</button><a class="btn" href="mesa-redaccion-operativa.html?nota=linea-'+esc(n.id)+'">Revisar</a></div>'}
 
 async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent='Procesando…';st.lista='';pintarLista();decir('yo','Te paso una nota ('+t.split(/\s+/).length+' palabras).');
  try{let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
   const r=await fetch('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({texto:t})});const j=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!j.ok)throw new Error(j.error||'No se pudo procesar.');
-  const db=leerMesa(),id='L'+Date.now().toString(36),ahora=new Date().toISOString(),fotos=j.fotos||[],f=fotos[0]||{},titulo=j.titulo||'Nota sin título';
+  const db=leerMesa(),id='L'+Date.now().toString(36),ahora=new Date().toISOString(),fotos=j.fotos||[],f=fotos.find(x=>x.fuente==='enviada con la nota')||{},titulo=j.titulo||'Nota sin título';
   db.notes.unshift({id,sourceId:'linea-'+id,title:titulo,summary:j.bajada||'',body:limpiarHtml(j.cuerpo_html),section:j.seccion||'Argentina',author:j.firma||'Emilio Lahitte',status:'En edición',assignee:'',due:'',image:f.url||'',caption:f.credito||'',volanta:j.volanta||'',tags:j.etiquetas||[],sources:j.fuentes||[],photos:fotos,correcciones:j.correcciones||[],verification:null,altTitles:j.titulos_alternativos||[],versions:[],localEdited:true,created:ahora,updated:ahora,updatedBy:'Línea del día'});
   localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;if($('orden').value.trim()===t)$('orden').value='';guardar();pintarLista();decir('jefe','Listo. Revisala y tocá «Enviar al diario».');$('lista').scrollIntoView({behavior:'smooth',block:'center'});
  }catch(e){decir('jefe','No pude procesar la nota: '+e.message+' Tu texto sigue en el cuadro.')}finally{b.disabled=false;rotular()}}
+
+// La foto la elige el director: nunca se pone una sola
+function cambiarNota(fn){const db=leerMesa(),n=db.notes.find(x=>x.id===st.lista);if(!n)return;fn(n);n.updated=new Date().toISOString();localStorage.setItem(MESA,JSON.stringify(db));pintarLista()}
+async function buscarOtra(){const q=$('queFoto').value.trim();if(!q)return;
+ if(https(q))return cambiarNota(n=>{n.image=q;n.caption='Foto: indicar fuente';n.photos=[{url:q,credito:n.caption,descripcion:'Tu enlace'},...(n.photos||[])]});
+ const b=$('buscarOtra');b.disabled=true;b.textContent='Buscando…';
+ try{let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
+  const j=await (await fetch('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({consulta:q})})).json();
+  if(!j.ok||!j.fotos.length)throw new Error('No encontré fotos de «'+q+'».');
+  cambiarNota(n=>{n.photos=j.fotos})}catch(e){alert(e.message);b.disabled=false;b.textContent='Buscar'}}
 
 // Abre el editor del diario con la nota cargada
 function alDiario(){const n=leerMesa().notes.find(x=>x.id===st.lista);if(!n)return alert('Esa nota ya no está en la Mesa.');
@@ -172,7 +186,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if
  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('elegida',x===b))});
 $('enviar').onclick=orden;
 $('orden').addEventListener('input',rotular);
-$('lista').onclick=e=>{if(e.target.closest('#alDiario'))alDiario()};
+$('lista').onclick=e=>{if(e.target.closest('#alDiario'))return alDiario();if(e.target.closest('#buscarOtra'))return buscarOtra();
+ const b=e.target.closest('[data-elegir]');if(b)cambiarNota(n=>{const f=n.photos[+b.dataset.elegir];n.image=f.url;n.caption=f.credito||''})};
 $('orden').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))orden()});
 $('borrarChat').onclick=()=>{st.mensajes=[];guardar();pintarChat()};
 $('sacarTodas').onclick=()=>st.prioridades.slice(0,3).forEach((_,i)=>setTimeout(()=>sacar(i),i*1500));
