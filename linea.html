@@ -58,6 +58,7 @@ ol#prios .acciones{margin-top:6px}
 .estado a{color:var(--azul);font-weight:600}
 .vacio{color:var(--tinta-3);font-size:14px;text-align:center;padding:18px 0}
 .lista{border:2px solid var(--verde);border-radius:14px;padding:14px;margin-top:12px;background:#F0FDF4}.lista[hidden]{display:none}.lista b{color:var(--verde);font-size:18px}.lista p{margin:6px 0 10px;font:600 17px/1.3 "Newsreader",Georgia,serif}.lista img{width:100%;max-height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px;display:block}
+.firma-sel{display:flex;gap:8px;align-items:center;margin:0 0 10px;font-weight:600;font-size:14px}.firma-sel select{flex:1;min-width:0;border:1px solid var(--linea);border-radius:10px;padding:9px;background:#fff}
 .buscar-foto{display:flex;gap:6px;margin:4px 0 10px}.buscar-foto input{flex:1;min-width:0;border:1px solid var(--linea);border-radius:10px;padding:9px 10px;background:#fff}
 .ejemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .ejemplos button{background:#F8FAFC;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:var(--tinta-2)}
@@ -124,6 +125,7 @@ function pintarLista(){const c=$('lista'),n=st.lista&&leerMesa().notes.find(x=>x
  c.innerHTML='<b>✅ Listo</b><p>'+esc(n.title)+'</p>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<div class="enf">Sin foto. Elegí una que corresponda o buscá otra.</div>')+
  '<div class="fotos-op">'+(n.photos||[]).map((f,k)=>'<button type="button" class="'+(f.url===n.image?'elegida':'')+'" data-elegir="'+k+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+esc(String(f.descripcion||f.busqueda||f.fuente||'').slice(0,60))+'</small></button>').join('')+'</div>'+
  '<div class="buscar-foto"><input id="queFoto" placeholder="Ej.: Liliana ventiladores"><button type="button" class="btn" id="buscarOtra">Buscar</button></div>'+
+ '<label class="firma-sel">Firma <select id="firmaNota">'+[...new Set([n.author,...FIRMAS])].map(f=>'<option'+(f===n.author?' selected':'')+'>'+esc(f)+'</option>').join('')+'</select></label>'+
  '<div class="acciones"><button type="button" class="btn az grande" id="alDiario">Enviar al diario →</button><a class="btn" href="mesa-redaccion-operativa.html?nota=linea-'+esc(n.id)+'">Revisar</a></div>'}
 
 async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent='Procesando…';st.lista='';pintarLista();decir('yo','Te paso una nota ('+t.split(/\s+/).length+' palabras).');
@@ -134,6 +136,8 @@ async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent
   localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;if($('orden').value.trim()===t)$('orden').value='';guardar();pintarLista();decir('jefe','Listo. Revisala y tocá «Enviar al diario».');$('lista').scrollIntoView({behavior:'smooth',block:'center'});
  }catch(e){decir('jefe','No pude procesar la nota: '+e.message+' Tu texto sigue en el cuadro.')}finally{b.disabled=false;rotular()}}
 
+// Mismas firmas que la Mesa
+const FIRMAS=["Emilio Lahitte","Ramiro De la Puente","Claudio Vila","Mariano Miranda","Ulises Gastón González","Camilo Fernández","Carlos Mendes","Roberto Bonetti","Alberto González","Prof. Dr. Miguel Ángel Barrios","Redacción Federal","Mesa Internacional","Redacción"];
 // La foto la elige el director: nunca se pone una sola
 function cambiarNota(fn){const db=leerMesa(),n=db.notes.find(x=>x.id===st.lista);if(!n)return;fn(n);n.updated=new Date().toISOString();localStorage.setItem(MESA,JSON.stringify(db));pintarLista()}
 async function buscarOtra(){const q=$('queFoto').value.trim();if(!q)return;
@@ -186,6 +190,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if
  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('elegida',x===b))});
 $('enviar').onclick=orden;
 $('orden').addEventListener('input',rotular);
+$('lista').onchange=e=>{if(e.target.id==='firmaNota')cambiarNota(n=>{n.author=e.target.value})};
 $('lista').onclick=e=>{if(e.target.closest('#alDiario'))return alDiario();if(e.target.closest('#buscarOtra'))return buscarOtra();
  const b=e.target.closest('[data-elegir]');if(b)cambiarNota(n=>{const f=n.photos[+b.dataset.elegir];n.image=f.url;n.caption=f.credito||''})};
 $('orden').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))orden()});
