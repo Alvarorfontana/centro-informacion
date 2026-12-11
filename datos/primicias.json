@@ -1,7 +1,67 @@
 {
- "generado": "2026-12-10T19:02:19+00:00",
+ "generado": "2026-12-11T02:03:35+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
+   "region": "buenos-aires",
+   "tema": "Política",
+   "ejes": [
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T22:11+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T22:11:03+00:00"
+    },
+    {
+     "titulo": "Sergio Massa, Alfonsín y dirigentes de la oposición compartieron un acto por el Día de la Democracia en Chascomús",
+     "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T01:55:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-10T18:23+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1REUU1YYy0zWXpzT3NHM0tWYXZXeDN2RHpyckQyeHZjLUpFZkJnN05ISnNzZ0hfQ200aE1Rd0JlSzdhemxqR0hEVnBNTEVFVmNWb29rS0VGdGhCTGpMOGFWeU1WOE45VlBUeUo0Sk5MTUREdGNwWEFZMHVXLWw5N0R6b2VtVEctQngxMmdlT0FGUm9xNmRiUTY2VnlSckNDS2VDSXNlUHVNSFpwWWp5YTM3TU9XU0NGa2VTRjRhTTM?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-10T18:23:40+00:00"
+    },
+    {
+     "titulo": "Fuerte mensaje de un diputado investigado en la misma causa que el funcionario del PAMI que murió",
+     "url": "https://www.lagaceta.com.ar/nota/1166503/politica/fuerte-mensaje-diputado-investigado-misma-causa-funcionario-pami-murio.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-10T19:29:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
    "region": "buenos-aires",
@@ -32,96 +92,28 @@
    "avisado": false
   },
   {
-   "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "internacional",
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T16:53+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Libertad Avanza realizó una jornada sobre Malvinas en Tigre",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/la-libertad-avanza-realizo-una-jornada-sobre-malvinas-en-tigre/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T16:53:00+00:00"
-    },
-    {
-     "titulo": "La Libertad Avanza realizó en Tigre un encuentro sobre Malvinas y homenajeó a excombatientes",
-     "url": "https://www.infoban.com.ar/10/12/2026/la-libertad-avanza-realizo-en-tigre-un-encuentro-sobre-malvinas-y-homenajeo-a-excombatientes/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-10T18:09:44+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T16:17+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T16:17:40+00:00"
-    },
-    {
-     "titulo": "El Concejo Deliberante de Vicente López celebró sus 120 años con una sesión especial",
-     "url": "https://www.infoban.com.ar/10/12/2026/el-concejo-deliberante-de-vicente-lopez-celebro-sus-120-anos-con-una-sesion-especial/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-10T17:54:49+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
+   "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
    "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [
-    "latinoamerica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-10T14:10+00:00",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-10T20:45+00:00",
    "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
+    "El Territorio (Misiones)",
+    "El Litoral (Corrientes)"
    ],
    "notas": [
     {
-     "titulo": "Crecida del río Paraguay: trasladaron 482 cabezas de ganado en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQl9idmpHdm5RSE5wQ0NCN0FNVVVqV2VRd2VDRlZIMUx4Rl9YX3R6VWNMd1dTNThDWW1MbHdaMjVTdHJPZldtRXRXV1lseWdReVJ0V1N6b0JaZlVoZjVrOEFub1lqLVVieVVIS1V5cDM4OE1NczVwa25jUGRZUktxeWNYd1Qxd3NKcDNzQmpldzdGejlIaERtTWFiYXV3dUxKVEZLUmZTYS1ZdzlDbjM1WFVFTTlvb2M5YWx3bkVDcXVuTVU?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-10T14:10:30+00:00"
+     "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGRiVnRrRGN3UGF6RVIzNWVrZzFCUmoyRVNTVHpoVEhEQnFvVDNSUl90QndLRldWRnQtZlFFTVN2dkpiSl9zQ1FDLU80MDg5MzBHMkQzOWtrZGxvVW1oMDVLWU1GTnZYSTRvTWhLWDl6OTNpUXVEdDNxa3kzNzlaTmxzcWgxZzZ4SWl3LWVyR056T0NRV0Y5UVlHdTk5a0g0aHZhSkxWZUFiWnZFclFEcDhuUTg0TkNHWmJTb3lEY09ZNElmLTVQcXRHRERfcDBmYl9Hb3huak9OUdIB3wFBVV95cUxPelltSFAxQ2o4ZlNZa3Z0SVA2dG1aSU9fZWdRd0JkYVdKS2VLVzh5b3JoOGU2SC04VTFQdWYwWWhsS205STY1VElwOUlwcmRkM1hsY2RIZFRJS2JVQ0c2X3NGUUVTVTF6MWRqeWxnbERrWHBndS1OUkdDelk2RkdmeDl6bjBQNEM3UHJWX180ZlUzcERyTG5wenpHQkdjM1c1RmR1ZWhYWHY3ajVYaXJVbnVQNjExUXZNVjlPWGsxUS1vb1JPNzUzcVBiYlVtN1Jxb0hLdktZZDRodXBXODJ3?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-10T20:45:03+00:00"
     },
     {
-     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
-     "url": "https://www.diarionorte.com/338090-por-la-crecida-del-paraguay-la-provincia-traslado-480-bovinos-en-la-zona-de-islas",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-10T14:54:33+00:00"
-    },
-    {
-     "titulo": "Por la crecida del Paraguay, la provincia trasladó 480 bovinos en la zona de islas",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHRkWVAyQk90SDY0b3lnQlltM3FIMHBrejNzay1NRHNha3lGOWY0N1lXdEJfVktfYzlDY0VtWGJQdmE1TjBEeU9yT0t4RDcyanA0QjhpN1VzZWhWd09Ea2JQaUNudWNuajduWmVDTkc3cGlPLWdTUHNQV1JvVUJmc1p3WmczSzVHeFpnSzdnQ3lJVEM2VjJhdnFJeWppSHVoRnFyT2dwRFhiX0ZWdWw0Y1pEMDVndVk?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-10T14:56:08+00:00"
+     "titulo": "El NEA registró más de la mitad de los casos de mordeduras de serpientes de todo el país",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-10-18-54-0-el-nea-registro-mas-de-la-mitad-de-los-casos-de-mordeduras-de-serpientes-de-todo-el-pais",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-10T21:54:00+00:00"
     }
    ],
    "avisado": false
@@ -129,17 +121,104 @@
  ],
  "quien_se_adelanta": [
   {
+   "medio": "La Arena (La Pampa)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 20.9
+  },
+  {
    "medio": "Diario Norte (Chaco)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 9.9
-  },
-  {
-   "medio": "Uno Entre Ríos",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 26.2
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
+   "region": "buenos-aires",
+   "tema": "Política",
+   "ejes": [
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T22:11+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T22:11:03+00:00"
+    },
+    {
+     "titulo": "Sergio Massa, Alfonsín y dirigentes de la oposición compartieron un acto por el Día de la Democracia en Chascomús",
+     "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T01:55:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-10T20:45+00:00",
+   "medios_regionales": [
+    "El Territorio (Misiones)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGRiVnRrRGN3UGF6RVIzNWVrZzFCUmoyRVNTVHpoVEhEQnFvVDNSUl90QndLRldWRnQtZlFFTVN2dkpiSl9zQ1FDLU80MDg5MzBHMkQzOWtrZGxvVW1oMDVLWU1GTnZYSTRvTWhLWDl6OTNpUXVEdDNxa3kzNzlaTmxzcWgxZzZ4SWl3LWVyR056T0NRV0Y5UVlHdTk5a0g0aHZhSkxWZUFiWnZFclFEcDhuUTg0TkNHWmJTb3lEY09ZNElmLTVQcXRHRERfcDBmYl9Hb3huak9OUdIB3wFBVV95cUxPelltSFAxQ2o4ZlNZa3Z0SVA2dG1aSU9fZWdRd0JkYVdKS2VLVzh5b3JoOGU2SC04VTFQdWYwWWhsS205STY1VElwOUlwcmRkM1hsY2RIZFRJS2JVQ0c2X3NGUUVTVTF6MWRqeWxnbERrWHBndS1OUkdDelk2RkdmeDl6bjBQNEM3UHJWX180ZlUzcERyTG5wenpHQkdjM1c1RmR1ZWhYWHY3ajVYaXJVbnVQNjExUXZNVjlPWGsxUS1vb1JPNzUzcVBiYlVtN1Jxb0hLdktZZDRodXBXODJ3?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-10T20:45:03+00:00"
+    },
+    {
+     "titulo": "El NEA registró más de la mitad de los casos de mordeduras de serpientes de todo el país",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-10-18-54-0-el-nea-registro-mas-de-la-mitad-de-los-casos-de-mordeduras-de-serpientes-de-todo-el-pais",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-10T21:54:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-10T18:23+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1REUU1YYy0zWXpzT3NHM0tWYXZXeDN2RHpyckQyeHZjLUpFZkJnN05ISnNzZ0hfQ200aE1Rd0JlSzdhemxqR0hEVnBNTEVFVmNWb29rS0VGdGhCTGpMOGFWeU1WOE45VlBUeUo0Sk5MTUREdGNwWEFZMHVXLWw5N0R6b2VtVEctQngxMmdlT0FGUm9xNmRiUTY2VnlSckNDS2VDSXNlUHVNSFpwWWp5YTM3TU9XU0NGa2VTRjRhTTM?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-10T18:23:40+00:00"
+    },
+    {
+     "titulo": "Fuerte mensaje de un diputado investigado en la misma causa que el funcionario del PAMI que murió",
+     "url": "https://www.lagaceta.com.ar/nota/1166503/politica/fuerte-mensaje-diputado-investigado-misma-causa-funcionario-pami-murio.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-10T19:29:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
    "region": "buenos-aires",
@@ -299,7 +378,13 @@
      "fecha": "2026-12-10T01:55:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "El Cronista",
+    "url": "https://www.cronista.com/economia-politica/horas-decisivas-y-reuniones-contrarreloj-para-lograr-un-acuerdo-con-los-rectores-por-las-universidades/",
+    "fecha": "2026-12-10T20:29+00:00",
+    "horas_despues": 20.9
+   }
   },
   {
    "titulo": "Martínez: la Justicia levantó la cautelar que frenaba las obras en el ex predio de Cheeky",
@@ -755,156 +840,6 @@
      "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
      "medio": "Uno Entre Ríos",
      "fecha": "2026-12-08T15:34:55+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
-   "region": "centro",
-   "tema": "Energía",
-   "ejes": [],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-08T00:45+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "El SMN emitió una alerta por tormentas fuertes en Entre Ríos",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/el-smn-emitio-una-alerta-tormentas-fuertes-rios-n10296346.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-08T00:45:00+00:00"
-    },
-    {
-     "titulo": "Alerta naranja en el Chaco por tormentas fuertes, lluvias intensas y ráfagas",
-     "url": "https://www.diarionorte.com/337955-alerta-naranja-en-el-chaco-por-tormentas-fuertes-lluvias-intensas-y-rafagas",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-08T07:00:04+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Perfil",
-    "url": "https://www.perfil.com/clima/clima-en-el-amba-pronostico-de-tormentas-para-este-miercoles-9-de-diciembre-a50-bgd-ac83O0c01bhw",
-    "fecha": "2026-12-09T02:55+00:00",
-    "horas_despues": 26.2
-   }
-  },
-  {
-   "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-07T21:41+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Un joven de Tigre murió tras ser atropellado en Escobar: el conductor huyó y dio positivo en alcoholemia",
-     "url": "https://www.infoban.com.ar/07/12/2026/un-joven-de-tigre-murio-tras-ser-atropellado-en-escobar-el-conductor-huyo-y-dio-positivo-en-alcoholemia/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-07T21:41:53+00:00"
-    },
-    {
-     "titulo": "Atropelló y mató a un joven de Benavídez a la salida de un boliche en Garín: huyó y dio positivo en alcoholemia",
-     "url": "https://www.zonanortediario.com.ar/08/12/2026/atropello-y-mato-a-un-joven-de-benavidez-a-la-salida-de-un-boliche-en-garin-huyo-y-dio-positivo-en-alcoholemia/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-08T16:03:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-07T21:21+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-7-18-21-0-la-camara-federal-confirmo-el-procesamiento-del-sargento-manader-por-la-desaparicion-de-tres-militantes-politicos-en-1976",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-07T21:21:00+00:00"
-    },
-    {
-     "titulo": "Confirman el procesamiento de Manader por la desaparición de tres personas en 1976",
-     "url": "https://www.diarionorte.com/337941-confirman-el-procesamiento-de-manader-por-la-desaparicion-de-tres-personas-en-1976",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-07T21:57:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El regreso a Cipolletti de una joven desaparecida durante la dictadura militar: actos por «Marita» Salto",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-07T20:43+00:00",
-   "medios_regionales": [
-    "Río Negro",
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "El regreso a Cipolletti de una joven desaparecida durante la dictadura militar: actos por «Marita» Salto",
-     "url": "https://www.rionegro.com.ar/justicia/el-regreso-a-cipolletti-de-una-joven-desaparecida-durante-la-dictadura-militar-actos-por-marita-salto-4829270/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-07T20:43:52+00:00"
-    },
-    {
-     "titulo": "Confirman el procesamiento de Mánader por tres desapariciones durante la dictadura militar",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-7-18-21-0-la-camara-federal-confirmo-el-procesamiento-del-sargento-manader-por-la-desaparicion-de-tres-militantes-politicos-en-1976",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-07T21:21:00+00:00"
-    },
-    {
-     "titulo": "Confirman el procesamiento de Manader por la desaparición de tres personas en 1976",
-     "url": "https://www.diarionorte.com/337941-confirman-el-procesamiento-de-manader-por-la-desaparicion-de-tres-personas-en-1976",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-07T21:57:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ En el marco del Día Internacional de las Personas con Discapacidad, que se conmemoró el jueves 3 de diciembre, en la Casa del Estudiante del Interior se llevó a cabo el conversatorio “El Modelo Formoseño garantiza derechos”, un espacio de intercam",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-07T19:15+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ En el marco del Día Internacional de las Personas con Discapacidad, que se conmemoró el jueves 3 de diciembre, en la Casa del Estudiante del Interior se llevó a cabo el conversatorio “El Modelo Formoseño garantiza derechos”, un espacio de intercam",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CT2ViSVp6TnNFMkNfVHhGS3Fnb1QzTTF2MWh6UFFjaDd4N09WRmRUeGRVQ3hZMFRxTUQwT2pyNnB5angtZUVSdy1mcVpDdk5DRHc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-07T19:15:23+00:00"
-    },
-    {
-     "titulo": "La Casa del Estudiante del Interior fue sede del conversatorio \"El Modelo Formoseño garantiza derechos\"",
-     "url": "https://www.diarionorte.com/337932-la-casa-del-estudiante-del-interior-fue-sede-del-conversatorio-el-modelo-formoseno-garantiza-derechos",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-07T21:14:50+00:00"
     }
    ],
    "avisado": false
