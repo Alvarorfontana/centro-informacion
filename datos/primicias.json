@@ -1,7 +1,38 @@
 {
- "generado": "2026-12-11T04:24:38+00:00",
+ "generado": "2026-12-11T08:01:38+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T23:48+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-su-nueva-sede-partidaria-en-munro-con-la-mira-puesta-en-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T23:48:33+00:00"
+    },
+    {
+     "titulo": "El PJ de Vicente López inauguró una nueva sede en Munro y se prepara para construir una alternativa en 2027",
+     "url": "https://www.infoban.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-una-nueva-sede-en-munro-y-se-prepara-para-construir-una-alternativa-en-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T02:17:52+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
    "region": "buenos-aires",
@@ -29,64 +60,6 @@
      "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-11T01:55:30+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
-   "region": "cuyo",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-10T18:23+00:00",
-   "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "Investigan las causas de la muerte de un funcionario del PAMI",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1REUU1YYy0zWXpzT3NHM0tWYXZXeDN2RHpyckQyeHZjLUpFZkJnN05ISnNzZ0hfQ200aE1Rd0JlSzdhemxqR0hEVnBNTEVFVmNWb29rS0VGdGhCTGpMOGFWeU1WOE45VlBUeUo0Sk5MTUREdGNwWEFZMHVXLWw5N0R6b2VtVEctQngxMmdlT0FGUm9xNmRiUTY2VnlSckNDS2VDSXNlUHVNSFpwWWp5YTM3TU9XU0NGa2VTRjRhTTM?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-10T18:23:40+00:00"
-    },
-    {
-     "titulo": "Fuerte mensaje de un diputado investigado en la misma causa que el funcionario del PAMI que murió",
-     "url": "https://www.lagaceta.com.ar/nota/1166503/politica/fuerte-mensaje-diputado-investigado-misma-causa-funcionario-pami-murio.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-10T19:29:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
-   "region": "buenos-aires",
-   "tema": "Economía",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T18:17+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Sujarchuk encabezó el cierre anual del COPEC y definió los desafíos de la economía del conocimiento para 2027",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/sujarchuk-encabezo-el-cierre-anual-del-copec-y-definio-los-desafios-de-la-economia-del-conocimiento-para-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T18:17:15+00:00"
-    },
-    {
-     "titulo": "Sujarchuk cerró el año del COPEC y planteó el desafío de desarrollar la Economía de Conocimiento en 2027",
-     "url": "https://www.infoban.com.ar/10/12/2026/sujarchuk-cerro-el-ano-del-copec-y-planteo-el-desafio-de-desarrollar-la-economia-de-conocimiento-en-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-10T18:25:00+00:00"
     }
    ],
    "avisado": false
@@ -132,6 +105,37 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-10T23:48+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-su-nueva-sede-partidaria-en-munro-con-la-mira-puesta-en-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-10T23:48:33+00:00"
+    },
+    {
+     "titulo": "El PJ de Vicente López inauguró una nueva sede en Munro y se prepara para construir una alternativa en 2027",
+     "url": "https://www.infoban.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-una-nueva-sede-en-munro-y-se-prepara-para-construir-una-alternativa-en-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-11T02:17:52+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
    "region": "buenos-aires",
