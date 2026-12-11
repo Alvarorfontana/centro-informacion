@@ -109,14 +109,18 @@ function pintarPrios(){const ol=$('prios');if(!st.prioridades.length){ol.innerHT
  ol.innerHTML=st.prioridades.map((p,i)=>'<li><span class="num">'+(i+1)+'</span><div class="tema">'+esc(p.tema)+'</div>'+(p.enfoque?'<div class="enf">'+esc(p.enfoque)+'</div>':'<div></div>')+'<div class="acciones"><button class="btn chico az" data-sacar="'+i+'">Sacar nota</button><button class="btn chico" data-sube="'+i+'">↑</button><button class="btn chico" data-baja="'+i+'">↓</button><button class="btn chico" data-quita="'+i+'">Quitar</button></div>'+(p.estado?'<div class="estado">'+p.estado+'</div>':'')+'</li>').join('')}
 
 async function orden(){const t=$('orden').value.trim();if(!t)return;$('enviar').disabled=true;decir('yo',t);$('orden').value='';
- try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'orden',orden:t,prioridades:st.prioridades.map(p=>({tema:p.tema,enfoque:p.enfoque})),menu})});const d=await r.json();if(!d.ok)throw new Error(d.error);
+ try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'orden',orden:t,prioridades:st.prioridades.map(p=>({tema:p.tema,enfoque:p.enfoque})),menu})});const d=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!d.ok)throw new Error(d.error);
   const viejas=Object.fromEntries(st.prioridades.map(p=>[p.tema,p]));
   st.prioridades=d.prioridades.map(p=>({...p,estado:(viejas[p.tema]||{}).estado||''}));guardar();pintarPrios();decir('jefe',d.respuesta);
-  const hechos=new Set();for(const s of d.sacar){const i=st.prioridades.findIndex(p=>p.tema===s||p.tema.toLowerCase().includes(String(s).toLowerCase().slice(0,20)));if(i>=0&&!hechos.has(i)&&!st.prioridades[i].notaId){hechos.add(i);sacar(i)}}
+  const hechos=new Set();for(const x of d.sacar){const i=st.prioridades.findIndex(p=>p.tema===x||p.tema.toLowerCase().includes(String(x).toLowerCase().slice(0,20)));if(i>=0)hechos.add(i)}
+  // Si la orden pide una nota y el jefe no marcó cuál, sale la primera nueva (o la primera de la lista)
+  if(!hechos.size&&st.prioridades.length&&(d.sacar.length||/\bnota\b|an[aá]lisis|escrib|redact|hac[eé]me|arm[aá]|sacal[ao]/i.test(t))){const n=st.prioridades.findIndex(p=>!viejas[p.tema]);hechos.add(n>=0?n:0)}
+  if(hechos.size){decir('jefe','Estoy escribiendo la nota. Tarda cerca de un minuto: mirá abajo, en Prioridades.');hechos.forEach(i=>sacar(i));$('prios').scrollIntoView({behavior:'smooth'})}
+  else decir('jefe','No saqué ninguna nota. Tocá «Sacar nota» en el tema que quieras.');
  }catch(e){decir('jefe','No pude tomar la orden: '+e.message)}finally{$('enviar').disabled=false}}
 
 async function sacar(i){const p=st.prioridades[i];if(!p||p.trabajando)return;p.trabajando=true;p.estado='✍️ Los gestores están escribiendo la nota y buscando la foto…';pintarPrios();
- try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'nota',tema:p.tema,enfoque:p.enfoque})});const d=await r.json();if(!d.ok)throw new Error(d.error);
+ try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'nota',tema:p.tema,enfoque:p.enfoque})});const d=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!d.ok)throw new Error(d.error);
   const n=d.nota, fs0=n.fotos||[], foto=fs0.find(f=>!f.libre)||fs0[0]||{};
   let db={notes:[],assets:[]};try{const x=JSON.parse(localStorage.getItem(MESA)||'null');if(x&&Array.isArray(x.notes))db=x}catch{}
   // Si ya había sacado esta nota, la reemplaza en vez de duplicarla en la Mesa
@@ -128,7 +132,7 @@ async function sacar(i){const p=st.prioridades[i];if(!p||p.trabajando)return;p.t
   p.estado='✅ Nota lista en la Mesa: «'+esc(n.titulo)+'» · firma '+esc(n.firma)+' · <a href="mesa-redaccion-operativa.html?nota=linea-'+id+'">Abrir</a>'+
    (fs.length?'<div class="elegir-foto"><b>Elegí la foto:</b><div class="fotos-op">'+fs.map((f,k)=>'<button type="button" class="'+(f.url===foto.url?'elegida':'')+'" data-foto="'+id+'|'+k+'" title="'+esc(f.credito||'')+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+(f.libre?'Libre':esc(f.fuente||'Medio'))+'</small></button>').join('')+'</div></div>':' · no encontré fotos, elegila en la Mesa');
   decir('jefe','Lista la nota sobre «'+p.tema+'». Está en la Mesa para que la revises.');
- }catch(e){p.estado='⚠️ '+esc(e.message)}finally{p.trabajando=false;guardar();pintarPrios()}}
+ }catch(e){p.estado='⚠️ '+esc(e.message);decir('jefe','No pude sacar la nota: '+e.message)}finally{p.trabajando=false;guardar();pintarPrios()}}
 
 // Elegir foto entre las opciones: se la pone a la nota en la Mesa
 document.addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if(!b)return;const [id,k]=b.dataset.foto.split('|');
