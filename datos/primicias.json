@@ -1,65 +1,35 @@
 {
- "generado": "2026-12-11T10:38:17+00:00",
+ "generado": "2026-12-11T11:35:22+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T23:48+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-su-nueva-sede-partidaria-en-munro-con-la-mira-puesta-en-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T23:48:33+00:00"
-    },
-    {
-     "titulo": "El PJ de Vicente López inauguró una nueva sede en Munro y se prepara para construir una alternativa en 2027",
-     "url": "https://www.infoban.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-una-nueva-sede-en-munro-y-se-prepara-para-construir-una-alternativa-en-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T02:17:52+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
-   "region": "buenos-aires",
+   "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
+   "region": "centro",
    "tema": "Política",
    "ejes": [
-    "local",
+    "economia",
+    "fmi",
     "pj",
     "politica"
    ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T22:11+00:00",
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-10T19:11+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T22:11:03+00:00"
+     "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/el-senado-entrerriano-aprobo-unanimidad-general-el-presupuesto-2027-n10296872.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-10T19:11:00+00:00"
     },
     {
-     "titulo": "Sergio Massa, Alfonsín y dirigentes de la oposición compartieron un acto por el Día de la Democracia en Chascomús",
-     "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T01:55:30+00:00"
+     "titulo": "Senado: hay dictamen sobre el Presupuesto 2027",
+     "url": "https://www.diarionorte.com/338112-senado-hay-dictamen-sobre-el-presupuesto-2027",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-10T23:20:07+00:00"
     }
    ],
    "avisado": false
@@ -190,6 +160,38 @@
      "url": "https://www.ellitoral.com.ar/sociedad/2026-12-10-18-54-0-el-nea-registro-mas-de-la-mitad-de-los-casos-de-mordeduras-de-serpientes-de-todo-el-pais",
      "medio": "El Litoral (Corrientes)",
      "fecha": "2026-12-10T21:54:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
+   "region": "centro",
+   "tema": "Política",
+   "ejes": [
+    "economia",
+    "fmi",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-10T19:11+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/el-senado-entrerriano-aprobo-unanimidad-general-el-presupuesto-2027-n10296872.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-10T19:11:00+00:00"
+    },
+    {
+     "titulo": "Senado: hay dictamen sobre el Presupuesto 2027",
+     "url": "https://www.diarionorte.com/338112-senado-hay-dictamen-sobre-el-presupuesto-2027",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-10T23:20:07+00:00"
     }
    ],
    "avisado": false
@@ -811,42 +813,6 @@
     "fecha": "2026-12-08T21:42+00:00",
     "horas_despues": 9.9
    }
-  },
-  {
-   "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
-   "region": "norte-grande",
-   "tema": "Sociedad",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-08T11:32+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "InfoBAN (zona norte)",
-    "Uno Entre Ríos"
-   ],
-   "notas": [
-    {
-     "titulo": "Día de la Inmaculada Concepción: miles de fieles saludaron a la Virgen de Itatí",
-     "url": "https://www.ellitoral.com.ar/interior/2026-12-8-8-32-0-dia-de-la-inmaculada-concepcion-miles-de-fieles-saludaron-a-la-virgen-de-itati",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-08T11:32:00+00:00"
-    },
-    {
-     "titulo": "Luján recibe a miles de peregrinos por el Día de la Inmaculada Concepción",
-     "url": "https://www.infoban.com.ar/08/12/2026/lujan-recibe-a-miles-de-peregrinos-por-el-dia-de-la-inmaculada-concepcion/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-08T12:09:52+00:00"
-    },
-    {
-     "titulo": "Villa Urquiza vivió la tradicional peregrinación por el día de la Inmaculada Concepción",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/villa-urquiza-vivio-la-tradicional-peregrinacion-el-dia-la-inmaculada-concepcion-n10296395.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-08T15:34:55+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
