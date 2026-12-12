@@ -1,56 +1,137 @@
 {
- "generado": "2026-12-12T11:52:39+00:00",
+ "generado": "2026-12-12T19:02:01+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
-   "n_medios": 9,
+   "titulo": "\"Es una catástrofe\": 11 muertos y más de 1.800 heridos tras explosión en fábrica de explosivos en Serbia",
+   "n_medios": 7,
    "paises": [
-    "Alemania",
     "Argentina",
     "España",
     "Francia",
-    "Reino Unido",
-    "Rusia"
+    "Reino Unido"
    ],
    "region": null,
    "tema": "General",
    "ejes": [
-    "industria"
+    "industria",
+    "politica"
    ],
    "desde": "2026-12-12T11:52:39+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Explosión en un complejo industrial en Serbia EN VIVO | Las autoridades confirmaron más de 1.000 heridos y “varios muertos”",
-     "url": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
-     "medio": "Infobae",
-     "fecha": "2026-12-12T11:36:21+00:00"
-    },
-    {
-     "titulo": "Enorme explosión en una fábrica de Serbia: varios muertos y más de 700 heridos",
-     "url": "https://www.lanacion.com.ar/el-mundo/exploto-una-fabrica-de-municiones-en-serbia-cientos-de-heridos-rutas-cerradas-e-incendios-fuera-de-nid12122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-12T11:27:18+00:00"
-    },
-    {
-     "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
+     "titulo": "\"Es una catástrofe\": 11 muertos y más de 1.800 heridos tras explosión en fábrica de explosivos en Serbia",
      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
      "medio": "BBC Mundo",
-     "fecha": "2026-12-12T11:23:32+00:00"
+     "fecha": "2026-12-12T18:52:58+00:00"
     },
     {
-     "titulo": "Más de 700 heridos por varias detonaciones en una fábrica de explosivos en Serbia",
+     "titulo": "Impresionante explosión en una fábrica de Serbia: los muertos ya son 11 y hay más de 1.600 heridos",
+     "url": "https://www.ambito.com/mundo/una-gran-explosion-una-fabrica-serbia-dejo-un-muerto-y-mas-1000-heridos-n6355127",
+     "medio": "Ámbito",
+     "fecha": "2026-12-12T18:42:00+00:00"
+    },
+    {
+     "titulo": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
      "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-     "medio": "El País · Internacional",
-     "fecha": "2026-12-12T11:03:41+00:00"
+     "medio": "El País · América",
+     "fecha": "2026-12-12T18:30:37+00:00"
     },
     {
-     "titulo": "Los videos e imágenes más impactantes de las explosiones en el complejo industrial de Serbia",
-     "url": "https://www.infobae.com/america/mundo/2026/12/12/los-videos-e-imagenes-mas-impactantes-de-las-explosiones-en-el-complejo-industrial-de-serbia/",
+     "titulo": "Explosión en un complejo industrial en Serbia EN VIVO",
+     "url": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
      "medio": "Infobae América",
-     "fecha": "2026-12-12T10:36:15+00:00"
+     "fecha": "2026-12-12T17:39:18+00:00"
+    },
+    {
+     "titulo": "¿Qué sabemos de la explosión en una fábrica en Serbia, que causa varios muertos y más de 1.700 heridos?",
+     "url": "https://f24.my/CL9v",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-12T17:37:27+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": "centro",
+   "tema": "Política",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-12T19:02:01+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
+     "url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-12T18:45:45+00:00"
+    },
+    {
+     "titulo": "Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de Córdoba",
+     "url": "https://www.infobae.com/politica/2026/12/12/karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-cordoba/",
+     "medio": "Infobae",
+     "fecha": "2026-12-12T18:42:28+00:00"
+    },
+    {
+     "titulo": "Karina Milei anunció que Gabriel Bornoroni será el candidato de La Libertad Avanza a gobernador de Córdoba",
+     "url": "https://www.perfil.com/politica/bornoroni-candidato-de-lla-a-gobernador-de-cordoba-aVzTX5E7H2B5",
+     "medio": "Perfil",
+     "fecha": "2026-12-12T18:38:30+00:00"
+    },
+    {
+     "titulo": "Gabriel Bornoroni será el candidato a gobernador de La Libertad Avanza en Córdoba",
+     "url": "https://noticiasargentinas.com/politica/gabriel-bornoroni-sera-el-candidato-a-gobernador-de-la-libertad-avanza-en-cordoba_a6b1d8f222548d64eb9ab67f9",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-12T18:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "El Gobierno desplaza al embajador argentino en Chile Jorge Faurie en medio de la tensión por Malvinas y Magallanes",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "latinoamerica",
+    "politica"
+   ],
+   "desde": "2026-12-12T19:02:01+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "El Gobierno desplaza al embajador argentino en Chile Jorge Faurie en medio de la tensión por Malvinas y Magallanes",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-desplaza-al-embajador-argentino-en-chile-jorge-faurie-en-medio-de-la-tension-por-nid12122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-12T17:00:20+00:00"
+    },
+    {
+     "titulo": "Faurie explicó los motivos de su remoción después de que Milei lo desplazara de la embajada de Chile",
+     "url": "https://www.perfil.com/politica/hablo-faurie-despues-de-que-milei-lo-desplazara-de-la-embajada-de-chile-adzW28L9mUqw",
+     "medio": "Perfil",
+     "fecha": "2026-12-12T16:57:11+00:00"
+    },
+    {
+     "titulo": "En medio de la tensión bilateral por Malvinas, Javier Milei decidió desplazar a Jorge Faurie de la embajada en Chile",
+     "url": "https://www.rionegro.com.ar/politica/en-medio-de-la-tension-bilateral-por-malvinas-javier-milei-decidio-desplazar-a-jorge-faurie-de-la-embajada-en-chile-4834668/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-12T16:39:09+00:00"
+    },
+    {
+     "titulo": "Jorge Faurie habló de su salida de la embajada argentina en Chile",
+     "url": "https://www.pagina12.com.ar/2026/12/12/jorge-faurie-hablo-de-su-salida-de-la-embajada-argentina-en-chile/",
+     "medio": "Página/12",
+     "fecha": "2026-12-12T16:36:10+00:00"
     }
    ]
   }

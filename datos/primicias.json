@@ -1,7 +1,96 @@
 {
- "generado": "2026-12-12T11:52:39+00:00",
+ "generado": "2026-12-12T19:02:01+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Israel: un argentino asumió como ministro de Salud",
+   "region": "centro",
+   "tema": "Política",
+   "ejes": [
+    "internacional"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-12T15:20+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Israel: un argentino asumió como ministro de Salud",
+     "url": "https://www.unoentrerios.com.ar/el-mundo/israel-un-argentino-asumio-como-ministro-salud-n10297188.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-12T15:20:23+00:00"
+    },
+    {
+     "titulo": "Nació en Argentina, emigró y hoy es ministro para el nuevo Gobierno de Israel: quién es Eitan Ginzburg",
+     "url": "https://www.rionegro.com.ar/mundo/nacio-en-argentina-emigro-y-hoy-es-ministro-para-el-nuevo-gobierno-de-israel-quien-es-eitan-ginzburg-4834774/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-12T18:01:29+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Tigre: intentó forzar la puerta de un auto en Ricardo Rojas y fue detenido",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-12T11:15+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre: intentó forzar la puerta de un auto en Ricardo Rojas y fue detenido",
+     "url": "https://www.zonanortediario.com.ar/12/12/2026/tigre-intento-forzar-la-puerta-de-un-auto-en-ricardo-rojas-y-fue-detenido/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-12T11:15:52+00:00"
+    },
+    {
+     "titulo": "Intentó abrir un auto en Ricardo Rojas, fue detectado por las cámaras y terminó detenido",
+     "url": "https://www.infoban.com.ar/12/12/2026/intento-abrir-un-auto-en-ricardo-rojas-fue-detectado-por-las-camaras-y-termino-detenido/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-12T13:42:14+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Brasil duplicó los registros de residencia de argentinos y la frontera misionera es una de las puertas del éxodo",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "brasil",
+    "migracion"
+   ],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-12T10:00+00:00",
+   "medios_regionales": [
+    "El Territorio (Misiones)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Brasil duplicó los registros de residencia de argentinos y la frontera misionera es una de las puertas del éxodo",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUGlnNTdTNkZZZEU0UGdGMnVXSlZxamtfMzhnMFFHa1FFeEduZkxnRzBNVTYyeHlYYUNnZjcyQ2ItdlI0Y3FjS1NBWG12Z08temIwLXBtVVdGcTRyam04MHVORWZLNEFybklJcUhHSG84cTFYUzl2LUJBRkMxZmNkT2h2VUw2bWRMcTY5YTBwSFZubmY3UG8yUC1feHVCajBLZWUyZThRTDh2S2RLbm0yTlRwWjFFX0RsLUtJY3IxdEE3OXI4ZHdaNkhFdlBrU3lQdl9pSTUzNEs0OFlxeDRXTWE4VnVNYk81TVRXZE5fZ2w2TU5EVEhETTJqcXFLc0tF0gGGAkFVX3lxTE0wekU3eUFKeWVNb1N3dUwyZWhhUDJLenZXbG9LdTB5WVJyRndkb20xNjZma0g5bGZJenRjRm1UUktxd29QMTMzNVcwSGZ1QVF5cDlOY1BEMkk0Y3ZlUllpNE5iajJoM1ZtVW5RcUdMWXhRdVlHVzVMYTA4b3RLX2ZXUll1MEtVelpCY1IybTMzb3hDWHdPY2pUd2ZYMVFfNFRiOW43Yi1obmIwWkNqWU53dTM4UmdjSF9hN2xpVnNUZTJRZndvOVduNlNKX1lNWXVaSGVLM1BZdDNuakt6MmxYTmNvdzZpaEdMcU5zUTNyQlh0aEFDOXFNYXQyUDVjd2tLeE9BZkE?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-12T10:00:32+00:00"
+    },
+    {
+     "titulo": "Brasil duplicó el registro de argentinos: los pasos fronterizos de Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-12-15-10-0-brasil-duplico-el-registro-de-argentinos-y-corrientes-tiene-cinco-pasos-fronterizos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-12T18:30:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
    "region": "buenos-aires",
@@ -27,35 +116,6 @@
      "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-12T01:16:10+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Vicente López: Robaron dos bicicletas, quisieron escapar, los atraparon",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-11T21:09+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Vicente López: Robaron dos bicicletas, quisieron escapar, los atraparon",
-     "url": "https://www.infoban.com.ar/11/12/2026/vicente-lopez-robaron-dos-bicicletas-quisieron-escapar-los-atraparon/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T21:09:52+00:00"
-    },
-    {
-     "titulo": "Robaron dos bicicletas en Vicente López e intentaron escapar hacia Capital Federal: fueron detenidos",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/robaron-dos-bicicletas-en-vicente-lopez-e-intentaron-escapar-hacia-capital-federal-fueron-detenidos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T21:19:47+00:00"
     }
    ],
    "avisado": false
@@ -92,89 +152,41 @@
    "avisado": false
   },
   {
-   "titulo": "Martínez: la Cámara volvió a frenar las obras en el ex predio Cheeky y apartó a la jueza de la causa",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "industria",
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-11T19:37+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Martínez: la Cámara volvió a frenar las obras en el ex predio Cheeky y apartó a la jueza de la causa",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/martinez-la-camara-volvio-a-frenar-las-obras-en-el-ex-predio-cheeky-y-aparto-a-la-jueza-de-la-causa/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T19:37:18+00:00"
-    },
-    {
-     "titulo": "La Justicia volvió a frenar las obras en el ex predio Cheeky de Martínez",
-     "url": "https://www.infoban.com.ar/11/12/2026/la-justicia-volvio-a-frenar-las-obras-en-el-ex-predio-cheeky-de-martinez/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T19:37:58+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Tigre: Julio Zamora entregó netbooks a más de 120 estudiantes de nueve instituciones educativas",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-11T19:12+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre: Julio Zamora entregó netbooks a más de 120 estudiantes de nueve instituciones educativas",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/tigre-julio-zamora-entrego-netbooks-a-mas-de-120-estudiantes-de-nueve-instituciones-educativas/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T19:12:51+00:00"
-    },
-    {
-     "titulo": "Zamora entregó netbooks a estudiantes de Tigre",
-     "url": "https://www.infoban.com.ar/11/12/2026/zamora-entrego-netbooks-a-estudiantes-de-tigre/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T20:07:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
-   "region": "cuyo",
+   "titulo": "El especial mensaje de Jorgelina Cardoso a Ángel Di María antes de la final entre River y Rosario Central",
+   "region": "centro",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-12T00:47+00:00",
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-12T13:33+00:00",
    "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "El Litoral (Corrientes)"
+    "La Gaceta (Tucumán)",
+    "Uno Entre Ríos",
+    "Río Negro"
    ],
    "notas": [
     {
-     "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDB5VHZZM3c5Q2ZFVWxQQ04wUjM3RDNJTEFuMkdJYmNzWFB0ZmpEWHFvZkhtaVFSZU04YXU3YkxLUS1waXNrSEg3aEZpOFQ4WVpxblFaV0xpM2ExbnFLbmpzX3JCb1o4c2gybDg1YzhLV2dvSDJCM2EtTFhrMUwxbTJhNjVuLXZ1eDdwZXZNS0RVWm1wZGQyTUk2ZENUT3lLbC13bkp1dk52YnpKVGdJVk52WlFIcU5pakdLUg?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-12T00:47:27+00:00"
+     "titulo": "El especial mensaje de Jorgelina Cardoso a Ángel Di María antes de la final entre River y Rosario Central",
+     "url": "https://www.lagaceta.com.ar/nota/1166734/deportes/especial-mensaje-jorgelina-cardoso-ngel-di-maria-antes-final-entre-river-rosario-central.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-12T13:33:00+00:00"
     },
     {
-     "titulo": "Boca: murió Carlos “La Pantera” Rodríguez, bicampeón de América",
-     "url": "https://www.ellitoral.com.ar/deportes/2026-12-12-7-43-0-boca-murio-carlos-la-pantera-rodriguez-bicampeon-de-america",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-12T10:43:00+00:00"
+     "titulo": "River y Rosario Central protagonizarán una final apasionante en La Plata",
+     "url": "https://www.unoentrerios.com.ar/ovacion/river-y-rosario-central-protagonizaran-una-final-apasionante-la-plata-n10297113.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-12T15:26:43+00:00"
+    },
+    {
+     "titulo": "Cómo funciona el VAR semiautomático que debuta en la final entre River y Rosario Central",
+     "url": "https://www.lagaceta.com.ar/nota/1166743/deportes/como-funciona-var-semiautomatico-debuta-final-entre-river-rosario-central.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-12T15:58:00+00:00"
+    },
+    {
+     "titulo": "El emotivo mensaje de Jorgelina Cardoso para Di María a horas de la final ante River",
+     "url": "https://www.rionegro.com.ar/deportes/el-emotivo-mensaje-de-jorgelina-cardoso-para-di-maria-a-horas-de-la-final-ante-river-4834794/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-12T17:35:23+00:00"
     }
    ],
    "avisado": false
@@ -188,6 +200,135 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Israel: un argentino asumió como ministro de Salud",
+   "region": "centro",
+   "tema": "Política",
+   "ejes": [
+    "internacional"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-12T15:20+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Israel: un argentino asumió como ministro de Salud",
+     "url": "https://www.unoentrerios.com.ar/el-mundo/israel-un-argentino-asumio-como-ministro-salud-n10297188.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-12T15:20:23+00:00"
+    },
+    {
+     "titulo": "Nació en Argentina, emigró y hoy es ministro para el nuevo Gobierno de Israel: quién es Eitan Ginzburg",
+     "url": "https://www.rionegro.com.ar/mundo/nacio-en-argentina-emigro-y-hoy-es-ministro-para-el-nuevo-gobierno-de-israel-quien-es-eitan-ginzburg-4834774/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-12T18:01:29+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El especial mensaje de Jorgelina Cardoso a Ángel Di María antes de la final entre River y Rosario Central",
+   "region": "centro",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-12T13:33+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "Uno Entre Ríos",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "El especial mensaje de Jorgelina Cardoso a Ángel Di María antes de la final entre River y Rosario Central",
+     "url": "https://www.lagaceta.com.ar/nota/1166734/deportes/especial-mensaje-jorgelina-cardoso-ngel-di-maria-antes-final-entre-river-rosario-central.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-12T13:33:00+00:00"
+    },
+    {
+     "titulo": "River y Rosario Central protagonizarán una final apasionante en La Plata",
+     "url": "https://www.unoentrerios.com.ar/ovacion/river-y-rosario-central-protagonizaran-una-final-apasionante-la-plata-n10297113.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-12T15:26:43+00:00"
+    },
+    {
+     "titulo": "Cómo funciona el VAR semiautomático que debuta en la final entre River y Rosario Central",
+     "url": "https://www.lagaceta.com.ar/nota/1166743/deportes/como-funciona-var-semiautomatico-debuta-final-entre-river-rosario-central.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-12T15:58:00+00:00"
+    },
+    {
+     "titulo": "El emotivo mensaje de Jorgelina Cardoso para Di María a horas de la final ante River",
+     "url": "https://www.rionegro.com.ar/deportes/el-emotivo-mensaje-de-jorgelina-cardoso-para-di-maria-a-horas-de-la-final-ante-river-4834794/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-12T17:35:23+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Tigre: intentó forzar la puerta de un auto en Ricardo Rojas y fue detenido",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-12T11:15+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre: intentó forzar la puerta de un auto en Ricardo Rojas y fue detenido",
+     "url": "https://www.zonanortediario.com.ar/12/12/2026/tigre-intento-forzar-la-puerta-de-un-auto-en-ricardo-rojas-y-fue-detenido/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-12T11:15:52+00:00"
+    },
+    {
+     "titulo": "Intentó abrir un auto en Ricardo Rojas, fue detectado por las cámaras y terminó detenido",
+     "url": "https://www.infoban.com.ar/12/12/2026/intento-abrir-un-auto-en-ricardo-rojas-fue-detectado-por-las-camaras-y-termino-detenido/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-12T13:42:14+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Brasil duplicó los registros de residencia de argentinos y la frontera misionera es una de las puertas del éxodo",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "brasil",
+    "migracion"
+   ],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-12T10:00+00:00",
+   "medios_regionales": [
+    "El Territorio (Misiones)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Brasil duplicó los registros de residencia de argentinos y la frontera misionera es una de las puertas del éxodo",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUGlnNTdTNkZZZEU0UGdGMnVXSlZxamtfMzhnMFFHa1FFeEduZkxnRzBNVTYyeHlYYUNnZjcyQ2ItdlI0Y3FjS1NBWG12Z08temIwLXBtVVdGcTRyam04MHVORWZLNEFybklJcUhHSG84cTFYUzl2LUJBRkMxZmNkT2h2VUw2bWRMcTY5YTBwSFZubmY3UG8yUC1feHVCajBLZWUyZThRTDh2S2RLbm0yTlRwWjFFX0RsLUtJY3IxdEE3OXI4ZHdaNkhFdlBrU3lQdl9pSTUzNEs0OFlxeDRXTWE4VnVNYk81TVRXZE5fZ2w2TU5EVEhETTJqcXFLc0tF0gGGAkFVX3lxTE0wekU3eUFKeWVNb1N3dUwyZWhhUDJLenZXbG9LdTB5WVJyRndkb20xNjZma0g5bGZJenRjRm1UUktxd29QMTMzNVcwSGZ1QVF5cDlOY1BEMkk0Y3ZlUllpNE5iajJoM1ZtVW5RcUdMWXhRdVlHVzVMYTA4b3RLX2ZXUll1MEtVelpCY1IybTMzb3hDWHdPY2pUd2ZYMVFfNFRiOW43Yi1obmIwWkNqWU53dTM4UmdjSF9hN2xpVnNUZTJRZndvOVduNlNKX1lNWXVaSGVLM1BZdDNuakt6MmxYTmNvdzZpaEdMcU5zUTNyQlh0aEFDOXFNYXQyUDVjd2tLeE9BZkE?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-12T10:00:32+00:00"
+    },
+    {
+     "titulo": "Brasil duplicó el registro de argentinos: los pasos fronterizos de Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-12-15-10-0-brasil-duplico-el-registro-de-argentinos-y-corrientes-tiene-cinco-pasos-fronterizos",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-12T18:30:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
    "region": "buenos-aires",
@@ -864,151 +1005,6 @@
      "url": "https://www.unoentrerios.com.ar/economia/indec-la-industria-cayo-y-la-construccion-retrocedio-octubre-n10296709.html",
      "medio": "Uno Entre Ríos",
      "fecha": "2026-12-09T23:11:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-09T16:02+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "La Arena (La Pampa)"
-   ],
-   "notas": [
-    {
-     "titulo": "Sin acuerdo en Diputados: otra vez sin sesión y corren los tiempos para convocar a extraordinarias",
-     "url": "https://www.diarionorte.com/338031-sin-acuerdo-en-diputados-otra-vez-sin-sesion-y-corren-los-tiempos-para-convocar-a-extraordinarias",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-09T16:02:52+00:00"
-    },
-    {
-     "titulo": "Ziliotto convocó a sesiones extraordinarias",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVBOLTBaQ0hXZS1hNjVMNXdQYUI3cVNiLVdGNk54Q0ZzVzZMNGV4Q2ticGV5MExUaHRJZ1RsMHlCMmc4a3RjU2RNUlUxMmx5UDdhSFFHQ1EydkxLcFppd0dZWU5IdVF6VGxudExobDZjZ2NuaG8yRzNtcWl1OTdvWXRBdDdHVzI0NUhIR3pSbmtKWFJJVGJJ?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-09T17:29:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Idiomas Unne abre sus inscripciones para el ciclo 2027",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-09T16:00+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Idiomas Unne abre sus inscripciones para el ciclo 2027",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-9-13-0-0-idiomas-unne-abre-sus-inscripciones-para-el-ciclo-2027",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-09T16:00:00+00:00"
-    },
-    {
-     "titulo": "Están abiertas las inscripciones para aprender idiomas en la UNNE",
-     "url": "https://www.diarionorte.com/338046-estan-abiertas-las-inscripciones-para-aprender-idiomas-en-la-unne",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-09T21:13:27+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "María Verónica Campo presidirá el STJ en el 2027",
-   "region": "patagonia",
-   "tema": "Agro y clima",
-   "ejes": [
-    "agro"
-   ],
-   "primer_medio": "La Arena (La Pampa)",
-   "primera_hora": "2026-12-09T15:59+00:00",
-   "medios_regionales": [
-    "La Arena (La Pampa)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "María Verónica Campo presidirá el STJ en el 2027",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVFHS0NjMk9uMDZkQWJkOFVCLWZVSi1CVjJiRnhEX0xpU1JlR3V1NEpNTlY5ZE1Sb3NnSW8xelY0WVRXc3Q4al9yVVBMRUxCRlJZU3FlaDR5X0tDREF2RGU0MVZkTzVNb2FUSnpIUkcwNXpMcHZDYkEyLXpucjdTMDJBV0tzZXAzYlB5LTdhckZvZVlRcVpUbHlzVDRhZw?oc=5",
-     "medio": "La Arena (La Pampa)",
-     "fecha": "2026-12-09T15:59:48+00:00"
-    },
-    {
-     "titulo": "Iride Isabel María Grillo presidirá el STJ en 2027",
-     "url": "https://www.diarionorte.com/338053-iride-isabel-maria-grillo-presidira-el-stj-en-2027",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-09T22:15:28+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Una multitud acompañó el encendido del árbol de Navidad en Campana",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-09T15:04+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Una multitud acompañó el encendido del árbol de Navidad en Campana",
-     "url": "https://www.infoban.com.ar/09/12/2026/una-multitud-acompano-el-encendido-del-arbol-de-navidad-en-campana/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-09T15:04:26+00:00"
-    },
-    {
-     "titulo": "Con un gran festejo, Resistencia encendió su árbol de Navidad",
-     "url": "https://www.diarionorte.com/338042-con-un-gran-festejo-resistencia-encendio-su-arbol-de-navidad",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-09T21:06:45+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-09T12:51+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Corte nacional define sobre reelecciones de gobernadores",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUURSTXdjeUM0eFZvRkc3OS1yeVc5MG4wYmRJQmtQb2FfcVlvem1UaURTTEpSSXZtdXBxTG1kd1lJX2F0MHQyMGItZFZ5ZXdiYjFEeUs0YVpqQnU5ZVJIYTFvYUYwcldGa0E2Wjg4RUZwdXBxVlZHLUsxUmlIZWtJd1NmcjF1cUxDR0MtVktNRFpvWkc3ZVZvOU93U1B0SEhLOEdOQm94WDR1XzFBLV94cGNFbUh6MWo5TkJDc2JGdWNhaEJDbnZUT1E1RkxLVHJwS2hpeVlTRnRsYXNJaUlwQkdfV0lJVGJ1ME5YUTM3TGYxbXVMT25LZFdKbVE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-09T12:51:42+00:00"
-    },
-    {
-     "titulo": "La reelección de Jaldo: \"Este gobernador está muy tranquilo\"",
-     "url": "https://www.lagaceta.com.ar/nota/1166332/politica/reeleccion-jaldo-este-gobernador-esta-muy-tranquilo.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-09T13:56:00+00:00"
     }
    ],
    "avisado": false
