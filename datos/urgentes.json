@@ -1,59 +1,10 @@
 {
- "generado": "2026-12-11T19:02:02+00:00",
+ "generado": "2026-12-12T01:57:11+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Trump y Putin acuerdan una tregua en Ucrania por Año Nuevo y la Navidad ortodoxa",
-   "n_medios": 6,
-   "paises": [
-    "Argentina",
-    "España",
-    "Francia",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional"
-   ],
-   "desde": "2026-12-11T19:02:02+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Trump confirma haber acordado con Putin una tregua en Ucrania para Año Nuevo y la Navidad ortodoxa",
-     "url": "https://noticiaslatam.lat/20261211/trump-confirma-haber-acordado-con-putin-una-tregua-en-ucrania-para-ano-nuevo-y-la-navidad-ortodoxa-1176255609.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-12-11T18:25:58+00:00"
-    },
-    {
-     "titulo": "Trump anuncia una tregua en Ucrania por Año Nuevo y Navidad ortodoxa y un intercambio de 3.404 prisioneros",
-     "url": "https://es.euronews.com/2026/12/11/trump-anuncia-tregua-ucrania-ano-nuevo-navidad-ortodoxa-intercambio-3404-prisioneros",
-     "medio": "Euronews Español",
-     "fecha": "2026-12-11T18:23:51+00:00"
-    },
-    {
-     "titulo": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-     "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-11T18:18:11+00:00"
-    },
-    {
-     "titulo": "Donald Trump anunció que Vladimir Putin aceptó una tregua por Navidad y Año Nuevo en Ucrania",
-     "url": "https://www.clarin.com/mundo/donald-trump-anuncio-vladimir-putin-acepto-tregua-navidad-ano-nuevo-ucrania_0_ZfGbsLJqpI.html",
-     "medio": "Clarín",
-     "fecha": "2026-12-11T18:02:53+00:00"
-    },
-    {
-     "titulo": "Trump y Putin acuerdan una tregua en Ucrania por Año Nuevo y la Navidad ortodoxa",
-     "url": "https://www.france24.com/es/europa/20261211-en-directo-la-explosi%C3%B3n-de-un-coche-en-el-centro-de-kiev-deja-4-muertos-rusia-ataca-varias-regiones-ucranianas",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-11T17:33:03+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "La Selección Argentina ya tiene grupo para el Mundial femenino de Brasil 2027",
+   "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea y designó a Ricardo Cappabianca en su lugar",
    "n_medios": 4,
    "paises": [
     "Argentina"
@@ -61,72 +12,34 @@
    "region": null,
    "tema": "General",
    "ejes": [
-    "brasil"
+    "latinoamerica"
    ],
-   "desde": "2026-12-11T19:02:02+00:00",
+   "desde": "2026-12-12T01:57:11+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "La Selección Argentina ya tiene grupo y rivales confirmados para el Mundial Femenino 2027",
-     "url": "https://www.perfil.com/deportes/la-seleccion-argentina-ya-tiene-grupo-y-rivales-confirmados-para-el-mundial-femenino-2027-aGSCx1M7XKQW",
-     "medio": "Perfil",
-     "fecha": "2026-12-11T18:35:22+00:00"
-    },
-    {
-     "titulo": "Mundial femenino 2027: la Argentina compartirá el grupo con España, Australia y Malawi",
-     "url": "https://www.lanacion.com.ar/deportes/futbol/mundial-femenino-2027-la-argentina-compartira-el-grupo-con-espana-australia-y-malawi-nid11122026/",
+     "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea, Javier Valverde, y designó al brigadier Ricardo Cappabianca en su lugar",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-relevo-al-jefe-de-la-fuerza-aerea-javier-valverde-y-designo-al-brigadier-ricardo-nid11122026/",
      "medio": "La Nación",
-     "fecha": "2026-12-11T18:24:09+00:00"
+     "fecha": "2026-12-12T01:10:22+00:00"
     },
     {
-     "titulo": "La Selección Argentina ya tiene grupo para el Mundial femenino de Brasil 2027",
-     "url": "https://www.pagina12.com.ar/2026/12/11/la-seleccion-argentina-ya-tiene-grupo-para-el-mundial-femenino-de-brasil-2027/",
-     "medio": "Página/12",
-     "fecha": "2026-12-11T17:47:16+00:00"
-    },
-    {
-     "titulo": "Mundial femenino 2027: la Selección Argentina compartirá grupo con la última campeona del mundo",
-     "url": "https://www.rionegro.com.ar/deportes/mundial-femenino-2027-argentina-compartira-grupo-con-la-ultima-campeona-del-mundo-4833981/",
+     "titulo": "El Gobierno cambió al jefe de la Fuerza Aérea en medio del plan de incorporación de los F-16",
+     "url": "https://www.rionegro.com.ar/politica/el-gobierno-cambio-al-jefe-de-la-fuerza-aerea-en-medio-del-plan-de-incorporacion-de-los-f-16-4834389/",
      "medio": "Río Negro",
-     "fecha": "2026-12-11T17:44:30+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "La UBA eligió a Emiliano Yacobitti como nuevo rector para el período 2027-2031",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [],
-   "desde": "2026-12-11T19:02:02+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Emiliano Yacobitti fue elegido rector de la UBA y la conducirá en medio de la disputa por los fondos",
-     "url": "https://www.rionegro.com.ar/politica/emiliano-yacobitti-fue-elegido-rector-de-la-uba-y-la-conducira-en-medio-de-la-disputa-por-los-fondos-4833982/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-11T17:55:25+00:00"
+     "fecha": "2026-12-12T01:02:07+00:00"
     },
     {
-     "titulo": "Emiliano Yacobitti fue electo como nuevo rector de la UBA",
-     "url": "https://www.pagina12.com.ar/2026/12/11/emiliano-yacobitti-fue-electo-como-nuevo-rector-de-la-uba/",
+     "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea y designó a Ricardo Cappabianca en su lugar",
+     "url": "https://www.ambito.com/politica/el-gobierno-relevo-al-jefe-la-fuerza-aerea-y-designo-ricardo-cappabianca-su-lugar-n6355106",
+     "medio": "Ámbito",
+     "fecha": "2026-12-12T00:47:00+00:00"
+    },
+    {
+     "titulo": "Relevaron al jefe de la Fuerza Aérea Gustavo Valverde",
+     "url": "https://www.pagina12.com.ar/2026/12/12/relevaron-al-jefe-de-la-fuerza-aerea-gustavo-valverde/",
      "medio": "Página/12",
-     "fecha": "2026-12-11T17:40:34+00:00"
-    },
-    {
-     "titulo": "La UBA eligió a Yacobitti como su nuevo rector: su rol clave en la pelea con el Gobierno por el presupuesto universitario",
-     "url": "https://www.cronista.com/economia-politica/la-uba-eligio-a-emiliano-yacobitti-como-su-nuevo-rector-su-rol-clave-en-la-pelea-con-el-gobierno-por-el-presupuesto-universitario/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-11T17:01:32+00:00"
-    },
-    {
-     "titulo": "La UBA eligió a Emiliano Yacobitti como nuevo rector para el período 2027-2031",
-     "url": "https://www.lagaceta.com.ar/nota/1166620/politica/uba-eligio-emiliano-yacobitti-como-nuevo-rector-para-periodo-20272031.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-11T15:05:00+00:00"
+     "fecha": "2026-12-12T00:23:47+00:00"
     }
    ]
   }
