@@ -77,7 +77,7 @@ ol#prios .acciones{margin-top:6px}
   <section class="caja">
     <h2>Tu orden <button class="btn fantasma" id="borrarChat" type="button">Limpiar</button></h2>
     <div class="mic-zona"><button id="dictar" type="button" aria-label="Dictar la orden">🎤</button><span class="mic-ayuda" id="micAyuda">Tocá y hablá</span>
-      <button class="btn" id="subir" type="button">📎 Subir archivo</button><input id="archivo" type="file" hidden accept=".pdf,.docx,.txt,.md,.json,.py,image/*"><span class="mic-ayuda">PDF, Word, foto o texto</span></div>
+      <button class="btn" id="subir" type="button">📎 Subir archivo</button><input id="archivo" type="file" hidden accept=".pdf,.doc,.docx,.txt,.md,.json,.py,.csv,image/*"><span class="mic-ayuda">PDF, Word, foto o texto</span></div>
     <div id="chat"></div>
     <textarea id="orden" placeholder="Pegá tu nota completa, o escribí una orden. Ej.: Prioridad 1, la cumbre del Mercosur: Argentina tiene la presidencia pro tempore, quiero un análisis. Sacala ya."></textarea>
     <div class="acciones">
@@ -150,17 +150,33 @@ async function leerDocx(file){const buf=await file.arrayBuffer(),v=new DataView(
    return [...x.getElementsByTagName('w:p')].map(par=>[...par.getElementsByTagName('*')].map(e=>e.nodeName==='w:t'?e.textContent:e.nodeName==='w:tab'&&e.parentNode.nodeName==='w:r'?' ':e.nodeName==='w:br'?'\n':'').join('')).filter(l=>l.trim()).join('\n\n')}
   p+=46+ln+v.getUint16(p+30,true)+v.getUint16(p+32,true)}
  throw new Error('No encontré texto en ese Word.')}
-const aBase64=b=>new Promise((ok,mal)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]||'');r.onerror=()=>mal(new Error('No pude abrir el archivo.'));r.readAsDataURL(b)});
-// Las fotos del teléfono pesan mucho: se achican antes de mandarlas
-async function achicar(file){const img=await createImageBitmap(file),k=Math.min(1,2000/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return new Promise(ok=>c.toBlob(ok,'image/jpeg',.85))}
+// PDF y fotos se leen en el mismo teléfono, con programas libres: sin claves y sin mandar el archivo a nadie
+const CDN='https://cdn.jsdelivr.net/npm/';
+const cargados={};
+const cargar=src=>cargados[src]||(cargados[src]=new Promise((ok,mal)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>{delete cargados[src];s.remove();mal(new Error('No se pudo bajar el lector. Revisá la conexión y probá de nuevo.'))};document.head.appendChild(s)}));
+const avisar=t=>{$('subir').textContent=t};
+let lector=null;
+async function ocr(imagen){await cargar(CDN+'tesseract.js@5.1.1/dist/tesseract.min.js');
+ if(!lector)lector=await Tesseract.createWorker('spa');
+ return (await lector.recognize(imagen)).data.text.replace(/-\n(?=[a-záéíóúñ])/g,'').replace(/([^\n.:!?»”"])\n(?!\n)/g,'$1 ').trim()}
+async function leerPdf(file){await cargar(CDN+'pdfjs-dist@3.11.174/build/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+ let doc;try{doc=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise}catch(e){throw new Error(e&&e.name==='PasswordException'?'Ese PDF tiene contraseña.':'Ese PDF está dañado o no se puede abrir.')}
+ const paginas=[];
+ for(let n=1;n<=doc.numPages;n++){avisar('Leyendo hoja '+n+' de '+doc.numPages+'…');const pag=await doc.getPage(n);
+  let t='',y=null,alto=0;for(const i of (await pag.getTextContent()).items){if(!('str' in i))continue;const yy=i.transform[5];
+   // salto grande entre renglones = párrafo nuevo
+   if(y!==null&&Math.abs(yy-y)>2)t+=Math.abs(yy-y)>(alto||i.height)*1.7?'\n\n':' ';t+=i.str;if(i.str.trim()){y=yy;alto=i.height}}
+  t=t.replace(/[ \t]+/g,' ').trim();
+  // hoja escaneada (sin letras): se la lee como foto
+  if(t.length<30){if(n>10)throw new Error('Es un PDF escaneado de más de 10 hojas. Subí solo las que importan.');const vp=pag.getViewport({scale:2}),c=document.createElement('canvas');c.width=vp.width;c.height=vp.height;await pag.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;t=await ocr(c)}
+  paginas.push(t)}
+ return paginas.join('\n\n')}
 async function leerArchivo(file){const nombre=file.name.toLowerCase();
- if(/\.(txt|md|json|py)$/.test(nombre))return file.text();
+ if(/\.(txt|md|json|py|csv)$/.test(nombre)||file.type==='text/plain')return file.text();
  if(nombre.endsWith('.docx'))return leerDocx(file);
- const pdf=nombre.endsWith('.pdf');if(!pdf&&!file.type.startsWith('image/'))throw new Error('Ese tipo de archivo no lo leo. Probá con PDF, Word (.docx), foto o texto.');
- const cuerpo=pdf?file:await achicar(file);if(cuerpo.size>3000000)throw new Error('El archivo pesa más de 3 MB. Partilo o sacale una foto a las páginas que importan.');
- let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
- const r=await fetch('/api/transcribir',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({archivo:await aBase64(cuerpo),tipo:pdf?'application/pdf':'image/jpeg'})});
- const j=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!j.ok)throw new Error(j.error||'No pude leer el archivo.');return j.texto}
+ if(nombre.endsWith('.pdf')||file.type==='application/pdf')return leerPdf(file);
+ if(file.type.startsWith('image/')){avisar('Leyendo la foto…');return ocr(file)}
+ throw new Error(nombre.endsWith('.doc')?'Es un Word viejo (.doc). Guardalo como .docx o PDF.':'Ese tipo de archivo no lo leo. Probá con PDF, Word (.docx), foto o texto.')}
 $('subir').onclick=()=>$('archivo').click();
 $('archivo').onchange=async()=>{const file=$('archivo').files[0];$('archivo').value='';if(!file)return;const b=$('subir');b.disabled=true;b.textContent='Leyendo…';
  try{const t=(await leerArchivo(file)).trim();if(!t)throw new Error('El archivo no tiene texto.');const antes=$('orden').value.trim();$('orden').value=(antes?antes+'\n\n':'')+t;deArchivo=true;rotular();decir('jefe','Leí «'+file.name+'». Revisá el texto y tocá «Procesar nota».')}
