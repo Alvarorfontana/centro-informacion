@@ -1,6 +1,58 @@
 {
- "generado": "2026-12-12T10:45:29+00:00",
+ "generado": "2026-12-12T11:52:39+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
+   "n_medios": 9,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "España",
+    "Francia",
+    "Reino Unido",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "industria"
+   ],
+   "desde": "2026-12-12T11:52:39+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Explosión en un complejo industrial en Serbia EN VIVO | Las autoridades confirmaron más de 1.000 heridos y “varios muertos”",
+     "url": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
+     "medio": "Infobae",
+     "fecha": "2026-12-12T11:36:21+00:00"
+    },
+    {
+     "titulo": "Enorme explosión en una fábrica de Serbia: varios muertos y más de 700 heridos",
+     "url": "https://www.lanacion.com.ar/el-mundo/exploto-una-fabrica-de-municiones-en-serbia-cientos-de-heridos-rutas-cerradas-e-incendios-fuera-de-nid12122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-12T11:27:18+00:00"
+    },
+    {
+     "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
+     "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-12T11:23:32+00:00"
+    },
+    {
+     "titulo": "Más de 700 heridos por varias detonaciones en una fábrica de explosivos en Serbia",
+     "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+     "medio": "El País · Internacional",
+     "fecha": "2026-12-12T11:03:41+00:00"
+    },
+    {
+     "titulo": "Los videos e imágenes más impactantes de las explosiones en el complejo industrial de Serbia",
+     "url": "https://www.infobae.com/america/mundo/2026/12/12/los-videos-e-imagenes-mas-impactantes-de-las-explosiones-en-el-complejo-industrial-de-serbia/",
+     "medio": "Infobae América",
+     "fecha": "2026-12-12T10:36:15+00:00"
+    }
+   ]
+  }
+ ]
 }

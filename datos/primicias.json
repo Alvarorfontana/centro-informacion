@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T10:45:29+00:00",
+ "generado": "2026-12-12T11:52:39+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -151,6 +151,33 @@
     }
    ],
    "avisado": false
+  },
+  {
+   "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-12T00:47+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDB5VHZZM3c5Q2ZFVWxQQ04wUjM3RDNJTEFuMkdJYmNzWFB0ZmpEWHFvZkhtaVFSZU04YXU3YkxLUS1waXNrSEg3aEZpOFQ4WVpxblFaV0xpM2ExbnFLbmpzX3JCb1o4c2gybDg1YzhLV2dvSDJCM2EtTFhrMUwxbTJhNjVuLXZ1eDdwZXZNS0RVWm1wZGQyTUk2ZENUT3lLbC13bkp1dk52YnpKVGdJVk52WlFIcU5pakdLUg?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-12T00:47:27+00:00"
+    },
+    {
+     "titulo": "Boca: murió Carlos “La Pantera” Rodríguez, bicampeón de América",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-12-7-43-0-boca-murio-carlos-la-pantera-rodriguez-bicampeon-de-america",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-12T10:43:00+00:00"
+    }
+   ],
+   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -186,6 +213,33 @@
      "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-12T01:16:10+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-12T00:47+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Murió el \"Pantera\" Rodríguez, el arquero campeón con Maradona",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDB5VHZZM3c5Q2ZFVWxQQ04wUjM3RDNJTEFuMkdJYmNzWFB0ZmpEWHFvZkhtaVFSZU04YXU3YkxLUS1waXNrSEg3aEZpOFQ4WVpxblFaV0xpM2ExbnFLbmpzX3JCb1o4c2gybDg1YzhLV2dvSDJCM2EtTFhrMUwxbTJhNjVuLXZ1eDdwZXZNS0RVWm1wZGQyTUk2ZENUT3lLbC13bkp1dk52YnpKVGdJVk52WlFIcU5pakdLUg?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-12T00:47:27+00:00"
+    },
+    {
+     "titulo": "Boca: murió Carlos “La Pantera” Rodríguez, bicampeón de América",
+     "url": "https://www.ellitoral.com.ar/deportes/2026-12-12-7-43-0-boca-murio-carlos-la-pantera-rodriguez-bicampeon-de-america",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-12T10:43:00+00:00"
     }
    ],
    "avisado": false
@@ -955,36 +1009,6 @@
      "url": "https://www.lagaceta.com.ar/nota/1166332/politica/reeleccion-jaldo-este-gobernador-esta-muy-tranquilo.html",
      "medio": "La Gaceta (Tucumán)",
      "fecha": "2026-12-09T13:56:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-09T11:45+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Julio Zamora en la Procesión Náutica de Tigre: “Ningún vecino debe estar desamparado”",
-     "url": "https://www.infoban.com.ar/09/12/2026/julio-zamora-en-la-procesion-nautica-de-tigre-ningun-vecino-debe-estar-desamparado/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-09T11:45:48+00:00"
-    },
-    {
-     "titulo": "Julio Zamora en el Día de la Virgen: “Ningún vecino de Tigre debe estar desamparado”",
-     "url": "https://www.zonanortediario.com.ar/09/12/2026/julio-zamora-en-el-dia-de-la-virgen-ningun-vecino-de-tigre-debe-estar-desamparado/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-09T13:10:00+00:00"
     }
    ],
    "avisado": false
