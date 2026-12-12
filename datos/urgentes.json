@@ -1,47 +1,6 @@
 {
- "generado": "2026-12-12T04:11:39+00:00",
+ "generado": "2026-12-12T08:01:25+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea y designó a Ricardo Cappabianca en su lugar",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "latinoamerica"
-   ],
-   "desde": "2026-12-12T01:57:11+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea, Javier Valverde, y designó al brigadier Ricardo Cappabianca en su lugar",
-     "url": "https://www.lanacion.com.ar/politica/el-gobierno-relevo-al-jefe-de-la-fuerza-aerea-javier-valverde-y-designo-al-brigadier-ricardo-nid11122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-12T01:10:22+00:00"
-    },
-    {
-     "titulo": "El Gobierno cambió al jefe de la Fuerza Aérea en medio del plan de incorporación de los F-16",
-     "url": "https://www.rionegro.com.ar/politica/el-gobierno-cambio-al-jefe-de-la-fuerza-aerea-en-medio-del-plan-de-incorporacion-de-los-f-16-4834389/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-12T01:02:07+00:00"
-    },
-    {
-     "titulo": "El Gobierno relevó al jefe de la Fuerza Aérea y designó a Ricardo Cappabianca en su lugar",
-     "url": "https://www.ambito.com/politica/el-gobierno-relevo-al-jefe-la-fuerza-aerea-y-designo-ricardo-cappabianca-su-lugar-n6355106",
-     "medio": "Ámbito",
-     "fecha": "2026-12-12T00:47:00+00:00"
-    },
-    {
-     "titulo": "Relevaron al jefe de la Fuerza Aérea Gustavo Valverde",
-     "url": "https://www.pagina12.com.ar/2026/12/12/relevaron-al-jefe-de-la-fuerza-aerea-gustavo-valverde/",
-     "medio": "Página/12",
-     "fecha": "2026-12-12T00:23:47+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
