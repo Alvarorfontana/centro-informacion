@@ -76,7 +76,8 @@ ol#prios .acciones{margin-top:6px}
 
   <section class="caja">
     <h2>Tu orden <button class="btn fantasma" id="borrarChat" type="button">Limpiar</button></h2>
-    <div class="mic-zona"><button id="dictar" type="button" aria-label="Dictar la orden">🎤</button><span class="mic-ayuda" id="micAyuda">Tocá y hablá</span></div>
+    <div class="mic-zona"><button id="dictar" type="button" aria-label="Dictar la orden">🎤</button><span class="mic-ayuda" id="micAyuda">Tocá y hablá</span>
+      <button class="btn" id="subir" type="button">📎 Subir archivo</button><input id="archivo" type="file" hidden accept=".pdf,.docx,.txt,.md,.json,.py,image/*"><span class="mic-ayuda">PDF, Word, foto o texto</span></div>
     <div id="chat"></div>
     <textarea id="orden" placeholder="Pegá tu nota completa, o escribí una orden. Ej.: Prioridad 1, la cumbre del Mercosur: Argentina tiene la presidencia pro tempore, quiero un análisis. Sacala ya."></textarea>
     <div class="acciones">
@@ -114,7 +115,9 @@ function pintarPrios(){const ol=$('prios');if(!st.prioridades.length){ol.innerHT
 
 // Un texto largo es una nota ya escrita: se ordena tal cual, no se toma como orden
 const esNota=t=>t.length>600||(t.length>250&&t.split(/\n+/).filter(x=>x.trim()).length>=3);
-const rotular=()=>{$('enviar').textContent=esNota($('orden').value.trim())?'Procesar nota →':'Dar la orden →'};
+// Lo que viene de un archivo es siempre una nota, aunque sea corta
+let deArchivo=false;
+const rotular=()=>{if(!$('orden').value.trim())deArchivo=false;$('enviar').textContent=deArchivo||esNota($('orden').value.trim())?'Procesar nota →':'Dar la orden →'};
 const leerMesa=()=>{try{const x=JSON.parse(localStorage.getItem(MESA)||'null');if(x&&Array.isArray(x.notes))return x}catch{}return {notes:[],assets:[]}};
 const https=u=>/^https:\/\//i.test(String(u||''))?String(u):'';
 function limpiarHtml(h){const d=new DOMParser().parseFromString(String(h||''),'text/html').body;
@@ -135,6 +138,33 @@ async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent
   db.notes.unshift({id,sourceId:'linea-'+id,title:titulo,summary:j.bajada||'',body:limpiarHtml(j.cuerpo_html),section:j.seccion||'Argentina',author:j.firma||'Emilio Lahitte',status:'En edición',assignee:'',due:'',image:f.url||'',caption:f.credito||'',volanta:j.volanta||'',tags:j.etiquetas||[],sources:j.fuentes||[],photos:fotos,correcciones:j.correcciones||[],verification:null,altTitles:j.titulos_alternativos||[],versions:[],localEdited:true,created:ahora,updated:ahora,updatedBy:'Línea del día'});
   localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;if($('orden').value.trim()===t)$('orden').value='';guardar();pintarLista();decir('jefe','Listo. Revisala y tocá «Enviar al diario».');$('lista').scrollIntoView({behavior:'smooth',block:'center'});
  }catch(e){decir('jefe','No pude procesar la nota: '+e.message+' Tu texto sigue en el cuadro.')}finally{b.disabled=false;rotular()}}
+
+// ── Subir un archivo: se pasa a texto y queda en el cuadro para revisarlo ──
+// Un .docx es un zip: se saca word/document.xml sin programas de afuera
+async function leerDocx(file){const buf=await file.arrayBuffer(),v=new DataView(buf),u=new Uint8Array(buf);let fin=buf.byteLength-22;while(fin>=0&&v.getUint32(fin,true)!==0x06054b50)fin--;
+ if(fin<0)throw new Error('El archivo de Word está dañado.');let p=v.getUint32(fin+16,true);
+ for(let n=v.getUint16(fin+10,true);n>0;n--){const metodo=v.getUint16(p+10,true),largo=v.getUint32(p+20,true),ln=v.getUint16(p+28,true),local=v.getUint32(p+42,true);
+  if(new TextDecoder().decode(u.subarray(p+46,p+46+ln))==='word/document.xml'){const ini=local+30+v.getUint16(local+26,true)+v.getUint16(local+28,true);let datos=new Blob([u.subarray(ini,ini+largo)]);
+   if(metodo===8)datos=await new Response(datos.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();
+   const x=new DOMParser().parseFromString(await datos.text(),'application/xml');
+   return [...x.getElementsByTagName('w:p')].map(par=>[...par.getElementsByTagName('*')].map(e=>e.nodeName==='w:t'?e.textContent:e.nodeName==='w:tab'&&e.parentNode.nodeName==='w:r'?' ':e.nodeName==='w:br'?'\n':'').join('')).filter(l=>l.trim()).join('\n\n')}
+  p+=46+ln+v.getUint16(p+30,true)+v.getUint16(p+32,true)}
+ throw new Error('No encontré texto en ese Word.')}
+const aBase64=b=>new Promise((ok,mal)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]||'');r.onerror=()=>mal(new Error('No pude abrir el archivo.'));r.readAsDataURL(b)});
+// Las fotos del teléfono pesan mucho: se achican antes de mandarlas
+async function achicar(file){const img=await createImageBitmap(file),k=Math.min(1,2000/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return new Promise(ok=>c.toBlob(ok,'image/jpeg',.85))}
+async function leerArchivo(file){const nombre=file.name.toLowerCase();
+ if(/\.(txt|md|json|py)$/.test(nombre))return file.text();
+ if(nombre.endsWith('.docx'))return leerDocx(file);
+ const pdf=nombre.endsWith('.pdf');if(!pdf&&!file.type.startsWith('image/'))throw new Error('Ese tipo de archivo no lo leo. Probá con PDF, Word (.docx), foto o texto.');
+ const cuerpo=pdf?file:await achicar(file);if(cuerpo.size>3000000)throw new Error('El archivo pesa más de 3 MB. Partilo o sacale una foto a las páginas que importan.');
+ let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
+ const r=await fetch('/api/transcribir',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({archivo:await aBase64(cuerpo),tipo:pdf?'application/pdf':'image/jpeg'})});
+ const j=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!j.ok)throw new Error(j.error||'No pude leer el archivo.');return j.texto}
+$('subir').onclick=()=>$('archivo').click();
+$('archivo').onchange=async()=>{const file=$('archivo').files[0];$('archivo').value='';if(!file)return;const b=$('subir');b.disabled=true;b.textContent='Leyendo…';
+ try{const t=(await leerArchivo(file)).trim();if(!t)throw new Error('El archivo no tiene texto.');const antes=$('orden').value.trim();$('orden').value=(antes?antes+'\n\n':'')+t;deArchivo=true;rotular();decir('jefe','Leí «'+file.name+'». Revisá el texto y tocá «Procesar nota».')}
+ catch(e){decir('jefe','No pude leer el archivo: '+e.message)}finally{b.disabled=false;b.textContent='📎 Subir archivo'}};
 
 // Mismas firmas que la Mesa
 const FIRMAS=["Emilio Lahitte","Ramiro De la Puente","Claudio Vila","Mariano Miranda","Ulises Gastón González","Camilo Fernández","Carlos Mendes","Roberto Bonetti","Alberto González","Prof. Dr. Miguel Ángel Barrios","Redacción Federal","Mesa Internacional","Redacción"];
@@ -157,7 +187,7 @@ function alDiario(){const n=leerMesa().notes.find(x=>x.id===st.lista);if(!n)retu
  if(https(n.image)){x.foto=n.image;x.epigrafe=n.caption||''}
  location.href='https://www.diariofederal.com.ar/admin/#centro='+encodeURIComponent(JSON.stringify(x))}
 
-async function orden(){const t=$('orden').value.trim();if(!t)return;if(esNota(t))return procesarNota(t);$('enviar').disabled=true;decir('yo',t);$('orden').value='';
+async function orden(){const t=$('orden').value.trim();if(!t)return;if(deArchivo||esNota(t))return procesarNota(t);$('enviar').disabled=true;decir('yo',t);$('orden').value='';
  try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'orden',orden:t,prioridades:st.prioridades.map(p=>({tema:p.tema,enfoque:p.enfoque})),menu})});const d=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!d.ok)throw new Error(d.error);
   const viejas=Object.fromEntries(st.prioridades.map(p=>[p.tema,p]));
   st.prioridades=d.prioridades.map(p=>({...p,estado:(viejas[p.tema]||{}).estado||''}));guardar();pintarPrios();decir('jefe',d.respuesta);
