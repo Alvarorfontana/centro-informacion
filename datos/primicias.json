@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T02:55:08+00:00",
+ "generado": "2026-12-13T08:01:25+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -56,37 +56,6 @@
      "url": "https://www.infoban.com.ar/12/12/2026/achaval-anuncio-la-construccion-de-un-nuevo-polo-educativo-en-del-viso/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-12T22:02:41+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco y analizó la situación del sector",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T20:29+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco y analizó la situación del sector",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-y-analizo-la-situacion-del-sector/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T20:29:18+00:00"
-    },
-    {
-     "titulo": "Massa se reunió con productores rurales en Chacabuco y escuchó sus reclamos por el aumento de los costos",
-     "url": "https://www.infoban.com.ar/12/12/2026/massa-se-reunio-con-productores-rurales-en-chacabuco-y-escucho-sus-reclamos-por-el-aumento-de-los-costos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T21:42:10+00:00"
     }
    ],
    "avisado": false
@@ -151,43 +120,14 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Batacazo en Qatar: Mamelodi Sundowns eliminó por penales a Palmeiras y jugará la final con el PSG",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-12T18:01+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Batacazo en Qatar: Mamelodi Sundowns eliminó por penales a Palmeiras y jugará la final con el PSG",
-     "url": "https://www.lagaceta.com.ar/nota/1166757/deportes/batacazo-qatar-mamelodi-sundowns-elimino-penales-palmeiras-jugara-final-psg.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-12T18:01:00+00:00"
-    },
-    {
-     "titulo": "Golpe para Palmeiras: cayó por penales ante Mamelodi Sundowns y se quedó sin final ante PSG",
-     "url": "https://www.rionegro.com.ar/deportes/golpe-para-palmeiras-cayo-por-penales-ante-mamelodi-sundowns-y-se-quedo-sin-final-ante-psg-4834943/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-12T20:15:48+00:00"
-    },
-    {
-     "titulo": "Palmeiras perdió por penales con Mamelodi Sundowns y se quedó sin final ante PSG",
-     "url": "https://www.diarionorte.com/338217-palmeiras-perdio-por-penales-con-mamelodi-sundowns-y-se-quedo-sin-final-ante-psg",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-12T22:22:44+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "Zona Norte Diario",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 5.3
+  },
   {
    "medio": "Uno Entre Ríos",
    "levantadas": 1,
@@ -287,7 +227,13 @@
      "fecha": "2026-12-12T21:42:10+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Noticias Argentinas",
+    "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
+    "fecha": "2026-12-13T01:48+00:00",
+    "horas_despues": 5.3
+   }
   },
   {
    "titulo": "Malvinas Argentinas: una cirugía del Hospital de Trauma fue transmitida en vivo a más de 50 países",
