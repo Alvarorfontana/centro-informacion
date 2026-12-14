@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T02:29:26+00:00",
+ "generado": "2026-12-14T08:01:46+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -32,47 +32,30 @@
    "avisado": false
   },
   {
-   "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
+   "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
    "region": "norte-grande",
    "tema": "Agro y clima",
-   "ejes": [],
+   "ejes": [
+    "latinoamerica"
+   ],
    "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-13T10:31+00:00",
+   "primera_hora": "2026-12-13T20:06+00:00",
    "medios_regionales": [
     "Formosa (prensa local)",
-    "Uno Entre Ríos",
-    "El Litoral (Corrientes)"
+    "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN05sVnRRQ1BRZGxKSWVTb1RCQTlka3lpUDBrWXB1R000bVdhWGZ1c2F1QTFjREtHRFpSUzBtZVVGSGtzMFZTcmN0TEZERzdfUnloMWh6Ny1hOHB0Szg0aVprVmFsRWdVOEhrZllMRGFfMnFPd3JZYkM3MmttZ0RoX05KQlFwT1RaUHJmaUlfUWJadXVzMnl6cjBoNDhQQlpjSHFma0pMMWxDWW9pRERXLUluWG9uUk81cEF5djN4bXc4MW1GcGxRT0tYc0M1Sm5PMUwwMERuOUltUdIB7gFBVV95cUxNS2dRVS1nTU1qZDVocmc3dkpMWHRuT1hJTEdEUU1TN1BqcFcycU1DUFNQaDJfSkFqOVBHWS02MFBla1ZDQVBTVTlzRUZabC1aQ0psNWxxY2tfOVNPOW80RXN0bHF2UEl6UUQxWkYwemxGYVJ1X25FdHhpUVI4YVJqLUJzNGFKWWFWNHJOQkdxZG5Cb25rTEI0dTQ1NWU2RUxXOVJJdTZnZnNvN1JobDJUQTZZWmhEemVoeXpwZWRST3drUlpCbktwSXJrQnZLbktoWHJmVlcyLXVYNUpNeWdRamxkcWlFel9SSjhRblh3?oc=5",
+     "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTzd0SjZyazMyMjQyS2FrRF9XSmxuTFVTSW52cGU0VHBqT3BMNUF5elFNaUdqYXBXMEQ1ZjNiOVZhcVZqYUhCYnFST1dRQ2lfVjdFcEZybDlVZjlmY2V6NFRKNjNTVG9tZ0liN05FUVI2REpNa0Z2VkdNQjVfRnp4TlBjeVZodFNpVTVaX0x5dEY1OUJ0d1gzbmVyMTNmS3drZXVEdy1vcUpkZTd5QUl5ZmJCV3RTclBrVC1MYjRHUTd0M2htVlZJTVkwdVhmWkM4S3lBVHFfUmJRMlBpNGhwYmpPTjBVVWdPN1otSUcwQnRGaXR4dVc4dGxGNzZJUWJCa0FvMVdR?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T10:31:43+00:00"
+     "fecha": "2026-12-13T20:06:33+00:00"
     },
     {
-     "titulo": "SMN: Hay alerta amarilla para una parte de la provincia",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/smn-hay-alerta-amarilla-una-parte-la-provincia-n10297274.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-13T12:45:03+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas fuertes en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDJKaE5HRGxlY3R4cFF6NkE4UlNSZmRWRDl2N1Mzd09vYXRaU2tpVEdmOXNNWEwzQWF4NWktT1ZjR1BBTDhQQ3d2VTlmUG9lX1FBUnJ0ODI3ZzFJYWplMFRpaUEtMC1rQWNRQ2ZrVDlOUFBiT0xvTTREM0VJUHRBeUE4SGZmcnNsdllSb0FYTkFod1liLUo5U3hzbXhKOGt5ak9KelEzXzc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T15:05:39+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas en Corrientes: hasta cuándo pronostican lluvias",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-13-16-0-0-doble-alerta-por-tormentas-en-corrientes-hasta-cuando-pronostican-lluvias",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-13T19:00:00+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas para este domingo 13 de diciembre en la ciudad de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1NWM052QjcwODV3RlE2OUY2bmFncXpud3dnNi1jX3pHR3I1a3laY2Nvc3ZlYTN4ai1ZZTJFQmxpU1dNc094VFEwYWhONDRjV1JyVDIweFJ3WVYyb1dkQmk3c0FMeXZRX2RBdlhvMExsd0ZKRm0tczNNV3ctOXhQMGpyY25VdEdaV2RHa2RKYjR5NVNMWHV5aWM1c1BUMDdqMG40dm05WHpNSFZnb1psSWMwWXNxaHFVUVRXVWxLNlVjS1FPY3ZUVExn0gHeAUFVX3lxTFBEQ1JoSEJVSnU5WUZWcVVKdXEzX2pHN2syRnBxR3YtTFNjck1rLVUxNXZVcl9UOUdCZUxzMWlZRUJ2dzRIb1hKUVBQcTY3eDY1VzNpT05CcWVZZEZWblB5b2JOSmRsaXpweDJTTG80WW80aUIyaUVjV0pILU1DNVo0d0xsVG5zeEhSX1oyQjBmUWE3c1JJSUpaVWhUMmkxV29Fdnk3c0NNUWtKYkhpMjVXRGNJZ1YzZHBscmQweE9JR0lrODZ0dTBseG5XTUZaMm5yTlRvNV9CZEptdWk4Zw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T23:30:32+00:00"
+     "titulo": "Formosa activa un operativo preventivo para rescatar la hacienda por la crecida del Paraguay",
+     "url": "https://www.diarionorte.com/338278-formosa-activa-un-operativo-preventivo-para-rescatar-la-hacienda-por-la-crecida-del-paraguay",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-14T07:30:03+00:00"
     }
    ],
    "avisado": false
@@ -112,6 +95,11 @@
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "Formosa (prensa local)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 17.5
+  },
   {
    "medio": "Zona Norte Diario",
    "levantadas": 1,
@@ -159,6 +147,35 @@
    "avisado": false
   },
   {
+   "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-13T20:06+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTzd0SjZyazMyMjQyS2FrRF9XSmxuTFVTSW52cGU0VHBqT3BMNUF5elFNaUdqYXBXMEQ1ZjNiOVZhcVZqYUhCYnFST1dRQ2lfVjdFcEZybDlVZjlmY2V6NFRKNjNTVG9tZ0liN05FUVI2REpNa0Z2VkdNQjVfRnp4TlBjeVZodFNpVTVaX0x5dEY1OUJ0d1gzbmVyMTNmS3drZXVEdy1vcUpkZTd5QUl5ZmJCV3RTclBrVC1MYjRHUTd0M2htVlZJTVkwdVhmWkM4S3lBVHFfUmJRMlBpNGhwYmpPTjBVVWdPN1otSUcwQnRGaXR4dVc4dGxGNzZJUWJCa0FvMVdR?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T20:06:33+00:00"
+    },
+    {
+     "titulo": "Formosa activa un operativo preventivo para rescatar la hacienda por la crecida del Paraguay",
+     "url": "https://www.diarionorte.com/338278-formosa-activa-un-operativo-preventivo-para-rescatar-la-hacienda-por-la-crecida-del-paraguay",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-14T07:30:03+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
    "region": "norte-grande",
    "tema": "General",
@@ -235,7 +252,13 @@
      "fecha": "2026-12-13T23:30:32+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "La Nación",
+    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-14-de-diciembre-las-provincias-afectadas-nid14122026/",
+    "fecha": "2026-12-14T03:59+00:00",
+    "horas_despues": 17.5
+   }
   },
   {
    "titulo": "\"Nos asiste la razón jurídica y constitucional\", aseguró la Fiscal de Estado de Formosa",
