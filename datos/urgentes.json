@@ -1,49 +1,6 @@
 {
- "generado": "2026-12-14T08:01:46+00:00",
+ "generado": "2026-12-14T08:46:54+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Un terremoto de magnitud 5,8 en China dejó al menos 39 muertos hasta el momento",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "España"
-   ],
-   "region": null,
-   "tema": "Geopolítica",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-12-14T08:01:46+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Un poderoso terremoto de magnitud 5,4 sacudió el norte de China: al menos 61 muertos y 88 heridos",
-     "url": "https://www.lanacion.com.ar/el-mundo/un-poderoso-terremoto-en-el-norte-de-china-deja-al-menos-61-muertos-y-88-heridos-nid14122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-14T06:51:19+00:00"
-    },
-    {
-     "titulo": "Un terremoto golpea China y deja al menos 61 muertos",
-     "url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-14T06:48:32+00:00"
-    },
-    {
-     "titulo": "Un terremoto de magnitud 5,8 dejó al menos 61 muertos en China: los rescatistas buscan sobrevivientes entre los escombros",
-     "url": "https://www.infobae.com/america/mundo/2026/12/14/un-terremoto-de-magnitud-58-dejo-al-menos-61-muertos-en-china-los-rescatistas-buscan-sobrevivientes-entre-los-escombros/",
-     "medio": "Infobae América",
-     "fecha": "2026-12-14T05:40:56+00:00"
-    },
-    {
-     "titulo": "Un terremoto de magnitud 5,8 en China dejó al menos 39 muertos hasta el momento",
-     "url": "https://www.perfil.com/internacional/un-terremoto-de-magnitud-58-en-china-dejo-al-menos-39-muertos-hasta-el-momento-aXdub6Y6BqxS",
-     "medio": "Perfil",
-     "fecha": "2026-12-14T04:27:21+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
