@@ -1,0 +1,24 @@
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351696/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351697/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351698/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351699/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351700/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351701/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351702/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351704/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351705/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351706/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351707/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351708/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351709/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351710/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351711/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351712/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351713/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351714/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351715/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351716/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351717/20261211 HTTP Error 429: Too Many Requests
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351718/20261211 HTTP Error 429: Too Many Requests
+Edición 2026-12-11: 30 de 53 normas leídas.
