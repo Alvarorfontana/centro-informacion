@@ -8,7 +8,7 @@ permissions:
 jobs:
   prueba:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir -p prueba
           set -o pipefail
-          python scripts/boletin.py 2>&1 | tee prueba/registro.txt
+          python -u scripts/boletin.py 2>&1 | tee prueba/registro.txt
       - name: Guardar resultado
         if: always()
         run: |

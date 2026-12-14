@@ -1,13 +1,11 @@
 name: Boletín Oficial
 
-# Lunes a viernes: 6:23, 7:41, 8:53 y 10:07 de Argentina. El sitio oficial limita los pedidos seguidos,
-# así que cada vuelta lee solo lo que falta. Si ya está todo leído, termina enseguida.
+# Lunes a viernes, 6:23 de Argentina, con un respaldo a las 8:53 que solo lee lo que falte.
+# El sitio oficial deja leer unas 30 normas cada 10 minutos: el robot espera lo que le pida.
 on:
   schedule:
     - cron: '23 9 * * 1-5'
-    - cron: '41 10 * * 1-5'
     - cron: '53 11 * * 1-5'
-    - cron: '7 13 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -20,7 +18,7 @@ concurrency:
 jobs:
   boletin:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +31,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python scripts/boletin.py
+        run: python -u scripts/boletin.py
       - name: Guardar
         run: |
           git config user.name "Alvarorfontana"

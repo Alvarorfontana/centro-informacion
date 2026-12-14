@@ -43,23 +43,31 @@ class Frenado(Exception):
     """El sitio pidió parar (429): se guarda lo leído y la próxima vuelta sigue desde ahí."""
 
 
+ESPERAS = 4  # cuántas pausas largas se respetan por vuelta
+esperadas = 0
+
+
 def bajar(url):
-    for intento in range(3):
+    global esperadas
+    fallos = 0
+    while True:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            if e.code == 429:
+            if e.code == 429:  # el sitio dice cuánto esperar: se le hace caso
+                if esperadas >= ESPERAS: raise Frenado()
                 pide = e.headers.get("Retry-After", "")
-                print("El sitio pide ir más despacio. Retry-After:", pide or "no lo dice")
-                if intento == 0:
-                    time.sleep(min(int(pide) if pide.isdigit() else 120, 300)); continue
-                raise Frenado()
-            if intento == 2 or e.code not in (502, 503): raise
+                espera = min(int(pide) if pide.isdigit() else 600, 900) + 5
+                print(f"El sitio pide esperar: {espera} segundos.", flush=True)
+                esperadas += 1; time.sleep(espera); continue
+            fallos += 1
+            if fallos > 2 or e.code not in (502, 503): raise
             time.sleep(15)
         except Exception:
-            if intento == 2: raise
+            fallos += 1
+            if fallos > 2: raise
             time.sleep(10)
 
 
