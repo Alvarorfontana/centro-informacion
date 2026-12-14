@@ -130,7 +130,7 @@ def resumir(normas):
     for n in [x for x in normas[:CON_IA] if "ia" not in x]:
         try:
             r = ia.json(
-                "Sos editor de un diario argentino. Resumí en castellano claro y SOLO con lo que dice el texto. "
+                "Sos editor de un diario argentino. Resumí en castellano claro y SOLO con lo que dice el texto. El título tiene que reflejar exactamente lo que decide el artículo 1: si inicia un trámite, no digas que lo aprobó ni que ya ocurrió. "
                 'Respondé JSON: {"resumen": "dos oraciones", "por_que_importa": "una oración", "titulo": "título periodístico"}.\n\n'
                 f"{n['nombre']}\n{n.get('texto', n['extracto'])[:5000]}")
             n["ia"] = {k: limpio(str(r.get(k, ""))) for k in ("resumen", "por_que_importa", "titulo")}
