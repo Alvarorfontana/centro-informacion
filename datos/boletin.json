@@ -2,7 +2,7 @@
  "ediciones": [
   {
    "fecha": "2026-12-14",
-   "revisado": "2026-12-14T00:28-03:00",
+   "revisado": "2026-12-14T01:07-03:00",
    "total": 83,
    "leidas": 83,
    "fallidas": [],
@@ -217,7 +217,45 @@
       "Empresas del Estado"
      ],
      "movimientos": [],
-     "extracto": "Autorizar la fusión por absorción de GGAL SEGUROS S.A.U. y GALICIA SEGUROS S.A.U., en calidad de sociedades absorbidas, por parte de SEGUROS GALICIA S.A., en calidad de sociedad absorbente, conforme el Acuerdo Definitivo de Fusión de fecha 29 de abril de 2026, protocolizado mediante Escritura Pública N° 156, pasada al Folio N° 443 del Registro Notarial N° 377 de la Ciudad de Buenos Aires. Conformar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, el aumento de capital y la reforma de los artículos 5°, 19, 26 y 32 del Estatuto Social de SEGUROS GALICIA S.A., de acuerdo a lo resuelto en la Asamblea General Extraordina"
+     "extracto": "Autorizar la fusión por absorción de GGAL SEGUROS S.A.U. y GALICIA SEGUROS S.A.U., en calidad de sociedades absorbidas, por parte de SEGUROS GALICIA S.A., en calidad de sociedad absorbente, conforme el Acuerdo Definitivo de Fusión de fecha 29 de abril de 2026, protocolizado mediante Escritura Pública N° 156, pasada al Folio N° 443 del Registro Notarial N° 377 de la Ciudad de Buenos Aires. Conformar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, el aumento de capital y la reforma de los artículos 5°, 19, 26 y 32 del Estatuto Social de SEGUROS GALICIA S.A., de acuerdo a lo resuelto en la Asamblea General Extraordina",
+     "ia": {
+      "resumen": "La Superintendencia de Seguros de la Nación autoriza la fusión por absorción de GGAL Seguros S.A.U. y Galicia Seguros S.A.U. por parte de Seguros Galicia S.A. La medida implica, una vez efectiva, el aumento de capital y la reforma de varios artículos del estatuto social de Seguros Galicia.",
+      "por_que_importa": "Modifica la estructura y el capital de importantes aseguradoras, lo que puede repercutir en los asegurados y en el mercado de seguros.",
+      "titulo": "Superintendencia autoriza inicio de fusión por absorción de GGAL Seguros y Galicia Seguros en Seguros Galicia",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 21/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351754/20261214",
+     "puntos": 5,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Declárense vigentes, a partir del 1° de enero del año 2027, las modificaciones a los artículos 16, 18,19 y 31 del Convenio Multilateral del 18.8.77, de conformidad con los siguientes textos: “ARTÍCULO 16.- La Comisión Plenaria se constituirá con dos representantes por cada jurisdicción adherida –un titular y un suplente–. Las jurisdicciones podrán designar un representante alterno a los fines de integrar la Comisión Plenaria. En todos los casos deberán ser especialistas en materia impositiva. Elegirá de entre sus miembros en cada sesión un presidente y funcionará válidamente con la presencia de la mitad más uno de sus miembros. Las decisiones se tomarán por mayoría de votos de ",
+     "ia": {
+      "resumen": "La resolución declara vigentes desde el 1 de enero de 2027 modificaciones a los artículos 16, 18, 19 y 31 del Convenio Multilateral. El texto incluido detalla cambios en la composición y el funcionamiento de la Comisión Plenaria.",
+      "por_que_importa": "Las modificaciones regirán desde 2027 y establecen reglas para integrar y hacer funcionar la Comisión Plenaria.",
+      "titulo": "Declaran vigentes desde 2027 modificaciones al Convenio Multilateral",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1088/2026 · DI-2026-1088-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351792/20261214",
+     "puntos": 5,
+     "etiquetas": [
+      "Inversión y recursos"
+     ],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre el SINDICATO DE PERSONAL JERÁRQUICO Y PROFESIONAL DEL PETRÓLEO, GAS PRIVADO, QUÍMICO Y ENERGÍAS RENOVABLES DE CUYO Y LA RIOJA, por la parte sindical, y la CAMARA DE EXPLORACION Y PRODUCCION DE HIDROCARBUROS (CEPH) y la CAMARA DE SERVICIOS PETROLEROS (CASEPE), por la parte empresaria, obrante en el documento N° RE-2026-71024916-APN-CGDTEYS#MCH del Expediente Nº EX-2026-71025202- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Declárese homologado el acuerdo celebrado entre el SINDICATO DE PERSONAL JERÁRQUICO Y PROFESIONAL DEL PETRÓLEO, GAS PRIVADO, QUÍMICO Y ENERGÍAS ",
+     "ia": {
+      "resumen": "La disposición homologa el acuerdo entre el sindicato de personal jerárquico y profesional del petróleo, gas privado, químico y energías renovables de Cuyo y La Rioja, y las cámaras CEPH y CASEPE. La homologación se realiza conforme a la Ley de Negociación Colectiva N.º 14.250.",
+      "por_que_importa": "La decisión da homologación oficial al acuerdo entre el sindicato y las entidades empresarias mencionadas.",
+      "titulo": "Homologan un acuerdo entre un sindicato petrolero de Cuyo y La Rioja y las cámaras CEPH y CASEPE",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE SEGURIDAD NACIONAL · Resolución 1273/2026 · RESOL-2026-1273-APN-MSG",
@@ -230,7 +268,13 @@
      "movimientos": [
       "Dase por designado con carácter transitorio, a partir del 27 de julio de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fecha de la presente medida, al señor Emilio José LUEIRO MAROÑAS (D.N.I. N° 31.492.426), en el cargo de Director de Desarrollo de Sistemas de la Información de la D"
      ],
-     "extracto": "ARTÍCULO 1º.- Dase por designado con carácter transitorio, a partir del 27 de julio de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fecha de la presente medida, al señor Emilio José LUEIRO MAROÑAS (D.N.I. N° 31.492.426), en el cargo de Director de Desarrollo de Sistemas de la Información de la DIRECCIÓN NACIONAL DE ESTADÍSTICA CRIMINAL de la UNIDAD GABINETE DE ASESORES de este MINISTERIO DE SEGURIDAD NACIONAL, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva Nivel III de"
+     "extracto": "ARTÍCULO 1º.- Dase por designado con carácter transitorio, a partir del 27 de julio de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fecha de la presente medida, al señor Emilio José LUEIRO MAROÑAS (D.N.I. N° 31.492.426), en el cargo de Director de Desarrollo de Sistemas de la Información de la DIRECCIÓN NACIONAL DE ESTADÍSTICA CRIMINAL de la UNIDAD GABINETE DE ASESORES de este MINISTERIO DE SEGURIDAD NACIONAL, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva Nivel III de",
+     "ia": {
+      "resumen": "La resolución da por designado transitoriamente a Emilio José Lueiro Maroñas como director de Desarrollo de Sistemas de la Información de la Dirección Nacional de Estadística Criminal. La designación rige desde el 27 de julio de 2026 por 180 días hábiles contados desde la fecha de la medida, y autoriza el pago del suplemento por función ejecutiva de nivel III.",
+      "por_que_importa": "Establece una designación temporal en un cargo directivo del Ministerio de Seguridad Nacional.",
+      "titulo": "Designan transitoriamente a Emilio Lueiro Maroñas como director de Desarrollo de Sistemas de la Información",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 14/2026",
@@ -240,7 +284,13 @@
       "Impuestos y comercio"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Establécese para el período fiscal 2027, las fechas de vencimiento para la presentación mensual de la declaración jurada –Formularios CM03 y CM04– y pago del impuesto sobre los ingresos brutos correspondiente a contribuyentes comprendidos en el Convenio Multilateral que se detallan en el anexo que se aprueba como parte integrante de la presente Resolución, en base al dígito verificador del número de CUIT correspondiente. ARTÍCULO 2º.- Establécese que el vencimiento para la presentación de la declaración jurada anual –Formulario CM05– correspondiente al período fiscal 2026 operará el 30 de junio de 2027, correspondiendo aplicar el coeficiente unificado conforme lo establecido en"
+     "extracto": "ARTÍCULO 1º.- Establécese para el período fiscal 2027, las fechas de vencimiento para la presentación mensual de la declaración jurada –Formularios CM03 y CM04– y pago del impuesto sobre los ingresos brutos correspondiente a contribuyentes comprendidos en el Convenio Multilateral que se detallan en el anexo que se aprueba como parte integrante de la presente Resolución, en base al dígito verificador del número de CUIT correspondiente. ARTÍCULO 2º.- Establécese que el vencimiento para la presentación de la declaración jurada anual –Formulario CM05– correspondiente al período fiscal 2026 operará el 30 de junio de 2027, correspondiendo aplicar el coeficiente unificado conforme lo establecido en",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución General 14/2026 fija, para el ejercicio fiscal 2027, las fechas de vencimiento de la presentación mensual de los formularios CM03 y CM04 y del pago del impuesto sobre los ingresos brutos, según el dígito verificador del CUIT. El artículo 2 establece que la declaración jurada anual (formulario CM05) del período fiscal 2026 deberá presentarse a más tardar el 30 de junio de 2027, aplicándose el coeficiente unificado.",
+      "por_que_importa": "Estos plazos son clave para que los contribuyentes del Convenio Multilateral cumplan a tiempo y eviten multas, garantizando la recaudación del Estado.",
+      "titulo": "Se establecen fechas de vencimiento para la presentación mensual y pago del impuesto sobre ingresos brutos del Convenio Multilateral en 2027",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 15/2026",
@@ -250,7 +300,13 @@
       "Impuestos y comercio"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de retención y percepción del impuesto sobre los ingresos brutos incluidos en el SIRCAR, durante el ejercicio fiscal 2027. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterior, el mismo operará el día hábil inmediato siguiente. En tal caso, también se correrán sucesivamente las subsiguientes fechas de vencimiento de ese mes. AR"
+     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de retención y percepción del impuesto sobre los ingresos brutos incluidos en el SIRCAR, durante el ejercicio fiscal 2027. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterior, el mismo operará el día hábil inmediato siguiente. En tal caso, también se correrán sucesivamente las subsiguientes fechas de vencimiento de ese mes. AR",
+     "ia": {
+      "resumen": "La Comisión Arbitral establece el calendario de vencimientos de 2027 para que los agentes de retención y percepción del impuesto sobre los ingresos brutos incluidos en el SIRCAR presenten declaraciones juradas y realicen pagos. Si un nuevo feriado o día no laborable nacional coincide con un vencimiento, este se traslada al día hábil siguiente y también se corren los vencimientos posteriores de ese mes.",
+      "por_que_importa": "El calendario organiza las fechas de presentación y pago para los agentes alcanzados durante el ejercicio fiscal 2027.",
+      "titulo": "La Comisión Arbitral establece el calendario de vencimientos del SIRCAR para 2027",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 16/2026",
@@ -260,7 +316,13 @@
       "Impuestos y comercio"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Establécese para el período fiscal 2027 las fechas de vencimiento para la presentación y pago de las declaraciones juradas decenales y las fechas de vencimiento de las declaraciones juradas informativas trimestrales, referidas al Régimen de Recaudación y Control sobre Acreditaciones Bancarias (SIRCREB) del impuesto sobre los ingresos brutos, aplicable sobre los importes que sean acreditados en cuentas abiertas en las entidades financieras, que se detallan en el anexo que se aprueba como parte integrante de la presente resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas"
+     "extracto": "ARTÍCULO 1°.- Establécese para el período fiscal 2027 las fechas de vencimiento para la presentación y pago de las declaraciones juradas decenales y las fechas de vencimiento de las declaraciones juradas informativas trimestrales, referidas al Régimen de Recaudación y Control sobre Acreditaciones Bancarias (SIRCREB) del impuesto sobre los ingresos brutos, aplicable sobre los importes que sean acreditados en cuentas abiertas en las entidades financieras, que se detallan en el anexo que se aprueba como parte integrante de la presente resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas",
+     "ia": {
+      "resumen": "La Comisión Arbitral estableció para el período fiscal 2027 las fechas de vencimiento de las declaraciones juradas decenales del SIRCREB y sus pagos, además de las declaraciones juradas informativas trimestrales. Las fechas están detalladas en un anexo que integra la resolución.",
+      "por_que_importa": "El cronograma fija los vencimientos de obligaciones vinculadas con el impuesto sobre los ingresos brutos y las acreditaciones bancarias alcanzadas por el SIRCREB.",
+      "titulo": "La Comisión Arbitral estableció los vencimientos del SIRCREB para 2027",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 18/2026",
@@ -270,7 +332,13 @@
       "Impuestos y comercio"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos para la presentación de declaraciones juradas y pago por parte de los agentes de retención del impuesto sobre los ingresos brutos incluidos en el Sistema de Recaudación sobre Tarjetas de Crédito y Compra “SIRTAC”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterior, el mismo operará el día hábil inmediato siguiente. En tal caso, también se correrán sucesivamente las subs"
+     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos para la presentación de declaraciones juradas y pago por parte de los agentes de retención del impuesto sobre los ingresos brutos incluidos en el Sistema de Recaudación sobre Tarjetas de Crédito y Compra “SIRTAC”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterior, el mismo operará el día hábil inmediato siguiente. En tal caso, también se correrán sucesivamente las subs",
+     "ia": {
+      "resumen": "La resolución establece el calendario de vencimientos de 2027 para que los agentes de retención incluidos en el SIRTAC presenten declaraciones juradas y paguen el impuesto sobre los ingresos brutos. Si un nuevo feriado o día no laborable nacional coincide con un vencimiento, este pasa al día hábil siguiente y los posteriores se corren sucesivamente.",
+      "por_que_importa": "Fija las fechas que deben tener en cuenta los agentes de retención del SIRTAC para cumplir con sus obligaciones durante 2027.",
+      "titulo": "La Comisión Arbitral establece el calendario de vencimientos 2027 para agentes de retención del SIRTAC",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 19/2026",
@@ -280,27 +348,141 @@
       "Impuestos y comercio"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de percepción del impuesto sobre los ingresos brutos incluidos en el Sistema Informático de Recaudación, Control e Información de Percepciones “SIRCIP”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterio"
+     "extracto": "ARTÍCULO 1º.- Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de percepción del impuesto sobre los ingresos brutos incluidos en el Sistema Informático de Recaudación, Control e Información de Percepciones “SIRCIP”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución. ARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterio",
+     "ia": {
+      "resumen": "La resolución establece el calendario de vencimientos para que, durante el ejercicio fiscal 2027, los agentes de percepción del impuesto sobre los ingresos brutos incluidos en el SIRCIP presenten declaraciones juradas y realicen pagos. El calendario está detallado en un anexo que integra la norma.",
+      "por_que_importa": "Organiza las fechas de presentación y pago de los agentes alcanzados por el sistema SIRCIP durante 2027.",
+      "titulo": "La Comisión Arbitral establece el calendario de vencimientos del SIRCIP para 2027",
+      "noticia": "baja"
+     }
     },
     {
-     "nombre": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 · Resolución General 21/2026",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351754/20261214",
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE OBRAS PÚBLICAS · Resolución 295/2026 · RESOL-2026-295-APN-SOP#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351737/20261214",
      "puntos": 4,
      "etiquetas": [
-      "Impuestos y comercio"
+      "Provincias"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Declárense vigentes, a partir del 1° de enero del año 2027, las modificaciones a los artículos 16, 18,19 y 31 del Convenio Multilateral del 18.8.77, de conformidad con los siguientes textos: “ARTÍCULO 16.- La Comisión Plenaria se constituirá con dos representantes por cada jurisdicción adherida –un titular y un suplente–. Las jurisdicciones podrán designar un representante alterno a los fines de integrar la Comisión Plenaria. En todos los casos deberán ser especialistas en materia impositiva. Elegirá de entre sus miembros en cada sesión un presidente y funcionará válidamente con la presencia de la mitad más uno de sus miembros. Las decisiones se tomarán por mayoría de votos de "
+     "extracto": "ARTÍCULO 1º.- Apruébase lo actuado en la Subasta Pública N° 504-0010-SPU26, para la venta del inmueble denominado predio “QUILMES”, ubicado en Av. Triunvirato entre Av. Centenario y Gran Canaria, Localidad de Quilmes, Provincia de Buenos Aires; designado catastralmente como Circunscripción I, Sección T, Manzana 10, Parcela 11 con una superficie según mensura de cinco mil trescientos sesenta y cuatro metros cuadrados y noventa y un decímetro cuadrado (5.364,91 m2), identificado en el RENABE con el CIE N° 600410768. ARTÍCULO 2º.- Declárase desierto el llamado a Subasta Pública N° 504-0010-SPU26, por no haberse presentado ofertas en el citado procedimiento. ARTÍCULO 3º.- Notifíquese a través de",
+     "ia": {
+      "resumen": "La Resolución 295/2026 aprueba lo actuado en la subasta pública para vender el predio “Quilmes”, ubicado en la localidad de Quilmes, provincia de Buenos Aires. También declara desierto el llamado porque no se presentaron ofertas.",
+      "por_que_importa": "La subasta no recibió ofertas y el inmueble no fue vendido mediante ese procedimiento.",
+      "titulo": "Aprueban lo actuado en la subasta del predio Quilmes y declaran desierto el llamado",
+      "noticia": "media"
+     }
     },
     {
-     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1088/2026 · DI-2026-1088-APN-DNRYRT#MCH",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351792/20261214",
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7787/2026 · DI-2026-7787-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351759/20261214",
      "puntos": 4,
      "etiquetas": [
-      "Inversión y recursos"
+      "Trabajo y social"
      ],
      "movimientos": [],
-     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre el SINDICATO DE PERSONAL JERÁRQUICO Y PROFESIONAL DEL PETRÓLEO, GAS PRIVADO, QUÍMICO Y ENERGÍAS RENOVABLES DE CUYO Y LA RIOJA, por la parte sindical, y la CAMARA DE EXPLORACION Y PRODUCCION DE HIDROCARBUROS (CEPH) y la CAMARA DE SERVICIOS PETROLEROS (CASEPE), por la parte empresaria, obrante en el documento N° RE-2026-71024916-APN-CGDTEYS#MCH del Expediente Nº EX-2026-71025202- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Declárese homologado el acuerdo celebrado entre el SINDICATO DE PERSONAL JERÁRQUICO Y PROFESIONAL DEL PETRÓLEO, GAS PRIVADO, QUÍMICO Y ENERGÍAS "
+     "extracto": "ARTÍCULO 1°. Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional del producto “ALCOHOL ETÍLICO 70°-DESINFECTANTE DE SUPERFICIES DE USO INSTITUCIONAL Y DOMICILIARIO, marca SANICOL, ELABORADO Y COMERCIALIZADO POR: Laboratorio de Especialidad Medicinal ALCOFRAC S.A.” hasta tanto se encuentre debidamente regularizado, por las razones expuestas en el Considerando de la presente Disposición. ARTÍCULO 2º. Hágase saber a la firma que el presente acto, en cuanto a la medida de prohibición, agota la vía administrativa y que contra este acto podrá interponer recurso de reconsideración, y/o alzada dentro de los VEINTE",
+     "ia": {
+      "resumen": "La ANMAT prohibió en todo el país el uso, la comercialización, la publicidad, la publicación en plataformas de venta en línea y la distribución del alcohol etílico 70° desinfectante marca SANICOL, elaborado y comercializado por ALCOFRAC S.A. La prohibición rige hasta que el producto esté debidamente regularizado.",
+      "por_que_importa": "La medida alcanza la disponibilidad y promoción del producto en todo el territorio nacional.",
+      "titulo": "La ANMAT prohibió el uso y la venta del desinfectante SANICOL hasta que se regularice",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "POLICÍA DE SEGURIDAD AEROPORTUARIA · Disposición 1406/2026 · DI-2026-1406-APN-PSA#MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351766/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Deroga normas"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Derógase la Disposición PSA N° 752/12. ARTÍCULO 2º.- Apruébase el “Protocolo General de Actuación ante Personas con Discapacidad - PGA Nº 1”, que como Anexo (DI-2026-118341349-APN-PSA#MSG) integra la presente Disposición. ARTÍCULO 3º.- Establécese que el Protocolo General de Actuación aprobado por el artículo 2º de la presente Disposición será de aplicación obligatoria para todo el personal policial de la POLICÍA DE SEGURIDAD AEROPORTUARIA, en cuanto resulte exigible, conforme a las funciones y las circunstancias propias de su intervención. ARTÍCULO 4º.- Comuníquese, publíquese, dése a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Carlos Alberto Tonelli Banfi NOTA: El",
+     "ia": {
+      "resumen": "La Disposición 1406/2026 deroga la Disposición PSA N.º 752/12. Además, aprueba un protocolo de actuación ante personas con discapacidad y establece su aplicación obligatoria para el personal policial de la PSA, según sus funciones y las circunstancias de cada intervención.",
+      "por_que_importa": "La norma reemplaza una disposición anterior y fija pautas de actuación obligatorias para el personal de la Policía de Seguridad Aeroportuaria.",
+      "titulo": "La PSA derogó la Disposición 752/12",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “A” 8519/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "10/12/2026 A LAS ENTIDADES FINANCIERAS: Ref.: LISOL 1-1163 OPRAC 1-1329. Financiamiento al sector público no financiero. Programa Global de Emisión de Títulos de Deuda para 2026 de la provincia de Córdoba. Nos dirigimos a Uds. para comunicarles que esta Institución adoptó la resolución que, en su parte pertinente, dispone: “- No formular observaciones, en el marco de la restricción contenida en el punto 2.1. del texto ordenado sobre Financiamiento al Sector Público no Financiero, a que las entidades financieras puedan adquirir títulos públicos a ser emitidos –en pesos a tasa variable, ajustables por CER y/o dólar linked– por la provincia de Córdoba por un valor nominal en circulación de hast",
+     "ia": {
+      "resumen": "El BCRA resolvió no formular observaciones para que las entidades financieras puedan adquirir títulos públicos que emitirá la provincia de Córdoba. La autorización alcanza a títulos en pesos a tasa variable, ajustables por CER o dólar linked, por un valor nominal en circulación de hasta [el texto está incompleto].",
+      "por_que_importa": "La decisión habilita a las entidades financieras a comprar deuda provincial dentro de las condiciones que fija la comunicación.",
+      "titulo": "El BCRA no formula observaciones a la compra de títulos que emitirá Córdoba",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1060/2026 · DI-2026-1060-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351783/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-97221261-APN-DGDYD#JGM del Expediente Nº EX-2025-97221722- -APN-DGDYD#JGM con los alcances y limitaciones que surgen del considerando cuarto de la presente, celebrados entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DE PASTAS ALIMENTICIAS, por la parte sindical, y el CENTRO FABRICANTES DE PASTAS FRESCAS DE LA CAPITAL FEDERAL y el CENTRO DE FABRICANTES DE PASTAS FRESCAS DE LA PROVINCIA DE BUENOS AIRES, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y S",
+     "ia": {
+      "resumen": "La Dirección Nacional de Relaciones y Regulaciones del Trabajo declaró homologados el acuerdo y las escalas salariales pactados entre el sindicato de trabajadores de la industria de pastas alimenticias y las entidades empleadoras de la Ciudad de Buenos Aires y la provincia de Buenos Aires. La homologación queda sujeta a los alcances y limitaciones mencionados en el considerando cuarto de la disposición.",
+      "por_que_importa": "La decisión homologa un acuerdo y escalas salariales del sector de pastas alimenticias.",
+      "titulo": "Homologan un acuerdo y escalas salariales de la industria de pastas alimenticias",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1057/2026 · DI-2026-1057-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351789/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2024-80529068-APN-DGD#MT del Expediente Nº EX-2024-02544213- -APN-DGD#MT con los alcances y limitaciones que surgen de los considerandos cinco, sexto y septimo de la presente, celebrado entre el SINDICATO ARGENTINO DE EMPLEADOS Y OBREROS DE LA ENSEÑANZA PRIVADA (SAEOEP), por la parte sindical, y el CONSEJO SUPERIOR DE EDUCACION CATOLICA (CONSUDEC) y la ASOCIACION DE INSTITUTOS DE ENSEÑANZA PRIVADA (ADIDEP), por la parte empleadora, conjuntamente con las actas complementarias obrantes en los documentos Nros. RE-2024-111831696-APN-DGD#MT, RE-2026-46404750-APN-DGDTEYSS#MCH y RE-2026-09054901-APN-DGDTEYSS#MCH, conforme a",
+     "ia": {
+      "resumen": "La Dirección Nacional de Relaciones y Regulaciones del Trabajo declaró homologado un acuerdo entre el sindicato SAEOEP y las entidades empleadoras CONSUDEC y ADIDEP. La homologación rige con los alcances y limitaciones indicados en los considerandos quinto, sexto y séptimo, e incluye tres actas complementarias.",
+      "por_que_importa": "La disposición formaliza la homologación de un acuerdo entre representantes de trabajadores y empleadores de la enseñanza privada, aunque el texto citado no detalla sus condiciones.",
+      "titulo": "Homologan con limitaciones un acuerdo entre el sindicato SAEOEP y entidades empleadoras de la enseñanza privada",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351799/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto mediante RESFC-2026-2557-APN-DI#INAES aplicar la sanción contemplada por el artículo 101 inciso 3º de la ley Nº 20.337, modificada por la ley Nº 22.816, consistente en RETIRO DE LA AUTORIZACIÓN PARA FUNCIONAR a las siguientes entidades: COOPERATIVA DE TRABAJO LA MATANZA 1 LIMITADA, matrícula Nº 41753; COOPERATIVA DE TRABAJO LA MATANZA AVANZA 4 LIMITADA, matrícula Nº 42017; COOPERATIVA DE TRABAJO LA MATANZA 10 LIMITADA, matrícula N.º 41995; COOPERATIVA DE TRABAJO LA MATANZA 11 LIMITADA, matrícula Nº 41997; COOPERATIVA DE TRABAJO LA MATANZA 12 LIMITADA, matrícula ",
+     "ia": {
+      "resumen": "El Instituto Nacional de Asociativismo y Economía Social notificó que, conforme al artículo 101 inciso 3º de la Ley 20.337 modificada por la Ley 22.816, aplicó la sanción de retiro de la autorización para funcionar. La medida afecta a cinco cooperativas de trabajo de La Matanza (matrículas 41753, 42017, 41995, 41997 y …).",
+      "por_que_importa": "El retiro impide que esas cooperativas operen legalmente, repercutiendo en sus trabajadores y en la comunidad a la que prestan servicios.",
+      "titulo": "Instituto Nacional retira la autorización para funcionar a cinco cooperativas de La Matanza",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351801/20261214",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto CANCELAR la inscripción en el Registro Nacional de Cooperativas a las siguientes entidades mediante los siguientes actos administrativos: RESFC-2026-2514-APN-DI#INAES de la matrícula N.º 5430, correspondiente a la RUTA COOP ARGENTINA DE SEGUROS LIMITADA, CUIT 33-50001831-9, con domicilio legal denunciado en la calle Moreno 635 de la Ciudad Autónoma de Buenos Aires. RESFC-2026-2510-APN-DI#INAES de la matrícula nº 20.864, correspondiente a la entidad denominada COOPERATIVA POPULAR DE CRÉDITO NUEVA ESPERANZA LIMITADA, CUIT 33-70115677-9, con domicilio legal en la c",
+     "ia": {
+      "resumen": "El INAES informa que resolvió cancelar la inscripción de dos entidades en el Registro Nacional de Cooperativas: Ruta Coop Argentina de Seguros Limitada y Cooperativa Popular de Crédito Nueva Esperanza Limitada. La publicación identifica los actos administrativos y las matrículas correspondientes.",
+      "por_que_importa": "La decisión afecta la inscripción registral de las dos cooperativas mencionadas.",
+      "titulo": "El INAES resolvió cancelar la inscripción de dos cooperativas en el registro nacional",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2143/2026 · RESOL-2026-2143-APN-MEC",
@@ -310,7 +492,13 @@
       "Desregulación"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Danse por prorrogadas, a partir del 27 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los funcionarios que se mencionan en el anexo (IF-2026-111948991-APN-DGRRHH#MEC) que integra esta medida, en los cargos que allí se consignan, pertenecientes a la Subsecretaría de Presupuesto y a la Subsecretaría de Ingresos Públicos, ambas de la Secretaría de Hacienda del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, s"
+     "extracto": "ARTÍCULO 1°.- Danse por prorrogadas, a partir del 27 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los funcionarios que se mencionan en el anexo (IF-2026-111948991-APN-DGRRHH#MEC) que integra esta medida, en los cargos que allí se consignan, pertenecientes a la Subsecretaría de Presupuesto y a la Subsecretaría de Ingresos Públicos, ambas de la Secretaría de Hacienda del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, s",
+     "ia": {
+      "resumen": "El artículo 1° de la Resolución 2143/2026 extiende, a partir del 27 de noviembre de 2026, por 180 días hábiles, las designaciones transitorias de los funcionarios listados en el anexo. La medida también autoriza el pago del Suplemento por Función Ejecutiva del SINEP conforme al convenio colectivo vigente.",
+      "por_que_importa": "Porque mantiene la continuidad del personal en áreas clave del Ministerio de Economía durante el periodo de transición.",
+      "titulo": "Se prorrogan designaciones transitorias en la Subsecretaría de Presupuesto y la Subsecretaría de Ingresos Públicos",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2156/2026 · RESOL-2026-2156-APN-MEC",
@@ -320,7 +508,13 @@
       "Desregulación"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 7 de julio de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Matías Javier Domínguez (D.N.I. N° 28.119.086) en el cargo de Subgerente Operativo de Infraestructura y Servicios Generales dependiente de la Dirección Administrativa del Instituto Nacional de Tecnología Industrial (INTI), organismo descentralizado actuante en el ámbito de la Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa del Ministerio de Economía, nivel 1 del ejercicio profesional, tramo A, grado 9, autorizándose el correspondiente pago del Suplemento por Función Directiva nivel 3 del Convenio Colectivo de Trabajo Secto"
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 7 de julio de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Matías Javier Domínguez (D.N.I. N° 28.119.086) en el cargo de Subgerente Operativo de Infraestructura y Servicios Generales dependiente de la Dirección Administrativa del Instituto Nacional de Tecnología Industrial (INTI), organismo descentralizado actuante en el ámbito de la Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa del Ministerio de Economía, nivel 1 del ejercicio profesional, tramo A, grado 9, autorizándose el correspondiente pago del Suplemento por Función Directiva nivel 3 del Convenio Colectivo de Trabajo Secto",
+     "ia": {
+      "resumen": "El artículo 1 prorroga por 180 días hábiles, desde el 7 de julio de 2026, la designación transitoria de Matías Javier Domínguez como Subgerente Operativo de Infraestructura y Servicios Generales del INTI. También autoriza el pago del Suplemento por Función Directiva nivel 3.",
+      "por_que_importa": "La resolución extiende temporalmente una designación en un cargo operativo del INTI y habilita el pago del suplemento asociado.",
+      "titulo": "Prorrogan por 180 días hábiles la designación transitoria de un subgerente del INTI",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2157/2026 · RESOL-2026-2157-APN-MEC",
@@ -330,17 +524,13 @@
       "Desregulación"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Danse por prorrogadas, a partir de la fecha indicada en cada caso y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los funcionarios que se mencionan en el anexo (IF-2026-107662861-APN-DGRRHHSSGAI#MEC) que integra esta medida, en los cargos que allí se consignan, pertenecientes al entonces Ministerio de Obras Públicas, actualmente en la órbita del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, sus modificatorios y complementario"
-    },
-    {
-     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE OBRAS PÚBLICAS · Resolución 295/2026 · RESOL-2026-295-APN-SOP#MEC",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351737/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Apruébase lo actuado en la Subasta Pública N° 504-0010-SPU26, para la venta del inmueble denominado predio “QUILMES”, ubicado en Av. Triunvirato entre Av. Centenario y Gran Canaria, Localidad de Quilmes, Provincia de Buenos Aires; designado catastralmente como Circunscripción I, Sección T, Manzana 10, Parcela 11 con una superficie según mensura de cinco mil trescientos sesenta y cuatro metros cuadrados y noventa y un decímetro cuadrado (5.364,91 m2), identificado en el RENABE con el CIE N° 600410768. ARTÍCULO 2º.- Declárase desierto el llamado a Subasta Pública N° 504-0010-SPU26, por no haberse presentado ofertas en el citado procedimiento. ARTÍCULO 3º.- Notifíquese a través de"
+     "extracto": "ARTÍCULO 1°.- Danse por prorrogadas, a partir de la fecha indicada en cada caso y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los funcionarios que se mencionan en el anexo (IF-2026-107662861-APN-DGRRHHSSGAI#MEC) que integra esta medida, en los cargos que allí se consignan, pertenecientes al entonces Ministerio de Obras Públicas, actualmente en la órbita del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, sus modificatorios y complementario",
+     "ia": {
+      "resumen": "La resolución prorroga por 180 días hábiles las designaciones transitorias de funcionarios detallados en un anexo, desde la fecha indicada para cada caso. También autoriza el pago del Suplemento por Función Ejecutiva del SINEP.",
+      "por_que_importa": "Extiende designaciones temporarias en cargos del entonces Ministerio de Obras Públicas, actualmente bajo la órbita del Ministerio de Economía, y habilita el pago del suplemento correspondiente.",
+      "titulo": "Economía prorrogó designaciones transitorias por 180 días hábiles",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SALUD · Resolución 1810/2026 · RESOL-2026-1810-APN-MS",
@@ -350,7 +540,13 @@
       "Trabajo y social"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Asígnese transitoriamente, a partir del 16 de junio del 2026, las funciones correspondientes al cargo de Coordinación Ejecutiva de la SUPERINTENDENCIA DE SERVICIOS DE SALUD, con Nivel B, Función Ejecutiva III, a la técnica en Administración de Pequeña y Mediana Empresa, Andrea Viviana MASSIMINO, (DNI N° 23.998.457), quién revista en la planta permanente en el Nivel B - Grado 10, Tramo Avanzado, Agrupamiento General, del Convenio Colectivo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PUBLICO (SINEP) homologado por el Decreto Nº2098/2008 sus modificatorios y complementarios, de conformidad por lo dispuesto en el Título X del mencionado Convenio Colectivo Laboral, por los"
+     "extracto": "ARTÍCULO 1º.- Asígnese transitoriamente, a partir del 16 de junio del 2026, las funciones correspondientes al cargo de Coordinación Ejecutiva de la SUPERINTENDENCIA DE SERVICIOS DE SALUD, con Nivel B, Función Ejecutiva III, a la técnica en Administración de Pequeña y Mediana Empresa, Andrea Viviana MASSIMINO, (DNI N° 23.998.457), quién revista en la planta permanente en el Nivel B - Grado 10, Tramo Avanzado, Agrupamiento General, del Convenio Colectivo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PUBLICO (SINEP) homologado por el Decreto Nº2098/2008 sus modificatorios y complementarios, de conformidad por lo dispuesto en el Título X del mencionado Convenio Colectivo Laboral, por los",
+     "ia": {
+      "resumen": "El artículo 1 asigna transitoriamente a Andrea Viviana Massimino, desde el 16 de junio de 2026, las funciones de Coordinación Ejecutiva de la Superintendencia de Servicios de Salud. La funcionaria revista en la planta permanente del organismo con nivel B, grado 10, tramo avanzado y agrupamiento general.",
+      "por_que_importa": "Define quién ejercerá transitoriamente funciones de coordinación ejecutiva en la Superintendencia de Servicios de Salud.",
+      "titulo": "Asignan transitoriamente a Andrea Massimino funciones de Coordinación Ejecutiva en la Superintendencia de Servicios de Salud",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SALUD · Resolución 1811/2026 · RESOL-2026-1811-APN-MS",
@@ -360,7 +556,13 @@
       "Trabajo y social"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Asígnese transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Administración de Personal, de la Subgerencia de Recursos Humanos y Organización, perteneciente a la GERENCIA GENERAL de la SUPERINTENDENCIA DE SERVICIOS DE SALUD, con Nivel B, Función Ejecutiva III, al licenciado Ariel Roberto DI CECCO, (DNI N° 30.595.546), quién revista en la planta permanente al Nivel A - Grado 8, Tramo Intermedio, Agrupamiento Profesional, del Convenio Colectivo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PUBLICO (SINEP) homologado por el Decreto Nº 2098/2008 sus modificatorios y complementarios, de conformidad por lo dispuesto"
+     "extracto": "ARTÍCULO 1º.- Asígnese transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Administración de Personal, de la Subgerencia de Recursos Humanos y Organización, perteneciente a la GERENCIA GENERAL de la SUPERINTENDENCIA DE SERVICIOS DE SALUD, con Nivel B, Función Ejecutiva III, al licenciado Ariel Roberto DI CECCO, (DNI N° 30.595.546), quién revista en la planta permanente al Nivel A - Grado 8, Tramo Intermedio, Agrupamiento Profesional, del Convenio Colectivo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PUBLICO (SINEP) homologado por el Decreto Nº 2098/2008 sus modificatorios y complementarios, de conformidad por lo dispuesto",
+     "ia": {
+      "resumen": "El artículo 1 asigna transitoriamente a Ariel Roberto Di Cecco, desde el 1 de agosto de 2026, las funciones de Coordinación de Administración de Personal de la Superintendencia de Servicios de Salud. El cargo tiene Nivel B y Función Ejecutiva III; Di Cecco pertenece a la planta permanente y revista en el Nivel A, Grado 8, Tramo Intermedio, Agrupamiento Profesional del SINEP.",
+      "por_que_importa": "La resolución dispone una asignación transitoria de funciones en el área de Recursos Humanos y Organización de la Superintendencia de Servicios de Salud.",
+      "titulo": "Asignan transitoriamente a Ariel Di Cecco funciones de Coordinación de Administración de Personal",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "SECRETARÍA GENERAL · Resolución 562/2026 · RESOL-2026-562-APN-SGP",
@@ -370,7 +572,13 @@
       "Desregulación"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º. – Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por la RESOL-2025-286- APN-SGP y prorrogada en último término por la RESOL-2026-116-APN-SGP, del Dr. Bruno VENDRAMIN (D.N.I Nº 35.842.329) en el cargo de Coordinador de Asuntos Contractuales de Cultura de la Dirección de Asuntos Legales de Cultura de la Dirección General de Asuntos Jurídicos de la Subsecretaría Legal de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel IV del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologa"
+     "extracto": "ARTÍCULO 1º. – Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por la RESOL-2025-286- APN-SGP y prorrogada en último término por la RESOL-2026-116-APN-SGP, del Dr. Bruno VENDRAMIN (D.N.I Nº 35.842.329) en el cargo de Coordinador de Asuntos Contractuales de Cultura de la Dirección de Asuntos Legales de Cultura de la Dirección General de Asuntos Jurídicos de la Subsecretaría Legal de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel IV del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologa",
+     "ia": {
+      "resumen": "La resolución prorroga por 180 días hábiles, desde el 25 de noviembre de 2026, la designación transitoria de Bruno Vendramin como Coordinador de Asuntos Contractuales de Cultura. El cargo es de Nivel B, Grado 0, con Función Ejecutiva Nivel IV.",
+      "por_que_importa": "Extiende la designación transitoria de un funcionario en un área de asuntos contractuales de Cultura de la Secretaría General.",
+      "titulo": "Prorrogan por 180 días hábiles la designación transitoria de Bruno Vendramin en Asuntos Contractuales de Cultura",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SEGURIDAD NACIONAL Y MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO · Resolución Conjunta 6/2026 · RESFC-2026-6-APN-MSG",
@@ -380,101 +588,55 @@
       "Migración y defensa"
      ],
      "movimientos": [],
-     "extracto": "Ciudad de Buenos Aires, 11/12/2026 VISTO el Expediente N° EX-2026-107991040-APN-SLCNYCO#MSG, la Convención Internacional contra la Delincuencia Organizada Transnacional aprobada por Ley N° 25.632, la Convención Interamericana contra el Terrorismo aprobada por Ley N° 26.023, el Convenio Internacional para la Represión de la Financiación del Terrorismo aprobado por Ley N° 26.024, las Resoluciones 1730 (2006), 1735 (2006), 1822 (2008), 1904 (2009) y 1989 (2011) del Consejo de Seguridad de las Naciones Unidas, el Código Penal de la Nación Argentina (t.o. 1984) y sus modificatorias, la Ley de Ministerios N° 22.520 (t.o. por Decreto N° 438/92) y sus modificatorias, la Ley de Seguridad Interior N° "
-    },
-    {
-     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7787/2026 · DI-2026-7787-APN-ANMAT#MS",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351759/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Trabajo y social"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1°. Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional del producto “ALCOHOL ETÍLICO 70°-DESINFECTANTE DE SUPERFICIES DE USO INSTITUCIONAL Y DOMICILIARIO, marca SANICOL, ELABORADO Y COMERCIALIZADO POR: Laboratorio de Especialidad Medicinal ALCOFRAC S.A.” hasta tanto se encuentre debidamente regularizado, por las razones expuestas en el Considerando de la presente Disposición. ARTÍCULO 2º. Hágase saber a la firma que el presente acto, en cuanto a la medida de prohibición, agota la vía administrativa y que contra este acto podrá interponer recurso de reconsideración, y/o alzada dentro de los VEINTE"
-    },
-    {
-     "nombre": "POLICÍA DE SEGURIDAD AEROPORTUARIA · Disposición 1406/2026 · DI-2026-1406-APN-PSA#MSG",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351766/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Deroga normas"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Derógase la Disposición PSA N° 752/12. ARTÍCULO 2º.- Apruébase el “Protocolo General de Actuación ante Personas con Discapacidad - PGA Nº 1”, que como Anexo (DI-2026-118341349-APN-PSA#MSG) integra la presente Disposición. ARTÍCULO 3º.- Establécese que el Protocolo General de Actuación aprobado por el artículo 2º de la presente Disposición será de aplicación obligatoria para todo el personal policial de la POLICÍA DE SEGURIDAD AEROPORTUARIA, en cuanto resulte exigible, conforme a las funciones y las circunstancias propias de su intervención. ARTÍCULO 4º.- Comuníquese, publíquese, dése a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Carlos Alberto Tonelli Banfi NOTA: El"
-    },
-    {
-     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “A” 8519/2026",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "10/12/2026 A LAS ENTIDADES FINANCIERAS: Ref.: LISOL 1-1163 OPRAC 1-1329. Financiamiento al sector público no financiero. Programa Global de Emisión de Títulos de Deuda para 2026 de la provincia de Córdoba. Nos dirigimos a Uds. para comunicarles que esta Institución adoptó la resolución que, en su parte pertinente, dispone: “- No formular observaciones, en el marco de la restricción contenida en el punto 2.1. del texto ordenado sobre Financiamiento al Sector Público no Financiero, a que las entidades financieras puedan adquirir títulos públicos a ser emitidos –en pesos a tasa variable, ajustables por CER y/o dólar linked– por la provincia de Córdoba por un valor nominal en circulación de hast"
-    },
-    {
-     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1060/2026 · DI-2026-1060-APN-DNRYRT#MCH",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351783/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-97221261-APN-DGDYD#JGM del Expediente Nº EX-2025-97221722- -APN-DGDYD#JGM con los alcances y limitaciones que surgen del considerando cuarto de la presente, celebrados entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DE PASTAS ALIMENTICIAS, por la parte sindical, y el CENTRO FABRICANTES DE PASTAS FRESCAS DE LA CAPITAL FEDERAL y el CENTRO DE FABRICANTES DE PASTAS FRESCAS DE LA PROVINCIA DE BUENOS AIRES, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y S"
-    },
-    {
-     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1057/2026 · DI-2026-1057-APN-DNRYRT#MCH",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351789/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2024-80529068-APN-DGD#MT del Expediente Nº EX-2024-02544213- -APN-DGD#MT con los alcances y limitaciones que surgen de los considerandos cinco, sexto y septimo de la presente, celebrado entre el SINDICATO ARGENTINO DE EMPLEADOS Y OBREROS DE LA ENSEÑANZA PRIVADA (SAEOEP), por la parte sindical, y el CONSEJO SUPERIOR DE EDUCACION CATOLICA (CONSUDEC) y la ASOCIACION DE INSTITUTOS DE ENSEÑANZA PRIVADA (ADIDEP), por la parte empleadora, conjuntamente con las actas complementarias obrantes en los documentos Nros. RE-2024-111831696-APN-DGD#MT, RE-2026-46404750-APN-DGDTEYSS#MCH y RE-2026-09054901-APN-DGDTEYSS#MCH, conforme a"
-    },
-    {
-     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351799/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto mediante RESFC-2026-2557-APN-DI#INAES aplicar la sanción contemplada por el artículo 101 inciso 3º de la ley Nº 20.337, modificada por la ley Nº 22.816, consistente en RETIRO DE LA AUTORIZACIÓN PARA FUNCIONAR a las siguientes entidades: COOPERATIVA DE TRABAJO LA MATANZA 1 LIMITADA, matrícula Nº 41753; COOPERATIVA DE TRABAJO LA MATANZA AVANZA 4 LIMITADA, matrícula Nº 42017; COOPERATIVA DE TRABAJO LA MATANZA 10 LIMITADA, matrícula N.º 41995; COOPERATIVA DE TRABAJO LA MATANZA 11 LIMITADA, matrícula Nº 41997; COOPERATIVA DE TRABAJO LA MATANZA 12 LIMITADA, matrícula "
-    },
-    {
-     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351801/20261214",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto CANCELAR la inscripción en el Registro Nacional de Cooperativas a las siguientes entidades mediante los siguientes actos administrativos: RESFC-2026-2514-APN-DI#INAES de la matrícula N.º 5430, correspondiente a la RUTA COOP ARGENTINA DE SEGUROS LIMITADA, CUIT 33-50001831-9, con domicilio legal denunciado en la calle Moreno 635 de la Ciudad Autónoma de Buenos Aires. RESFC-2026-2510-APN-DI#INAES de la matrícula nº 20.864, correspondiente a la entidad denominada COOPERATIVA POPULAR DE CRÉDITO NUEVA ESPERANZA LIMITADA, CUIT 33-70115677-9, con domicilio legal en la c"
+     "extracto": "Ciudad de Buenos Aires, 11/12/2026 VISTO el Expediente N° EX-2026-107991040-APN-SLCNYCO#MSG, la Convención Internacional contra la Delincuencia Organizada Transnacional aprobada por Ley N° 25.632, la Convención Interamericana contra el Terrorismo aprobada por Ley N° 26.023, el Convenio Internacional para la Represión de la Financiación del Terrorismo aprobado por Ley N° 26.024, las Resoluciones 1730 (2006), 1735 (2006), 1822 (2008), 1904 (2009) y 1989 (2011) del Consejo de Seguridad de las Naciones Unidas, el Código Penal de la Nación Argentina (t.o. 1984) y sus modificatorias, la Ley de Ministerios N° 22.520 (t.o. por Decreto N° 438/92) y sus modificatorias, la Ley de Seguridad Interior N° ",
+     "ia": {
+      "resumen": "La Resolución Conjunta 6/2026 del Ministerio de Seguridad Nacional y del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto remite al expediente EX-2026-107991040-APN‑SLCNYCO#MSG y cita una serie de normas internacionales y locales sobre delincuencia organizada, terrorismo y financiación del terrorismo. El texto indica que, a partir de esa referencia normativa, se inicia un trámite administrativo correspondiente.",
+      "por_que_importa": "Marca el comienzo de un proceso oficial para aplicar la normativa internacional contra el terrorismo y la delincuencia organizada en Argentina.",
+      "titulo": "Inicia trámite de coordinación interministerial para aplicar normas contra el terrorismo y la delincuencia organizada",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE DEFENSA · Decreto 1493/2026 · DECTO-2026-1493-APN-PTE - Promociones.",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351722/20261214",
-     "puntos": 2,
+     "puntos": 3,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al Personal Militar de Oficiales de la ARMADA ARGENTINA mencionado en el ANEXO I (IF-2026-100003794-APN-DGPYBA#ARA), que forma parte integrante de la presente medida. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93618/26 v. 14/12/2026"
+     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al Personal Militar de Oficiales de la ARMADA ARGENTINA mencionado en el ANEXO I (IF-2026-100003794-APN-DGPYBA#ARA), que forma parte integrante de la presente medida. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93618/26 v. 14/12/2026",
+     "ia": {
+      "resumen": "El decreto promueve al grado inmediato superior, con fecha 31 de diciembre de 2026, a los oficiales de la Armada Argentina incluidos en el Anexo I. El anexo forma parte de la medida y se publica en la edición web del Boletín Oficial.",
+      "por_que_importa": "La medida dispone promociones para el personal militar de oficiales de la Armada mencionado en el anexo.",
+      "titulo": "Promueven al grado inmediato superior a oficiales de la Armada desde el 31 de diciembre de 2026",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE DEFENSA · Decreto 1492/2026 · DECTO-2026-1492-APN-PTE - Promociones.",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351723/20261214",
-     "puntos": 2,
+     "puntos": 3,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al personal de Oficiales del Cuerpo de Comando -Armas y Especialidades- y del Cuerpo Profesional del EJÉRCITO ARGENTINO que se menciona en el ANEXO I (IF-2026-110691511-APN-DGAMPD#MD), que forma parte integrante del presente decreto. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93617/26 v. 14/12/2026"
+     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al personal de Oficiales del Cuerpo de Comando -Armas y Especialidades- y del Cuerpo Profesional del EJÉRCITO ARGENTINO que se menciona en el ANEXO I (IF-2026-110691511-APN-DGAMPD#MD), que forma parte integrante del presente decreto. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93617/26 v. 14/12/2026",
+     "ia": {
+      "resumen": "El decreto promueve al grado inmediato superior, con fecha 31 de diciembre de 2026, a los oficiales del Ejército Argentino incluidos en el Anexo I. La medida alcanza al personal del Cuerpo de Comando —Armas y Especialidades— y del Cuerpo Profesional.",
+      "por_que_importa": "Define ascensos militares para el personal identificado en el anexo del decreto.",
+      "titulo": "El Gobierno promueve a oficiales del Ejército Argentino al grado inmediato superior desde el 31 de diciembre de 2026",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE DEFENSA · Decreto 1494/2026 · DECTO-2026-1494-APN-PTE - Promociones.",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351724/20261214",
-     "puntos": 2,
+     "puntos": 3,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al Personal Militar de la FUERZA AÉREA ARGENTINA – F.A.A. mencionado en el ANEXO I (IF-2026-105631366-APN-DGAMPD#MD), que forma parte integrante del presente decreto. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93619/26 v. 14/12/2026"
+     "extracto": "ARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al Personal Militar de la FUERZA AÉREA ARGENTINA – F.A.A. mencionado en el ANEXO I (IF-2026-105631366-APN-DGAMPD#MD), que forma parte integrante del presente decreto. ARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. MILEI - TG Carlos Alberto Presti NOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 14/12/2026 N° 93619/26 v. 14/12/2026",
+     "ia": {
+      "resumen": "El decreto promueve al grado inmediato superior, con fecha 31 de diciembre de 2026, al personal de la Fuerza Aérea Argentina mencionado en el Anexo I. El anexo forma parte del decreto y se publica en la edición web del Boletín Oficial.",
+      "por_que_importa": "Dispone ascensos para el personal militar de la Fuerza Aérea incluido en el anexo, con vigencia desde el 31 de diciembre de 2026.",
+      "titulo": "Promueven al grado inmediato superior a personal de la Fuerza Aérea desde el 31 de diciembre de 2026",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "PROCEDIMIENTOS ADMINISTRATIVOS · Decreto 1491/2026 · DECTO-2026-1491-APN-PTE - Recházase recurso.",
@@ -484,7 +646,13 @@
       "Plata pública"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Recházase el recurso jerárquico en subsidio del de reconsideración interpuesto por el señor David Esteban LÓPEZ (D.N.I. Nº 23.827.369) contra la Resolución del MINISTERIO DE CAPITAL HUMANO N° 126 del 11 de marzo de 2025. ARTÍCULO 2°.- Hágase saber al recurrente que con el dictado del presente acto administrativo queda agotada la vía administrativa, de conformidad con lo dispuesto por el artículo 90 del Reglamento de Procedimientos Administrativos. Decreto 1759/72 - T.O. 2017, quedando expedita la acción judicial, la que podrá ser interpuesta dentro de los CIENTO OCHENTA (180) días hábiles judiciales, contados a partir de la fecha de notificación de la presente medida. ARTÍCULO "
+     "extracto": "ARTÍCULO 1°.- Recházase el recurso jerárquico en subsidio del de reconsideración interpuesto por el señor David Esteban LÓPEZ (D.N.I. Nº 23.827.369) contra la Resolución del MINISTERIO DE CAPITAL HUMANO N° 126 del 11 de marzo de 2025. ARTÍCULO 2°.- Hágase saber al recurrente que con el dictado del presente acto administrativo queda agotada la vía administrativa, de conformidad con lo dispuesto por el artículo 90 del Reglamento de Procedimientos Administrativos. Decreto 1759/72 - T.O. 2017, quedando expedita la acción judicial, la que podrá ser interpuesta dentro de los CIENTO OCHENTA (180) días hábiles judiciales, contados a partir de la fecha de notificación de la presente medida. ARTÍCULO ",
+     "ia": {
+      "resumen": "El decreto rechaza el recurso jerárquico presentado por David Esteban López contra la Resolución 126 del Ministerio de Capital Humano, del 11 de marzo de 2025. También informa que se agotó la vía administrativa y que podrá iniciar una acción judicial dentro de los 180 días hábiles judiciales desde la notificación.",
+      "por_que_importa": "La decisión cierra la instancia administrativa y habilita al recurrente a acudir a la Justicia dentro del plazo indicado.",
+      "titulo": "Rechazan el recurso jerárquico de David Esteban López contra una resolución de Capital Humano",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA · Resolución 410/2026 · RESOL-2026-410-APN-SCLYA#JGM",
