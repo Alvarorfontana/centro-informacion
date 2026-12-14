@@ -1,94 +1,160 @@
 {
- "generado": "2026-12-14T09:59:00+00:00",
+ "generado": "2026-12-14T19:02:00+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
+   "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
     "local"
    ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-14T15:16+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
+     "url": "https://www.infoban.com.ar/14/12/2026/vicente-lopez-transformo-en-un-paseo-el-terreno-junto-a-las-vias-del-belgrano-en-munro/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-14T15:16:35+00:00"
+    },
+    {
+     "titulo": "Vicente López transformó un terreno abandonado en un nuevo paseo junto a las vías del tren en Munro",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/vicente-lopez-transformo-un-terreno-abandonado-en-un-nuevo-paseo-junto-a-las-vias-del-tren-en-munro/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-14T18:46:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "migracion"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-14T10:13+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-14-7-13-0-el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-14T10:13:00+00:00"
+    },
+    {
+     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+     "url": "https://www.unoentrerios.com.ar/el-pais/el-gobierno-promulgo-la-ley-inviolabilidad-la-propiedad-privada-n10297413.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-14T11:18:31+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "local",
+    "pj"
+   ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-13T21:01+00:00",
+   "primera_hora": "2026-12-14T09:00+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
-     "url": "https://www.zonanortediario.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
+     "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/el-frente-renovador-de-san-isidro-rechazo-el-aumento-de-tasas-impulsado-por-ramon-lanus/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-13T21:01:29+00:00"
+     "fecha": "2026-12-14T09:00:00+00:00"
     },
     {
-     "titulo": "Juan Andreotti inauguró el Nuevo Parque “La Carbonilla” en San Fernando",
-     "url": "https://www.infoban.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
+     "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
+     "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-13T21:58:26+00:00"
+     "fecha": "2026-12-14T18:46:40+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [
-    "latinoamerica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-13T20:06+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Crecida del río Paraguay: Con monitoreo en tiempo real y despliegue territorial, Formosa activa un operativo preventivo para rescatar la hacienda",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTzd0SjZyazMyMjQyS2FrRF9XSmxuTFVTSW52cGU0VHBqT3BMNUF5elFNaUdqYXBXMEQ1ZjNiOVZhcVZqYUhCYnFST1dRQ2lfVjdFcEZybDlVZjlmY2V6NFRKNjNTVG9tZ0liN05FUVI2REpNa0Z2VkdNQjVfRnp4TlBjeVZodFNpVTVaX0x5dEY1OUJ0d1gzbmVyMTNmS3drZXVEdy1vcUpkZTd5QUl5ZmJCV3RTclBrVC1MYjRHUTd0M2htVlZJTVkwdVhmWkM4S3lBVHFfUmJRMlBpNGhwYmpPTjBVVWdPN1otSUcwQnRGaXR4dVc4dGxGNzZJUWJCa0FvMVdR?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T20:06:33+00:00"
-    },
-    {
-     "titulo": "Formosa activa un operativo preventivo para rescatar la hacienda por la crecida del Paraguay",
-     "url": "https://www.diarionorte.com/338278-formosa-activa-un-operativo-preventivo-para-rescatar-la-hacienda-por-la-crecida-del-paraguay",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-14T07:30:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
+   "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
    "region": "norte-grande",
    "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-13T16:10+00:00",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-13T22:17+00:00",
    "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
+    "El Territorio (Misiones)",
+    "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXZWlDbG5DNVBvMzR0M3FnTmZWMi1XLUx2TUlEUGIxZUNsalRZaEJKM2gyMThPbFFtTkJKNHBHc3l3bjZRZTE1MDN1cUVwNXYzWFE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T16:10:19+00:00"
+     "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGhLYnp2WURTN3lOOFhXN1A2Tzg0Z0RGRko1c3JOejRyT3c4bXNmbm9hVUp5M20zT3NVSFlTVUlfb29VcVpUdkNOQVdUdU9ta3BmOTVoMnF3SUM2dUI5OHVpeDBMekZCWEREUkhQUUJ0UFlQLVVfeGd5cERvMWRITW5jUGJJTncyalRhOG5SRkV4b2F6dEM3YlBqMzFWYVhmTEZMYU1WUnlBSmZDdXEyck9vM2ptM0nSAbwBQVVfeXFMT0laUDBqdXhsOTFIWFdMT0dOVGdXaHdtY0xFTllTanR4cEZTZDFSQjZ4c3UwZVZIc082aEpnaFF1bTRhWWJidnQ1eEl2a2lRNll5VkNjS2RtTEFsWTdYM3RhTlp0WjVJUzFwT0dmVDFaX0g0OGtRSjg0Qmo1QUZEeEpDZEhuVG5uR3FUNjVOMXBKOURfUmczMFpJaWE0R3JnZnpUQXUtLUNnV3U0VFVyaWxNMFlwOEN0cndEWDU?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-13T22:17:13+00:00"
     },
     {
-     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
-     "url": "https://www.diarionorte.com/338266-el-centro-comunitario-la-nueva-formosa-realizo-su-primer-concurso-de-pesebres-artesanales",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-13T21:41:42+00:00"
+     "titulo": "Hay alerta naranja por tormentas para este lunes 14 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEx5UHFrYUFGQnIyY2ZDUlZKbVVWMVN4RlVvOEhyb1pOY29ma1BMTDdZLXNDQjUzRjJHWjFwUHdUd2dDOXZpak9VdFRQdjBCU19KbldaX0JpWTlqMlYzLUNYUzZBTlFCMmN3YUFkUjQzenZGN2c3U2hveXd0eUtiRmtkSnQ4eUp1NHNMODNvVllDYTlSYXl4RTRhbU9pMWRLbTRNTFQ1RlhoZFNUZnl5U0FTZWE5cnpBWlhITHNSTnhicFItczVzanBWSkdSRW1penNmUEFnY9IB6wFBVV95cUxPaE4wT2pyRDRYbnNHNFQxQ1NCcm5vam9fU3ZVeU1faElfdGQ5WGRrbm81cjhKYWpTQW5MNnJfXzF6eF9xWnRGa2dlWUFZZVpTR21KcDdIbGNjUmM4aTgydXhNa1ZYZmxRMFVPOTZsX3JpOTRzQ3dna2NmLWd1RE9VaWx3bUF2WDJmLTRya1FPQ3hLOXdOeks0UERnNmlXY19DS0lPNkdFaVF2bExMbi1KVXZRTmg5bXNfRVRMLTRqYjlPcnR2ZFFVY1FpVS1jeUdTTFBwWEJBa05iM1R3QUR4NnhQSUxtWXJuVUo4?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-14T04:32:17+00:00"
     },
     {
-     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzItRGFkd2szSURLQlZ6NzBmZEVNelI1eHlTRTNKMFdyRzRPcFdVc2NxbEZqcXFBR3JfdS0yMGYya1NMUzhGWnZRRVNiUjBnWFlJNVFYSWdiU1pVdGs1bTRDbkFzTmtUZmIyZXY1a1dQWC12UFp1TVYwNnNiQ2hPZzAxMjE5bFBXb2Q5Qzl5RTEtVmgwNjdIOUlnY3FNZUdBN1BkbGdPZ0stRWFEVEJTQjY0WmVGaDcxd3VpY1plZ1JhUQ?oc=5",
+     "titulo": "Alerta roja por tormentas severas en toda la provincia de Misiones",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2dDZ1U1dzU4Y19RekhIdHhyTjZQampSNU9qLW1sMG5LaG44MURzNlJrNlhVdXYtYW9RSF9YZUVscU81ZDEtMUM2NjFZOXAyd3VWUHRJcHgwLWg3MmFwVElHVHJMWDlVWE5SbUZZVXF4ajRCc21RUHRrVHVmdXFBLW43b2tWTGlNbzRYZ0tHYTZQVEEzVTJtNGFzVGJseFQ1S1pvRUZiY3htTk1MdzRTOGNNTERxbExySW9XVXpiNnFleEHSAcgBQVVfeXFMTmZDUXVxSGxVMTRqY0hsSnF1aGRHMFcyNW1qWkZhNmNXTzZrcVJ3ZVc0QmFuNy0xNkRxS21ldXp5VVVlZjVNVDFaRldBWTQxb1NpVWRYQzJmNjZuU0tuRDBfR1c1TFFiSGM4ZFptQldUam5SVm1QaVRQeTZTN1pqX091T2VocGxHTmxRdl9feFg3c0FPYjBxQTFadW5KaW4ydlFwLVZZcksyRlBtSlI5eWltM1RLbmtFRTl0UHZsZHVLbzVfZm5hbXQ?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-14T16:08:43+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas severas en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWx3MU1HY2w1Y201Q1hja19wN1lVM3p6bHU1eU9xU3FtbG1uRmx3RkNCdmF0THh6cXQ1aWJ6bjE2aVByZjRJakthUy12Zy05WGhZOTEyUkQ5bW04MHJJd0p1Vk9XbEFmMG5KSmtYME5Rck1UZS1BVTh4RjNpajdEUnZrSEpUZnpwQ2RVaWtDem1ZaG5Oc3hrc2xsZl9OSkwxMU0xdkJtMA?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T21:45:16+00:00"
+     "fecha": "2026-12-14T18:06:13+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-14T14:41+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
+     "url": "https://www.infoban.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-14T14:41:55+00:00"
+    },
+    {
+     "titulo": "La Noche de Libros de San Miguel celebró a Alicia en el País de las Maravillas",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-14T18:34:48+00:00"
     }
    ],
    "avisado": false
@@ -117,6 +183,163 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-14T15:16+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
+     "url": "https://www.infoban.com.ar/14/12/2026/vicente-lopez-transformo-en-un-paseo-el-terreno-junto-a-las-vias-del-belgrano-en-munro/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-14T15:16:35+00:00"
+    },
+    {
+     "titulo": "Vicente López transformó un terreno abandonado en un nuevo paseo junto a las vías del tren en Munro",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/vicente-lopez-transformo-un-terreno-abandonado-en-un-nuevo-paseo-junto-a-las-vias-del-tren-en-munro/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-14T18:46:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-14T14:41+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
+     "url": "https://www.infoban.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-14T14:41:55+00:00"
+    },
+    {
+     "titulo": "La Noche de Libros de San Miguel celebró a Alicia en el País de las Maravillas",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-14T18:34:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "migracion"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-14T10:13+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-14-7-13-0-el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-14T10:13:00+00:00"
+    },
+    {
+     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+     "url": "https://www.unoentrerios.com.ar/el-pais/el-gobierno-promulgo-la-ley-inviolabilidad-la-propiedad-privada-n10297413.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-14T11:18:31+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-14T09:00+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
+     "url": "https://www.zonanortediario.com.ar/14/12/2026/el-frente-renovador-de-san-isidro-rechazo-el-aumento-de-tasas-impulsado-por-ramon-lanus/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-14T09:00:00+00:00"
+    },
+    {
+     "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
+     "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-14T18:46:40+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Territorio (Misiones)",
+   "primera_hora": "2026-12-13T22:17+00:00",
+   "medios_regionales": [
+    "El Territorio (Misiones)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGhLYnp2WURTN3lOOFhXN1A2Tzg0Z0RGRko1c3JOejRyT3c4bXNmbm9hVUp5M20zT3NVSFlTVUlfb29VcVpUdkNOQVdUdU9ta3BmOTVoMnF3SUM2dUI5OHVpeDBMekZCWEREUkhQUUJ0UFlQLVVfeGd5cERvMWRITW5jUGJJTncyalRhOG5SRkV4b2F6dEM3YlBqMzFWYVhmTEZMYU1WUnlBSmZDdXEyck9vM2ptM0nSAbwBQVVfeXFMT0laUDBqdXhsOTFIWFdMT0dOVGdXaHdtY0xFTllTanR4cEZTZDFSQjZ4c3UwZVZIc082aEpnaFF1bTRhWWJidnQ1eEl2a2lRNll5VkNjS2RtTEFsWTdYM3RhTlp0WjVJUzFwT0dmVDFaX0g0OGtRSjg0Qmo1QUZEeEpDZEhuVG5uR3FUNjVOMXBKOURfUmczMFpJaWE0R3JnZnpUQXUtLUNnV3U0VFVyaWxNMFlwOEN0cndEWDU?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-13T22:17:13+00:00"
+    },
+    {
+     "titulo": "Hay alerta naranja por tormentas para este lunes 14 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEx5UHFrYUFGQnIyY2ZDUlZKbVVWMVN4RlVvOEhyb1pOY29ma1BMTDdZLXNDQjUzRjJHWjFwUHdUd2dDOXZpak9VdFRQdjBCU19KbldaX0JpWTlqMlYzLUNYUzZBTlFCMmN3YUFkUjQzenZGN2c3U2hveXd0eUtiRmtkSnQ4eUp1NHNMODNvVllDYTlSYXl4RTRhbU9pMWRLbTRNTFQ1RlhoZFNUZnl5U0FTZWE5cnpBWlhITHNSTnhicFItczVzanBWSkdSRW1penNmUEFnY9IB6wFBVV95cUxPaE4wT2pyRDRYbnNHNFQxQ1NCcm5vam9fU3ZVeU1faElfdGQ5WGRrbm81cjhKYWpTQW5MNnJfXzF6eF9xWnRGa2dlWUFZZVpTR21KcDdIbGNjUmM4aTgydXhNa1ZYZmxRMFVPOTZsX3JpOTRzQ3dna2NmLWd1RE9VaWx3bUF2WDJmLTRya1FPQ3hLOXdOeks0UERnNmlXY19DS0lPNkdFaVF2bExMbi1KVXZRTmg5bXNfRVRMLTRqYjlPcnR2ZFFVY1FpVS1jeUdTTFBwWEJBa05iM1R3QUR4NnhQSUxtWXJuVUo4?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-14T04:32:17+00:00"
+    },
+    {
+     "titulo": "Alerta roja por tormentas severas en toda la provincia de Misiones",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2dDZ1U1dzU4Y19RekhIdHhyTjZQampSNU9qLW1sMG5LaG44MURzNlJrNlhVdXYtYW9RSF9YZUVscU81ZDEtMUM2NjFZOXAyd3VWUHRJcHgwLWg3MmFwVElHVHJMWDlVWE5SbUZZVXF4ajRCc21RUHRrVHVmdXFBLW43b2tWTGlNbzRYZ0tHYTZQVEEzVTJtNGFzVGJseFQ1S1pvRUZiY3htTk1MdzRTOGNNTERxbExySW9XVXpiNnFleEHSAcgBQVVfeXFMTmZDUXVxSGxVMTRqY0hsSnF1aGRHMFcyNW1qWkZhNmNXTzZrcVJ3ZVc0QmFuNy0xNkRxS21ldXp5VVVlZjVNVDFaRldBWTQxb1NpVWRYQzJmNjZuU0tuRDBfR1c1TFFiSGM4ZFptQldUam5SVm1QaVRQeTZTN1pqX091T2VocGxHTmxRdl9feFg3c0FPYjBxQTFadW5KaW4ydlFwLVZZcksyRlBtSlI5eWltM1RLbmtFRTl0UHZsZHVLbzVfZm5hbXQ?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-14T16:08:43+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas severas en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWx3MU1HY2w1Y201Q1hja19wN1lVM3p6bHU1eU9xU3FtbG1uRmx3RkNCdmF0THh6cXQ1aWJ6bjE2aVByZjRJakthUy12Zy05WGhZOTEyUkQ5bW04MHJJd0p1Vk9XbEFmMG5KSmtYME5Rck1UZS1BVTh4RjNpajdEUnZrSEpUZnpwQ2RVaWtDem1ZaG5Oc3hrc2xsZl9OSkwxMU0xdkJtMA?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-14T18:06:13+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
    "region": "buenos-aires",
@@ -799,127 +1022,6 @@
      "url": "https://www.infoban.com.ar/11/12/2026/zamora-entrego-netbooks-a-estudiantes-de-tigre/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-11T20:07:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "fmi",
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-11T14:05+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro: anularon un préstamo de $17 millones que una banda de estafadores había sacado a nombre de un jubilado",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-isidro-anularon-un-prestamo-de-17-millones-que-una-banda-de-estafadores-habia-sacado-a-nombre-de-un-jubilado/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T14:05:37+00:00"
-    },
-    {
-     "titulo": "Defensa del Consumidor de San Isidro logró que se anule un préstamo fraudulento por más de $17 millones a un jubilado",
-     "url": "https://www.infoban.com.ar/11/12/2026/defensa-del-consumidor-de-san-isidro-logro-que-se-anule-un-prestamo-fraudulento-por-mas-de-17-millones-a-un-jubilado/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T14:07:07+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "economia",
-    "industria",
-    "local",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-11T13:49+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "El Concejo de San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
-     "url": "https://www.infoban.com.ar/11/12/2026/el-concejo-de-san-fernando-aprobo-el-presupuesto-2027-y-las-ordenanzas-fiscal-e-impositiva/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T13:49:23+00:00"
-    },
-    {
-     "titulo": "San Fernando aprobó el Presupuesto 2027 por $321.000 millones y las Ordenanzas Fiscal e Impositiva",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-fernando-aprobo-el-presupuesto-2027-por-321-000-millones-y-las-ordenanzas-fiscal-e-impositiva/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T14:09:33+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-11T13:12+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "La División Canes de Bomberos de la Policía Federal realizó una demostración en el HCD de Tigre",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/la-division-canes-de-bomberos-de-la-policia-federal-realizo-una-demostracion-en-el-hcd-de-tigre/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-11T13:12:00+00:00"
-    },
-    {
-     "titulo": "Demostración de canes de la Federal en el HCD de Tigre",
-     "url": "https://www.infoban.com.ar/11/12/2026/demostracion-de-canes-de-la-federal-en-el-hcd-de-tigre/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T14:20:42+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "energia",
-    "politica"
-   ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-11T10:31+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "El Gobierno denunciará a 32 petroleras por operar sin autorización en Malvinas",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-11-7-31-0-el-gobierno-denunciara-penalmente-a-32-directivos-de-petroleras-por-operar-sin-autorizacion-en-malvinas",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-11T10:31:00+00:00"
-    },
-    {
-     "titulo": "El gobierno de Milei denunciará penalmente a directivos de petroleras por operar en la plataforma continental argentina",
-     "url": "https://www.lagaceta.com.ar/nota/1166608/politica/gobierno-milei-denunciara-penalmente-directivos-petroleras-operar-plataforma-continental-argentina.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-11T12:43:00+00:00"
     }
    ],
    "avisado": false
