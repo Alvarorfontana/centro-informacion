@@ -39,19 +39,27 @@ RUTINA = re.compile(r"recházase.{0,40}recurso|concurso|prorróga(se)? la design
                     r"asignación .{0,20}función ejecutiva|cancelación de matrícula|inscríbese en el registro", re.I)
 
 
+class Frenado(Exception):
+    """El sitio pidió parar (429): se guarda lo leído y la próxima vuelta sigue desde ahí."""
+
+
 def bajar(url):
-    for intento in range(4):
+    for intento in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            if intento == 3 or e.code not in (429, 502, 503): raise
-            pide = e.headers.get("Retry-After", "")
-            # 429 = el sitio pide ir más despacio: se espera lo que diga antes de volver a pedir
-            time.sleep(int(pide) if pide.isdigit() else 60 * (intento + 1))
+            if e.code == 429:
+                pide = e.headers.get("Retry-After", "")
+                print("El sitio pide ir más despacio. Retry-After:", pide or "no lo dice")
+                if intento == 0:
+                    time.sleep(min(int(pide) if pide.isdigit() else 120, 300)); continue
+                raise Frenado()
+            if intento == 2 or e.code not in (502, 503): raise
+            time.sleep(15)
         except Exception:
-            if intento == 3: raise
+            if intento == 2: raise
             time.sleep(10)
 
 
@@ -124,7 +132,10 @@ def resumir(normas):
 
 def main():
     hoy = datetime.now(AR)
-    lista = indice(bajar(BASE + "/seccion/primera"))
+    try:
+        lista = indice(bajar(BASE + "/seccion/primera"))
+    except Frenado:
+        print("El sitio está frenando pedidos; se prueba en la próxima vuelta."); return
     if not lista:
         raise SystemExit("No se encontraron normas en la Primera Sección: revisar la página del Boletín.")
     fecha = f"{lista[0][1][:4]}-{lista[0][1][4:6]}-{lista[0][1][6:]}"
@@ -135,12 +146,17 @@ def main():
         print("La edición", fecha, "ya estaba leída completa."); return
     normas, fallidas = [], []
     ya = {n["enlace"]: n for n in previa["normas"]} if previa else {}
+    frenado = False
     for url, _ in lista:
         if url in ya:  # lo ya leído no se vuelve a pedir
             normas.append(ya[url]); continue
+        if frenado:
+            fallidas.append(url); continue
         try:
             partes, texto = detalle(bajar(url))
             normas.append({"nombre": " · ".join(partes) or url, "enlace": url, "texto": texto, **analizar(partes, texto)})
+        except Frenado:
+            frenado = True; fallidas.append(url); continue
         except Exception as e:
             fallidas.append(url); print("Falló", url, e)
         time.sleep(6)  # sin apurar al sitio oficial
@@ -154,7 +170,7 @@ def main():
     historial = [edicion] + [e for e in historial if e["fecha"] != fecha]
     historial.sort(key=lambda e: e["fecha"], reverse=True)
     SALIDA.write_text(json.dumps({"ediciones": historial[:DIAS_GUARDADOS]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Edición {fecha}: {len(normas)} de {len(lista)} normas leídas.")
+    print(f"Edición {fecha}: {len(normas)} de {len(lista)} normas leídas; pendientes {len(fallidas)}.")
 
 
 if __name__ == "__main__":
