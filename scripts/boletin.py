@@ -14,7 +14,7 @@ SALIDA = RAIZ / "datos" / "boletin.json"
 BASE = "https://www.boletinoficial.gob.ar"
 UA = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36 CentralDiarioFederal"
 AR = timezone(timedelta(hours=-3))
-CON_IA = 12  # cuántas normas resume la IA por edición
+MINUTOS_IA = 25  # tope de tiempo del análisis por vuelta
 DIAS_GUARDADOS = 20
 
 REGLAS = [  # (puntos, etiqueta, expresión)
@@ -127,6 +127,9 @@ def analizar(partes, texto):
 
 
 def resumir(normas):
+    """La IA analiza TODAS las normas. Si se corta (límite gratis), la próxima vuelta sigue con las que faltan."""
+    faltan = [n for n in normas if "ia" not in n]
+    if not faltan: return
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from ia import IA
@@ -134,14 +137,22 @@ def resumir(normas):
         ia = IA(conf)
     except Exception as e:
         print("Sin IA:", e); return
-    for n in [x for x in normas[:CON_IA] if "ia" not in x]:
+    inicio, seguidas = time.time(), 0
+    for n in faltan:
+        if time.time() - inicio > MINUTOS_IA * 60 or seguidas >= 5:
+            print("La IA queda pendiente para la próxima vuelta."); return
         try:
             r = ia.json(
-                "Sos editor de un diario argentino. Resumí en castellano claro y SOLO con lo que dice el texto. El título tiene que reflejar exactamente lo que decide el artículo 1: si inicia un trámite, no digas que lo aprobó ni que ya ocurrió. "
-                'Respondé JSON: {"resumen": "dos oraciones", "por_que_importa": "una oración", "titulo": "título periodístico"}.\n\n'
-                f"{n['nombre']}\n{n.get('texto', n['extracto'])[:5000]}")
-            n["ia"] = {k: limpio(str(r.get(k, ""))) for k in ("resumen", "por_que_importa", "titulo")}
+                "Sos editor de un diario argentino. Analizá la norma en castellano claro y SOLO con lo que dice el texto. "
+                "El título tiene que reflejar exactamente lo que decide el artículo 1: si inicia un trámite, no digas que lo aprobó ni que ya ocurrió. "
+                "En noticia poné alta, media o baja según el interés público (baja: trámites internos y de rutina). "
+                'Respondé JSON: {"resumen": "dos oraciones", "por_que_importa": "una oración", "titulo": "título periodístico", "noticia": "alta|media|baja"}.\n\n'
+                f"{n['nombre']}\n{n.get('texto', n['extracto'])[:3000]}")
+            n["ia"] = {k: limpio(str(r.get(k, ""))) for k in ("resumen", "por_que_importa", "titulo", "noticia")}
+            n["puntos"] += {"alta": 4, "media": 1}.get(n["ia"]["noticia"].lower(), 0)
+            seguidas = 0
         except Exception as e:
+            seguidas += 1
             print("IA no respondió para", n["nombre"], str(e)[:120])
 
 
@@ -157,7 +168,7 @@ def main():
     try: historial = json.loads(SALIDA.read_text(encoding="utf-8"))["ediciones"]
     except Exception: historial = []
     previa = next((e for e in historial if e["fecha"] == fecha), None)
-    if previa and previa["leidas"] >= len(lista) and not previa["fallidas"]:
+    if previa and previa["leidas"] >= len(lista) and not previa["fallidas"] and all("ia" in n for n in previa["normas"]):
         print("La edición", fecha, "ya estaba leída completa."); return
     normas, fallidas = [], []
     ya = {n["enlace"]: n for n in previa["normas"]} if previa else {}
@@ -179,6 +190,7 @@ def main():
         raise SystemExit("No se pudo leer ninguna norma; no se pisa lo anterior.")
     normas.sort(key=lambda n: -n["puntos"])
     resumir(normas)
+    normas.sort(key=lambda n: -n["puntos"])
     for n in normas: n.pop("texto", None)
     edicion = {"fecha": fecha, "revisado": hoy.isoformat(timespec="minutes"), "total": len(lista),
                "leidas": len(normas), "fallidas": fallidas, "normas": normas}

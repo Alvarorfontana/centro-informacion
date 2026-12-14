@@ -36,7 +36,7 @@ const con=(...t)=>n=>n.etiquetas.some(x=>t.includes(x));
 const TEMAS={'Empresas del Estado':con('Empresas del Estado'),'Privatizaciones y ventas':con('Privatizaciones y ventas'),Concesiones:con('Concesiones viales','Licencias y concesiones'),RIGI:con('RIGI'),'Desregulación':con('Desregulación'),Designaciones:n=>n.movimientos.length};
 const FILTROS={Importantes:n=>n.puntos>=6,...TEMAS,Resoluciones:n=>/resoluci/i.test(n.nombre),Todo:()=>true};
 const ministerio=n=>{const p=n.nombre.split(' · ')[0];const m=p.match(/^(MINISTERIO .+?)(?= SECRETARÍA| SUBSECRETARÍA|$)/);return m?m[1]:p};
-let ediciones=[],filtro='Importantes';
+let ediciones=[],filtro='Todo';
 const fecha=f=>f.split('-').reverse().join('/');
 function pintar(){
   const e=ediciones[$('dia').selectedIndex];
@@ -52,7 +52,7 @@ function pintar(){
   $('lista').innerHTML=e.normas.filter(n=>!elegido||ministerio(n)===elegido).filter(FILTROS[filtro]).map(n=>`<article>
     <div class="peq">${esc(n.etiquetas.join(' · ')||'Sin marca')}</div>
     <h3>${esc(n.ia?.titulo||n.nombre)}</h3>
-    ${n.ia?`<p class="peq">${esc(n.nombre)}</p><p>${esc(n.ia.resumen)}</p><p><b>Por qué importa:</b> ${esc(n.ia.por_que_importa)}</p><p class="peq">Resumen automático: chequealo con el texto oficial.</p>`:`<p>${esc(n.extracto)}…</p>`}
+    ${n.ia?`<p class="peq">${esc(n.nombre)}</p><p>${esc(n.ia.resumen)}</p><p><b>Por qué importa:</b> ${esc(n.ia.por_que_importa)}</p>${n.ia.noticia?`<p class="peq">Interés periodístico: <b>${esc(n.ia.noticia)}</b></p>`:''}<p class="peq">Resumen automático: chequealo con el texto oficial.</p>`:`<p>${esc(n.extracto)}…</p>`}
     ${n.movimientos.map(m=>`<p>👤 ${esc(m)}</p>`).join('')}
     <a class="ofi" href="${esc(n.enlace)}" target="_blank" rel="noopener">Ver texto oficial</a></article>`).join('')||'<p class="peq">Nada en este filtro.</p>';
 }
