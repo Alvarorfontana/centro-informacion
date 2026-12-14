@@ -1,32 +1,111 @@
 {
- "generado": "2026-12-13T19:02:53+00:00",
+ "generado": "2026-12-14T00:12:47+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
+   "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
     "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T20:38+00:00",
+   "primera_hora": "2026-12-13T21:01+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/achaval-anuncio-la-construccion-de-un-nuevo-polo-educativo-en-del-viso/",
+     "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
+     "url": "https://www.zonanortediario.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T20:38:00+00:00"
+     "fecha": "2026-12-13T21:01:29+00:00"
     },
     {
-     "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
-     "url": "https://www.infoban.com.ar/12/12/2026/achaval-anuncio-la-construccion-de-un-nuevo-polo-educativo-en-del-viso/",
+     "titulo": "Juan Andreotti inauguró el Nuevo Parque “La Carbonilla” en San Fernando",
+     "url": "https://www.infoban.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T22:02:41+00:00"
+     "fecha": "2026-12-13T21:58:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-13T10:31+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Uno Entre Ríos",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN05sVnRRQ1BRZGxKSWVTb1RCQTlka3lpUDBrWXB1R000bVdhWGZ1c2F1QTFjREtHRFpSUzBtZVVGSGtzMFZTcmN0TEZERzdfUnloMWh6Ny1hOHB0Szg0aVprVmFsRWdVOEhrZllMRGFfMnFPd3JZYkM3MmttZ0RoX05KQlFwT1RaUHJmaUlfUWJadXVzMnl6cjBoNDhQQlpjSHFma0pMMWxDWW9pRERXLUluWG9uUk81cEF5djN4bXc4MW1GcGxRT0tYc0M1Sm5PMUwwMERuOUltUdIB7gFBVV95cUxNS2dRVS1nTU1qZDVocmc3dkpMWHRuT1hJTEdEUU1TN1BqcFcycU1DUFNQaDJfSkFqOVBHWS02MFBla1ZDQVBTVTlzRUZabC1aQ0psNWxxY2tfOVNPOW80RXN0bHF2UEl6UUQxWkYwemxGYVJ1X25FdHhpUVI4YVJqLUJzNGFKWWFWNHJOQkdxZG5Cb25rTEI0dTQ1NWU2RUxXOVJJdTZnZnNvN1JobDJUQTZZWmhEemVoeXpwZWRST3drUlpCbktwSXJrQnZLbktoWHJmVlcyLXVYNUpNeWdRamxkcWlFel9SSjhRblh3?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T10:31:43+00:00"
+    },
+    {
+     "titulo": "SMN: Hay alerta amarilla para una parte de la provincia",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/smn-hay-alerta-amarilla-una-parte-la-provincia-n10297274.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-13T12:45:03+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas fuertes en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDJKaE5HRGxlY3R4cFF6NkE4UlNSZmRWRDl2N1Mzd09vYXRaU2tpVEdmOXNNWEwzQWF4NWktT1ZjR1BBTDhQQ3d2VTlmUG9lX1FBUnJ0ODI3ZzFJYWplMFRpaUEtMC1rQWNRQ2ZrVDlOUFBiT0xvTTREM0VJUHRBeUE4SGZmcnNsdllSb0FYTkFod1liLUo5U3hzbXhKOGt5ak9KelEzXzc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T15:05:39+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas en Corrientes: hasta cuándo pronostican lluvias",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-13-16-0-0-doble-alerta-por-tormentas-en-corrientes-hasta-cuando-pronostican-lluvias",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-13T19:00:00+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas para este domingo 13 de diciembre en la ciudad de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1NWM052QjcwODV3RlE2OUY2bmFncXpud3dnNi1jX3pHR3I1a3laY2Nvc3ZlYTN4ai1ZZTJFQmxpU1dNc094VFEwYWhONDRjV1JyVDIweFJ3WVYyb1dkQmk3c0FMeXZRX2RBdlhvMExsd0ZKRm0tczNNV3ctOXhQMGpyY25VdEdaV2RHa2RKYjR5NVNMWHV5aWM1c1BUMDdqMG40dm05WHpNSFZnb1psSWMwWXNxaHFVUVRXVWxLNlVjS1FPY3ZUVExn0gHeAUFVX3lxTFBEQ1JoSEJVSnU5WUZWcVVKdXEzX2pHN2syRnBxR3YtTFNjck1rLVUxNXZVcl9UOUdCZUxzMWlZRUJ2dzRIb1hKUVBQcTY3eDY1VzNpT05CcWVZZEZWblB5b2JOSmRsaXpweDJTTG80WW80aUIyaUVjV0pILU1DNVo0d0xsVG5zeEhSX1oyQjBmUWE3c1JJSUpaVWhUMmkxV29Fdnk3c0NNUWtKYkhpMjVXRGNJZ1YzZHBscmQweE9JR0lrODZ0dTBseG5XTUZaMm5yTlRvNV9CZEptdWk4Zw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T23:30:32+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-13T16:10+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXZWlDbG5DNVBvMzR0M3FnTmZWMi1XLUx2TUlEUGIxZUNsalRZaEJKM2gyMThPbFFtTkJKNHBHc3l3bjZRZTE1MDN1cUVwNXYzWFE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T16:10:19+00:00"
+    },
+    {
+     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
+     "url": "https://www.diarionorte.com/338266-el-centro-comunitario-la-nueva-formosa-realizo-su-primer-concurso-de-pesebres-artesanales",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-13T21:41:42+00:00"
+    },
+    {
+     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzItRGFkd2szSURLQlZ6NzBmZEVNelI1eHlTRTNKMFdyRzRPcFdVc2NxbEZqcXFBR3JfdS0yMGYya1NMUzhGWnZRRVNiUjBnWFlJNVFYSWdiU1pVdGs1bTRDbkFzTmtUZmIyZXY1a1dQWC12UFp1TVYwNnNiQ2hPZzAxMjE5bFBXb2Q5Qzl5RTEtVmgwNjdIOUlnY3FNZUdBN1BkbGdPZ0stRWFEVEJTQjY0WmVGaDcxd3VpY1plZ1JhUQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T21:45:16+00:00"
     }
    ],
    "avisado": false
@@ -50,6 +129,114 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-13T21:01+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
+     "url": "https://www.zonanortediario.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-13T21:01:29+00:00"
+    },
+    {
+     "titulo": "Juan Andreotti inauguró el Nuevo Parque “La Carbonilla” en San Fernando",
+     "url": "https://www.infoban.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-13T21:58:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-13T16:10+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXZWlDbG5DNVBvMzR0M3FnTmZWMi1XLUx2TUlEUGIxZUNsalRZaEJKM2gyMThPbFFtTkJKNHBHc3l3bjZRZTE1MDN1cUVwNXYzWFE?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T16:10:19+00:00"
+    },
+    {
+     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
+     "url": "https://www.diarionorte.com/338266-el-centro-comunitario-la-nueva-formosa-realizo-su-primer-concurso-de-pesebres-artesanales",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-13T21:41:42+00:00"
+    },
+    {
+     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzItRGFkd2szSURLQlZ6NzBmZEVNelI1eHlTRTNKMFdyRzRPcFdVc2NxbEZqcXFBR3JfdS0yMGYya1NMUzhGWnZRRVNiUjBnWFlJNVFYSWdiU1pVdGs1bTRDbkFzTmtUZmIyZXY1a1dQWC12UFp1TVYwNnNiQ2hPZzAxMjE5bFBXb2Q5Qzl5RTEtVmgwNjdIOUlnY3FNZUdBN1BkbGdPZ0stRWFEVEJTQjY0WmVGaDcxd3VpY1plZ1JhUQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T21:45:16+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-13T10:31+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Uno Entre Ríos",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN05sVnRRQ1BRZGxKSWVTb1RCQTlka3lpUDBrWXB1R000bVdhWGZ1c2F1QTFjREtHRFpSUzBtZVVGSGtzMFZTcmN0TEZERzdfUnloMWh6Ny1hOHB0Szg0aVprVmFsRWdVOEhrZllMRGFfMnFPd3JZYkM3MmttZ0RoX05KQlFwT1RaUHJmaUlfUWJadXVzMnl6cjBoNDhQQlpjSHFma0pMMWxDWW9pRERXLUluWG9uUk81cEF5djN4bXc4MW1GcGxRT0tYc0M1Sm5PMUwwMERuOUltUdIB7gFBVV95cUxNS2dRVS1nTU1qZDVocmc3dkpMWHRuT1hJTEdEUU1TN1BqcFcycU1DUFNQaDJfSkFqOVBHWS02MFBla1ZDQVBTVTlzRUZabC1aQ0psNWxxY2tfOVNPOW80RXN0bHF2UEl6UUQxWkYwemxGYVJ1X25FdHhpUVI4YVJqLUJzNGFKWWFWNHJOQkdxZG5Cb25rTEI0dTQ1NWU2RUxXOVJJdTZnZnNvN1JobDJUQTZZWmhEemVoeXpwZWRST3drUlpCbktwSXJrQnZLbktoWHJmVlcyLXVYNUpNeWdRamxkcWlFel9SSjhRblh3?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T10:31:43+00:00"
+    },
+    {
+     "titulo": "SMN: Hay alerta amarilla para una parte de la provincia",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/smn-hay-alerta-amarilla-una-parte-la-provincia-n10297274.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-13T12:45:03+00:00"
+    },
+    {
+     "titulo": "Alerta amarilla por tormentas fuertes en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDJKaE5HRGxlY3R4cFF6NkE4UlNSZmRWRDl2N1Mzd09vYXRaU2tpVEdmOXNNWEwzQWF4NWktT1ZjR1BBTDhQQ3d2VTlmUG9lX1FBUnJ0ODI3ZzFJYWplMFRpaUEtMC1rQWNRQ2ZrVDlOUFBiT0xvTTREM0VJUHRBeUE4SGZmcnNsdllSb0FYTkFod1liLUo5U3hzbXhKOGt5ak9KelEzXzc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T15:05:39+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas en Corrientes: hasta cuándo pronostican lluvias",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-13-16-0-0-doble-alerta-por-tormentas-en-corrientes-hasta-cuando-pronostican-lluvias",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-13T19:00:00+00:00"
+    },
+    {
+     "titulo": "Alerta naranja por tormentas para este domingo 13 de diciembre en la ciudad de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1NWM052QjcwODV3RlE2OUY2bmFncXpud3dnNi1jX3pHR3I1a3laY2Nvc3ZlYTN4ai1ZZTJFQmxpU1dNc094VFEwYWhONDRjV1JyVDIweFJ3WVYyb1dkQmk3c0FMeXZRX2RBdlhvMExsd0ZKRm0tczNNV3ctOXhQMGpyY25VdEdaV2RHa2RKYjR5NVNMWHV5aWM1c1BUMDdqMG40dm05WHpNSFZnb1psSWMwWXNxaHFVUVRXVWxLNlVjS1FPY3ZUVExn0gHeAUFVX3lxTFBEQ1JoSEJVSnU5WUZWcVVKdXEzX2pHN2syRnBxR3YtTFNjck1rLVUxNXZVcl9UOUdCZUxzMWlZRUJ2dzRIb1hKUVBQcTY3eDY1VzNpT05CcWVZZEZWblB5b2JOSmRsaXpweDJTTG80WW80aUIyaUVjV0pILU1DNVo0d0xsVG5zeEhSX1oyQjBmUWE3c1JJSUpaVWhUMmkxV29Fdnk3c0NNUWtKYkhpMjVXRGNJZ1YzZHBscmQweE9JR0lrODZ0dTBseG5XTUZaMm5yTlRvNV9CZEptdWk4Zw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-13T23:30:32+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "\"Nos asiste la razón jurídica y constitucional\", aseguró la Fiscal de Estado de Formosa",
    "region": "norte-grande",
@@ -710,127 +897,6 @@
      "url": "https://www.lagaceta.com.ar/nota/1166608/politica/gobierno-milei-denunciara-penalmente-directivos-petroleras-operar-plataforma-continental-argentina.html",
      "medio": "La Gaceta (Tucumán)",
      "fecha": "2026-12-11T12:43:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T23:48+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "El PJ de Vicente López inauguró su nueva sede partidaria en Munro con la mira puesta en 2027",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-su-nueva-sede-partidaria-en-munro-con-la-mira-puesta-en-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T23:48:33+00:00"
-    },
-    {
-     "titulo": "El PJ de Vicente López inauguró una nueva sede en Munro y se prepara para construir una alternativa en 2027",
-     "url": "https://www.infoban.com.ar/10/12/2026/el-pj-de-vicente-lopez-inauguro-una-nueva-sede-en-munro-y-se-prepara-para-construir-una-alternativa-en-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T02:17:52+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
-   "region": "buenos-aires",
-   "tema": "Política",
-   "ejes": [
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-10T22:11+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
-     "url": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-10T22:11:03+00:00"
-    },
-    {
-     "titulo": "Sergio Massa, Alfonsín y dirigentes de la oposición compartieron un acto por el Día de la Democracia en Chascomús",
-     "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-11T01:55:30+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-10T20:45+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Yararás, cascabeles y corales: Misiones registró 126 mordeduras de serpientes en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGRiVnRrRGN3UGF6RVIzNWVrZzFCUmoyRVNTVHpoVEhEQnFvVDNSUl90QndLRldWRnQtZlFFTVN2dkpiSl9zQ1FDLU80MDg5MzBHMkQzOWtrZGxvVW1oMDVLWU1GTnZYSTRvTWhLWDl6OTNpUXVEdDNxa3kzNzlaTmxzcWgxZzZ4SWl3LWVyR056T0NRV0Y5UVlHdTk5a0g0aHZhSkxWZUFiWnZFclFEcDhuUTg0TkNHWmJTb3lEY09ZNElmLTVQcXRHRERfcDBmYl9Hb3huak9OUdIB3wFBVV95cUxPelltSFAxQ2o4ZlNZa3Z0SVA2dG1aSU9fZWdRd0JkYVdKS2VLVzh5b3JoOGU2SC04VTFQdWYwWWhsS205STY1VElwOUlwcmRkM1hsY2RIZFRJS2JVQ0c2X3NGUUVTVTF6MWRqeWxnbERrWHBndS1OUkdDelk2RkdmeDl6bjBQNEM3UHJWX180ZlUzcERyTG5wenpHQkdjM1c1RmR1ZWhYWHY3ajVYaXJVbnVQNjExUXZNVjlPWGsxUS1vb1JPNzUzcVBiYlVtN1Jxb0hLdktZZDRodXBXODJ3?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-10T20:45:03+00:00"
-    },
-    {
-     "titulo": "El NEA registró más de la mitad de los casos de mordeduras de serpientes de todo el país",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-10-18-54-0-el-nea-registro-mas-de-la-mitad-de-los-casos-de-mordeduras-de-serpientes-de-todo-el-pais",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-10T21:54:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
-   "region": "centro",
-   "tema": "Política",
-   "ejes": [
-    "economia",
-    "fmi",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-10T19:11+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "El Senado entrerriano aprobó por unanimidad en general el Presupuesto 2027",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/el-senado-entrerriano-aprobo-unanimidad-general-el-presupuesto-2027-n10296872.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-10T19:11:00+00:00"
-    },
-    {
-     "titulo": "Senado: hay dictamen sobre el Presupuesto 2027",
-     "url": "https://www.diarionorte.com/338112-senado-hay-dictamen-sobre-el-presupuesto-2027",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-10T23:20:07+00:00"
     }
    ],
    "avisado": false
