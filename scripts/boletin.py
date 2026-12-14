@@ -1,0 +1,152 @@
+"""Robot del Boletín Oficial: lee TODA la Primera Sección del día, ordena lo que puede ser noticia
+(decretos, resoluciones, disposiciones, designaciones y renuncias) y guarda datos/boletin.json.
+
+El puntaje sale de reglas simples y visibles (REGLAS). La IA gratuita de la Central (ia.py) solo
+resume las normas más altas; si falla, queda el extracto oficial. Nada se publica solo.
+"""
+import json, re, sys, time, urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from bs4 import BeautifulSoup
+
+RAIZ = Path(__file__).resolve().parent.parent
+SALIDA = RAIZ / "datos" / "boletin.json"
+BASE = "https://www.boletinoficial.gob.ar"
+UA = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36 CentralDiarioFederal"
+AR = timezone(timedelta(hours=-3))
+CON_IA = 12  # cuántas normas resume la IA por edición
+DIAS_GUARDADOS = 20
+
+REGLAS = [  # (puntos, etiqueta, expresión)
+    (6, "DNU", r"\bDNU-|necesidad y urgencia"),
+    (6, "Veto o promulgación", r"\bvétase|\bobsérvase|\bpromúlgase"),
+    (5, "Privatización o cierre", r"privatiza|disuélvese|disolución|liquidación del"),
+    (5, "Emergencia", r"emergencia (pública|económica|sanitaria|agropecuaria|energética|ígnea)|zona de desastre"),
+    (4, "Tarifas y combustibles", r"cuadros? tarifari|tarifas? de|combustibles líquidos|precio .{0,30}gas natural"),
+    (4, "Ingresos", r"salario mínimo|haber mínimo|movilidad jubilatoria|asignaciones familiares|\bbono\b|paritaria"),
+    (4, "Impuestos y comercio", r"derechos? de exportación|retenciones|arancel|impuesto|antidumping|importación de"),
+    (4, "Plata pública", r"presupuest|deuda pública|letras del tesoro|bonos? del tesoro|préstamo|fideicomiso|subsidio"),
+    (4, "Inversión y recursos", r"\bRIGI\b|grandes inversiones|litio|minería|hidrocarbur|concesión|licitación"),
+    (3, "Trabajo y social", r"despido|planta permanente|retiro voluntario|programa .{0,30}(social|alimentar)|\bPAMI\b|medicamentos"),
+    (3, "Migración y defensa", r"migraci|extranjeros|fuerzas armadas|fuerzas de seguridad|Malvinas"),
+    (3, "Provincias", r"provincia de|gobierno provincial|Vaca Muerta|Hidrovía|vía navegable"),
+    (3, "Deroga o desregula", r"derógase|deróganse|desregula"),
+]
+CARGOS_ALTOS = re.compile(r"ministr[oa]\b|secretari[oa] de|subsecretari|embajador|director[a]? (nacional|ejecutiv|general)|"
+                          r"president[ea] (del|de la)|interventor|superintendente|juez|jueza|fiscal", re.I)
+RUTINA = re.compile(r"concurso|prorróga(se)? la designación|prorrógase .{0,60}designación transitoria|fe de erratas|"
+                    r"asignación .{0,20}función ejecutiva|cancelación de matrícula|inscríbese en el registro", re.I)
+
+
+def bajar(url):
+    for intento in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception:
+            if intento == 2: raise
+            time.sleep(5 * (intento + 1))
+
+
+def limpio(t):
+    return re.sub(r"\s+", " ", t or "").strip()
+
+
+def indice(html):
+    """Lista de (url, fecha AAAAMMDD) sin repetidos, en el orden de la edición."""
+    vistos, salida = set(), []
+    for a in BeautifulSoup(html, "html.parser").select('a[href*="/detalleAviso/primera/"]'):
+        m = re.search(r"/detalleAviso/primera/(\d+)/(\d{8})", a["href"])
+        if m and m.group(1) not in vistos:
+            vistos.add(m.group(1))
+            salida.append((BASE + m.group(0), m.group(2)))
+    return salida
+
+
+def detalle(html):
+    s = BeautifulSoup(html, "html.parser")
+    titulo = s.select_one("#tituloDetalleAviso")
+    cuerpo = s.select_one("#cuerpoDetalleAviso")
+    if cuerpo is None:
+        raise ValueError("no se encontró el texto de la norma (¿cambió la página del Boletín?)")
+    partes = [limpio(x.get_text(" ")) for x in titulo.find_all(["h1", "h2", "h6"])] if titulo else []
+    return [p for p in partes if p], limpio(cuerpo.get_text(" "))
+
+
+def analizar(partes, texto):
+    cabeza = " · ".join(partes)
+    resuelve = re.split(r"\b(?:DECRETA|RESUELVE|DISPONE|DECIDE)\s*:", texto, maxsplit=1)
+    dispositivo = resuelve[-1]  # lo que la norma manda, sin los considerandos
+    base = cabeza + " " + dispositivo[:6000]
+    etiquetas, puntos = [], 0
+    for p, nombre, rx in REGLAS:
+        if re.search(rx, base, re.I):
+            etiquetas.append(nombre); puntos += p
+    movimientos = []
+    for m in re.finditer(r"(Desígnase|Dáse por designad[oa]|Nómbrase|Acéptase[^.]{0,80}?renuncia|Dáse por finalizad[oa]|Cese)(.{0,320}?)(?:\.\s+(?=ARTÍCULO)|ARTÍCULO|$)", dispositivo, re.I):
+        movimientos.append(limpio(m.group(0))[:320])
+    if movimientos:
+        etiquetas.insert(0, "Designaciones y renuncias")
+        puntos += 5 if CARGOS_ALTOS.search(" ".join(movimientos)) else 1
+    if re.match(r"\s*(Decreto|Decisión Administrativa|Ley)", cabeza, re.I) or re.search(r"\b(Decreto|Ley)\s+\d", cabeza):
+        puntos += 2
+    if RUTINA.search(base[:1500]):
+        puntos -= 4
+    return {"puntos": puntos, "etiquetas": etiquetas, "movimientos": movimientos[:6],
+            "extracto": limpio(dispositivo)[:700]}
+
+
+def resumir(normas):
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from ia import IA
+        conf = json.loads((RAIZ / "agentes" / "config.json").read_text(encoding="utf-8")).get("ia", {})
+        ia = IA(conf)
+    except Exception as e:
+        print("Sin IA:", e); return
+    for n in normas[:CON_IA]:
+        try:
+            r = ia.json(
+                "Sos editor de un diario argentino. Resumí en castellano claro y SOLO con lo que dice el texto. "
+                'Respondé JSON: {"resumen": "dos oraciones", "por_que_importa": "una oración", "titulo": "título periodístico"}.\n\n'
+                f"{n['nombre']}\n{n['texto'][:5000]}")
+            n["ia"] = {k: limpio(str(r.get(k, ""))) for k in ("resumen", "por_que_importa", "titulo")}
+        except Exception as e:
+            print("IA no respondió para", n["nombre"], str(e)[:120])
+
+
+def main():
+    hoy = datetime.now(AR)
+    lista = indice(bajar(BASE + "/seccion/primera"))
+    if not lista:
+        raise SystemExit("No se encontraron normas en la Primera Sección: revisar la página del Boletín.")
+    fecha = f"{lista[0][1][:4]}-{lista[0][1][4:6]}-{lista[0][1][6:]}"
+    try: historial = json.loads(SALIDA.read_text(encoding="utf-8"))["ediciones"]
+    except Exception: historial = []
+    previa = next((e for e in historial if e["fecha"] == fecha), None)
+    if previa and previa["leidas"] >= len(lista) and not previa["fallidas"]:
+        print("La edición", fecha, "ya estaba leída completa."); return
+    normas, fallidas = [], []
+    for url, _ in lista:
+        try:
+            partes, texto = detalle(bajar(url))
+            normas.append({"nombre": " · ".join(partes) or url, "enlace": url, "texto": texto, **analizar(partes, texto)})
+        except Exception as e:
+            fallidas.append(url); print("Falló", url, e)
+        time.sleep(1)  # sin apurar al sitio oficial
+    if not normas:
+        raise SystemExit("No se pudo leer ninguna norma; no se pisa lo anterior.")
+    normas.sort(key=lambda n: -n["puntos"])
+    resumir(normas)
+    for n in normas: n.pop("texto")
+    edicion = {"fecha": fecha, "revisado": hoy.isoformat(timespec="minutes"), "total": len(lista),
+               "leidas": len(normas), "fallidas": fallidas, "normas": normas}
+    historial = [edicion] + [e for e in historial if e["fecha"] != fecha]
+    historial.sort(key=lambda e: e["fecha"], reverse=True)
+    SALIDA.write_text(json.dumps({"ediciones": historial[:DIAS_GUARDADOS]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Edición {fecha}: {len(normas)} de {len(lista)} normas leídas.")
+
+
+if __name__ == "__main__":
+    main()

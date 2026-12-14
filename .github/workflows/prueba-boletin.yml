@@ -1,0 +1,35 @@
+name: Prueba Boletín
+on:
+  push:
+    branches: [robot-boletin]
+    paths: ['.github/workflows/prueba-boletin.yml', 'scripts/boletin.py']
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4
+      - name: Leer el Boletín
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          mkdir -p prueba
+          set -o pipefail
+          python scripts/boletin.py 2>&1 | tee prueba/registro.txt
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "Alvarorfontana"
+          git config user.email "Alvarorfontana@users.noreply.github.com"
+          git add prueba
+          if [ -f datos/boletin.json ]; then git add datos/boletin.json; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "Prueba del robot del Boletín: resultado"
+          git push
