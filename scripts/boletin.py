@@ -4,7 +4,7 @@
 El puntaje sale de reglas simples y visibles (REGLAS). La IA gratuita de la Central (ia.py) solo
 resume las normas más altas; si falla, queda el extracto oficial. Nada se publica solo.
 """
-import json, re, sys, time, urllib.request
+import json, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from bs4 import BeautifulSoup
@@ -20,12 +20,13 @@ DIAS_GUARDADOS = 20
 REGLAS = [  # (puntos, etiqueta, expresión)
     (6, "DNU", r"\bDNU-|necesidad y urgencia"),
     (6, "Veto o promulgación", r"\bvétase|\bobsérvase|\bpromúlgase"),
-    (5, "Privatización o cierre", r"privatiza|disuélvese|disolución|liquidación del"),
+    (5, "Privatización o cierre", r"privatiza|disuélvese|disolución|liquidación del|venta de .{0,40}acciones"),
+    (5, "Licencias y concesiones", r"prorr[oó]g.{0,120}licencia|licencia de (distribución|transporte)|Metrogas"),
     (5, "Emergencia", r"emergencia (pública|económica|sanitaria|agropecuaria|energética|ígnea)|zona de desastre"),
     (4, "Tarifas y combustibles", r"cuadros? tarifari|tarifas? de|combustibles líquidos|precio .{0,30}gas natural"),
     (4, "Ingresos", r"salario mínimo|haber mínimo|movilidad jubilatoria|asignaciones familiares|\bbono\b|paritaria"),
     (4, "Impuestos y comercio", r"derechos? de exportación|retenciones|arancel|impuesto|antidumping|importación de"),
-    (4, "Plata pública", r"presupuest|deuda pública|letras del tesoro|bonos? del tesoro|préstamo|fideicomiso|subsidio"),
+    (4, "Plata pública", r"modificación presupuestaria|presupuesto general|deuda pública|letras del tesoro|bonos? del tesoro|préstamo|fideicomiso|subsidio"),
     (4, "Inversión y recursos", r"\bRIGI\b|grandes inversiones|litio|minería|hidrocarbur|concesión|licitación"),
     (3, "Trabajo y social", r"despido|planta permanente|retiro voluntario|programa .{0,30}(social|alimentar)|\bPAMI\b|medicamentos"),
     (3, "Migración y defensa", r"migraci|extranjeros|fuerzas armadas|fuerzas de seguridad|Malvinas"),
@@ -34,19 +35,24 @@ REGLAS = [  # (puntos, etiqueta, expresión)
 ]
 CARGOS_ALTOS = re.compile(r"ministr[oa]\b|secretari[oa] de|subsecretari|embajador|director[a]? (nacional|ejecutiv|general)|"
                           r"president[ea] (del|de la)|interventor|superintendente|juez|jueza|fiscal", re.I)
-RUTINA = re.compile(r"concurso|prorróga(se)? la designación|prorrógase .{0,60}designación transitoria|fe de erratas|"
+RUTINA = re.compile(r"recházase.{0,40}recurso|concurso|prorróga(se)? la designación|prorrógase .{0,60}designación transitoria|fe de erratas|"
                     r"asignación .{0,20}función ejecutiva|cancelación de matrícula|inscríbese en el registro", re.I)
 
 
 def bajar(url):
-    for intento in range(3):
+    for intento in range(4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if intento == 3 or e.code not in (429, 502, 503): raise
+            pide = e.headers.get("Retry-After", "")
+            # 429 = el sitio pide ir más despacio: se espera lo que diga antes de volver a pedir
+            time.sleep(int(pide) if pide.isdigit() else 60 * (intento + 1))
         except Exception:
-            if intento == 2: raise
-            time.sleep(5 * (intento + 1))
+            if intento == 3: raise
+            time.sleep(10)
 
 
 def limpio(t):
@@ -84,8 +90,8 @@ def analizar(partes, texto):
         if re.search(rx, base, re.I):
             etiquetas.append(nombre); puntos += p
     movimientos = []
-    for m in re.finditer(r"(Desígnase|Dáse por designad[oa]|Nómbrase|Acéptase[^.]{0,80}?renuncia|Dáse por finalizad[oa]|Cese)(.{0,320}?)(?:\.\s+(?=ARTÍCULO)|ARTÍCULO|$)", dispositivo, re.I):
-        movimientos.append(limpio(m.group(0))[:320])
+    for m in re.finditer(r"\b(?:Desígn[ae]n?se|Dase por designad[oa]|Dáse por designad[oa]|Nómbr[ae]n?se|Acéptase[^.]{0,80}?renuncia|Dase por finalizad[oa]|Dáse por finalizad[oa])\b", dispositivo, re.I):
+        movimientos.append(limpio(dispositivo[m.start():m.start() + 320].split("ARTÍCULO")[0]))
     if movimientos:
         etiquetas.insert(0, "Designaciones y renuncias")
         puntos += 5 if CARGOS_ALTOS.search(" ".join(movimientos)) else 1
@@ -105,12 +111,12 @@ def resumir(normas):
         ia = IA(conf)
     except Exception as e:
         print("Sin IA:", e); return
-    for n in normas[:CON_IA]:
+    for n in [x for x in normas[:CON_IA] if "ia" not in x]:
         try:
             r = ia.json(
                 "Sos editor de un diario argentino. Resumí en castellano claro y SOLO con lo que dice el texto. "
                 'Respondé JSON: {"resumen": "dos oraciones", "por_que_importa": "una oración", "titulo": "título periodístico"}.\n\n'
-                f"{n['nombre']}\n{n['texto'][:5000]}")
+                f"{n['nombre']}\n{n.get('texto', n['extracto'])[:5000]}")
             n["ia"] = {k: limpio(str(r.get(k, ""))) for k in ("resumen", "por_que_importa", "titulo")}
         except Exception as e:
             print("IA no respondió para", n["nombre"], str(e)[:120])
@@ -128,18 +134,21 @@ def main():
     if previa and previa["leidas"] >= len(lista) and not previa["fallidas"]:
         print("La edición", fecha, "ya estaba leída completa."); return
     normas, fallidas = [], []
+    ya = {n["enlace"]: n for n in previa["normas"]} if previa else {}
     for url, _ in lista:
+        if url in ya:  # lo ya leído no se vuelve a pedir
+            normas.append(ya[url]); continue
         try:
             partes, texto = detalle(bajar(url))
             normas.append({"nombre": " · ".join(partes) or url, "enlace": url, "texto": texto, **analizar(partes, texto)})
         except Exception as e:
             fallidas.append(url); print("Falló", url, e)
-        time.sleep(1)  # sin apurar al sitio oficial
+        time.sleep(6)  # sin apurar al sitio oficial
     if not normas:
         raise SystemExit("No se pudo leer ninguna norma; no se pisa lo anterior.")
     normas.sort(key=lambda n: -n["puntos"])
     resumir(normas)
-    for n in normas: n.pop("texto")
+    for n in normas: n.pop("texto", None)
     edicion = {"fecha": fecha, "revisado": hoy.isoformat(timespec="minutes"), "total": len(lista),
                "leidas": len(normas), "fallidas": fallidas, "normas": normas}
     historial = [edicion] + [e for e in historial if e["fecha"] != fecha]
