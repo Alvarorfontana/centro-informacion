@@ -2,12 +2,10 @@
  "ediciones": [
   {
    "fecha": "2026-12-11",
-   "revisado": "2026-12-13T23:47-03:00",
+   "revisado": "2026-12-13T23:51-03:00",
    "total": 53,
-   "leidas": 52,
-   "fallidas": [
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211"
-   ],
+   "leidas": 53,
+   "fallidas": [],
    "normas": [
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 1994/2026 · RESOL-2026-1994-APN-MEC",
@@ -481,6 +479,14 @@
      "etiquetas": [],
      "movimientos": [],
      "extracto": "RESOL-2026-1125-APN-ENACOM#JGM FECHA 09/12/2026 EX-2017-32140297-APN-SDYME#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Rescindir el Convenio suscrito el 19 de julio de 2018 con FORTÍN MULITAS CANAL CIRCUITO CERRADO 3 TV S.A., registrado bajo IF-2018-34573037-APN-SUST#ENACOM, de conformidad con lo dispuesto en su CLAUSULA NOVENA. 2.- Aprobar el modelo de CONVENIO DE RESCISIÓN POR MUTUO ACUERDO (IF-2026-117201123-APN-DNLAYR#ENACOM), que deberá ser suscripto por las partes, dentro de los DIEZ (10) días de notificada la presente. 3.- Desafectar la suma PESOS DOS MILLONES CIENTO TREINTA CINCO MIL SESENTA Y NUEVE ($ 2.135.069), del Fondo del Servicio Universal previs"
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO GERENCIA DE ADMINISTRACIÓN DE COMISIONES MÉDICAS · Disposición 2/2026 · DI-2026-2-APN-GACM#SRT",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Establécese que las partes que presenten como prueba documental informes o constancias médicas suscriptos por profesionales de la salud que actúen en carácter de médicos de parte deberán acompañar una imagen del anverso y reverso de la credencial profesional habilitante expedida por la autoridad competente de la jurisdicción en la que se encuentre matriculado el profesional firmante. Cuando la credencial profesional haya sido emitida en formato digital, podrá acompañarse su reproducción, tal como se visualiza en el Perfil Digital del Ciudadano en “Mi Argentina” o en el sistema de la autoridad emisora. ARTÍCULO 2°.- El requisito previsto en el artículo 1° no será aplicable a la "
     },
     {
      "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES",
