@@ -403,6 +403,32 @@ function genericas(t) {
   return ['Casa Rosada Buenos Aires', 'Plaza de Mayo Buenos Aires'];
 }
 
+// Orden del director + sus textos → nota redactada
+function promptRedactar(material, pedido) {
+  const hoy = new Date().toLocaleDateString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', day: 'numeric', month: 'long', year: 'numeric' });
+  return `Sos periodista de Diario Federal, un diario argentino. Escribí una nota con el MATERIAL del director, siguiendo su ORDEN. Fecha de hoy: ${hoy}.
+
+ORDEN DEL DIRECTOR: ${pedido}
+
+Reglas:
+- Usá solo datos, cifras, nombres y citas que estén en el material o en la orden. No inventes nada.
+- Periodística, no de opinión. Prosa, sin listas ni tablas. Indicá el período de los datos si el material lo trae.
+- Noticia: hasta 760 palabras. Análisis o informe: hasta 1200. Si el material es poco, la nota es corta: no rellenes.
+- Arranca con qué, quién, cuándo y dónde; después contexto y voces; cierra con lo que viene, sin moraleja.
+- Los enlaces del material van como hipervínculos <a href="URL">medio</a> dentro del texto. Nunca uses La Política Online.
+- Título en mayúscula y minúscula, hasta 90 caracteres. Bajada de una o dos oraciones. Volanta de 1 a 3 palabras.
+- "seccion": Internacional, Argentina, Economía, Deportes, Cultura, Tecnología u Opinión.
+- "buscar_foto": 2 o 3 búsquedas con el nombre completo de la persona, edificio o institución principal y su país.
+
+MATERIAL:
+"""
+${material}
+"""
+
+HTML simple solo con <p>, <strong>, <h3>, <blockquote> y <a>.
+Respondé SOLO JSON: {"volanta":"...","titulo":"...","bajada":"...","cuerpo_html":"<p>...</p>","fuentes":[{"titulo":"...","url":"https://..."}],"titulos_alternativos":["..."],"seccion":"...","etiquetas":["..."],"buscar_foto":["...","..."]}`;
+}
+
 // ---------- Handler ----------
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -432,25 +458,26 @@ module.exports = async function handler(req, res) {
     const fotos = await juntarFotos(qs, genericas(titulo + ' ' + original.slice(0, 2000)));
     return res.status(200).json({ ok: true, fotos, busquedas: qs });
   }
-  const pedido = String(b.pedido || '').trim().slice(0, 400);
-  if (original.length < 120) return res.status(400).json({ ok: false, error: 'Pegá la nota completa (es muy corta para ordenarla).' });
+  const armar = !!b.armar && !!String(b.pedido || '').trim();
+  const pedido = String(b.pedido || '').trim().slice(0, armar ? 2000 : 400);
+  if (original.length < (armar ? 20 : 120)) return res.status(400).json({ ok: false, error: 'Pegá la nota completa (es muy corta para ordenarla).' });
 
-  const r = await ordenar(original, pedido);
-  return res.status(200).json(r);
+  const r = await ordenar(original, pedido, armar);
+  return res.status(r.ok ? 200 : 502).json(r);
 };
 
-async function ordenar(original, pedido) {
+async function ordenar(original, pedido, armar) {
   // Primero, sin IA: código o rótulos
-  let nota = leerCodigo(original), modo = nota ? 'código' : '';
+  let nota = armar ? null : leerCodigo(original), modo = nota ? 'código' : '';
   const texto = quitarCharla(original);
-  if (!nota) { nota = leerRotulos(texto); if (nota) modo = 'rótulos'; }
+  if (!nota && !armar) { nota = leerRotulos(texto); if (nota) modo = 'rótulos'; }
 
   let ia = '', extra = {};
   if (nota) {
     ia = 'lectura directa (' + modo + ')';
   } else {
     // Texto suelto: una IA tras otra; si una responde mal, pasa a la siguiente
-    const prompt = armarPrompt(texto, pedido);
+    const prompt = armar ? promptRedactar(texto, pedido) : armarPrompt(texto, pedido);
     const intentos = [];
     if (process.env.GEMINI_API_KEY) intentos.push(() => gemini(prompt, process.env.GEMINI_API_KEY));
     if (process.env.GROQ_API_KEY) intentos.push(() => compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b'], prompt, 'Groq'));
@@ -462,6 +489,8 @@ async function ordenar(original, pedido) {
       if (!out) continue;
       try { const x = leerJson(out.texto); if (x && x.cuerpo_html && x.titulo) { extra = x; nota = { ...x, cuerpo: x.cuerpo_html }; ia = out.ia; break; } } catch {}
     }
+    // Si había que redactar y ninguna IA contestó, se avisa: no se devuelve el material como si fuera la nota
+    if (!nota && armar) return { ok: false, error: 'La IA no respondió. Probá de nuevo en un minuto.' };
     if (!nota) { nota = ordenBasico(texto); ia = 'orden básico (sin IA)'; }
   }
 

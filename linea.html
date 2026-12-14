@@ -63,6 +63,28 @@ ol#prios .acciones{margin-top:6px}
 .ejemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .ejemplos button{background:#F8FAFC;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:var(--tinta-2)}
 .elegir-foto{margin-top:8px}.fotos-op{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.fotos-op button{flex:0 0 auto;border:2px solid transparent;border-radius:8px;padding:0;background:#fff;cursor:pointer;width:112px}.fotos-op button.elegida{border-color:var(--azul,#1d4ed8)}.fotos-op img{width:108px;height:72px;object-fit:cover;border-radius:6px;display:block}.fotos-op small{display:block;font-size:11px;padding:2px}
+/* Armá tu nota: dos pasos y un botón */
+main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.caja h2{justify-content:flex-start;gap:10px}.caja h2 .fantasma{margin-left:auto}
+.paso-n{width:26px;height:26px;border-radius:50%;background:var(--azul);color:#fff;display:inline-grid;place-items:center;font-size:13px}
+.paso h2{color:var(--tinta);font-size:13px}
+.orden-caja{background:linear-gradient(160deg,#0F1E46,#1D3A8A);border:0;color:#fff}
+.orden-caja h2{color:#fff}.orden-caja .paso-n{background:#fff;color:var(--azul-tinta)}
+.orden-caja .mic-zona{border:0;margin:0;padding:0 0 14px}
+.orden-caja .mic-ayuda{color:#C7D2FE;text-align:center}
+.orden-caja #dictar{background:#fff;color:var(--azul);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.orden-caja #dictar.oye{background:var(--rojo);color:#fff;animation:latido 1.3s infinite}
+.orden-caja textarea{background:#fff;color:var(--tinta);border-color:transparent;min-height:72px}
+.orden-caja .ejemplos button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#E0E7FF}
+#material{min-height:180px}
+.acciones .fantasma{margin-left:auto}
+.barra{position:sticky;bottom:10px;z-index:4;display:flex}
+@media(max-width:820px){.barra{bottom:calc(76px + env(safe-area-inset-bottom))}}
+.barra .btn.grande{font-size:17px;padding:16px;border-radius:14px;box-shadow:0 10px 24px rgba(29,78,216,.35)}
+.lista details{margin:0 0 10px;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:10px 12px}.lista summary{font-weight:600;cursor:pointer}.lista details div{max-height:320px;overflow:auto;font:16px/1.55 "Newsreader",Georgia,serif}
+.lista .btn.grande{flex-basis:100%}
 </style>
 </head>
 <body>
@@ -71,19 +93,14 @@ ol#prios .acciones{margin-top:6px}
   <nav aria-label="Pantallas de la Central"><a href="index.html#edicion">Hoy</a><a href="linea.html" aria-current="page">Línea</a><a href="mesa-redaccion-operativa.html">Mesa</a><a href="redactor.html">Redactor IA</a><a href="pj.html">PJ</a><a href="mundo.html">Mundo</a><a href="index.html#mapa">Mapa</a></nav>
 </header>
 <main>
-  <div class="encabezado"><div class="fecha" id="fecha"></div><h1>Línea del día</h1>
-  <p class="sub">Tocá el micrófono y decile al jefe de redacción qué notas salen. Él ordena las prioridades y los gestores las escriben con datos, fuentes y foto, directo a la Mesa.</p></div>
+  <div class="encabezado"><div class="fecha" id="fecha"></div><h1>Armá tu nota</h1>
+  <p class="sub">Decí qué querés, sumá tus textos y la nota queda lista para la Mesa.</p></div>
 
-  <section class="caja">
-    <h2>Tu orden <button class="btn fantasma" id="borrarChat" type="button">Limpiar</button></h2>
-    <div class="mic-zona"><button id="dictar" type="button" aria-label="Dictar la orden">🎤</button><span class="mic-ayuda" id="micAyuda">Tocá y hablá</span>
-      <button class="btn" id="subir" type="button">📎 Subir archivo</button><input id="archivo" type="file" hidden accept=".pdf,.doc,.docx,.txt,.md,.json,.py,.csv,image/*"><span class="mic-ayuda">PDF, Word, foto o texto</span></div>
-    <div id="chat"></div>
-    <textarea id="orden" placeholder="Pegá tu nota completa, o escribí una orden. Ej.: Prioridad 1, la cumbre del Mercosur: Argentina tiene la presidencia pro tempore, quiero un análisis. Sacala ya."></textarea>
-    <div class="acciones">
-      <button class="btn az grande" id="enviar">Dar la orden →</button>
-    </div>
-    <div class="lista" id="lista" hidden></div>
+  <div class="col">
+  <section class="caja paso orden-caja">
+    <h2><span class="paso-n">1</span>Tu orden</h2>
+    <div class="mic-zona"><button id="dictar" type="button" aria-label="Dictar la orden">🎤</button><span class="mic-ayuda" id="micAyuda">Tocá y hablá</span></div>
+    <textarea id="orden" rows="2" placeholder="Ej.: Hacé un análisis con lo que te paso, enfocado en el impacto en las provincias."></textarea>
     <div class="ejemplos">
       <button data-ej="Sumá la recorrida de Massa por Misiones con lo que declaró. Sacala.">Massa en Misiones</button>
       <button data-ej="Lo del PJ va siempre entre las tres primeras.">PJ arriba</button>
@@ -91,11 +108,27 @@ ol#prios .acciones{margin-top:6px}
     </div>
   </section>
 
+  <section class="caja paso">
+    <h2><span class="paso-n">2</span>Tus textos</h2>
+    <textarea id="material" placeholder="Pegá acá tus textos: apuntes, declaraciones, gacetillas o una nota ya escrita. Podés pegar varios mientras le hablás."></textarea>
+    <div class="acciones"><button class="btn" id="subir" type="button">📎 Subir archivo</button><input id="archivo" type="file" hidden accept=".pdf,.doc,.docx,.txt,.md,.json,.py,.csv,image/*"><span class="mic-ayuda">PDF, Word, foto o texto</span><button class="btn fantasma" id="vaciar" type="button">Vaciar</button></div>
+  </section>
+  <div class="barra"><button class="btn az grande" id="enviar" type="button">Armar nota →</button></div>
+  </div>
+
+  <div class="col">
+  <section class="caja">
+    <h2>Tu nota y el jefe de redacción <button class="btn fantasma" id="borrarChat" type="button">Limpiar</button></h2>
+    <div id="chat" aria-live="polite"></div>
+    <div class="lista" id="lista" hidden></div>
+  </section>
+
   <section class="caja">
     <h2>Prioridades de ahora</h2>
     <ol id="prios"></ol>
     <div class="acciones"><button class="btn az" id="sacarTodas" type="button">Sacar las 3 primeras</button><a class="btn" href="mesa-redaccion-operativa.html">Ir a la Mesa ↗</a></div>
   </section>
+  </div>
 </main>
 <script>
 const $=id=>document.getElementById(id);
@@ -117,7 +150,7 @@ function pintarPrios(){const ol=$('prios');if(!st.prioridades.length){ol.innerHT
 const esNota=t=>t.length>600||(t.length>250&&t.split(/\n+/).filter(x=>x.trim()).length>=3);
 // Lo que viene de un archivo es siempre una nota, aunque sea corta
 let deArchivo=false;
-const rotular=()=>{if(!$('orden').value.trim())deArchivo=false;$('enviar').textContent=deArchivo||esNota($('orden').value.trim())?'Procesar nota →':'Dar la orden →'};
+const rotular=()=>{if($('enviar').disabled)return;const o=$('orden').value.trim();if(!$('material').value.trim())deArchivo=false;$('enviar').textContent=$('material').value.trim()||!o?'Armar nota →':esNota(o)?'Procesar nota →':'Dar la orden →'};
 const leerMesa=()=>{try{const x=JSON.parse(localStorage.getItem(MESA)||'null');if(x&&Array.isArray(x.notes))return x}catch{}return {notes:[],assets:[]}};
 const https=u=>/^https:\/\//i.test(String(u||''))?String(u):'';
 function limpiarHtml(h){const d=new DOMParser().parseFromString(String(h||''),'text/html').body;
@@ -125,18 +158,18 @@ function limpiarHtml(h){const d=new DOMParser().parseFromString(String(h||''),'t
  d.querySelectorAll('*').forEach(x=>[...x.attributes].forEach(a=>{if(!(a.name==='href'&&/^https?:/i.test(a.value)))x.removeAttribute(a.name)}));return d.innerHTML}
 
 function pintarLista(){const c=$('lista'),n=st.lista&&leerMesa().notes.find(x=>x.id===st.lista);c.hidden=!n;if(!n)return;
- c.innerHTML='<b>✅ Listo</b><p>'+esc(n.title)+'</p>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<div class="enf">Sin foto. Elegí una que corresponda o buscá otra.</div>')+
+ c.innerHTML='<b>✅ Nota lista</b><p>'+esc(n.title)+'</p>'+(n.summary?'<div class="enf" style="margin:0 0 10px">'+esc(n.summary)+'</div>':'')+'<details><summary>Leer la nota</summary><div>'+limpiarHtml(n.body)+'</div></details>'+(https(n.image)?'<img src="'+esc(n.image)+'" alt="">':'<div class="enf">Sin foto. Elegí una que corresponda o buscá otra.</div>')+
  '<div class="fotos-op">'+(n.photos||[]).map((f,k)=>'<button type="button" class="'+(f.url===n.image?'elegida':'')+'" data-elegir="'+k+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+esc(String(f.descripcion||f.busqueda||f.fuente||'').slice(0,60))+'</small></button>').join('')+'</div>'+
  '<div class="buscar-foto"><input id="queFoto" placeholder="Ej.: Liliana ventiladores"><button type="button" class="btn" id="buscarOtra">Buscar</button></div>'+
  '<label class="firma-sel">Firma <select id="firmaNota">'+[...new Set([n.author,...FIRMAS])].map(f=>'<option'+(f===n.author?' selected':'')+'>'+esc(f)+'</option>').join('')+'</select></label>'+
- '<div class="acciones"><button type="button" class="btn az grande" id="alDiario">Enviar al diario →</button><a class="btn" href="mesa-redaccion-operativa.html?nota=linea-'+esc(n.id)+'">Revisar</a></div>'}
+ '<div class="acciones"><button type="button" class="btn az grande" id="aLaMesa">Mandar a la Mesa →</button><button type="button" class="btn grande" id="alDiario">Enviar al diario →</button></div>'}
 
-async function procesarNota(t){const b=$('enviar');b.disabled=true;b.textContent='Procesando…';st.lista='';pintarLista();decir('yo','Te paso una nota ('+t.split(/\s+/).length+' palabras).');
+async function procesarNota(t,pedido){const b=$('enviar');b.disabled=true;b.textContent='Procesando…';st.lista='';pintarLista();decir('yo',(pedido?pedido+'\n':'')+'📄 Te paso mi texto ('+t.split(/\s+/).length+' palabras).');
  try{let token='';try{token=localStorage.getItem('df_mesa_token')||''}catch{}
-  const r=await fetch('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify({texto:t}),signal:AbortSignal.timeout(90000)});const j=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!j.ok)throw new Error(j.error||'No se pudo procesar.');
+  const r=await fetch('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json','X-Mesa-Token':token},body:JSON.stringify(pedido?{texto:t,pedido,armar:true}:{texto:t}),signal:AbortSignal.timeout(90000)});const j=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!j.ok)throw new Error(j.error||'No se pudo procesar.');
   const db=leerMesa(),id='L'+Date.now().toString(36),ahora=new Date().toISOString(),fotos=j.fotos||[],f=fotos.find(x=>x.fuente==='enviada con la nota')||{},titulo=j.titulo||'Nota sin título';
   db.notes.unshift({id,sourceId:'linea-'+id,title:titulo,summary:j.bajada||'',body:limpiarHtml(j.cuerpo_html),section:j.seccion||'Argentina',author:j.firma||'Emilio Lahitte',status:'En edición',assignee:'',due:'',image:f.url||'',caption:f.credito||'',volanta:j.volanta||'',tags:j.etiquetas||[],sources:j.fuentes||[],photos:fotos,correcciones:j.correcciones||[],verification:null,altTitles:j.titulos_alternativos||[],versions:[],localEdited:true,created:ahora,updated:ahora,updatedBy:'Línea del día'});
-  localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;if($('orden').value.trim()===t)$('orden').value='';guardar();pintarLista();decir('jefe','Listo. Revisala y tocá «Enviar al diario».');$('lista').scrollIntoView({behavior:'smooth',block:'center'});
+  localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;for(const k of ['orden','material']){const v=$(k).value.trim();if(v===t||v===pedido)$(k).value=''}recordar();guardar();pintarLista();decir('jefe','Listo. Revisala y tocá «Mandar a la Mesa».');$('lista').scrollIntoView({behavior:'smooth',block:'center'});
  }catch(e){decir('jefe','No pude procesar la nota: '+(e.name==='TimeoutError'?'el servidor no contestó.':e.message)+' Tu texto sigue en el cuadro.')}finally{b.disabled=false;rotular()}}
 
 // ── Subir un archivo: se pasa a texto y queda en el cuadro para revisarlo ──
@@ -179,7 +212,7 @@ async function leerArchivo(file){const nombre=file.name.toLowerCase();
  throw new Error(nombre.endsWith('.doc')?'Es un Word viejo (.doc). Guardalo como .docx o PDF.':'Ese tipo de archivo no lo leo. Probá con PDF, Word (.docx), foto o texto.')}
 $('subir').onclick=()=>$('archivo').click();
 $('archivo').onchange=async()=>{const file=$('archivo').files[0];$('archivo').value='';if(!file)return;const b=$('subir');b.disabled=true;b.textContent='Leyendo…';
- try{const t=(await leerArchivo(file)).trim();if(!t)throw new Error('El archivo no tiene texto.');const antes=$('orden').value.trim();$('orden').value=(antes?antes+'\n\n':'')+t;deArchivo=true;rotular();decir('jefe','Leí «'+file.name+'». Revisá el texto y tocá «Procesar nota».')}
+ try{const t=(await leerArchivo(file)).trim();if(!t)throw new Error('El archivo no tiene texto.');const antes=$('material').value.trim();$('material').value=(antes?antes+'\n\n':'')+t;deArchivo=true;rotular();decir('jefe','Leí «'+file.name+'». Quedó en «Tus textos». Sumá una orden si querés y tocá «Armar nota».')}
  catch(e){decir('jefe','No pude leer el archivo: '+e.message)}finally{b.disabled=false;b.textContent='📎 Subir archivo'}};
 
 // Mismas firmas que la Mesa
@@ -194,6 +227,9 @@ async function buscarOtra(){const q=$('queFoto').value.trim();if(!q)return;
   if(!j.ok||!j.fotos.length)throw new Error('No encontré fotos de «'+q+'».');
   cambiarNota(n=>{n.photos=j.fotos})}catch(e){alert(e.message);b.disabled=false;b.textContent='Buscar'}}
 
+// La nota ya quedó guardada en la Mesa: se la abre ahí
+function aLaMesa(){if(st.lista)location.href='mesa-redaccion-operativa.html?nota=linea-'+encodeURIComponent(st.lista)}
+
 // Abre el editor del diario con la nota cargada
 function alDiario(){const n=leerMesa().notes.find(x=>x.id===st.lista);if(!n)return alert('Esa nota ya no está en la Mesa.');
  const cuerpo=limpiarHtml(n.body),d=new DOMParser().parseFromString(cuerpo,'text/html').body;
@@ -203,10 +239,12 @@ function alDiario(){const n=leerMesa().notes.find(x=>x.id===st.lista);if(!n)retu
  if(https(n.image)){x.foto=n.image;x.epigrafe=n.caption||''}
  location.href='https://www.diariofederal.com.ar/admin/#centro='+encodeURIComponent(JSON.stringify(x))}
 
-// porVoz = dijo «enviar nota»: un texto de 120 letras o más ya es una nota; si es más corto, es una orden
-async function orden(porVoz){cortarDictado();if($('enviar').disabled)return;const t=$('orden').value.trim();
- if(!t){decir('jefe','El cuadro está vacío: tocá el micrófono o pegá la nota.');return}
- if(deArchivo||esNota(t)||(porVoz===true&&t.length>=120))return procesarNota(t);$('enviar').disabled=true;decir('yo',t);$('orden').value='';
+// Con textos: se arma la nota (la orden dice cómo). Solo con orden: la toma el jefe de redacción.
+async function orden(porVoz){cortarDictado();if($('enviar').disabled)return;const t=$('orden').value.trim(),m=$('material').value.trim();
+ if(!t&&!m){decir('jefe','Falta la orden o el texto: tocá el micrófono o pegá tus textos.');return}
+ if(m){if(!t&&m.length<120){decir('jefe','El texto es muy corto. Decime en la orden qué querés que haga con él.');return}return procesarNota(m,t)}
+ if(esNota(t))return procesarNota(t);
+ $('enviar').disabled=true;decir('yo',t);$('orden').value='';
  try{const r=await fetch('/api/linea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion:'orden',orden:t,prioridades:st.prioridades.map(p=>({tema:p.tema,enfoque:p.enfoque})),menu})});const d=await r.json().catch(()=>({ok:false,error:'El servidor tardó demasiado (error '+r.status+'). Probá de nuevo.'}));if(!d.ok)throw new Error(d.error);
   const viejas=Object.fromEntries(st.prioridades.map(p=>[p.tema,p]));
   st.prioridades=d.prioridades.map(p=>({...p,estado:(viejas[p.tema]||{}).estado||''}));guardar();pintarPrios();decir('jefe',d.respuesta);
@@ -225,7 +263,7 @@ async function sacar(i){const p=st.prioridades[i];if(!p||p.trabajando)return;p.t
   if(p.notaId)db.notes=db.notes.filter(x=>x.id!==p.notaId);
   const id='L'+Date.now().toString(36);p.notaId=id;const ahora=new Date().toISOString();
   db.notes.unshift({id,sourceId:'linea-'+id,title:n.titulo,summary:n.bajada,body:n.cuerpo_html,section:n.seccion||'Argentina',author:n.firma,status:'Borrador IA',assignee:'',due:'',image:foto.url||'',caption:[n.epigrafe,foto.credito].filter(Boolean).join(' · '),volanta:n.volanta,tags:['línea del día'],sources:n.fuentes||[],photos:n.fotos||[],verification:null,agentMeta:{why:'Pedido del director: '+(p.enfoque||p.tema),priority:'Línea del día',generated:ahora},altTitles:[n.titulo],versions:[],created:ahora,updated:ahora,updatedBy:'Línea del día'});
-  if(!Array.isArray(db.assets))db.assets=[];localStorage.setItem(MESA,JSON.stringify(db));
+  if(!Array.isArray(db.assets))db.assets=[];localStorage.setItem(MESA,JSON.stringify(db));st.lista=id;guardar();pintarLista();
   const fs=n.fotos||[];
   p.estado='✅ Nota lista en la Mesa: «'+esc(n.titulo)+'» · firma '+esc(n.firma)+' · <a href="mesa-redaccion-operativa.html?nota=linea-'+id+'">Abrir</a>'+
    (fs.length?'<div class="elegir-foto"><b>Elegí la foto:</b><div class="fotos-op">'+fs.map((f,k)=>'<button type="button" class="'+(f.url===foto.url?'elegida':'')+'" data-foto="'+id+'|'+k+'" title="'+esc(f.credito||'')+'"><img src="'+esc(f.url)+'" alt="" loading="lazy"><small>'+(f.libre?'Libre':esc(f.fuente||'Medio'))+'</small></button>').join('')+'</div></div>':' · no encontré fotos, elegila en la Mesa');
@@ -239,8 +277,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if
  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('elegida',x===b))});
 $('enviar').onclick=()=>orden();
 $('orden').addEventListener('input',rotular);
+// Los textos quedan guardados aunque se cierre la pantalla
+try{$('material').value=localStorage.getItem('df_linea_material')||''}catch{}
+const recordar=()=>{try{localStorage.setItem('df_linea_material',$('material').value)}catch{}};
+$('material').addEventListener('input',()=>{recordar();rotular()});
+$('vaciar').onclick=()=>{if($('material').value.trim()&&!confirm('¿Borrar tus textos?'))return;$('material').value='';recordar();rotular()};
 $('lista').onchange=e=>{if(e.target.id==='firmaNota')cambiarNota(n=>{n.author=e.target.value})};
-$('lista').onclick=e=>{if(e.target.closest('#alDiario'))return alDiario();if(e.target.closest('#buscarOtra'))return buscarOtra();
+$('lista').onclick=e=>{if(e.target.closest('#aLaMesa'))return aLaMesa();if(e.target.closest('#alDiario'))return alDiario();if(e.target.closest('#buscarOtra'))return buscarOtra();
  const b=e.target.closest('[data-elegir]');if(b)cambiarNota(n=>{const f=n.photos[+b.dataset.elegir];n.image=f.url;n.caption=f.credito||''})};
 $('orden').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))orden()});
 $('borrarChat').onclick=()=>{st.mensajes=[];guardar();pintarChat()};
@@ -258,13 +301,13 @@ $('prios').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b
 // Se escucha de a una frase y se vuelve a arrancar solo: en Android el modo continuo repite las palabras.
 // Si al final dice «enviar nota», se corta el micrófono y se procesa sin tocar nada.
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let oye=null,dictando=false,dictado='';
-const COMANDO=/(?:^|[\s,.;:¡!])(?:env[ií](?:a|á|ar|e|en)|mand(?:a|á|ar|e)|proces(?:a|á|ar|e))(?:\s*(?:me|la|lo|esta|esa))*\s+nota[\s.!]*$/i;
+const COMANDO=/(?:^|[\s,.;:¡!])(?:env[ií](?:a|á|ar|e|en)|mand(?:a|á|ar|e)|proces(?:a|á|ar|e)|arm(?:a|á|ar|e))(?:\s*(?:me|la|lo|esta|esa))*\s+(?:nota(?:\s+a\s+la\s+mesa)?|a\s+la\s+mesa)[\s.!]*$/i;
 const unir=(a,b)=>a&&b?a.replace(/\s+$/,'')+' '+b.trim():a||b.trim();
 function pintarMic(si){$('dictar').classList.toggle('oye',si);$('dictar').textContent=si?'⏹':'🎤';$('micAyuda').textContent=si?'Te escucho… decí «enviar nota» o tocá para terminar':'Tocá y hablá'}
 function cortarDictado(){if(!dictando&&!oye)return;dictando=false;const r=oye;oye=null;if(r){r.onresult=r.onend=r.onerror=null;try{r.abort()}catch{}}pintarMic(false);rotular()}
 function ejecutarVoz(resto){cortarDictado();$('orden').value=resto;rotular();
- // sin texto nuevo y con una nota ya lista: «enviar nota» la manda al diario
- if(!resto&&st.lista&&!$('lista').hidden)return alDiario();
+ // sin orden ni textos nuevos y con una nota ya lista: «enviar nota» la manda a la Mesa
+ if(!resto&&!$('material').value.trim()&&st.lista&&!$('lista').hidden)return aLaMesa();
  orden(true)}
 function escuchar(){const r=new SR();oye=r;r.lang='es-AR';r.interimResults=true;r.continuous=false;
  r.onresult=e=>{let firme='',parcial='';for(const x of e.results){if(x.isFinal)firme=unir(firme,x[0].transcript);else parcial=unir(parcial,x[0].transcript)}
@@ -278,7 +321,7 @@ $('dictar').onclick=()=>{if(dictando)return cortarDictado();dictado=$('orden').v
 
 st.prioridades.forEach(p=>{if(p.trabajando){p.trabajando=false;p.estado=''}});
 $('fecha').textContent=new Date().toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'});
-pintarChat();pintarPrios();pintarLista();
+pintarChat();pintarPrios();pintarLista();rotular();
 </script>
 <script src="nav.js" defer></script>
 </body>
