@@ -533,3 +533,6 @@ ${JSON.stringify(original)}`;
 
 module.exports.juntarFotos = juntarFotos; module.exports.busquedasDesde = busquedasDesde; module.exports.genericas = genericas;
 module.exports._prueba = { ordenar, leerCodigo, leerRotulos, quitarCharla, ordenBasico, aHtml, separarFuentes, busquedasDesde, leerJson };
+
+// La nota larga puede tardar: se le da un minuto
+module.exports.config = { maxDuration: 60 };
