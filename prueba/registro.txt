@@ -1,3 +1,2 @@
-El sitio pide ir más despacio. Retry-After: 600
-El sitio pide ir más despacio. Retry-After: 600
-Edición 2026-12-11: 30 de 53 normas leídas; pendientes 23.
+Falló https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211 no se encontró el texto de la norma (¿cambió la página del Boletín?)
+Edición 2026-12-11: 52 de 53 normas leídas; pendientes 1.

@@ -2,33 +2,11 @@
  "ediciones": [
   {
    "fecha": "2026-12-11",
-   "revisado": "2026-12-13T23:27-03:00",
+   "revisado": "2026-12-13T23:47-03:00",
    "total": 53,
-   "leidas": 30,
+   "leidas": 52,
    "fallidas": [
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351696/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351697/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351698/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351699/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351700/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351701/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351702/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351704/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351705/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351706/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351707/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351708/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351709/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351710/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351711/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351712/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351713/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351714/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351715/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351716/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351717/20261211",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351718/20261211"
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211"
    ],
    "normas": [
     {
@@ -45,6 +23,23 @@
       "resumen": "El Poder Ejecutivo, mediante la Resolución 1994/2026, autorizó la venta de la totalidad de las acciones de ENARSA en las termoeléctricas Manuel Belgrano y José de San Martín, a través de una licitación pública de alcance nacional e internacional. La operación se realizará sin programa de propiedad participada ni preferencias, respetando los derechos de adquisición preferente de los accionistas actuales.",
       "por_que_importa": "Marca la culminación de la privatización de ENARSA, lo que puede impactar la oferta y gestión del suministro eléctrico nacional.",
       "titulo": "Estado aprueba la venta total de ENARSA en dos termoeléctricas"
+     }
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7726/2026 · DI-2026-7726-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351700/20261211",
+     "puntos": 9,
+     "etiquetas": [
+      "Trabajo y social",
+      "Migración y defensa",
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Dánse de baja las habilitaciones otorgadas a las firmas consignadas en el IF-2026-73596750-APN-INPM#ANMAT, que como Anexo I forma parte de la presente disposición, cancelando los legajos correspondientes; por los motivos detallados en los Considerandos. ARTÍCULO 2°.- Dase de baja la habilitación otorgada a la firma DROGUERÍA VARADERO S.A. en el domicilio sito en la calle México N° 3008/16, Ciudad Autónoma de Buenos Aires, cancelándose el legajo N° 48; manteniéndose su habilitación en el domicilio sito en la calle Crespo N° 2854 y Agustín de Vedia N° 2831/35, Entrepiso, PB, 1° y 2° piso, Ciudad Autónoma de Buenos Aires, bajo el legajo N° 1624, vigente. ARTÍCULO 3°.- Dase de baja",
+     "ia": {
+      "resumen": "La ANMAT dispone la baja de las habilitaciones y la cancelación de los legajos 48, 343 y 518 de establecimientos que, aunque fueron habilitados para el tránsito interjurisdiccional de productos médicos e in vitro, tienen el certificado vencido y no presentaron la solicitud de renovación dentro del plazo legal; se reasignaron nuevos legajos (1624, 1266 y 1724) a esos depósitos, que permanecen vigentes. La medida se sustenta en la Ley 16.463 y la Disposición ANMAT 6052/2013, que exigen renovación cada cinco años y prórroga automática solo si el trámite se inicia con al menos 120 días de anticipación.",
+      "por_que_importa": "Asegura la seguridad sanitaria y protege al consumidor al impedir la circulación de productos médicos sin supervisión de establecimientos habilitados.",
+      "titulo": "ANMAT revoca habilitaciones de establecimientos con certificación vencida y cancela legajos antiguos"
      }
     },
     {
@@ -246,6 +241,46 @@
      "extracto": "ARTÍCULO 1º.- Dase por designado con carácter transitorio, a partir del 1º de octubre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fecha de la presente medida, al señor Sergio Gabriel IRIARTE (D.N.I. Nº 32.939.425), en el cargo de Coordinador de la Coordinación Regional Centro de la DIRECCIÓN NACIONAL DE OPERACIONES Y LOGÍSTICA de la AGENCIA FEDERAL DE EMERGENCIAS, organismo desconcentrado dependiente de este MINISTERIO DE SEGURIDAD NACIONAL, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08. Se autoriza el correspondiente pago del Suplemento "
     },
     {
+     "nombre": "COMISIÓN NACIONAL DE REGULACIÓN DEL TRANSPORTE · Disposición 604/2026 · DI-2026-604-APN-CNRT#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351702/20261211",
+     "puntos": 4,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Inscríbase en forma PROVISORIA y bajo el número de identificación Q-0007 a FERRONOR CARGAS SOCIEDAD ANÓNIMA, CUIT: 30-71923501-4, en el REGISTRO NACIONAL DE OPERADORES FERROVIARIOS (ReNOF) como “Operador Ferroviario” habilitado como Servicio de Carga Categoría: “D”, Clase: GENERALES (B1) e INTERNACIONALES (B3) en los términos de los artículos 4° inc. b) y c), 7°, 12 y 13 del REGLAMENTO PARA EL REGISTRO NACIONAL DE OPERADORES FERROVIARIOS aprobado por la Disposición CNRT N° DI-2021-219-APN-CNRT#MTR. ARTÍCULO 2°.- Comunícase al solicitante que la inscripción no habilitará la corrida de trenes ni el acceso a la infraestructura ferroviaria, la que quedará supeditada a la autorizaci"
+    },
+    {
+     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351705/20261211",
+     "puntos": 4,
+     "etiquetas": [
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “A” 8514/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351708/20261211",
+     "puntos": 4,
+     "etiquetas": [
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "27/11/2026 A LAS ENTIDADES FINANCIERAS: Ref.: Circular CONAU 1-1750: Fondo de Asistencia Laboral. Adecuaciones al Plan de Cuentas. Nos dirigimos a Uds. a efectos de comunicar las adecuaciones efectuadas en el plan de cuentas mínimo para entidades financieras, en el marco de lo dispuesto por la Comunicación A 8490. En este sentido, se incorporaron las siguientes partidas: • 171148 – Fondo de Asistencia Laboral (FAL) – Fondos Comunes de Inversión • 171149 – Fondo de Asistencia Laboral (FAL) – Fideicomisos Financieros • 331149 – Fondo de Asistencia Laboral (FAL) a pagar • 570037 – Ganancia por medición a valor razonable del FAL • 580053 – Pérdida por medición a valor razonable del FAL Adicional"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351716/20261211",
+     "puntos": 4,
+     "etiquetas": [
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "EDICTO El Banco Central de la República Argentina notifica en el Sumario Financiero 1640, EX-2024-00214019- - GDEBCRA-GSENF#BCRA, que, mediante Resolución RESOL-2026-386-E-GDEBCRASEFYC#BCRA del 01/12/26, el Superintendente de Entidades Financieras y Cambiarias resolvió imponer a Fast Cambio SA -ex agencia de cambio- (CUIT 30-71627429-9) multa de $5.442.043.003 (pesos cinco mil cuatrocientos cuarenta y dos millones cuarenta y tres mil tres) y a cada uno de los Sres. Adrián Esteban Dolezel (DNI 26.061.928) y Kevin Fernando Ribeiro (DNI 38.327.464) multa de $1.632.612.901 (pesos mil seiscientos treinta y dos millones seiscientos doce mil novecientos uno) e inhabilitación de 6 (seis) años para d"
+    },
+    {
      "nombre": "COMISIÓN NACIONAL DE ENERGÍA ATÓMICA · Resolución 288/2026 · RESOL-2026-288-APN-CNEA#MEC",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351671/20261211",
      "puntos": 3,
@@ -294,6 +329,38 @@
      ],
      "movimientos": [],
      "extracto": "ARTÍCULO 1º.- Suprímense las unidades de nivel departamental de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN que se detallan en la Planilla Anexa al presente artículo (IF-2026-116340020-APN-SSL#SGP), que forma parte integrante de la presente resolución. ARTÍCULO 2º.- Derógase la Resolución del Coordinador General de la UNIDAD PRESIDENTE de la PRESIDENCIA DE LA NACIÓN Nº 54 del 24 de junio de 1996. ARTÍCULO 3º.- La presente medida entrará en vigencia el día de su dictado. ARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Karina Elizabeth Milei NOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BOR"
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351710/20261211",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto CANCELAR la inscripción en el Registro Nacional de Cooperativas a las siguientes entidades mediante los siguientes actos administrativos: RESFC-2026-2514-APN-DI#INAES de la matrícula N.º 5430, correspondiente a la RUTA COOP ARGENTINA DE SEGUROS LIMITADA, CUIT 33-50001831-9, con domicilio legal denunciado en la calle Moreno 635 de la Ciudad Autónoma de Buenos Aires. RESFC-2026-2510-APN-DI#INAES de la matrícula nº 20.864, correspondiente a la entidad denominada COOPERATIVA POPULAR DE CRÉDITO NUEVA ESPERANZA LIMITADA, CUIT 33-70115677-9, con domicilio legal en la c"
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351717/20261211",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto mediante RESFC-2026-2557-APN-DI#INAES aplicar la sanción contemplada por el artículo 101 inciso 3º de la ley Nº 20.337, modificada por la ley Nº 22.816, consistente en RETIRO DE LA AUTORIZACIÓN PARA FUNCIONAR a las siguientes entidades: COOPERATIVA DE TRABAJO LA MATANZA 1 LIMITADA, matrícula Nº 41753; COOPERATIVA DE TRABAJO LA MATANZA AVANZA 4 LIMITADA, matrícula Nº 42017; COOPERATIVA DE TRABAJO LA MATANZA 10 LIMITADA, matrícula N.º 41995; COOPERATIVA DE TRABAJO LA MATANZA 11 LIMITADA, matrícula Nº 41997; COOPERATIVA DE TRABAJO LA MATANZA 12 LIMITADA, matrícula "
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO DIRECCIÓN REGIONAL SAN JUAN · Disposición 46/2026 · DI-2026-46-E-ARCA-DIRSJU#SDGOPII",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351701/20261211",
+     "puntos": 1,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnese a los agentes Ricardo Daniel AVILA CUIL N.° 20-28896236-8 Legajo N.º 046316/14 y Lucas David CASTRO PASSERI, CUIL N.° 20-31903236-4 Legajo N.º 046779/61, en el carácter de oficial de justicia “Ad Hoc” en jurisdicción de Agencia La Rioja de la DIRECCIÓN REGIONAL SAN JUAN."
+     ],
+     "extracto": "ARTÍCULO 1°.- Desígnese a los agentes Ricardo Daniel AVILA CUIL N.° 20-28896236-8 Legajo N.º 046316/14 y Lucas David CASTRO PASSERI, CUIL N.° 20-31903236-4 Legajo N.º 046779/61, en el carácter de oficial de justicia “Ad Hoc” en jurisdicción de Agencia La Rioja de la DIRECCIÓN REGIONAL SAN JUAN. ARTÍCULO 2°.- Dése de baja como oficial de justicia “Ad Hoc” a las agentes Carolina Gabriela CRAVIOTTO CUIL N.° 27-31464317-3 Legajo N.° 046605/22 y María Sol TORRES CARRIZO CUIL N.° 27-37739810-1 Legajo N.° 046577/18 en jurisdicción de Agencia La Rioja de la DIRECCIÓN REGIONAL SAN JUAN a la cual fueron asignados. ARTÍCULO 3°.-Los agentes designados cumplirán sus funciones de acuerdo a las reales nece"
     },
     {
      "nombre": "INSTITUTO NACIONAL DE LA YERBA MATE · Resolución 144/2026",
@@ -384,12 +451,124 @@
      "extracto": "RESOL-2026-1082-APN-ENACOM#JGM FECHA 4/12/2026 EX-2026-79221741-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a la firma ARTIFICIAL INTELLIGENCE RANDOM ACCESS LABORATORY S.A.S en el Registro de Servicios TIC, el servicio de Reventa de Servicio de Telecomunicaciones. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3. - Notifíquese, comuníquese a las áreas pertinentes, publ"
     },
     {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1085/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351696/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1085-APN-ENACOM#JGM FECHA 4/12/2026 EX-2026-88753176-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a la firma CHIPPED CONNECT S.R.L. en el Registro de Servicios TIC, el servicio de Valor Agregado - Acceso Internet. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NA"
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1097/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351697/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1097-APN-ENACOM#JGM FECHA 04/12/2026 EX-2021-110260323-APN-REYS#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- CANCELAR la Licencia para Servicios TIC, otorgada a el señor Luis Gabriel Alejandro VIDELA VARGAS, mediante Resolución N° 2112, de fecha 23 de mayo de 2019, dictada por este ENTE NACIONAL DE COMUNICACIONES. 2.- Establecer que la medida adoptada en el Artículo 1° tendrá vigencia a partir del 13 de noviembre de 2021. 3. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones. NOTA: La versión complet"
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1118/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351698/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1118-APN-ENACOM#JGM FECHA 04/12/2026 EX-2026-84444256-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.-OTORGAR al señor Marcos Guillermo MORALES LOPEZ Licencia para la prestación de Servicios deTIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- INSCRIBIR al señor Marcos Guillermo MORALES LOPEZ en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado"
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1125/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351699/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1125-APN-ENACOM#JGM FECHA 09/12/2026 EX-2017-32140297-APN-SDYME#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Rescindir el Convenio suscrito el 19 de julio de 2018 con FORTÍN MULITAS CANAL CIRCUITO CERRADO 3 TV S.A., registrado bajo IF-2018-34573037-APN-SUST#ENACOM, de conformidad con lo dispuesto en su CLAUSULA NOVENA. 2.- Aprobar el modelo de CONVENIO DE RESCISIÓN POR MUTUO ACUERDO (IF-2026-117201123-APN-DNLAYR#ENACOM), que deberá ser suscripto por las partes, dentro de los DIEZ (10) días de notificada la presente. 3.- Desafectar la suma PESOS DOS MILLONES CIENTO TREINTA CINCO MIL SESENTA Y NUEVE ($ 2.135.069), del Fondo del Servicio Universal previs"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351706/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se notifica a los abajo mencionados que en los sumarios contenciosos que se detallan, se ha resuelto CONDENAR a los sumariados en los términos de los Artículos 1018, 1023 y 1112 inc. a) de la Ley 22415 al pago de una multa y tributos por haberse configurado la infracción prevista y penada en el artículo del Código Aduanero que se detalla, INTIMÁNDOSE a su cancelación dentro del plazo de quince días de quedar firme la Resolución. Se hace saber que contra este decisorio los imputados podrán interponer los recursos previstos en el art. 1132 del Código Aduanero, ante el Tribunal Fiscal de la Nación o Demanda Contenciosa ante el Juez Federal competente, de forma excluyente, dentro del plazo previ"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351707/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Por ignorarse los domicilios se notifica a las personas que más abajo se mencionan, que en las actuaciones tramitadas por ante esta dependencia en las que se encuentran involucradas como imputados, han recaído Fallos de condena al pago de las multas referidas por infracción al art. 977 del Código Aduanero, intimándose al pago de la multa impuesta dentro del plazo de quince (15) días bajo apercibimiento del procedimiento de ejecución establecido por el art. 1122 y sgtes del citado texto legal, registrándose el antecedente infraccional correspondiente. Asimismo se les hace saber que contra el referido Fallo podrán interponer Demanda Contenciosa y/o Recurso de Apelación ante la Justicia Federal"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351709/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El Banco Central de la República Argentina, comunica al señor Emanuel Alejandro RASPANTI SANCHEZ (DNI N.º 33.776.066) que en el plazo de diez (10) días hábiles bancarios deberá comparecer en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar), a estar a derecho en el Expediente Electrónico N° EX-2022-00197489-- GDEBCRA-GFC#BCRA, Sumario N° 8730, caratulado “FIXON GROUP SA y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95) y presentar el descargo que hace a su derech"
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351711/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Prohibir a LIBRA COMPAÑÍA ARGENTINA DE SEGUROS S.A. (CUIT 30-71233282-0) celebrar nuevos contratos de seguro, en los términos del inciso b) del artículo 86 de la Ley N° 20.091. Requerir a LIBRA COMPAÑÍA ARGENTINA DE SEGUROS S.A. (CUIT 30-71233282-0) que, dentro del plazo de QUINCE (15) días corridos dé explicaciones y adopte las medidas para mantener la integridad económica - financiera, a cuyo efecto deberá presentar un Plan de Recomposición de la capacidad económica - financiera, conforme el procedimiento previsto por el punto 35.12.1. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014). Fdo. Guillermo PLATE – Superintendente d"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351712/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO El Banco Central de la República Argentina, cita y emplaza por el término de 10 (diez) días hábiles bancarios al representante legal de la firma Plataforma Aloc S.A. (CUIT 30-71592982-8), para que comparezca en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Ciudad Autónoma de Buenos Aires, a estar a derecho en el Expediente Electrónico 185978/23 (EX-2023-00185978- GDEBCRA-GFC#BCRA), Sumario 8703, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley de Régimen Penal Cambiario N° 19.359 (TO por Decreto 480/95), bajo apercibimiento de declarar su rebeldía. Publíquese por 5 (cinco) dí"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351713/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO El Banco Central de la República Argentina, cita y emplaza por el término de 10 (diez) días hábiles bancarios a la ex agencia de cambio Andie SRL (CUIT 30-71625479-4) y al señor Alejandro Domingo González (DNI 30.615.990), para que comparezcan en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Ciudad Autónoma de Buenos Aires, a estar a derecho en el Expediente EX-2024-00020533--GDEBCRA-GSENF#BCRA, Sumario N° 8519, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95), bajo apercibimiento de declarar su rebeldía. Publ"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351714/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO El Banco Central de la República Argentina, intima por el término de 5 (cinco) días hábiles bancarios al señor Laerton Aurelio Bronstrup Kohl (Documento Nacional de Identidad N° 94.868.419) en el marco del Expediente N° EX-2023-00150284- -GDEBCRA-GFC#BCRA, Sumario N° 8398, a fin de que designe abogado defensor o, en su defecto, manifieste si habrá de ejercer su derecho de defensa en los términos del artículo 104 del CPPN, constituya domicilio electrónico en los términos de la Comunicación “A” 5818, conforme al procedimiento descripto en el Anexo de la Comunicación “B” 11158, y presente su descargo, bajo apercibimiento de mantener la rebeldía declarada. Publíquese por 5 (cinco) días en"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351715/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El Banco Central de la República Argentina, comunica a la señora Stella Maris Lebrand (DNI 22.097.674) que el Subgerente General de Cumplimiento y Control mediante RESOL-2026-66-E-GDEBCRA-SGCYC#BCRA de fecha 1/12/26 resolvió declarar la prescripción de la acción penal cambiaria respecto de Stella Maris Lebrand (DNI 22.097.674) en el Expediente N° 100.372/04, Sumario Cambiario N° 3667, caratulado “BANCO DE SANTA CRUZ S.A. y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (TO por Decreto 480/95) por ante la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal"
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351718/20261211",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto CANCELAR mediante RESFC-2026-2559-APN-DI#INAES las matrículas de las Cooperativas inscriptas en el Registro Nacional que figuran bajo el IF-2026-65658170-APN-DILEIJ#INAES. Contra la medida dispuesta, son oponibles los siguientes recursos en los plazos que se les detallan, de acuerdo con lo establecido por el Decreto N.º 1759/72, (T.O. 2017, modificado por Decreto N.º 695/24): Revisión, treinta (30) días hábiles administrativos (artículo 100); Reconsideración, veinte (20) días hábiles administrativos (artículo 84); Aclaratoria, cinco (5) días hábiles administrati"
+    },
+    {
      "nombre": "INSTITUTO NACIONAL DE CINE Y ARTES AUDIOVISUALES · Resolución 558/2026 · RESOL-2026-558-APN-INCAA#SC",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351672/20261211",
      "puntos": -4,
      "etiquetas": [],
      "movimientos": [],
      "extracto": "ARTÍCULO 1º.- Autorizar la implementación del concurso “CORTOMETRAJE DE ANIMACIÓN 2026”. ARTÍCULO 2º.- Aprobar el presupuesto en concepto de premios identificado como IF-2026-115672308-APN-SGP#INCAA. ARTICULO 3º.- Llamar a REALIZADORES INTEGRALES a presentar proyectos de cortometrajes de animación sobre ideas originales y de temática libre, entendiéndose el mismo por técnicas 2D, CGI (3D), Stop Motion, Rotoscopia, Técnicas experimentales, Motion Graphic, Técnicas Mixtas o Animación generada con herramientas digitales avanzadas y aprobar las BASES Y CONDICIONES del concurso “CORTOMETRAJE DE ANIMACIÓN 2026” que obran como Anexo I identificado como IF-2026-115829371-APN-SGP#INCAA que a todos lo"
+    },
+    {
+     "nombre": "UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS DE LA SALUD",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351704/20261211",
+     "puntos": -4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "La Facultad de Ciencias de la Salud de la Universidad Nacional de La Pampa convoca a Concursos de Cargos Regulares de Profesores/as, aprobados por Resoluciones: Res. 413/26 CS - Res. 414/26 CS - Res. 415/26 CS - Res. 416/26 CS - Res. 417/26 CS - Re s. 418/26 CS - Res. 419/26 CS - Res. 420/26 CS. Cantidad Cargo y Dedicación Asignatura/s Carrera Uno (1) Profesor/a Adjunto/a Simple Enfermería Básica Licenciatura en Enfermería Universitaria / Enfermería Universitaria Uno (1) Profesor/a Adjunto/a Simple Enfermería Comunitaria I / Enfermería Comunitaria* Licenciatura en Enfermería Universitaria / Enfermería Universitaria Uno (1) Profesor/a Adjunto/a Simple Cuerpo Humano I - Estructura Macro y Micr"
     }
    ]
   }
