@@ -22,7 +22,7 @@ REGLAS = [  # (puntos, etiqueta, expresión)
     (6, "Empresas del Estado", r"\bENARSA\b|Energía Argentina|\bAySA\b|Agua y Saneamientos Argentinos|Aerolíneas Argentinas|Correo Oficial|"
                                r"Yacimientos Carboníferos|Trenes Argentinos|Ferrocarriles Argentinos|\bSOFSA\b|\bADIF\b|Nucleoeléctrica|"
                                r"Banco de la Nación Argentina|\bARSAT\b|Fabricaciones Militares|\bFADEA\b|TANDANOR|Intercargo|"
-                               r"Contenidos Artísticos|Radio y Televisión Argentina|Sociedad del Estado|\bS\.A\.U\."),
+                               r"Contenidos Artísticos|Radio y Televisión Argentina|Sociedad del Estado"),
     (6, "Concesiones viales", r"concesi(ón|ones) vial|corredor(es)? vial|red federal de concesiones|\bpeaje|Vialidad Nacional"),
     (3, "Desregulación", r"MINISTERIO DE DESREGULACIÓN|desregula"),
     (6, "DNU", r"\bDNU-|necesidad y urgencia"),
@@ -105,12 +105,12 @@ def detalle(html):
 
 def analizar(partes, texto):
     cabeza = " · ".join(partes)
-    resuelve = re.split(r"\b(?:DECRETA|RESUELVE|DISPONE|DECIDE)\s*:", texto, maxsplit=1)
+    resuelve = re.split(r"\b(?:DECRETA|RESUELVEN?|DISPONEN?|DECIDEN?)\s*:", texto, maxsplit=1)
     dispositivo = resuelve[-1]  # lo que la norma manda, sin los considerandos
     base = cabeza + " " + dispositivo[:6000]
     etiquetas, puntos = [], 0
     for p, nombre, rx in REGLAS:
-        if re.search(rx, base, re.I):
+        if re.search(rx, cabeza if nombre in ("DNU", "Desregulación") else base, re.I):
             etiquetas.append(nombre); puntos += p
     movimientos = []
     for m in re.finditer(r"\b(?:Desígn[ae]n?se|Dase por designad[oa]|Dáse por designad[oa]|Nómbr[ae]n?se|Acéptase[^.]{0,80}?renuncia|Dase por finalizad[oa]|Dáse por finalizad[oa])\b", dispositivo, re.I):
