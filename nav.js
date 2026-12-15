@@ -9,7 +9,7 @@
     ['mesa-redaccion-operativa.html', 'Mesa', '🗂️', 'mesa-redaccion-operativa.html'],
     ['redactor.html', 'Redactor', '✍️', 'redactor.html']
   ];
-  var otras = [['montaje.html', '🎬 Montaje de video'], ['pj.html', 'Partido Justicialista'], ['mundo.html', 'Mundo'], ['boletin.html', 'Boletín Oficial'], ['datos.html', 'Datos abiertos'], ['agentes.html', 'Agentes'], ['index.html#mapa', 'Mapa'], ['vigia.html', 'Vigía de copias'], ['centro-mando.html', 'Tablero general'], ['https://www.diariofederal.com.ar/admin/', 'Administrador del diario ↗']];
+  var otras = [['montaje.html', '🎬 Montaje de video'], ['pj.html', 'Partido Justicialista'], ['mundo.html', 'Mundo'], ['boletin.html', 'Boletín Oficial'], ['datos.html', 'Datos abiertos'], ['tablero-indec.html', 'Tablero INDEC'], ['agentes.html', 'Agentes'], ['index.html#mapa', 'Mapa'], ['vigia.html', 'Vigía de copias'], ['centro-mando.html', 'Tablero general'], ['https://www.diariofederal.com.ar/admin/', 'Administrador del diario ↗']];
 
   // 1) "Línea" en el menú de arriba de todas las pantallas
   document.querySelectorAll('nav[aria-label="Pantallas de la Central"]').forEach(function (nav) {
@@ -30,6 +30,14 @@
   document.querySelectorAll('nav[aria-label="Pantallas de la Central"]').forEach(function (nav) {
     if (nav.querySelector('a[href="boletin.html"]')) return;
     var a = document.createElement('a'); a.href = 'boletin.html'; a.textContent = 'Boletín'; nav.appendChild(a);
+  });
+
+  // "INDEC" en el menú de arriba de todas las pantallas
+  document.querySelectorAll('nav[aria-label="Pantallas de la Central"]').forEach(function (nav) {
+    if (nav.querySelector('a[href="tablero-indec.html"]')) return;
+    var d = nav.querySelector('a[href="datos.html"]');
+    var a = document.createElement('a'); a.href = 'tablero-indec.html'; a.textContent = 'INDEC';
+    if (d && d.nextSibling) nav.insertBefore(a, d.nextSibling); else nav.appendChild(a);
   });
 
   var css = document.createElement('style');

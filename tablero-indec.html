@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero INDEC · Central de noticias</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+  :root { --tinta:#151515; --gris:#6b6b6b; --linea:#e4e4e4; --fondo:#F6F4EF; --sube:#a11d2b; --baja:#1b6b2a; --neutro:#4b5563; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font-family:Manrope, system-ui, sans-serif; }
+  header { padding:18px 20px; border-bottom:1px solid #DEDAD2; background:#FBFAF7; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  header .marca-nav a { font-size:12px; }
+  main { max-width:1100px; margin:0 auto; padding:20px; }
+  h1 { font-family:Newsreader, serif; font-size:30px; margin:0 0 4px; }
+  .meta { color:var(--gris); font-size:13px; margin-bottom:18px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--gris); margin:26px 0 10px; }
+  .grilla { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
+  .tarjeta { background:#fff; border:1px solid var(--linea); border-radius:10px; padding:14px 16px; }
+  .tarjeta h3 { font-family:Newsreader, serif; font-size:18px; margin:0 0 2px; }
+  .periodo { font-size:12px; color:var(--gris); }
+  .valor { font-family:Newsreader, serif; font-size:34px; font-weight:700; margin:8px 0 2px; }
+  .unidad { font-size:12px; color:var(--gris); }
+  .fila { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; }
+  .var { font-size:12px; font-weight:700; padding:3px 8px; border-radius:20px; background:#f1efea; color:var(--neutro); }
+  .var.sube { background:#fdecee; color:var(--sube); } .var.baja { background:#e3f4e6; color:var(--baja); }
+  svg.spark { width:100%; height:54px; display:block; margin-top:6px; }
+  .fuente { font-size:11px; color:var(--gris); margin-top:8px; }
+  .acciones { display:flex; gap:8px; margin-top:10px; }
+  .btn { border:1px solid #989FA7; background:#EDECE9; padding:6px 10px; border-radius:4px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; }
+  .caida { background:#fff; border:1px dashed #d8b4b4; border-radius:10px; padding:10px 14px; font-size:13px; color:#8a2a2a; margin-bottom:8px; }
+  .aviso { background:#fff; border:1px solid var(--linea); border-radius:10px; padding:12px 14px; font-size:13px; color:var(--gris); margin-top:22px; }
+  .toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#171A1C; color:#F1F0EE; padding:10px 16px; border-radius:4px; display:none; z-index:10; font-weight:700; font-size:12px; }
+</style>
+<link rel="stylesheet" href="marca.css">
+<script>if(window.top!==window.self){document.documentElement.classList.add("embebido");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(/^index\.html/.test(h)){a.target="_top"}else if(/^https?:/.test(h)){a.target="_blank"}var m=h.match(/^([a-z0-9-]+\.html)(\?.*)?$/);if(m&&m[1]!=="index.html"){e.preventDefault();window.top.location.hash="#p/"+h}},true)}</script>
+</head>
+<body>
+<header><a class="marca-logo" href="index.html#central"><span class="marca-cuad" aria-hidden="true"></span>EL DIARIO<span class="marca-sep" aria-hidden="true"></span><span class="marca-nombre">Tablero INDEC</span></a><nav class="marca-nav" aria-label="Pantallas de la Central"><a href="index.html#edicion">Hoy</a><a href="mesa-redaccion-operativa.html">Mesa</a><a href="redactor.html">Redactor IA</a><a href="pj.html">PJ</a><a href="mundo.html">Mundo</a><a href="index.html#mapa">Mapa</a><a href="datos.html">Datos</a><a href="tablero-indec.html" aria-current="page">INDEC</a><a href="vigia.html">Vigía</a><a href="centro-mando.html">Tablero</a></nav></header>
+<main>
+  <h1>Tablero INDEC</h1>
+  <div class="meta" id="meta">Cargando…</div>
+  <div id="caidas"></div>
+  <div id="cuerpo"></div>
+  <div class="aviso">Cada cifra lleva su período y su fuente. Los datos vienen de series oficiales del INDEC publicadas en datos.gob.ar. Antes de publicar, chequeá el dato contra el informe técnico del INDEC: puede haber diferencias por redondeo o por revisiones.</div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const n=(v,d=1)=>Number(v).toLocaleString('es-AR',{maximumFractionDigits:d,minimumFractionDigits:d});
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const periodo=(f,tipoTrim)=>{const[a,m]=f.split('-').map(Number);return tipoTrim?`${Math.ceil(m/3)}.º trimestre de ${a}`:`${MES[m-1]} de ${a}`};
+const esTrim=s=>/_T_/.test(s.id);
+const TEMAS=['Precios','Actividad','Comercio exterior','Empleo'];
+const clase=(v,subeMal)=>v===0?'':((v>0)===subeMal?'sube':'baja');
+let DATOS={};
+
+function spark(serie){
+  const v=serie.map(x=>x[1]),min=Math.min(...v),max=Math.max(...v),w=300,h=54,p=4;
+  const pts=v.map((y,i)=>[p+i*(w-2*p)/(v.length-1),h-p-(max===min?0.5:(y-min)/(max-min))*(h-2*p)]);
+  const d=pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+  const u=pts.at(-1);
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Evolución de los últimos ${v.length} períodos"><path d="${d}" fill="none" stroke="#151515" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="${u[0]}" cy="${u[1]}" r="3" fill="#a11d2b"/></svg>`;
+}
+
+function tarjeta(k,s){
+  const trim=esTrim(s),u=s.ultimo;
+  let valor,chips='';
+  if(s.tipo==='tasa'){
+    valor=n(u.valor)+'%';
+    const p=s.variacion_puntos;chips=`<span class="var ${clase(p,true)}">${p>0?'+':''}${n(p)} puntos vs. período anterior</span>`;
+  }else{
+    valor=s.tipo==='monto'?'US$ '+n(u.valor,0)+' M':n(u.valor,1);
+    const a=s.var_periodo_pct,i=s.var_interanual_pct;
+    const sub=k==='impo'?false:true; // para precios, que suba es "malo"; para el resto, informativo
+    const malo=k==='ipc';
+    chips=`<span class="var ${clase(a,malo)}">${a>0?'+':''}${n(a,2)}% vs. ${trim?'trimestre anterior':'mes anterior'}</span>`+
+      (i!=null?`<span class="var ${clase(i,malo)}">${i>0?'+':''}${n(i,1)}% interanual</span>`:'');
+  }
+  return `<div class="tarjeta"><h3>${esc(s.nombre)}</h3><div class="periodo">Último dato: ${esc(periodo(u.fecha,trim))}</div>
+  <div class="valor">${valor}</div><div class="unidad">${esc(s.unidad)}</div><div class="fila">${chips}</div>${spark(s.serie)}
+  <div class="fuente">Fuente: ${esc(s.fuente)}. Serie de ${s.serie.length} períodos hasta ${esc(periodo(s.serie.at(-1)[0],trim))}.</div>
+  <div class="acciones"><button class="btn" data-copiar="${k}">Copiar dato para nota</button><button class="btn" data-csv="${k}">Bajar CSV</button></div></div>`;
+}
+
+function frase(k){
+  const s=DATOS[k],u=s.ultimo,trim=esTrim(s),per=periodo(u.fecha,trim);
+  if(s.tipo==='tasa')return `${s.nombre}: ${n(u.valor)}% en el ${per}, ${s.variacion_puntos>=0?'+':''}${n(s.variacion_puntos)} puntos respecto del período anterior (${s.fuente}).`;
+  const i=s.var_interanual_pct!=null?`, ${s.var_interanual_pct>=0?'+':''}${n(s.var_interanual_pct,1)}% interanual`:'';
+  const val=s.tipo==='monto'?`US$ ${n(u.valor,0)} millones`:n(u.valor,1)+' ('+s.unidad+')';
+  return `${s.nombre}: ${val} en ${per}, ${s.var_periodo_pct>=0?'+':''}${n(s.var_periodo_pct,2)}% frente al período anterior${i} (${s.fuente}).`;
+}
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2200)}
+
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-copiar]'),d=e.target.closest('[data-csv]');
+  if(c){navigator.clipboard.writeText(frase(c.dataset.copiar)).then(()=>toast('Dato copiado'),()=>toast('No se pudo copiar'))}
+  if(d){const s=DATOS[d.dataset.csv],csv='fecha,valor\n'+s.serie.map(x=>x.join(',')).join('\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='indec-'+d.dataset.csv+'.csv';a.click()}
+});
+
+fetch('datos/indec-tablero.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{
+  const meta=document.getElementById('meta');
+  if(!d){meta.textContent='Todavía no hay datos. El robot los trae una vez por día.';return}
+  const ent=Object.entries(d.series),ok=ent.filter(x=>x[1].ok);
+  meta.textContent='Actualizado: '+new Date(d.generado).toLocaleString('es-AR',{dateStyle:'medium',timeStyle:'short'})+' · '+ok.length+' de '+ent.length+' series respondieron. Se actualiza todos los días.';
+  ok.forEach(([k,s])=>DATOS[k]=s);
+  document.getElementById('caidas').innerHTML=ent.filter(x=>!x[1].ok).map(([k,s])=>`<div class="caida"><b>${esc(s.nombre)}</b>: no respondió (${esc(s.error)}).</div>`).join('');
+  document.getElementById('cuerpo').innerHTML=TEMAS.map(t=>{
+    const items=ok.filter(([k,s])=>s.tema===t);
+    return items.length?`<h2>${esc(t)}</h2><div class="grilla">${items.map(([k,s])=>tarjeta(k,s)).join('')}</div>`:'';
+  }).join('');
+}).catch(()=>document.getElementById('meta').textContent='No se pudieron leer los datos.');
+</script>
+<script src="nav.js" defer></script>
+</body>
+</html>

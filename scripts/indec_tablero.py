@@ -46,7 +46,8 @@ def traer(url, tiempo=40):
 
 def una_serie(s):
     d = traer(BASE + urllib.parse.urlencode({"ids": s["id"], "last": 40, "format": "json"}))
-    filas = [(f[0], f[1]) for f in d["data"] if f[1] is not None]
+    esc = 100 if s["tipo"] == "tasa" else 1  # las tasas llegan como fracción (0,079 = 7,9%)
+    filas = [(f[0], round(f[1] * esc, 4)) for f in d["data"] if f[1] is not None]
     if len(filas) < 3:
         raise ValueError("la serie llegó vacía o muy corta")
     fecha, valor = filas[-1]
