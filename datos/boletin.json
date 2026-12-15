@@ -2,7 +2,7 @@
  "ediciones": [
   {
    "fecha": "2026-12-15",
-   "revisado": "2026-12-15T05:58-03:00",
+   "revisado": "2026-12-15T07:58-03:00",
    "total": 81,
    "leidas": 81,
    "fallidas": [],
@@ -130,6 +130,22 @@
      }
     },
     {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7873/2026 · DI-2026-7873-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351834/20261215",
+     "puntos": 4,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prohíbese el uso, comercialización, publicación y distribución, en todo el territorio nacional y en plataformas de venta electrónica, de todos los productos identificados, ofertados y/o publicitados como péptidos, retatrutida y/o tirzepatida, y/o fórmulas similares, que carezcan de autorización sanitaria y/o de elaborador o importador habilitado. ARTÍCULO 2°. Hágase saber que el presente acto agota la vía administrativa y que contra tal disposición podrá interponer, a su opción, recurso de reconsideración o de alzada o acción judicial de conformidad a lo establecido por los artículos 84, 94 y cdtes. Del Reglamento de Procedimientos Administrativos Decreto N° 1759/72 (T.O. 2017)",
+     "ia": {
+      "resumen": "El ANMAT prohíbe el uso, comercialización, publicación y distribución en todo el país y en plataformas electrónicas de péptidos, retatrutida y tirzepatida que no cuenten con autorización sanitaria ni con un elaborador o importador habilitado. La disposición agota la vía administrativa y permite interponer recursos de reconsideración, alzada o acción judicial.",
+      "por_que_importa": "Impide la circulación de productos farmacéuticos no autorizados, protegiendo la salud de los consumidores.",
+      "titulo": "Se prohíbe la comercialización y uso de péptidos sin autorización sanitaria",
+      "noticia": "media"
+     }
+    },
+    {
      "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1089/2026 · DI-2026-1089-APN-DNRYRT#MCH",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351857/20261215",
      "puntos": 4,
@@ -146,19 +162,17 @@
      }
     },
     {
-     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7873/2026 · DI-2026-7873-APN-ANMAT#MS",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351834/20261215",
+     "nombre": "MINISTERIO DE SEGURIDAD NACIONAL Y MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO · Resolución Conjunta 7/2026 · RESFC-2026-7-APN-MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351829/20261215",
      "puntos": 4,
-     "etiquetas": [
-      "Trabajo y social"
-     ],
+     "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prohíbese el uso, comercialización, publicación y distribución, en todo el territorio nacional y en plataformas de venta electrónica, de todos los productos identificados, ofertados y/o publicitados como péptidos, retatrutida y/o tirzepatida, y/o fórmulas similares, que carezcan de autorización sanitaria y/o de elaborador o importador habilitado. ARTÍCULO 2°. Hágase saber que el presente acto agota la vía administrativa y que contra tal disposición podrá interponer, a su opción, recurso de reconsideración o de alzada o acción judicial de conformidad a lo establecido por los artículos 84, 94 y cdtes. Del Reglamento de Procedimientos Administrativos Decreto N° 1759/72 (T.O. 2017)",
+     "extracto": "ARTÍCULO 1°.- Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) del Decreto N° 918/12 y sus modificatorios para la inscripción en el REGISTRO PÚBLICO DE PERSONAS Y ENTIDADES VINCULADAS A ACTOS DE TERRORISMO Y SU FINANCIAMIENTO (RePET), por los motivos expuestos en los considerandos de la presente medida, de las siguientes organizaciones criminales: a. “PRIMEIRO COMANDO DA CAPITAL” -también identificada como PCC, PRIMER COMANDO DE LA CAPITAL o FIRST CAPITAL COMMAND-. b. “COMANDO VERMELHO” -también identificada como CV, COMANDO ROJO o RED COMMAND-. ARTÍCULO 2°.- Dese intervención al MINISTERIO DE JUSTICIA a los fines de su inscripción en el REGISTRO PÚBLICO DE PERSONAS ",
      "ia": {
-      "resumen": "El ANMAT prohíbe el uso, comercialización, publicación y distribución en todo el país y en plataformas electrónicas de péptidos, retatrutida y tirzepatida que no cuenten con autorización sanitaria ni con un elaborador o importador habilitado. La disposición agota la vía administrativa y permite interponer recursos de reconsideración, alzada o acción judicial.",
-      "por_que_importa": "Impide la circulación de productos farmacéuticos no autorizados, protegiendo la salud de los consumidores.",
-      "titulo": "Se prohíbe la comercialización y uso de péptidos sin autorización sanitaria",
-      "noticia": "media"
+      "resumen": "El artículo 1 declara que se cumplen los requisitos para inscribir al Primeiro Comando da Capital y al Comando Vermelho en el Registro Público de Personas y Entidades Vinculadas a Actos de Terrorismo y su Financiamiento. Se ordena iniciar el trámite de inscripción de ambas organizaciones.",
+      "por_que_importa": "Permite que el Estado pueda monitorear y perseguir a grupos vinculados al terrorismo y su financiación.",
+      "titulo": "Se declara cumplidos los requisitos para inscribir a PCC y Comando Vermelho en el registro de terrorismo",
+      "noticia": "alta"
      }
     },
     {
@@ -342,6 +356,24 @@
      }
     },
     {
+     "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2176/2026 · RESOL-2026-2176-APN-MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351813/20261215",
+     "puntos": 2,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase en calidad de Evaluador Titular para el presente procedimiento a María Pilar Trejo (D.N.I. N° 33.315.276), y como Evaluador Suplente a Alberto Armando Mautino (D.N.I. N° 32.346.430); y con el rol de Coordinador de la subasta a Diego Martín Chaher (D.N.I. N° 22.527.651), en su carácter de titular de la Unidad"
+     ],
+     "extracto": "ARTÍCULO 1°.- Autorízase el llamado a Subasta Pública N° 504/2-0016-SPU26 para la venta por remate público nacional e internacional con base del Lote de material rodante correspondiente a la Línea General Belgrano de Belgrano Cargas y Logística S.A. . ARTÍCULO 2°.- Hágase saber que la Subasta Pública N° 504/2-0016-SPU26 será llevada a cabo a través del Sistema de Gestión Electrónica para las subastas públicas, denominado “SUBAST.AR” (https://comprar.gob.ar/), implementado por el decreto 29 del 10 de enero de 2018, y de conformidad con lo dispuesto por el decreto 416 del 17 de junio de 2025. ARTÍCULO 3°.- Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315635-APN",
+     "ia": {
+      "resumen": "El Ministerio de Economía autoriza la convocatoria a la Subasta Pública N° 504/2-0016‑SPU26 para vender el material rodante de la Línea General Belgrano de Belgrano Cargas y Logística S.A. La subasta se realizará a través del sistema electrónico SUBAST.AR y se aprueban el pliego de bases y sus anexos.",
+      "por_que_importa": "La enajenación de activos ferroviarios puede afectar la operatividad del transporte y la recaudación del Estado.",
+      "titulo": "Autoriza la convocatoria a Subasta Pública N° 504/2‑0016‑SPU26 del material rodante de Belgrano Cargas",
+      "noticia": "media"
+     }
+    },
+    {
      "nombre": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN · Resolución 75/2026 · RESOL-2026-75-APN-ANPYN#MEC",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351802/20261215",
      "puntos": 1,
@@ -360,18 +392,6 @@
      }
     },
     {
-     "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2176/2026 · RESOL-2026-2176-APN-MEC",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351813/20261215",
-     "puntos": 1,
-     "etiquetas": [
-      "Designaciones y renuncias"
-     ],
-     "movimientos": [
-      "Desígnase en calidad de Evaluador Titular para el presente procedimiento a María Pilar Trejo (D.N.I. N° 33.315.276), y como Evaluador Suplente a Alberto Armando Mautino (D.N.I. N° 32.346.430); y con el rol de Coordinador de la subasta a Diego Martín Chaher (D.N.I. N° 22.527.651), en su carácter de titular de la Unidad"
-     ],
-     "extracto": "ARTÍCULO 1°.- Autorízase el llamado a Subasta Pública N° 504/2-0016-SPU26 para la venta por remate público nacional e internacional con base del Lote de material rodante correspondiente a la Línea General Belgrano de Belgrano Cargas y Logística S.A. . ARTÍCULO 2°.- Hágase saber que la Subasta Pública N° 504/2-0016-SPU26 será llevada a cabo a través del Sistema de Gestión Electrónica para las subastas públicas, denominado “SUBAST.AR” (https://comprar.gob.ar/), implementado por el decreto 29 del 10 de enero de 2018, y de conformidad con lo dispuesto por el decreto 416 del 17 de junio de 2025. ARTÍCULO 3°.- Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315635-APN"
-    },
-    {
      "nombre": "MINISTERIO DE SEGURIDAD NACIONAL · Resolución 1281/2026 · RESOL-2026-1281-APN-MSG",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351824/20261215",
      "puntos": 1,
@@ -381,7 +401,27 @@
      "movimientos": [
       "Dase por designado con carácter transitorio, a partir del 15 de mayo de 2026, al señor Facundo Rodrigo TULIAN (D.N.I. N° 35.351.156), en los términos del artículo 41 del Anexo A al Decreto N° 1.190/09 y en el Cuadro B, Grado 0 del Régimen Profesional del Personal Civil de la POLICÍA DE SEGURIDAD AEROPORTUARIA, aprobado"
      ],
-     "extracto": "ARTÍCULO 1°.- Dase por aceptada, a partir del 15 de mayo de 2026, la renuncia presentada por el señor Facundo Rodrigo TULIAN (D.N.I. N° 35.351.156), a la contratación que le fuera renovada mediante la Disposición PSA N° 506/26, en los términos del artículo 75 del Anexo I al Decreto N° 1.190/09, en el Cuadro B, Grado 0 del Régimen Profesional del Personal Civil de la POLICÍA DE SEGURIDAD AEROPORTUARIA, aprobado por el citado Decreto. ARTÍCULO 2°.- Dase por designado con carácter transitorio, a partir del 15 de mayo de 2026, al señor Facundo Rodrigo TULIAN (D.N.I. N° 35.351.156), en los términos del artículo 41 del Anexo A al Decreto N° 1.190/09 y en el Cuadro B, Grado 0 del Régimen Profesiona"
+     "extracto": "ARTÍCULO 1°.- Dase por aceptada, a partir del 15 de mayo de 2026, la renuncia presentada por el señor Facundo Rodrigo TULIAN (D.N.I. N° 35.351.156), a la contratación que le fuera renovada mediante la Disposición PSA N° 506/26, en los términos del artículo 75 del Anexo I al Decreto N° 1.190/09, en el Cuadro B, Grado 0 del Régimen Profesional del Personal Civil de la POLICÍA DE SEGURIDAD AEROPORTUARIA, aprobado por el citado Decreto. ARTÍCULO 2°.- Dase por designado con carácter transitorio, a partir del 15 de mayo de 2026, al señor Facundo Rodrigo TULIAN (D.N.I. N° 35.351.156), en los términos del artículo 41 del Anexo A al Decreto N° 1.190/09 y en el Cuadro B, Grado 0 del Régimen Profesiona",
+     "ia": {
+      "resumen": "El artículo 1 declara aceptada la renuncia del Sr. Facundo Rodrigo Tulian, con efecto a partir del 15 de mayo de 2026, respecto a su contrato en la Policía de Seguridad Aeroportuaria. El artículo 2 lo designa de forma transitoria, también a partir del 15 de mayo de 2026, en el mismo cargo y grado.",
+      "por_que_importa": "Indica un cambio de personal en la Policía de Seguridad Aeroportuaria, aunque de bajo impacto para la ciudadanía.",
+      "titulo": "Aceptan la renuncia de Facundo Rodrigo Tulian, efectiva 15 de mayo de 2026",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1070/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351831/20261215",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1070-APN-ENACOM#JGM FECHA 1/12/2026 EX-2026-93477074-APN-SGDYD#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2024, a los agentes incorporados al listado definitivo que como IF-2026-101800798-APN-DGRRHH#ENACOM se encuentra registrado en el GENERADOR ELECTRÓNICO DE DOCUMENTOS OFICIALES y que forma parte de esta Resolución, de conformidad a lo establecido por el artículo 89 del Convenio Colectivo de Trabajo Sectorial del Personal del Sistema Nacional de Empleo Público (SINEP), homologado por el Decreto N° 2.098/08. 2.- El gasto ",
+     "ia": {
+      "resumen": "El Interventor del ENACOM aprobó la asignación de la Bonificación por Desempeño Destacado correspondiente al período evaluativo 2024 para los agentes incluidos en el listado definitivo. La medida se basa en lo dispuesto por el artículo 89 del Convenio Colectivo del SINEP y el Decreto N° 2.098/08.",
+      "por_que_importa": "La bonificación reconoce y motiva el desempeño de los empleados públicos, lo que repercute en la calidad de la gestión del organismo.",
+      "titulo": "Se aprueba la asignación de la Bonificación por Desempeño Destacado a los agentes del ENACOM",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2163/2026 · RESOL-2026-2163-APN-MEC",
@@ -389,7 +429,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Danse por asignadas, con carácter transitorio, a las personas que se mencionan en el anexo I (IF-2026-72870295-APN-DRRHH#SENASA) que integra esta medida, las funciones en los cargos detallados, conforme el agrupamiento, categoría, grado, tramo, función directiva y plazo que para cada caso se indican del Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA), organismo descentralizado actuante en la órbita de la Secretaría de Agricultura, Ganadería y Pesca del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Funciones Directivas, del Convenio Colectivo de Trabajo Sectorial para el personal del SENASA, homologado mediante el decreto 40 del"
+     "extracto": "ARTÍCULO 1°.- Danse por asignadas, con carácter transitorio, a las personas que se mencionan en el anexo I (IF-2026-72870295-APN-DRRHH#SENASA) que integra esta medida, las funciones en los cargos detallados, conforme el agrupamiento, categoría, grado, tramo, función directiva y plazo que para cada caso se indican del Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA), organismo descentralizado actuante en la órbita de la Secretaría de Agricultura, Ganadería y Pesca del Ministerio de Economía, autorizándose el correspondiente pago del Suplemento por Funciones Directivas, del Convenio Colectivo de Trabajo Sectorial para el personal del SENASA, homologado mediante el decreto 40 del",
+     "ia": {
+      "resumen": "El artículo 1° de la Resolución 2163/2026 asigna, de forma transitoria, a las personas listadas en el anexo I, los cargos y funciones especificados dentro del SENASA. Además, autoriza el pago del Suplemento por Funciones Directivas conforme al convenio colectivo.",
+      "por_que_importa": "El nombramiento modifica la estructura de gestión del SENASA y la destinación de recursos salariales.",
+      "titulo": "Se asignan funciones y cargos transitorios en el SENASA a los funcionarios del anexo I",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2168/2026 · RESOL-2026-2168-APN-MEC",
@@ -397,7 +443,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 4 de agosto de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Lorena Paola Bartomioli (D.N.I. N° 21.770.848) en el cargo de Secretaria General de Asuntos Jurisdiccionales del Tribunal Fiscal de la Nación, organismo descentralizado actuante en la órbita de la Subsecretaría de Ingresos Públicos de la Secretaría de Hacienda del Ministerio de Economía, nivel A, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel I, del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de"
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 4 de agosto de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Lorena Paola Bartomioli (D.N.I. N° 21.770.848) en el cargo de Secretaria General de Asuntos Jurisdiccionales del Tribunal Fiscal de la Nación, organismo descentralizado actuante en la órbita de la Subsecretaría de Ingresos Públicos de la Secretaría de Hacienda del Ministerio de Economía, nivel A, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel I, del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución 2168/2026 prorroga, a partir del 4 de agosto de 2026, la designación transitoria de Lorena Paola Bartomioli como Secretaria General de Asuntos Jurisdiccionales del Tribunal Fiscal de la Nación por 180 días hábiles. Además, autoriza el pago del Suplemento por Función Ejecutiva nivel I del SINEP.",
+      "por_que_importa": "La prórroga garantiza la continuidad del funcionamiento del Tribunal Fiscal durante el periodo indicado.",
+      "titulo": "Prórroga de la designación transitoria de Lorena Paola Bartomioli como Secretaria General del Tribunal Fiscal",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2170/2026 · RESOL-2026-2170-APN-MEC",
@@ -405,7 +457,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, desde el 16 de octubre de 2025 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de David Mielnik (D.N.I. N° 31.727.784), en el cargo de Coordinador de Gestión Documental, Registro y Archivo de la Dirección de Coordinación Administrativa de la Coordinación General del Tribunal Fiscal de la Nación (TFN), organismo descentralizado actuante en la órbita de la Subsecretaría de Ingresos Públicos de la Secretaría de Hacienda del Ministerio de Economía, nivel B, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel IV del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colecti"
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, desde el 16 de octubre de 2025 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de David Mielnik (D.N.I. N° 31.727.784), en el cargo de Coordinador de Gestión Documental, Registro y Archivo de la Dirección de Coordinación Administrativa de la Coordinación General del Tribunal Fiscal de la Nación (TFN), organismo descentralizado actuante en la órbita de la Subsecretaría de Ingresos Públicos de la Secretaría de Hacienda del Ministerio de Economía, nivel B, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel IV del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colecti",
+     "ia": {
+      "resumen": "Se prorroga la designación transitoria de David Mielnik como Coordinador de Gestión Documental del Tribunal Fiscal de la Nación por 180 días hábiles a partir del 16 de octubre de 2025. La medida autoriza también el pago del Suplemento por Función Ejecutiva nivel IV del SINEP.",
+      "por_que_importa": "Porque garantiza la continuidad en la gestión documental del TFN y asegura el pago del suplemento correspondiente.",
+      "titulo": "Prorrogan 180 días la designación transitoria de David Mielnik como Coordinador de Gestión Documental",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA · Resolución 2171/2026 · RESOL-2026-2171-APN-MEC",
@@ -413,7 +471,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 26 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Lorena Lazzarini (D.N.I. N° 22.964.348) en el cargo de Supervisora de Auditoría de Procesos Legales dependiente de la Auditoría Interna Adjunta Procesos Legales y de Tecnologías de la Información de la Unidad de Auditoría Interna del Ministerio de Economía, nivel B, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel III, del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, sus modificatorios"
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 26 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Lorena Lazzarini (D.N.I. N° 22.964.348) en el cargo de Supervisora de Auditoría de Procesos Legales dependiente de la Auditoría Interna Adjunta Procesos Legales y de Tecnologías de la Información de la Unidad de Auditoría Interna del Ministerio de Economía, nivel B, grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva nivel III, del Sistema Nacional de Empleo Público (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el decreto 2098 del 3 de diciembre de 2008, sus modificatorios",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución 2171/2026 prorroga, a partir del 26 de noviembre de 2026, la designación transitoria de Lorena Lazzarini como Supervisora de Auditoría de Procesos Legales por 180 días hábiles. Además, autoriza el pago del suplemento por función ejecutiva nivel III conforme al SINEP.",
+      "por_que_importa": "La medida afecta la continuidad de la auditoría interna del Ministerio de Economía y el gasto público asociado.",
+      "titulo": "Prórroga de la designación transitoria de Lorena Lazzarini como Supervisora de Auditoría de Procesos Legales",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución 255/2026 · RESOL-2026-255-APN-SAGYP#MEC",
@@ -421,7 +485,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” y/o su versión en idioma inglés “ARGENTINE FOOD A NATURAL CHOICE”, a la firma “VIEIRA ARGENTINA SOCIEDAD ANÓNIMA”, (CUIT N° 30-65047701-0), con domicilio en la Avenida Cabildo Nº 918, Piso 2° de la CIUDAD AUTÓNOMA DE BUENOS AIRES, con Número de Certificado de Establecimiento Oficial N° 2871 B/P “VIEIRASA DIECIOCHO”, y con Certificado de Producto N° 315/11 correspondiente a los registros N° 2871/64163/1, 2871/64163/2 y 2871/64163/3, emitida por el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA (SENASA), organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA,"
+     "extracto": "ARTÍCULO 1°.- Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” y/o su versión en idioma inglés “ARGENTINE FOOD A NATURAL CHOICE”, a la firma “VIEIRA ARGENTINA SOCIEDAD ANÓNIMA”, (CUIT N° 30-65047701-0), con domicilio en la Avenida Cabildo Nº 918, Piso 2° de la CIUDAD AUTÓNOMA DE BUENOS AIRES, con Número de Certificado de Establecimiento Oficial N° 2871 B/P “VIEIRASA DIECIOCHO”, y con Certificado de Producto N° 315/11 correspondiente a los registros N° 2871/64163/1, 2871/64163/2 y 2871/64163/3, emitida por el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA (SENASA), organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA,",
+     "ia": {
+      "resumen": "La Resolución 255/2026 concede a la empresa VIEIRA ARGENTINA SOCIEDAD ANÓNIMA el derecho de uso sin exclusividad del sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” y su versión en inglés. El otorgamiento se realiza bajo la autoridad del Ministerio de Economía, Secretaría de Agricultura, Ganadería y Pesca, con referencia a los certificados de SENASA correspondientes.",
+      "por_que_importa": "Permite a la compañía usar un sello nacional que puede influir en la percepción de calidad y origen de sus productos.",
+      "titulo": "Concedido uso sin exclusividad del sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” a VIEIRA ARGENTINA S.A.",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución 259/2026 · RESOL-2026-259-APN-SAGYP#MEC",
@@ -429,7 +499,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL”, y su versión en idioma inglés “ARGENTINE FOOD A NATURAL CHOICE”, a la firma “PESCARGEN S.A.” (C.U.I.T. N° 30-57596116-5), con sede legal en la calle Olavarría N° 1079 de la CIUDAD AUTÓNOMA DE BUENOS AIRES, con constancia de habilitación de Establecimiento oficial N° 2349 y con número de Registro de producto N° 2349/77779/1, ambos emitidos por el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA (SENASA); organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, comercializado mediante la marca PESCARGEN S.A.”, de co"
+     "extracto": "ARTÍCULO 1°.- Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL”, y su versión en idioma inglés “ARGENTINE FOOD A NATURAL CHOICE”, a la firma “PESCARGEN S.A.” (C.U.I.T. N° 30-57596116-5), con sede legal en la calle Olavarría N° 1079 de la CIUDAD AUTÓNOMA DE BUENOS AIRES, con constancia de habilitación de Establecimiento oficial N° 2349 y con número de Registro de producto N° 2349/77779/1, ambos emitidos por el SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA (SENASA); organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, comercializado mediante la marca PESCARGEN S.A.”, de co",
+     "ia": {
+      "resumen": "El artículo 1° otorga a la empresa PESCARGEN S.A. el derecho de uso sin exclusividad del sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” y su versión en inglés. La autorización se basa en la habilitación del establecimiento y el registro de producto emitidos por SENASA.",
+      "por_que_importa": "El uso del sello permite a la compañía comercializar sus productos bajo una marca reconocida a nivel nacional e internacional.",
+      "titulo": "Se concede a PESCARGEN S.A. el uso sin exclusividad del sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL”",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SALUD · Resolución 1814/2026 · RESOL-2026-1814-APN-MS",
@@ -437,7 +513,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorróganse a partir del 5 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias del Mg. Nicolás REFOJO (DNI Nº 25.478.909) como Jefe del SERVICIO MICOSIS SUPERFICIALES en la Categoría PRINCIPAL Grado Inicial, y del Bioquímico Adrián Pablo LEWIS (DNI Nº 18.321.434) como Jefe del SERVICIO MICROSCOPÍA ELECTRÓNICA, Categoría PROFESIONAL ADJUNTO Grado 3, del INSTITUTO NACIONAL DE ENFERMEDADES INFECCIOSAS AGUDAS dependiente de la ADMINISTRACIÓN NACIONAL DE LABORATORIOS E INSTITUTOS DE SALUD “DR. CARLOS G. MALBRÁN” (ANLIS), Organismo que actúa en la órbita del MINISTERIO DE SALUD de la NACION, ambos con Función de Jefatura Profesio"
+     "extracto": "ARTÍCULO 1º.- Prorróganse a partir del 5 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias del Mg. Nicolás REFOJO (DNI Nº 25.478.909) como Jefe del SERVICIO MICOSIS SUPERFICIALES en la Categoría PRINCIPAL Grado Inicial, y del Bioquímico Adrián Pablo LEWIS (DNI Nº 18.321.434) como Jefe del SERVICIO MICROSCOPÍA ELECTRÓNICA, Categoría PROFESIONAL ADJUNTO Grado 3, del INSTITUTO NACIONAL DE ENFERMEDADES INFECCIOSAS AGUDAS dependiente de la ADMINISTRACIÓN NACIONAL DE LABORATORIOS E INSTITUTOS DE SALUD “DR. CARLOS G. MALBRÁN” (ANLIS), Organismo que actúa en la órbita del MINISTERIO DE SALUD de la NACION, ambos con Función de Jefatura Profesio",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución 1814/2026 del Ministerio de Salud prorroga, a partir del 5 de diciembre de 2026, por 180 días hábiles, las designaciones transitorias de Nicolás Refjo como Jefe del Servicio Micosis Superficiales y de Adrián Pablo Lewis como Jefe del Servicio Microscopía Electrónica del ANLIS. Ambas designaciones continúan bajo la categoría y grado especificados.",
+      "por_que_importa": "Mantiene la continuidad operativa del ANLIS en áreas clave de diagnóstico de enfermedades infecciosas.",
+      "titulo": "Se prorrogan 180 días hábiles las designaciones transitorias de jefaturas en el ANLIS",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SALUD · Resolución 1817/2026 · RESOL-2026-1817-APN-MS",
@@ -445,7 +527,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorrógase a partir del 11 de diciembre de 2026, y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la médica Penélope ARTO (DNI Nº 31.738.784), en la Función de JEFA de la DIVISION NORMAS DE CONTROL Y CERTIFICACIÓN DE CALIDAD del INSTITUTO NACIONAL DE ENFERMEDADES VIRALES HUMANAS “DR. JULIO I. MAIZTEGUI” (INEVH), de la ADMINISTRACIÓN NACIONAL DE LABORATORIOS E INSTITUTOS DE SALUD “DR. CARLOS G. MALBRÁN” (ANLIS), organismo descentralizado actuante en la órbita del MINISTERIO DE SALUD, en la Categoría Profesional Adjunto, Grado Inicial, Función de Jefatura Profesional Nivel I del Convenio Colectivo de Trabajo Sectorial del Personal Profesional d"
+     "extracto": "ARTÍCULO 1º.- Prorrógase a partir del 11 de diciembre de 2026, y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la médica Penélope ARTO (DNI Nº 31.738.784), en la Función de JEFA de la DIVISION NORMAS DE CONTROL Y CERTIFICACIÓN DE CALIDAD del INSTITUTO NACIONAL DE ENFERMEDADES VIRALES HUMANAS “DR. JULIO I. MAIZTEGUI” (INEVH), de la ADMINISTRACIÓN NACIONAL DE LABORATORIOS E INSTITUTOS DE SALUD “DR. CARLOS G. MALBRÁN” (ANLIS), organismo descentralizado actuante en la órbita del MINISTERIO DE SALUD, en la Categoría Profesional Adjunto, Grado Inicial, Función de Jefatura Profesional Nivel I del Convenio Colectivo de Trabajo Sectorial del Personal Profesional d",
+     "ia": {
+      "resumen": "El artículo 1 prorroga, a partir del 11 de diciembre de 2026, la designación transitoria de la médica Penélope Arto como jefa de la División de Normas de Control y Certificación de Calidad del INEVH, por 180 días hábiles. La extensión se realiza dentro del marco de la ANLIS y el Ministerio de Salud.",
+      "por_que_importa": "Garantiza la continuidad en la supervisión de la calidad y el control de normas en los laboratorios de enfermedades virales.",
+      "titulo": "Se prorroga 180 días hábiles la designación transitoria de Penélope Arto como jefa de la División de Normas de Control y Certificación de Calidad",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "SECRETARÍA GENERAL · Resolución 567/2026 · RESOL-2026-567-APN-SGP",
@@ -453,7 +541,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por la RESOL-2025-260-APN-SGP y prorrogada en último término por la RESOL-2026-120-APN-SGP, correspondiente a la señora Macarena Jimena RODRIGUEZ (D.N.I. Nº 37.681.758) en el cargo de Coordinadora de Cobertura Presidencial de la Dirección de Realización Audiovisual de la Presidencia de la Nación de la Subsecretaría de Asuntos Presidenciales de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel IV del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚ"
+     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por la RESOL-2025-260-APN-SGP y prorrogada en último término por la RESOL-2026-120-APN-SGP, correspondiente a la señora Macarena Jimena RODRIGUEZ (D.N.I. Nº 37.681.758) en el cargo de Coordinadora de Cobertura Presidencial de la Dirección de Realización Audiovisual de la Presidencia de la Nación de la Subsecretaría de Asuntos Presidenciales de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel IV del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚ",
+     "ia": {
+      "resumen": "Se prorroga, a partir del 25 de noviembre de 2026, la designación transitoria de la Sra. Macarena Jimena Rodríguez como Coordinadora de Cobertura Presidencial de la Dirección de Realización Audiovisual de la Presidencia. La prórroga tiene una duración de ciento ochenta días hábiles.",
+      "por_que_importa": "Mantiene la continuidad de la coordinación audiovisual presidencial durante los próximos meses.",
+      "titulo": "Se prorroga la designación transitoria de Macarena Jimena Rodríguez como Coordinadora de Cobertura Presidencial",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "SECRETARÍA GENERAL · Resolución 572/2026 · RESOL-2026-572-APN-SGP",
@@ -461,7 +555,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 2 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por el DCTO-2022-66-APN-PTE y prorrogada en último término por la RESOL-2026-130-APN-SGP, de la contadora pública María Celeste VISSER (D.N.I. N° 23.568.251), en el cargo de Supervisora de Auditoría Operativa de la AUDITORÍA INTERNA ADJUNTA GENERAL de la UNIDAD DE AUDITORÍA INTERNA de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel III del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, sus mod"
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, a partir del 2 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por el DCTO-2022-66-APN-PTE y prorrogada en último término por la RESOL-2026-130-APN-SGP, de la contadora pública María Celeste VISSER (D.N.I. N° 23.568.251), en el cargo de Supervisora de Auditoría Operativa de la AUDITORÍA INTERNA ADJUNTA GENERAL de la UNIDAD DE AUDITORÍA INTERNA de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel B - Grado 0, Función Ejecutiva Nivel III del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, sus mod",
+     "ia": {
+      "resumen": "El artículo 1 prorroga, a partir del 2 de diciembre de 2026 y por 180 días hábiles, la designación transitoria de María Celeste Visser como Supervisora de Auditoría Operativa de la Auditoría Interna Adjunta General. La medida mantiene vigente la designación previamente establecida por la resolución DCTO-2022-66-APN-PTE y prorrogada por la RESOL-2026-130-APN-SGP.",
+      "por_que_importa": "Extiende la permanencia de la responsable de auditoría operativa en la Secretaría General de la Presidencia, lo que influye en la continuidad del control interno del Poder Ejecutivo.",
+      "titulo": "Se prorroga la designación transitoria de María Celeste Visser como Supervisora de Auditoría Operativa",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "INSTITUTO NACIONAL DE SEMILLAS · Resolución 523/2026 · RESOL-2026-523-APN-INASE#MEC",
@@ -469,7 +569,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA y PESCA del MINISTERIO DE ECONOMÍA, creados por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de las creaciones fitogenéticas genéticamente modificadas de soja (Glycine max (L.) Merr.) de denominaciones 6726 CE STS y 62X26 CE STS, solicitadas por la empresa SYNGENTA CROP PROTECTION A.G., representada en la REPÚBLICA ARGENTINA por la señora Griselda Natalia NOÉ. ARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídanse los respectivos títulos de propie"
+     "extracto": "ARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA y PESCA del MINISTERIO DE ECONOMÍA, creados por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de las creaciones fitogenéticas genéticamente modificadas de soja (Glycine max (L.) Merr.) de denominaciones 6726 CE STS y 62X26 CE STS, solicitadas por la empresa SYNGENTA CROP PROTECTION A.G., representada en la REPÚBLICA ARGENTINA por la señora Griselda Natalia NOÉ. ARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídanse los respectivos títulos de propie",
+     "ia": {
+      "resumen": "La Resolución 523/2026 del Instituto Nacional de Semillas ordena la inscripción en el Registro Nacional de la Propiedad de Cultivares de dos variedades de soja genéticamente modificada solicitadas por Syngenta. La medida se enmarca dentro de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247.",
+      "por_que_importa": "Formaliza la protección legal de nuevas variedades de soja GM, habilitando su comercialización bajo el marco regulatorio vigente.",
+      "titulo": "Ordenan inscribir en el Registro Nacional de la Propiedad de Cultivares dos cultivares de soja GM solicitados por Syngenta",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO · Resolución General 5936/2026 · RESOG-2026-5936-E-ARCA-ARCA - Seguridad Social. Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares. Certificado Digital de Ingresos Laborales. Resolución General N° 3.693. Norma modificatoria.",
@@ -477,15 +583,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Sustituir el anteúltimo párrafo del artículo 14 de la Resolución General N° 3.693, sus modificatorias y complementarias, por los siguientes: “Asimismo, a través del servicio señalado en el primer párrafo de este artículo, los trabajadores de casas particulares podrán acceder a los siguientes documentos: a) La constancia del pago de aportes y contribuciones, seleccionando dentro del apartado “Ver Aportes”, la opción “Constancia de pago”. b) El recibo de sueldo confeccionado de forma electrónica por su empleador a través del aludido servicio, seleccionando dentro del apartado “Detalle del Trabajo”, la opción “Recibos de Sueldo”. c) El Certificado Digital de Ingresos Laborales, se"
-    },
-    {
-     "nombre": "MINISTERIO DE SEGURIDAD NACIONAL Y MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO · Resolución Conjunta 7/2026 · RESFC-2026-7-APN-MSG",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351829/20261215",
-     "puntos": 0,
-     "etiquetas": [],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) del Decreto N° 918/12 y sus modificatorios para la inscripción en el REGISTRO PÚBLICO DE PERSONAS Y ENTIDADES VINCULADAS A ACTOS DE TERRORISMO Y SU FINANCIAMIENTO (RePET), por los motivos expuestos en los considerandos de la presente medida, de las siguientes organizaciones criminales: a. “PRIMEIRO COMANDO DA CAPITAL” -también identificada como PCC, PRIMER COMANDO DE LA CAPITAL o FIRST CAPITAL COMMAND-. b. “COMANDO VERMELHO” -también identificada como CV, COMANDO ROJO o RED COMMAND-. ARTÍCULO 2°.- Dese intervención al MINISTERIO DE JUSTICIA a los fines de su inscripción en el REGISTRO PÚBLICO DE PERSONAS "
+     "extracto": "ARTÍCULO 1°.- Sustituir el anteúltimo párrafo del artículo 14 de la Resolución General N° 3.693, sus modificatorias y complementarias, por los siguientes: “Asimismo, a través del servicio señalado en el primer párrafo de este artículo, los trabajadores de casas particulares podrán acceder a los siguientes documentos: a) La constancia del pago de aportes y contribuciones, seleccionando dentro del apartado “Ver Aportes”, la opción “Constancia de pago”. b) El recibo de sueldo confeccionado de forma electrónica por su empleador a través del aludido servicio, seleccionando dentro del apartado “Detalle del Trabajo”, la opción “Recibos de Sueldo”. c) El Certificado Digital de Ingresos Laborales, se",
+     "ia": {
+      "resumen": "La Resolución General 5936/2026 modifica el artículo 14 de la RG 3.693 para que, a través del servicio señalado, los trabajadores de casas particulares puedan obtener la constancia de pago de aportes, el recibo de sueldo electrónico y el Certificado Digital de Ingresos Laborales. La sustitución del párrafo permite consultar dichos documentos seleccionando las opciones correspondientes en la plataforma.",
+      "por_que_importa": "Facilita a los trabajadores de casas particulares la obtención de sus comprobantes laborales de forma digital, mejorando la transparencia y la gestión de sus derechos.",
+      "titulo": "Se habilita acceso digital a constancia de pago, recibos y certificado de ingresos para trabajadores de casas particulares",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1069/2026",
@@ -493,15 +597,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "RESOL-2026-1069-APN-ENACOM#JGM FECHA 01/12/2026 EX-2026-93477575-APN-SGDYD#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2025, a los agentes incorporados al listado definitivo que como IF-2026-102761777-APN-DGRRHH#ENACOM se encuentra registrado en el GENERADOR ELECTRÓNICO DE DOCUMENTOS OFICIALES y que forma parte de esta Resolución, de conformidad a lo establecido por el artículo 89 del Convenio Colectivo de Trabajo Sectorial del Personal del SINEP, homologado por el Decreto N° 2.098/08. 2.- El gasto que demande el cumplimiento de la pr"
-    },
-    {
-     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1070/2026",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351831/20261215",
-     "puntos": 0,
-     "etiquetas": [],
-     "movimientos": [],
-     "extracto": "RESOL-2026-1070-APN-ENACOM#JGM FECHA 1/12/2026 EX-2026-93477074-APN-SGDYD#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2024, a los agentes incorporados al listado definitivo que como IF-2026-101800798-APN-DGRRHH#ENACOM se encuentra registrado en el GENERADOR ELECTRÓNICO DE DOCUMENTOS OFICIALES y que forma parte de esta Resolución, de conformidad a lo establecido por el artículo 89 del Convenio Colectivo de Trabajo Sectorial del Personal del Sistema Nacional de Empleo Público (SINEP), homologado por el Decreto N° 2.098/08. 2.- El gasto "
+     "extracto": "RESOL-2026-1069-APN-ENACOM#JGM FECHA 01/12/2026 EX-2026-93477575-APN-SGDYD#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2025, a los agentes incorporados al listado definitivo que como IF-2026-102761777-APN-DGRRHH#ENACOM se encuentra registrado en el GENERADOR ELECTRÓNICO DE DOCUMENTOS OFICIALES y que forma parte de esta Resolución, de conformidad a lo establecido por el artículo 89 del Convenio Colectivo de Trabajo Sectorial del Personal del SINEP, homologado por el Decreto N° 2.098/08. 2.- El gasto que demande el cumplimiento de la pr",
+     "ia": {
+      "resumen": "El Interventor del ENACOM aprobó la asignación de la Bonificación por Desempeño Destacado a los agentes que aparecen en el listado definitivo del Generador Electrónico de Documentos Oficiales, conforme al artículo 89 del Convenio Colectivo del SINEP. Además, la resolución contempla el gasto necesario para cubrir dicho beneficio.",
+      "por_que_importa": "Define el pago del bono de desempeño a funcionarios del ENACOM, impactando su remuneración y reconocimiento laboral.",
+      "titulo": "Se aprueba la asignación de la Bonificación por Desempeño Destacado a los agentes del ENACOM",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN · Resolución Sintetizada 528/2026",
@@ -525,7 +627,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 24 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir del dictado de la presente, la designación con carácter transitorio de la licenciada María del Rosario CALVI (D.N.I. N° 43.992.515), en el cargo de Directora de Desarrollo de las Capacidades Institucionales del CENTRO INTERNACIONAL PARA LA PROMOCIÓN DE LOS DERECHOS HUMANOS, Organismo Descentralizado actuante en la órbita de la SUBSECRETARÍA DE DERECHOS HUMANOS del MINISTERIO DE JUSTICIA, Nivel A - Grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva Nivel II, de conformidad con lo dispuesto en el Convenio de Trabajo Sec"
+     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 24 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir del dictado de la presente, la designación con carácter transitorio de la licenciada María del Rosario CALVI (D.N.I. N° 43.992.515), en el cargo de Directora de Desarrollo de las Capacidades Institucionales del CENTRO INTERNACIONAL PARA LA PROMOCIÓN DE LOS DERECHOS HUMANOS, Organismo Descentralizado actuante en la órbita de la SUBSECRETARÍA DE DERECHOS HUMANOS del MINISTERIO DE JUSTICIA, Nivel A - Grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva Nivel II, de conformidad con lo dispuesto en el Convenio de Trabajo Sec",
+     "ia": {
+      "resumen": "La Subsecretaría de Derechos Humanos del Ministerio de Justicia prorrogó, a partir del 24 de noviembre de 2026, la designación transitoria de la licenciada María del Rosario Calvi como Directora de Desarrollo de las Capacidades Institucionales del Centro Internacional para la Promoción de los Derechos Humanos. La prórroga tiene una duración de ciento ochenta (180) días hábiles y autoriza el pago del Suplemento por Función Ejecutiva Nivel II.",
+      "por_que_importa": "La medida garantiza la continuidad institucional en la gestión de derechos humanos durante los próximos meses.",
+      "titulo": "Prórroga de 180 días hábiles a la designación transitoria de María del Rosario Calvi como Directora de Desarrollo de Capacidades Institucionales",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE SALUD SUBSECRETARÍA DE INSTITUTOS Y FISCALIZACIÓN · Disposición 2551/2026 · DI-2026-2551-APN-SSIYF#MS",
