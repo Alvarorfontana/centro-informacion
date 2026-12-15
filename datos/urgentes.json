@@ -1,49 +1,6 @@
 {
- "generado": "2026-12-15T07:06:57+00:00",
+ "generado": "2026-12-15T08:01:36+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-   "n_medios": 4,
-   "paises": [
-    "Argentina",
-    "Reino Unido"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "latinoamerica",
-    "politica"
-   ],
-   "desde": "2026-12-15T05:44:36+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Foro Penal confirmó la liberación de 103 presos políticos en Venezuela tras el indulto anunciado por Delcy Rodríguez",
-     "url": "https://www.infobae.com/venezuela/2026/12/15/foro-penal-confirmo-la-liberacion-de-103-presos-politicos-en-venezuela-tras-el-indulto-anunciado-por-delcy-rodriguez/",
-     "medio": "Infobae",
-     "fecha": "2026-12-15T05:00:20+00:00"
-    },
-    {
-     "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-     "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-     "medio": "BBC Mundo",
-     "fecha": "2026-12-15T04:52:15+00:00"
-    },
-    {
-     "titulo": "Delcy Rodriguez anunció la liberación de más de 1.000 personas \"vinculadas con conflictos políticos\"",
-     "url": "https://www.perfil.com/internacional/delcy-rodriguez-anuncio-la-liberacion-de-mas-de-1.000-personas-vinculadas-con-conflictos-politicos-adVcR2I8qDFb",
-     "medio": "Perfil",
-     "fecha": "2026-12-15T04:16:00+00:00"
-    },
-    {
-     "titulo": "Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliación nacional”",
-     "url": "https://www.lanacion.com.ar/el-mundo/delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconciliacion-nid14122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-15T03:49:04+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
