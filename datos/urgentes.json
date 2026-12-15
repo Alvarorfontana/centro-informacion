@@ -1,6 +1,100 @@
 {
- "generado": "2026-12-14T19:02:00+00:00",
+ "generado": "2026-12-15T05:44:36+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Delcy Rodríguez anunció \"el indulto más grande de la historia\" de Venezuela y liberará 1.000 presos políticos",
+   "n_medios": 7,
+   "paises": [
+    "Alemania",
+    "Argentina",
+    "Reino Unido"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "latinoamerica",
+    "politica"
+   ],
+   "desde": "2026-12-15T05:44:36+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "EEUU celebró el indulto anunciado por Delcy Rodríguez en Venezuela y lo calificó como un “paso importante” hacia la paz duradera",
+     "url": "https://www.infobae.com/venezuela/2026/12/15/eeuu-celebro-el-indulto-anunciado-por-delcy-rodriguez-en-venezuela-y-lo-califico-como-un-paso-importante-hacia-la-paz-duradera/",
+     "medio": "Infobae",
+     "fecha": "2026-12-15T05:15:19+00:00"
+    },
+    {
+     "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+     "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-15T04:52:15+00:00"
+    },
+    {
+     "titulo": "Marco Rubio califica de \"paso importante\" el indulto en Venezuela",
+     "url": "https://www.dw.com/es/marco-rubio-califica-de-paso-importante-el-indulto-en-venezuela/a-80225821?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-15T04:30:00+00:00"
+    },
+    {
+     "titulo": "Delcy Rodriguez anunció la liberación de más de 1.000 personas \"vinculadas con conflictos políticos\"",
+     "url": "https://www.perfil.com/internacional/delcy-rodriguez-anuncio-la-liberacion-de-mas-de-1.000-personas-vinculadas-con-conflictos-politicos-adVcR2I8qDFb",
+     "medio": "Perfil",
+     "fecha": "2026-12-15T04:16:00+00:00"
+    },
+    {
+     "titulo": "Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliación nacional”",
+     "url": "https://www.lanacion.com.ar/el-mundo/delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconciliacion-nid14122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-15T03:49:04+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Colombia rompe relación diplomática con Cuba y Nicaragua, anuncia De la Espriella",
+   "n_medios": 4,
+   "paises": [
+    "Cuba",
+    "Francia",
+    "Reino Unido",
+    "Rusia"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "desde": "2026-12-15T05:44:36+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Movimiento solidario de Colombia rechaza ruptura de nexos con Cuba",
+     "url": "https://www.prensa-latina.cu/2026/12/15/movimiento-solidario-de-colombia-rechaza-ruptura-de-nexos-con-cuba/",
+     "medio": "Prensa Latina",
+     "fecha": "2026-12-15T05:25:00+00:00"
+    },
+    {
+     "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+     "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-15T04:12:33+00:00"
+    },
+    {
+     "titulo": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-15T02:22:37+00:00"
+    },
+    {
+     "titulo": "Colombia rompe relación diplomática con Cuba y Nicaragua, anuncia De la Espriella",
+     "url": "https://noticiaslatam.lat/20261215/colombia-rompe-relacion-diplomatica-con-cuba-y-nicaragua-anuncia-de-la-espriella-1176295374.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-12-15T02:04:56+00:00"
+    }
+   ]
+  }
+ ]
 }
