@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:07:45+00:00",
+ "generado": "2026-12-15T16:02:02+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -113,11 +113,6 @@
    "medio": "Zona Norte Diario",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 5.3
-  },
-  {
-   "medio": "Uno Entre Ríos",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 4.5
   }
  ],
  "seguimiento": [
@@ -802,71 +797,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Morón: aprobaron aumentos de hasta el 27,3% en las tasas municipales para 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T15:41+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Morón: aprobaron aumentos de hasta el 27,3% en las tasas municipales para 2027",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/moron-aprobaron-aumentos-de-hasta-el-273-en-las-tasas-municipales-para-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T15:41:43+00:00"
-    },
-    {
-     "titulo": "Morón aprobó cuatro aumentos escalonados de las tasas municipales para 2027",
-     "url": "https://www.infoban.com.ar/12/12/2026/moron-aprobo-cuatro-aumentos-escalonados-de-las-tasas-municipales-para-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T21:52:50+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Israel: un argentino asumió como ministro de Salud",
-   "region": "centro",
-   "tema": "Política",
-   "ejes": [
-    "internacional"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-12T15:20+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Israel: un argentino asumió como ministro de Salud",
-     "url": "https://www.unoentrerios.com.ar/el-mundo/israel-un-argentino-asumio-como-ministro-salud-n10297188.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-12T15:20:23+00:00"
-    },
-    {
-     "titulo": "Nació en Argentina, emigró y hoy es ministro para el nuevo Gobierno de Israel: quién es Eitan Ginzburg",
-     "url": "https://www.rionegro.com.ar/mundo/nacio-en-argentina-emigro-y-hoy-es-ministro-para-el-nuevo-gobierno-de-israel-quien-es-eitan-ginzburg-4834774/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-12T18:01:29+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Perfil",
-    "url": "https://www.perfil.com/politica/quien-es-eitan-ginzburg-el-argentino-que-asumio-como-ministro-de-salud-de-israel-aQlVj9s1Xvz6",
-    "fecha": "2026-12-12T19:51+00:00",
-    "horas_despues": 4.5
-   }
   }
  ]
 }
