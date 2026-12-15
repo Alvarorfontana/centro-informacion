@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-14T01:57:15+00:00",
+ "generado": "2026-12-15T07:42:46+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
    "ok": true,
-   "segundos": 1.2,
+   "segundos": 1.7,
    "datos": {
     "series": [
      {
@@ -75,7 +75,7 @@
   "banco_mundial": {
    "nombre": "Banco Mundial",
    "ok": true,
-   "segundos": 1.7,
+   "segundos": 10.1,
    "datos": [
     {
      "indicador": "SI.POV.NAHC",
@@ -140,46 +140,46 @@
   "open_meteo": {
    "nombre": "Open-Meteo (clima)",
    "ok": true,
-   "segundos": 0.9,
+   "segundos": 0.5,
    "datos": [
     {
      "ciudad": "Corrientes",
-     "desde": "2026-12-13",
-     "hasta": "2026-12-19",
-     "lluvia_total_mm": 106.1,
-     "max_c": 34.0,
-     "min_c": 20.2
+     "desde": "2026-12-15",
+     "hasta": "2026-12-21",
+     "lluvia_total_mm": 29.4,
+     "max_c": 33.6,
+     "min_c": 19.5
     },
     {
      "ciudad": "Resistencia",
-     "desde": "2026-12-13",
-     "hasta": "2026-12-19",
-     "lluvia_total_mm": 84.4,
-     "max_c": 34.6,
-     "min_c": 19.3
+     "desde": "2026-12-15",
+     "hasta": "2026-12-21",
+     "lluvia_total_mm": 30.9,
+     "max_c": 34.4,
+     "min_c": 19.5
     },
     {
      "ciudad": "Posadas",
-     "desde": "2026-12-13",
-     "hasta": "2026-12-19",
-     "lluvia_total_mm": 137.1,
-     "max_c": 32.1,
-     "min_c": 21.0
+     "desde": "2026-12-15",
+     "hasta": "2026-12-21",
+     "lluvia_total_mm": 41.8,
+     "max_c": 33.2,
+     "min_c": 19.9
     },
     {
      "ciudad": "Formosa",
-     "desde": "2026-12-13",
-     "hasta": "2026-12-19",
-     "lluvia_total_mm": 89.1,
-     "max_c": 34.3,
-     "min_c": 20.3
+     "desde": "2026-12-15",
+     "hasta": "2026-12-21",
+     "lluvia_total_mm": 77.0,
+     "max_c": 33.5,
+     "min_c": 19.1
     }
    ]
   },
   "nasa_power": {
    "nombre": "NASA POWER (agro)",
    "ok": true,
-   "segundos": 0.5,
+   "segundos": 0.4,
    "datos": {
     "lugar": "Corrientes",
     "anio": 2025,
@@ -239,10 +239,10 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.5,
+   "segundos": 0.4,
    "datos": {
-    "periodo": "2026-11-14 a 2026-12-14",
-    "cantidad": 51,
+    "periodo": "2026-11-15 a 2026-12-15",
+    "cantidad": 49,
     "mas_fuertes": [
      {
       "magnitud": 5.2,
@@ -261,7 +261,7 @@
      },
      {
       "magnitud": 4.9,
-      "lugar": "84 km WNW of El Aguilar, Argentina",
+      "lugar": "83 km W of El Aguilar, Argentina",
       "fecha": "2026-11-21 19:03 UTC"
      },
      {
@@ -275,7 +275,7 @@
   "wikidata": {
    "nombre": "Wikidata",
    "ok": true,
-   "segundos": 2.1,
+   "segundos": 1.8,
    "datos": [
     {
      "buscado": "Axel Kicillof",
