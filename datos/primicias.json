@@ -1,7 +1,67 @@
 {
- "generado": "2026-12-15T16:02:02+00:00",
+ "generado": "2026-12-15T19:02:38+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "bolsillo",
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-15T15:03+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
+     "url": "https://www.diarionorte.com/338370-anses-paga-manana-jubilaciones-minimas-con-aguinaldo-y-bono",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-15T15:03:51+00:00"
+    },
+    {
+     "titulo": "Cuándo cobran el aguinaldo los jubilados del IPS?",
+     "url": "https://www.infoban.com.ar/15/12/2026/cuando-cobran-el-aguinaldo-los-jubilados-del-ips/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T16:09:27+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "fmi",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-15T11:58+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas-con-mas-de-141-mil-planes-de-pago-formalizados/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-15T11:58:55+00:00"
+    },
+    {
+     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas",
+     "url": "https://www.infoban.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T15:26:39+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El gobernador Hugo Passalacqua decretó asueto para el 24 y 31 de diciembre",
    "region": "norte-grande",
@@ -13,7 +73,6 @@
    "primera_hora": "2026-12-14T22:31+00:00",
    "medios_regionales": [
     "El Territorio (Misiones)",
-    "Uno Entre Ríos",
     "Diario Norte (Chaco)"
    ],
    "notas": [
@@ -24,12 +83,6 @@
      "fecha": "2026-12-14T22:31:30+00:00"
     },
     {
-     "titulo": "Entre Ríos: qué pasará con el asueto para la administración pública por el fin de año",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/entre-rios-que-pasara-el-asueto-la-administracion-publica-el-fin-ano-n10297583.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-14T22:49:00+00:00"
-    },
-    {
      "titulo": "El Gobierno decretó asueto administrativo para el 24 y el 31 de diciembre",
      "url": "https://www.diarionorte.com/338365-el-gobierno-decreto-asueto-administrativo-para-el-24-y-el-31-de-diciembre",
      "medio": "Diario Norte (Chaco)",
@@ -37,68 +90,14 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Fallido debut del TramBus porteño: se incendió una unidad y suspendieron el servicio",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T01:25+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Fallido debut del TramBus porteño: se incendió una unidad y suspendieron el servicio",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/fallido-debut-del-trambus-porteno-se-incendio-una-unidad-y-suspendieron-el-servicio/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T01:25:56+00:00"
-    },
-    {
-     "titulo": "Incendio en el Trambus: la Ciudad suspendió el servicio hasta conocer los resultados de los peritajes",
-     "url": "https://www.infoban.com.ar/14/12/2026/incendio-en-el-trambus-la-ciudad-suspendio-el-servicio-hasta-conocer-los-resultados-de-los-peritajes/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T02:35:43+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Julio Zamora acompañó la presentación de un cuadro inspirado en Quinquela Martín en el Hospital Materno Infantil de Tigre",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-14T19:27+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Julio Zamora acompañó la presentación de un cuadro inspirado en Quinquela Martín en el Hospital Materno Infantil de Tigre",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/julio-zamora-acompano-la-presentacion-de-un-cuadro-inspirado-en-quinquela-martin-en-el-hospital-materno-infantil-de-tigre/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T19:27:09+00:00"
-    },
-    {
-     "titulo": "En el Hospital Materno Infantil, Julio Zamora acompañó la presentación de un cuadro inspirado en Benito Quinquela Martín",
-     "url": "https://www.infoban.com.ar/15/12/2026/en-el-hospital-materno-infantil-julio-zamora-acompano-la-presentacion-de-un-cuadro-inspirado-en-benito-quinquela-martin/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T12:33:38+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "Zona Norte Diario",
+   "levantadas": 2,
+   "mediana_horas_de_ventaja": 15.0
+  },
   {
    "medio": "El Territorio (Misiones)",
    "levantadas": 1,
@@ -108,14 +107,69 @@
    "medio": "Formosa (prensa local)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 17.5
-  },
-  {
-   "medio": "Zona Norte Diario",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 5.3
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "bolsillo",
+    "politica"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-15T15:03+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
+     "url": "https://www.diarionorte.com/338370-anses-paga-manana-jubilaciones-minimas-con-aguinaldo-y-bono",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-15T15:03:51+00:00"
+    },
+    {
+     "titulo": "Cuándo cobran el aguinaldo los jubilados del IPS?",
+     "url": "https://www.infoban.com.ar/15/12/2026/cuando-cobran-el-aguinaldo-los-jubilados-del-ips/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T16:09:27+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "fmi",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-15T11:58+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas-con-mas-de-141-mil-planes-de-pago-formalizados/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-15T11:58:55+00:00"
+    },
+    {
+     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas",
+     "url": "https://www.infoban.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T15:26:39+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Fallido debut del TramBus porteño: se incendió una unidad y suspendieron el servicio",
    "region": "buenos-aires",
@@ -143,7 +197,13 @@
      "fecha": "2026-12-15T02:35:43+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Página/12",
+    "url": "https://www.pagina12.com.ar/2026/12/15/el-nuevo-trambus-porteno-sufrio-un-incendio-total-durante-su-primer-dia-de-servicio-en-caballito/",
+    "fecha": "2026-12-15T16:26+00:00",
+    "horas_despues": 15.0
+   }
   },
   {
    "titulo": "➡️ El administrador general de la Dirección Provincial de Vialidad de Formosa (DPV), ingeniero Javier Caffa, realizó una recorrida de trabajo en la ciudad de Clorinda para supervisar las obras y acciones preventivas ante el impacto del fenómeno de El Niño",
@@ -183,7 +243,6 @@
    "primera_hora": "2026-12-14T22:31+00:00",
    "medios_regionales": [
     "El Territorio (Misiones)",
-    "Uno Entre Ríos",
     "Diario Norte (Chaco)"
    ],
    "notas": [
@@ -192,12 +251,6 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelpXV29kaTZLcjJZWktBeFhUT3lUQ0o3b2dzYzQ3QzJqam1VVlU4a3hURE8tbnFTbFBqVDZHd3hjYTBzOF9ndXhGMkJJVjFmaGpHS1NWSk10RDlIMjNVWUVFNHlzSUJHVTFmR19yMlFzakx2N0ZEWEc1eVlTNTdBYWRJY1NpYnlDNTZ0cVFlWG1WTU9HN0FDRnZHRjVobVF5UlJWOUZFX0FKWnZqUDJSZ0luNkJxU2wyUG5Da2FHaWRvMWFUMjMwdnU3N09Wd9IB0wFBVV95cUxPcHpoUEY5NHVzZlE0SGQ1cHR6SmJXNXBGdjhuaUk0cFptS2FRNVZ1MExNc3lwRnNIZGIyS2xnMnY5LXUzUjRtMjBJWHRWTkhwM2s1YWNFRl9VakcwTTg4eDVVb0tvckxvSzZNZ19XdFY2LWk4UVdQR1JzRVpTUF82cHF0T3pNMWRwV2x5THctUHBzXzZINXoyR185OTJXUHE1RzFzZTA5bDRoSENmdHQxdTcxcGNCUWkyUVFXcDBhQU9mRV9ISVU1cThpRHVwdmxNSzE4?oc=5",
      "medio": "El Territorio (Misiones)",
      "fecha": "2026-12-14T22:31:30+00:00"
-    },
-    {
-     "titulo": "Entre Ríos: qué pasará con el asueto para la administración pública por el fin de año",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/entre-rios-que-pasara-el-asueto-la-administracion-publica-el-fin-ano-n10297583.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-14T22:49:00+00:00"
     },
     {
      "titulo": "El Gobierno decretó asueto administrativo para el 24 y el 31 de diciembre",
@@ -760,40 +813,6 @@
      "url": "https://www.infoban.com.ar/12/12/2026/una-cirugia-realizada-en-malvinas-argentinas-fue-transmitida-en-vivo-a-mas-de-50-paises/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-12T20:46:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Batacazo en Qatar: Mamelodi Sundowns eliminó por penales a Palmeiras y jugará la final con el PSG",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-12T18:01+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Batacazo en Qatar: Mamelodi Sundowns eliminó por penales a Palmeiras y jugará la final con el PSG",
-     "url": "https://www.lagaceta.com.ar/nota/1166757/deportes/batacazo-qatar-mamelodi-sundowns-elimino-penales-palmeiras-jugara-final-psg.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-12T18:01:00+00:00"
-    },
-    {
-     "titulo": "Golpe para Palmeiras: cayó por penales ante Mamelodi Sundowns y se quedó sin final ante PSG",
-     "url": "https://www.rionegro.com.ar/deportes/golpe-para-palmeiras-cayo-por-penales-ante-mamelodi-sundowns-y-se-quedo-sin-final-ante-psg-4834943/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-12T20:15:48+00:00"
-    },
-    {
-     "titulo": "Palmeiras perdió por penales con Mamelodi Sundowns y se quedó sin final ante PSG",
-     "url": "https://www.diarionorte.com/338217-palmeiras-perdio-por-penales-con-mamelodi-sundowns-y-se-quedo-sin-final-ante-psg",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-12T22:22:44+00:00"
     }
    ],
    "avisado": false
