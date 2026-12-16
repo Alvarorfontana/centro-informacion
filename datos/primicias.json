@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T05:01:44+00:00",
+ "generado": "2026-12-16T08:01:39+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -62,60 +62,6 @@
    "avisado": false
   },
   {
-   "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-15T15:48+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnlkNThpTGdXaWkxS2U2RFZiWHFYcFByNW5uLWVveC11NFJPLWY4LXFCc1VqVGdjTGJDTE1ZelRPQjlzNWlQNHpKa05pZGNmdGladG1HNTF4Ry1MMzFIXzVETVFERnJMX25vTFdJS1dQbW9pbnF2QU1NaXE2QVRDcmR6bXl5QlFSZVJ0WENCWHNZaEtqa2l1Q291alJWc1lUa3FIbmZsdDhjU1JlQk5nbjdXdFhqaV9vWmVINEd0R3VCbm_SAd4BQVVfeXFMTWI3T3NENXJBYjJickpVTHllN2lwdTRGamxTVmlxRkIybFdtSGZnZTB6bzhLQ3Vxcm9YWGh1anF3b3l5MnhDc3lOTnkzM2d4OGstTXBQcHZLQm9zNjQ5LWhJQ0JnQWtQX3Nma2NWVUJkQ084cGk3cGhmMXlIbm5ZZWpRbThqZmdEMENrOTh4cDh2RERzeFhUN3JBVUlqcFJkV193eFBHdVM3U0ZmTjUzNzU5djk3R204V1lqOHM2MVl5YnlkenBHdm9MZFd0RUh5OUlEeU9CcC1ZTXJNN0p3?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T15:48:24+00:00"
-    },
-    {
-     "titulo": "Rechazaron el pedido de Insfrán para una nueva reelección en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHRBbnVLWWlQbUFPYjlQS0hHd2UyenZXNnNVUXdMdUZHcElPUllLbk9HZGJjOHNjTVVWU1R2RUVJZnRXa3RMTFkxUllnU3ExLUlzUjY1WTNKME9idndGZVhENDFRaHhtZ09HSWJPMlVac09UX05MaWdneXFNR002MkdKUXQ4V1RIU01MamNuR3FUZGdWX05RbU5DZVg4TnZkRndsQWhuWUpHVVVaRUNncGlfcUJxaUFiZENhcDIxennSAc8BQVVfeXFMTUhQRzJ0a2d6c1Q1QUZXbFVFblkxMHlwRF9sUkNjT0RSdUppU0YtbTFRSXlnSUJkUjVNN20tQkRkSUVZX0YyTnZubU5jRzA0RFk0NG1XYUY5ZjEtSHJmU0tleEQwNkQ2OWJfaXhlNVY4cnZZUHU5N3haZ29UNE5yZkMwSDZFMkNxblB4TEptZjJMVkJaSW9NbGdRci1fYnZ3ajN4U1lDdG1OaGRhRUhGaDcwOTdPbEY2Nmw4d0JNRmVGdVc0amdTTVhfMEtxc0Fv?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T16:07:16+00:00"
-    },
-    {
-     "titulo": "La Procuración dictaminó que es inconstitucional la cláusula que permite a Insfrán buscar otra reelección en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRVlLcVFrY1RIem1neHlyd0lqQURYdEF4azZSR2sxQS1zbzYzS0FKUklKNm5HYy0zTmNWSjhvS2lweGF5d3E0bVlsSVRXeERvcVhpbmZyX3dYSHRhcTRtaWszT0Nsc3ZHVFdVZ185OG5VX2t4MG1oUV9rSzlQalptOTB5ZWtrTUtDZm05ZUZIRG9LNjB3bE95NjNMY21qSHh2YjhYZE9XeGR0R1BObm83UFZtQ0tiT09kbWZSemtzZV93ME94eHJVUmppalVyVnRjd1g0M2R2N2JrT2lT0gHiAUFVX3lxTE4zSHZRbzI1ZFlkYzgzUVA4bnlvVG9oeFF5RUZ4c2s5SkhxVVJYd1VNTXc2Y0ZzdC1nQlJaaWtjNHhYYmN6LTFyUmJYTFFUWk41VDBibmhwMkVVcnByX2Z5TkVKWmI2MEIzUzF5cHJxanZyZ1N6UV8xZVN3Ry1ZcVNON1VGU1hCd0I0WXZyZFlBalR3QnN1UWxKNmE4RHlWS3hwY0dkVmU1Mi0wbXd3d19TSmxqWk10UTVaZ3AwMEJtT2lrQVd0dVRUOXp0aXVNd2VhYlJiZXAyYlk4MnJHRDBnWGc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T16:29:00+00:00"
-    },
-    {
-     "titulo": "El procurador dictaminó que Gildo Insfrán no puede buscar una nueva reelección en Formosa",
-     "url": "https://www.diarionorte.com/338377-el-procurador-dictamino-que-gildo-insfran-no-puede-buscar-una-nueva-reeleccion-en-formosa",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T16:33:01+00:00"
-    },
-    {
-     "titulo": "La Procuración dictaminó que Gildo Insfrán no puede competir por un noveno mandato en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkVRRkc1SmphSXY0eC1KczVJQlBfYy1iRTFnd2wtZ0dOVVZaZkNiRHljVlJzNUczdldhbnMycFl3REFTTGxXaHR0VF8yZnZQMUt0S3RtVE1MZlE5QnlBdzZ4V3djMUJkVmN3N3gyVTJxY2pDNElwZ2ZjV3dRTDFyZnRMdHVGQmhleWJ0SThUekZDZE01OWlfdzhDdWdtdUViUFN4Q0xCTlRST0JHUi02RE9FTU1rUHFFS3BFTU5CRU40dXU4Rml3NFkyVdIB0AFBVV95cUxORk1aNHItWlpHVHZoVmZMdHEtanhLbWNOM19GTlVtTHVsQU1aMDdFMG5tS2VUUXFBaElTcnRUdXJJRnJweGp5SGNTYnF0a2lXaXVVbWxNZWhOeTVYVHVfWG91eURjRmRKUzZwcUFzX1pVck9CeVBrelVacklHOVhJaW54aFZNODEzZGdnaVhhUjJQWXhjQ2NCX0d1aUc5Q3pDWmxRb1VBQ3BZM1dFaFlpMFdmRXN4bFlOSG5aUFdCdmpwME9MVUhSSWZqVUd5czlD?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T16:40:21+00:00"
-    },
-    {
-     "titulo": "El procurador general dictaminó contra una nueva reelección de Gildo Insfrán en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG9FbzJJT2huTzVvOEc5Rm4ya21hTkVGaFBVN1MxVFc2TW4xYURaYkxHSnA0dU5qZjFIbWkyNFpHYzhHX3hGcWFxRlJKZTREUENheGM3eU5jT09fcEJuQWtCeG1iMHZLanowSFBwbDNwNkp5dlU2UEVXZ1NnUS03cE45SlVGcGN5TUNQc1Q2V0dmVmhwQkFMU3ViVHh3R1FNQnJQUDNDYktOU3g0aHMzMFFTb2tNMlpGSTZ30gHAAUFVX3lxTE5Ud3FJMzR0MWdzQUVJRS1oNy1ZR1M3NkNWLWU5b0F6Nlc1X3dGb21LNHl0c1hkdmh6aENDaVRwY2VPc1A5NUt6TUlPQUd1MGNMNzhnMVIyQXpfdGtjVDlzSVo3SHJqUkRXMktNaERIQ3FobUxibVZiTTU3MHY3dE1OdnZzRW1JMUtjRVFXUFg0RVFGQnNaS3d1RExNc3lqS0hQNVp3Ukp2TDI0bjc3VzRUUzhULXFzQ3RhSW1OQVFBTg?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T16:41:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
    "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
    "region": "buenos-aires",
    "tema": "General",
@@ -148,6 +94,11 @@
    "medio": "Zona Norte Diario",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 15.0
+  },
+  {
+   "medio": "El Litoral (Corrientes)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 41.9
   },
   {
    "medio": "El Territorio (Misiones)",
@@ -659,7 +610,13 @@
      "fecha": "2026-12-14T11:18:31+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "La Nación",
+    "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
+    "fecha": "2026-12-16T04:08+00:00",
+    "horas_despues": 41.9
+   }
   },
   {
    "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
