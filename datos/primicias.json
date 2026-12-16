@@ -1,92 +1,143 @@
 {
- "generado": "2026-12-15T19:02:38+00:00",
+ "generado": "2026-12-16T03:59:28+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
-   "region": "norte-grande",
+   "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+   "region": "buenos-aires",
    "tema": "Sociedad",
    "ejes": [
-    "bolsillo",
+    "industria",
     "politica"
    ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-15T15:03+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-15T22:24+00:00",
    "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "InfoBAN (zona norte)"
+    "InfoBAN (zona norte)",
+    "La Gaceta (Tucumán)"
    ],
    "notas": [
     {
-     "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
-     "url": "https://www.diarionorte.com/338370-anses-paga-manana-jubilaciones-minimas-con-aguinaldo-y-bono",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T15:03:51+00:00"
+     "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+     "url": "https://www.infoban.com.ar/15/12/2026/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T22:24:00+00:00"
     },
     {
-     "titulo": "Cuándo cobran el aguinaldo los jubilados del IPS?",
-     "url": "https://www.infoban.com.ar/15/12/2026/cuando-cobran-el-aguinaldo-los-jubilados-del-ips/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T16:09:27+00:00"
+     "titulo": "ATE convoca a un paro general de 24 horas para el próximo lunes",
+     "url": "https://www.lagaceta.com.ar/nota/1167190/politica/ate-convoca-paro-general-24-horas-para-proximo-lunes.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T00:00:00+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
+   "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "fmi",
-    "politica"
+    "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T11:58+00:00",
+   "primera_hora": "2026-12-15T21:57+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas-con-mas-de-141-mil-planes-de-pago-formalizados/",
+     "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/tigre-mas-de-1-200-emprendedores-y-artesanos-renovaron-sus-credenciales-para-comercializar-en-ferias-municipales/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T11:58:55+00:00"
+     "fecha": "2026-12-15T21:57:17+00:00"
     },
     {
-     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas",
-     "url": "https://www.infoban.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas/",
+     "titulo": "Más de 1200 emprendedores y artesanos del programa de Tigre renovaron sus credenciales",
+     "url": "https://www.infoban.com.ar/15/12/2026/mas-de-1200-emprendedores-y-artesanos-del-programa-de-tigre-renovaron-sus-credenciales/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T15:26:39+00:00"
+     "fecha": "2026-12-15T22:05:05+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "El gobernador Hugo Passalacqua decretó asueto para el 24 y 31 de diciembre",
+   "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
    "region": "norte-grande",
-   "tema": "Política",
+   "tema": "General",
    "ejes": [
+    "pj",
     "politica"
    ],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-14T22:31+00:00",
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-15T15:48+00:00",
    "medios_regionales": [
-    "El Territorio (Misiones)",
+    "Formosa (prensa local)",
     "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "El gobernador Hugo Passalacqua decretó asueto para el 24 y 31 de diciembre",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelpXV29kaTZLcjJZWktBeFhUT3lUQ0o3b2dzYzQ3QzJqam1VVlU4a3hURE8tbnFTbFBqVDZHd3hjYTBzOF9ndXhGMkJJVjFmaGpHS1NWSk10RDlIMjNVWUVFNHlzSUJHVTFmR19yMlFzakx2N0ZEWEc1eVlTNTdBYWRJY1NpYnlDNTZ0cVFlWG1WTU9HN0FDRnZHRjVobVF5UlJWOUZFX0FKWnZqUDJSZ0luNkJxU2wyUG5Da2FHaWRvMWFUMjMwdnU3N09Wd9IB0wFBVV95cUxPcHpoUEY5NHVzZlE0SGQ1cHR6SmJXNXBGdjhuaUk0cFptS2FRNVZ1MExNc3lwRnNIZGIyS2xnMnY5LXUzUjRtMjBJWHRWTkhwM2s1YWNFRl9VakcwTTg4eDVVb0tvckxvSzZNZ19XdFY2LWk4UVdQR1JzRVpTUF82cHF0T3pNMWRwV2x5THctUHBzXzZINXoyR185OTJXUHE1RzFzZTA5bDRoSENmdHQxdTcxcGNCUWkyUVFXcDBhQU9mRV9ISVU1cThpRHVwdmxNSzE4?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-14T22:31:30+00:00"
+     "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnlkNThpTGdXaWkxS2U2RFZiWHFYcFByNW5uLWVveC11NFJPLWY4LXFCc1VqVGdjTGJDTE1ZelRPQjlzNWlQNHpKa05pZGNmdGladG1HNTF4Ry1MMzFIXzVETVFERnJMX25vTFdJS1dQbW9pbnF2QU1NaXE2QVRDcmR6bXl5QlFSZVJ0WENCWHNZaEtqa2l1Q291alJWc1lUa3FIbmZsdDhjU1JlQk5nbjdXdFhqaV9vWmVINEd0R3VCbm_SAd4BQVVfeXFMTWI3T3NENXJBYjJickpVTHllN2lwdTRGamxTVmlxRkIybFdtSGZnZTB6bzhLQ3Vxcm9YWGh1anF3b3l5MnhDc3lOTnkzM2d4OGstTXBQcHZLQm9zNjQ5LWhJQ0JnQWtQX3Nma2NWVUJkQ084cGk3cGhmMXlIbm5ZZWpRbThqZmdEMENrOTh4cDh2RERzeFhUN3JBVUlqcFJkV193eFBHdVM3U0ZmTjUzNzU5djk3R204V1lqOHM2MVl5YnlkenBHdm9MZFd0RUh5OUlEeU9CcC1ZTXJNN0p3?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T15:48:24+00:00"
     },
     {
-     "titulo": "El Gobierno decretó asueto administrativo para el 24 y el 31 de diciembre",
-     "url": "https://www.diarionorte.com/338365-el-gobierno-decreto-asueto-administrativo-para-el-24-y-el-31-de-diciembre",
+     "titulo": "Rechazaron el pedido de Insfrán para una nueva reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHRBbnVLWWlQbUFPYjlQS0hHd2UyenZXNnNVUXdMdUZHcElPUllLbk9HZGJjOHNjTVVWU1R2RUVJZnRXa3RMTFkxUllnU3ExLUlzUjY1WTNKME9idndGZVhENDFRaHhtZ09HSWJPMlVac09UX05MaWdneXFNR002MkdKUXQ4V1RIU01MamNuR3FUZGdWX05RbU5DZVg4TnZkRndsQWhuWUpHVVVaRUNncGlfcUJxaUFiZENhcDIxennSAc8BQVVfeXFMTUhQRzJ0a2d6c1Q1QUZXbFVFblkxMHlwRF9sUkNjT0RSdUppU0YtbTFRSXlnSUJkUjVNN20tQkRkSUVZX0YyTnZubU5jRzA0RFk0NG1XYUY5ZjEtSHJmU0tleEQwNkQ2OWJfaXhlNVY4cnZZUHU5N3haZ29UNE5yZkMwSDZFMkNxblB4TEptZjJMVkJaSW9NbGdRci1fYnZ3ajN4U1lDdG1OaGRhRUhGaDcwOTdPbEY2Nmw4d0JNRmVGdVc0amdTTVhfMEtxc0Fv?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:07:16+00:00"
+    },
+    {
+     "titulo": "La Procuración dictaminó que es inconstitucional la cláusula que permite a Insfrán buscar otra reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRVlLcVFrY1RIem1neHlyd0lqQURYdEF4azZSR2sxQS1zbzYzS0FKUklKNm5HYy0zTmNWSjhvS2lweGF5d3E0bVlsSVRXeERvcVhpbmZyX3dYSHRhcTRtaWszT0Nsc3ZHVFdVZ185OG5VX2t4MG1oUV9rSzlQalptOTB5ZWtrTUtDZm05ZUZIRG9LNjB3bE95NjNMY21qSHh2YjhYZE9XeGR0R1BObm83UFZtQ0tiT09kbWZSemtzZV93ME94eHJVUmppalVyVnRjd1g0M2R2N2JrT2lT0gHiAUFVX3lxTE4zSHZRbzI1ZFlkYzgzUVA4bnlvVG9oeFF5RUZ4c2s5SkhxVVJYd1VNTXc2Y0ZzdC1nQlJaaWtjNHhYYmN6LTFyUmJYTFFUWk41VDBibmhwMkVVcnByX2Z5TkVKWmI2MEIzUzF5cHJxanZyZ1N6UV8xZVN3Ry1ZcVNON1VGU1hCd0I0WXZyZFlBalR3QnN1UWxKNmE4RHlWS3hwY0dkVmU1Mi0wbXd3d19TSmxqWk10UTVaZ3AwMEJtT2lrQVd0dVRUOXp0aXVNd2VhYlJiZXAyYlk4MnJHRDBnWGc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:29:00+00:00"
+    },
+    {
+     "titulo": "El procurador dictaminó que Gildo Insfrán no puede buscar una nueva reelección en Formosa",
+     "url": "https://www.diarionorte.com/338377-el-procurador-dictamino-que-gildo-insfran-no-puede-buscar-una-nueva-reeleccion-en-formosa",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T13:40:53+00:00"
+     "fecha": "2026-12-15T16:33:01+00:00"
+    },
+    {
+     "titulo": "La Procuración dictaminó que Gildo Insfrán no puede competir por un noveno mandato en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkVRRkc1SmphSXY0eC1KczVJQlBfYy1iRTFnd2wtZ0dOVVZaZkNiRHljVlJzNUczdldhbnMycFl3REFTTGxXaHR0VF8yZnZQMUt0S3RtVE1MZlE5QnlBdzZ4V3djMUJkVmN3N3gyVTJxY2pDNElwZ2ZjV3dRTDFyZnRMdHVGQmhleWJ0SThUekZDZE01OWlfdzhDdWdtdUViUFN4Q0xCTlRST0JHUi02RE9FTU1rUHFFS3BFTU5CRU40dXU4Rml3NFkyVdIB0AFBVV95cUxORk1aNHItWlpHVHZoVmZMdHEtanhLbWNOM19GTlVtTHVsQU1aMDdFMG5tS2VUUXFBaElTcnRUdXJJRnJweGp5SGNTYnF0a2lXaXVVbWxNZWhOeTVYVHVfWG91eURjRmRKUzZwcUFzX1pVck9CeVBrelVacklHOVhJaW54aFZNODEzZGdnaVhhUjJQWXhjQ2NCX0d1aUc5Q3pDWmxRb1VBQ3BZM1dFaFlpMFdmRXN4bFlOSG5aUFdCdmpwME9MVUhSSWZqVUd5czlD?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:40:21+00:00"
+    },
+    {
+     "titulo": "El procurador general dictaminó contra una nueva reelección de Gildo Insfrán en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG9FbzJJT2huTzVvOEc5Rm4ya21hTkVGaFBVN1MxVFc2TW4xYURaYkxHSnA0dU5qZjFIbWkyNFpHYzhHX3hGcWFxRlJKZTREUENheGM3eU5jT09fcEJuQWtCeG1iMHZLanowSFBwbDNwNkp5dlU2UEVXZ1NnUS03cE45SlVGcGN5TUNQc1Q2V0dmVmhwQkFMU3ViVHh3R1FNQnJQUDNDYktOU3g0aHMzMFFTb2tNMlpGSTZ30gHAAUFVX3lxTE5Ud3FJMzR0MWdzQUVJRS1oNy1ZR1M3NkNWLWU5b0F6Nlc1X3dGb21LNHl0c1hkdmh6aENDaVRwY2VPc1A5NUt6TUlPQUd1MGNMNzhnMVIyQXpfdGtjVDlzSVo3SHJqUkRXMktNaERIQ3FobUxibVZiTTU3MHY3dE1OdnZzRW1JMUtjRVFXUFg0RVFGQnNaS3d1RExNc3lqS0hQNVp3Ukp2TDI0bjc3VzRUUzhULXFzQ3RhSW1OQVFBTg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:41:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-15T20:18+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/escobar-suspende-el-estacionamiento-medido-por-las-fiestas-de-fin-de-ano/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-15T20:18:28+00:00"
+    },
+    {
+     "titulo": "Por las Fiestas, desde el 15 de diciembre no regirá el estacionamiento medido en Escobar",
+     "url": "https://www.infoban.com.ar/15/12/2026/por-las-fiestas-desde-el-15-de-diciembre-no-regira-el-estacionamiento-medido-en-escobar/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T22:15:46+00:00"
     }
    ],
    "avisado": false
@@ -95,7 +146,7 @@
  "quien_se_adelanta": [
   {
    "medio": "Zona Norte Diario",
-   "levantadas": 2,
+   "levantadas": 1,
    "mediana_horas_de_ventaja": 15.0
   },
   {
@@ -110,6 +161,146 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+   "region": "buenos-aires",
+   "tema": "Sociedad",
+   "ejes": [
+    "industria",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-15T22:24+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+     "url": "https://www.infoban.com.ar/15/12/2026/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T22:24:00+00:00"
+    },
+    {
+     "titulo": "ATE convoca a un paro general de 24 horas para el próximo lunes",
+     "url": "https://www.lagaceta.com.ar/nota/1167190/politica/ate-convoca-paro-general-24-horas-para-proximo-lunes.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T00:00:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-15T21:57+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/tigre-mas-de-1-200-emprendedores-y-artesanos-renovaron-sus-credenciales-para-comercializar-en-ferias-municipales/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-15T21:57:17+00:00"
+    },
+    {
+     "titulo": "Más de 1200 emprendedores y artesanos del programa de Tigre renovaron sus credenciales",
+     "url": "https://www.infoban.com.ar/15/12/2026/mas-de-1200-emprendedores-y-artesanos-del-programa-de-tigre-renovaron-sus-credenciales/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T22:05:05+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-15T20:18+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
+     "url": "https://www.zonanortediario.com.ar/15/12/2026/escobar-suspende-el-estacionamiento-medido-por-las-fiestas-de-fin-de-ano/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-15T20:18:28+00:00"
+    },
+    {
+     "titulo": "Por las Fiestas, desde el 15 de diciembre no regirá el estacionamiento medido en Escobar",
+     "url": "https://www.infoban.com.ar/15/12/2026/por-las-fiestas-desde-el-15-de-diciembre-no-regira-el-estacionamiento-medido-en-escobar/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-15T22:15:46+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-15T15:48+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Procuración dictaminó que Insfrán no podrá buscar una nueva reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnlkNThpTGdXaWkxS2U2RFZiWHFYcFByNW5uLWVveC11NFJPLWY4LXFCc1VqVGdjTGJDTE1ZelRPQjlzNWlQNHpKa05pZGNmdGladG1HNTF4Ry1MMzFIXzVETVFERnJMX25vTFdJS1dQbW9pbnF2QU1NaXE2QVRDcmR6bXl5QlFSZVJ0WENCWHNZaEtqa2l1Q291alJWc1lUa3FIbmZsdDhjU1JlQk5nbjdXdFhqaV9vWmVINEd0R3VCbm_SAd4BQVVfeXFMTWI3T3NENXJBYjJickpVTHllN2lwdTRGamxTVmlxRkIybFdtSGZnZTB6bzhLQ3Vxcm9YWGh1anF3b3l5MnhDc3lOTnkzM2d4OGstTXBQcHZLQm9zNjQ5LWhJQ0JnQWtQX3Nma2NWVUJkQ084cGk3cGhmMXlIbm5ZZWpRbThqZmdEMENrOTh4cDh2RERzeFhUN3JBVUlqcFJkV193eFBHdVM3U0ZmTjUzNzU5djk3R204V1lqOHM2MVl5YnlkenBHdm9MZFd0RUh5OUlEeU9CcC1ZTXJNN0p3?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T15:48:24+00:00"
+    },
+    {
+     "titulo": "Rechazaron el pedido de Insfrán para una nueva reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHRBbnVLWWlQbUFPYjlQS0hHd2UyenZXNnNVUXdMdUZHcElPUllLbk9HZGJjOHNjTVVWU1R2RUVJZnRXa3RMTFkxUllnU3ExLUlzUjY1WTNKME9idndGZVhENDFRaHhtZ09HSWJPMlVac09UX05MaWdneXFNR002MkdKUXQ4V1RIU01MamNuR3FUZGdWX05RbU5DZVg4TnZkRndsQWhuWUpHVVVaRUNncGlfcUJxaUFiZENhcDIxennSAc8BQVVfeXFMTUhQRzJ0a2d6c1Q1QUZXbFVFblkxMHlwRF9sUkNjT0RSdUppU0YtbTFRSXlnSUJkUjVNN20tQkRkSUVZX0YyTnZubU5jRzA0RFk0NG1XYUY5ZjEtSHJmU0tleEQwNkQ2OWJfaXhlNVY4cnZZUHU5N3haZ29UNE5yZkMwSDZFMkNxblB4TEptZjJMVkJaSW9NbGdRci1fYnZ3ajN4U1lDdG1OaGRhRUhGaDcwOTdPbEY2Nmw4d0JNRmVGdVc0amdTTVhfMEtxc0Fv?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:07:16+00:00"
+    },
+    {
+     "titulo": "La Procuración dictaminó que es inconstitucional la cláusula que permite a Insfrán buscar otra reelección en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRVlLcVFrY1RIem1neHlyd0lqQURYdEF4azZSR2sxQS1zbzYzS0FKUklKNm5HYy0zTmNWSjhvS2lweGF5d3E0bVlsSVRXeERvcVhpbmZyX3dYSHRhcTRtaWszT0Nsc3ZHVFdVZ185OG5VX2t4MG1oUV9rSzlQalptOTB5ZWtrTUtDZm05ZUZIRG9LNjB3bE95NjNMY21qSHh2YjhYZE9XeGR0R1BObm83UFZtQ0tiT09kbWZSemtzZV93ME94eHJVUmppalVyVnRjd1g0M2R2N2JrT2lT0gHiAUFVX3lxTE4zSHZRbzI1ZFlkYzgzUVA4bnlvVG9oeFF5RUZ4c2s5SkhxVVJYd1VNTXc2Y0ZzdC1nQlJaaWtjNHhYYmN6LTFyUmJYTFFUWk41VDBibmhwMkVVcnByX2Z5TkVKWmI2MEIzUzF5cHJxanZyZ1N6UV8xZVN3Ry1ZcVNON1VGU1hCd0I0WXZyZFlBalR3QnN1UWxKNmE4RHlWS3hwY0dkVmU1Mi0wbXd3d19TSmxqWk10UTVaZ3AwMEJtT2lrQVd0dVRUOXp0aXVNd2VhYlJiZXAyYlk4MnJHRDBnWGc?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:29:00+00:00"
+    },
+    {
+     "titulo": "El procurador dictaminó que Gildo Insfrán no puede buscar una nueva reelección en Formosa",
+     "url": "https://www.diarionorte.com/338377-el-procurador-dictamino-que-gildo-insfran-no-puede-buscar-una-nueva-reeleccion-en-formosa",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-15T16:33:01+00:00"
+    },
+    {
+     "titulo": "La Procuración dictaminó que Gildo Insfrán no puede competir por un noveno mandato en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkVRRkc1SmphSXY0eC1KczVJQlBfYy1iRTFnd2wtZ0dOVVZaZkNiRHljVlJzNUczdldhbnMycFl3REFTTGxXaHR0VF8yZnZQMUt0S3RtVE1MZlE5QnlBdzZ4V3djMUJkVmN3N3gyVTJxY2pDNElwZ2ZjV3dRTDFyZnRMdHVGQmhleWJ0SThUekZDZE01OWlfdzhDdWdtdUViUFN4Q0xCTlRST0JHUi02RE9FTU1rUHFFS3BFTU5CRU40dXU4Rml3NFkyVdIB0AFBVV95cUxORk1aNHItWlpHVHZoVmZMdHEtanhLbWNOM19GTlVtTHVsQU1aMDdFMG5tS2VUUXFBaElTcnRUdXJJRnJweGp5SGNTYnF0a2lXaXVVbWxNZWhOeTVYVHVfWG91eURjRmRKUzZwcUFzX1pVck9CeVBrelVacklHOVhJaW54aFZNODEzZGdnaVhhUjJQWXhjQ2NCX0d1aUc5Q3pDWmxRb1VBQ3BZM1dFaFlpMFdmRXN4bFlOSG5aUFdCdmpwME9MVUhSSWZqVUd5czlD?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:40:21+00:00"
+    },
+    {
+     "titulo": "El procurador general dictaminó contra una nueva reelección de Gildo Insfrán en Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG9FbzJJT2huTzVvOEc5Rm4ya21hTkVGaFBVN1MxVFc2TW4xYURaYkxHSnA0dU5qZjFIbWkyNFpHYzhHX3hGcWFxRlJKZTREUENheGM3eU5jT09fcEJuQWtCeG1iMHZLanowSFBwbDNwNkp5dlU2UEVXZ1NnUS03cE45SlVGcGN5TUNQc1Q2V0dmVmhwQkFMU3ViVHh3R1FNQnJQUDNDYktOU3g0aHMzMFFTb2tNMlpGSTZ30gHAAUFVX3lxTE5Ud3FJMzR0MWdzQUVJRS1oNy1ZR1M3NkNWLWU5b0F6Nlc1X3dGb21LNHl0c1hkdmh6aENDaVRwY2VPc1A5NUt6TUlPQUd1MGNMNzhnMVIyQXpfdGtjVDlzSVo3SHJqUkRXMktNaERIQ3FobUxibVZiTTU3MHY3dE1OdnZzRW1JMUtjRVFXUFg0RVFGQnNaS3d1RExNc3lqS0hQNVp3Ukp2TDI0bjc3VzRUUzhULXFzQ3RhSW1OQVFBTg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-15T16:41:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
    "region": "norte-grande",
@@ -690,132 +881,6 @@
     "fecha": "2026-12-14T03:59+00:00",
     "horas_despues": 17.5
    }
-  },
-  {
-   "titulo": "\"Nos asiste la razón jurídica y constitucional\", aseguró la Fiscal de Estado de Formosa",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-12T21:51+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "\"Nos asiste la razón jurídica y constitucional\", aseguró la Fiscal de Estado de Formosa",
-     "url": "https://www.diarionorte.com/338213-nos-asiste-la-razon-juridica-y-constitucional-aseguro-la-fiscal-de-estado-de-formosa",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-12T21:51:43+00:00"
-    },
-    {
-     "titulo": "\"Nos asiste la razón jurídica y constitucional\", aseguró la Fiscal de Estado de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMFVuSXRoTHVWRVJrZUZDbS1rTnpnMlZObVhEUFJXZ2VKMkxNTzBZTXQxaXdocWlqYVU1akg0T3VGdVlGUTZFeXdfQUdZWVBLckhENmlYYm44RzdRM2xlbVVsM1hTZHl1a3U0SXIyOFY2M2s5NEpNVERUa1lKMVNhb2lRT0NZT1hDUFJDSGxTbnVrb1Nra29wSnFOWVgwQXhiWk5NWGYtWFF1QXJTREZfWHBfeXVTNHNLZ1hz?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-12T21:52:17+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T20:38+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/achaval-anuncio-la-construccion-de-un-nuevo-polo-educativo-en-del-viso/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T20:38:00+00:00"
-    },
-    {
-     "titulo": "Achával anunció la construcción de un nuevo Polo Educativo en Del Viso",
-     "url": "https://www.infoban.com.ar/12/12/2026/achaval-anuncio-la-construccion-de-un-nuevo-polo-educativo-en-del-viso/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T22:02:41+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco y analizó la situación del sector",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T20:29+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco y analizó la situación del sector",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-y-analizo-la-situacion-del-sector/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T20:29:18+00:00"
-    },
-    {
-     "titulo": "Massa se reunió con productores rurales en Chacabuco y escuchó sus reclamos por el aumento de los costos",
-     "url": "https://www.infoban.com.ar/12/12/2026/massa-se-reunio-con-productores-rurales-en-chacabuco-y-escucho-sus-reclamos-por-el-aumento-de-los-costos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T21:42:10+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Noticias Argentinas",
-    "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
-    "fecha": "2026-12-13T01:48+00:00",
-    "horas_despues": 5.3
-   }
-  },
-  {
-   "titulo": "Malvinas Argentinas: una cirugía del Hospital de Trauma fue transmitida en vivo a más de 50 países",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "brasil",
-    "internacional",
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-12T19:08+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Malvinas Argentinas: una cirugía del Hospital de Trauma fue transmitida en vivo a más de 50 países",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/malvinas-argentinas-una-cirugia-del-hospital-de-trauma-fue-transmitida-en-vivo-a-mas-de-50-paises/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-12T19:08:54+00:00"
-    },
-    {
-     "titulo": "Una cirugía realizada en Malvinas Argentinas fue transmitida en vivo a más de 50 países",
-     "url": "https://www.infoban.com.ar/12/12/2026/una-cirugia-realizada-en-malvinas-argentinas-fue-transmitida-en-vivo-a-mas-de-50-paises/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-12T20:46:54+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
