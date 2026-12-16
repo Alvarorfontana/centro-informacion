@@ -357,6 +357,8 @@ def jefe(candidatos, conf, ia, reg, historial):
             print(f"Jefe: sumó {n} temas para cubrir los mínimos de economía, bolsillo y PJ", flush=True)
     except Exception as e:  # noqa: BLE001
         print(f"Jefe: no pudo revisar los mínimos ({e})", flush=True)
+    # el PJ se escribe primero: si el cupo gratis de IA se agota a mitad de la vuelta, esas notas ya salieron
+    menu.sort(key=lambda t: 0 if "pj" in (t.get("ejes") or []) else 1)
     return menu, modo
 
 

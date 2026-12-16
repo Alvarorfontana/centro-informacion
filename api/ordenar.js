@@ -360,7 +360,9 @@ function busquedasDesde(titulo, bajada, cuerpo) {
   const SIGLAS = { AfD: 'Alternative für Deutschland', CDU: 'Christlich Demokratische Union Deutschlands', SPD: 'Sozialdemokratische Partei Deutschlands', PP: 'Partido Popular España', PSOE: 'Partido Socialista Obrero Español', OTAN: 'NATO', ONU: 'United Nations', FMI: 'International Monetary Fund', UE: 'European Union', PJ: 'Partido Justicialista', LLA: 'La Libertad Avanza', PRO: 'Propuesta Republicana', UCR: 'Unión Cívica Radical', PT: 'Partido dos Trabalhadores', FPÖ: 'Freiheitliche Partei Österreichs' };
   for (const k of Object.keys(SIGLAS)) if (new RegExp('\\b' + k + '\\b').test(t)) q.unshift(SIGLAS[k]);
   for (const w of siglas.concat(sueltas)) if (!q.some(x => quitarAcentos(x).includes(quitarAcentos(w)))) q.push(w);
-  return q.slice(0, 7);
+  // Fuera lo que trae fotos sin relación (hoteles, "CEO", "Forum"…)
+  const RUIDO = /\b(the|hotel|forum|summit|crush|ceo|east|west|room|salon|club|americas)\b/i;
+  return q.filter(x => !RUIDO.test(quitarAcentos(x))).slice(0, 7);
 }
 
 // Junta fotos para una nota. Si la búsqueda estricta no trae nada, afloja el filtro
@@ -385,13 +387,12 @@ async function juntarFotos(busquedas, flojas) {
   // Primero lo específico de la nota (personas, lugares del tema); las genéricas (Congreso, Parlamento…) quedan al final.
   const esp = Array.from(new Set(busquedas || [])).slice(0, 6);
   const gen = Array.from(new Set(flojas || [])).filter(q => !esp.includes(q)).slice(0, 3);
-  const [estrictas, flojasW, abiertas, genW] = await Promise.all([
+  const [estrictas, abiertas, genW] = await Promise.all([
     Promise.all(esp.map(q => wikimedia(q, 4))),
-    Promise.all(esp.map(q => wikimedia(q, 3, true))),
     Promise.all(esp.map(q => openverse(q, 4))),
     Promise.all(gen.map(q => wikimedia(q, 2, true)))
   ]);
-  estrictas.forEach(sumar); flojasW.forEach(sumar); abiertas.forEach(sumar); genW.forEach(sumar);
+  estrictas.forEach(sumar); abiertas.forEach(sumar); genW.forEach(sumar);
   return fotos;
 }
 function genericas(t) {
@@ -455,7 +456,12 @@ module.exports = async function handler(req, res) {
   if (b.solo_fotos) {
     const titulo = String(b.titulo || '').slice(0, 300);
     const qs = busquedasDesde(titulo, '', original.slice(0, 2000));
-    const fotos = await juntarFotos(qs, genericas(titulo + ' ' + original.slice(0, 2000)));
+    // Primero las fotos de los medios que cubrieron el tema; después los bancos libres
+    const [deMedios, libres] = await Promise.all([
+      require('./linea.js').fotosWeb(titulo).catch(() => []),
+      juntarFotos(qs, genericas(titulo + ' ' + original.slice(0, 2000)))
+    ]);
+    const fotos = deMedios.slice(0, 8).concat(libres).slice(0, 20);
     return res.status(200).json({ ok: true, fotos, busquedas: qs });
   }
   const armar = !!b.armar && !!String(b.pedido || '').trim();
@@ -480,7 +486,7 @@ async function ordenar(original, pedido, armar) {
     const prompt = armar ? promptRedactar(texto, pedido) : armarPrompt(texto, pedido);
     const intentos = [];
     if (process.env.GEMINI_API_KEY) intentos.push(() => gemini(prompt, process.env.GEMINI_API_KEY));
-    if (process.env.GROQ_API_KEY) intentos.push(() => compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b'], prompt, 'Groq'));
+    if (process.env.GROQ_API_KEY) intentos.push(() => compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], prompt, 'Groq'));
     if (process.env.OPENROUTER_API_KEY) intentos.push(() => compatible('https://openrouter.ai/api/v1/chat/completions', process.env.OPENROUTER_API_KEY, ['openrouter/free'], prompt, 'OpenRouter', { 'X-Title': 'Central de noticias' }));
     intentos.push(() => compatible('https://text.pollinations.ai/openai', 'libre', ['openai'], prompt, 'IA gratuita de respaldo'));
     for (const intento of intentos) {
@@ -540,7 +546,7 @@ Devolvé solo JSON: {"titulo":"...","bajada":"...","cuerpo":"...","correcciones"
 NOTA:
 ${JSON.stringify(original)}`;
   const intentos = [];
-  if (process.env.GROQ_API_KEY) intentos.push(() => compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile'], prompt, 'Groq'));
+  if (process.env.GROQ_API_KEY) intentos.push(() => compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], prompt, 'Groq'));
   if (process.env.GEMINI_API_KEY) intentos.push(() => gemini(prompt, process.env.GEMINI_API_KEY));
   for (const intento of intentos) {
     let out = null; try { out = await intento(); } catch {}

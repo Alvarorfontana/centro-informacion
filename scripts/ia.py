@@ -41,7 +41,7 @@ class IA:
         self.gemini = clave("GEMINI_API_KEY")
         self.groq = clave("GROQ_API_KEY")
         self.gemini_modelos = conf.get("gemini_modelos") or ["gemini-flash-latest"]
-        self.groq_modelos = conf.get("groq_modelos") or ["llama-3.3-70b-versatile"]
+        self.groq_modelos = conf.get("groq_modelos") or ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
         self.openrouter = clave("OPENROUTER_API_KEY")
         self.openrouter_modelos = conf.get("openrouter_modelos") or ["openrouter/free"]
         self.libre = conf.get("sin_clave", True)  # Pollinations, sin clave
@@ -83,6 +83,8 @@ class IA:
             "model": modelo, "temperature": 0.4,
             "response_format": {"type": "json_object"},
             "messages": [{"role": "user", "content": prompt}],
+            # los gpt-oss "piensan" antes de contestar: en bajo gastan mucho menos del cupo gratis
+            **({"reasoning_effort": "low"} if "gpt-oss" in modelo else {}),
         }, {"Authorization": f"Bearer {self.groq}"})
         return d["choices"][0]["message"]["content"]
 
@@ -115,12 +117,14 @@ class IA:
         if self.libre:
             intentos += [("Pollinations", m, self._pollinations) for m in self.libre_modelos]
         errores = []
-        for prov, modelo, fn in intentos:
-            for vuelta in range(2):
+        for ronda in range(3):
+            espera = 0.0
+            for prov, modelo, fn in intentos:
                 try:
                     texto = fn(modelo, prompt)
+                    datos = leer_json(texto)
                     self.usado = f"{prov} · {modelo}"
-                    return leer_json(texto)
+                    return datos
                 except urllib.error.HTTPError as e:
                     detalle = ""
                     try:
@@ -128,13 +132,19 @@ class IA:
                     except Exception:  # noqa: BLE001
                         pass
                     errores.append(f"{prov} {modelo}: HTTP {e.code}{detalle}")
-                    if e.code in (429, 502, 503) and vuelta == 0:
-                        time.sleep(30)  # límite por minuto: esperar y reintentar una vez
-                        continue
-                    break  # 404 (modelo que no existe), 400, 403: probar el siguiente
+                    if e.code in (429, 502, 503):
+                        # cada modelo tiene su propio cupo: primero se prueba el siguiente y recién después se espera
+                        try:
+                            pide = float(e.headers.get("retry-after") or 30)
+                        except (TypeError, ValueError):
+                            pide = 30.0
+                        espera = min(espera, pide) if espera else pide
                 except Exception as e:  # noqa: BLE001
                     errores.append(f"{prov} {modelo}: {str(e)[:80]}")
-                    break
+            # solo vale la pena otra ronda si fue por límite de uso y la espera es corta (no el cupo del día)
+            if not espera or espera > 90 or ronda == 2:
+                break
+            time.sleep(espera + 1)
         raise RuntimeError("; ".join(errores[-4:]))
 
 

@@ -35,7 +35,7 @@ async function ia(prompt, temperatura) {
     return null;
   };
   let out = null;
-  if (process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b'], 'Groq');
+  if (process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], 'Groq');
   if (!out && process.env.GEMINI_API_KEY) {
     for (const modelo of ['gemini-flash-latest', 'gemini-flash-lite-latest']) {
       try {

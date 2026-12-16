@@ -34,8 +34,9 @@
       "gemini-flash-lite-latest"
     ],
     "groq_modelos": [
-      "llama-3.3-70b-versatile",
-      "openai/gpt-oss-120b"
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "qwen/qwen3.6-27b"
     ],
     "sin_clave": true,
     "pollinations_modelos": [

@@ -244,7 +244,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  const tmp=document.createElement('div');tmp.innerHTML=n.body||'';const texto=[n.volanta||'',n.summary||'',tmp.textContent].join('. ');
  b.disabled=true;b.textContent='Buscando fotos…';
  fetchMesa('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({solo_fotos:true,titulo:n.title||'',texto})}).then(r=>r.json()).then(j=>{const nuevas=(j.fotos||[]).filter(f=>f&&f.url);if(!nuevas.length){toast('No encontré fotos. Pegá un enlace de foto.');return}
-  const vistas=new Set();n.photos=nuevas.concat(n.photos||[]).filter(f=>!vistas.has(f.url)&&vistas.add(f.url));n.localEdited=true;persist();render();toast(nuevas.length+' fotos encontradas · elegí una en «Fuentes y verificación»')})
+  const vistas=new Set();n.photos=(n.photos||[]).concat(nuevas).filter(f=>!vistas.has(f.url)&&vistas.add(f.url));n.localEdited=true;persist();render();toast(nuevas.length+' fotos encontradas · elegí una en «Fuentes y verificación»')})
  .catch(()=>toast('No se pudieron buscar fotos. Probá de nuevo.')).finally(()=>{b.disabled=false;b.textContent='📷 Buscar fotos'})});
 </script><script src="nav.js" defer></script>
 </body></html>

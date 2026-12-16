@@ -174,7 +174,7 @@ module.exports = async function handler(req, res) {
   const prompt = armarPrompt(n, estilo);
   let out = null;
   try { if (process.env.GEMINI_API_KEY) out = await gemini(prompt, process.env.GEMINI_API_KEY); } catch {}
-  try { if (!out && process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b'], prompt, 'Groq'); } catch {}
+  try { if (!out && process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], prompt, 'Groq'); } catch {}
   try { if (!out && process.env.OPENROUTER_API_KEY) out = await compatible('https://openrouter.ai/api/v1/chat/completions', process.env.OPENROUTER_API_KEY, ['openrouter/free'], prompt, 'OpenRouter'); } catch {}
   try { if (!out) out = await libre(prompt); } catch {}
   if (!out) return res.status(502).json({ ok: false, error: process.env.GEMINI_API_KEY ? 'La IA no respondió. Probá de nuevo en un minuto.' : 'Gemini no está conectada (falta GEMINI_API_KEY en Vercel) y la IA de respaldo no respondió. Probá de nuevo en un minuto.' });

@@ -92,7 +92,7 @@ module.exports = async function handler(req, res) {
   const mensajes = [{ role: 'system', content: sistema(estilo) }, ...historial];
 
   let out = null;
-  if (process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b'], mensajes, 'Groq');
+  if (process.env.GROQ_API_KEY) out = await compatible('https://api.groq.com/openai/v1/chat/completions', process.env.GROQ_API_KEY, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'], mensajes, 'Groq');
   if (!out && process.env.OPENROUTER_API_KEY) out = await compatible('https://openrouter.ai/api/v1/chat/completions', process.env.OPENROUTER_API_KEY, ['openrouter/free'], mensajes, 'OpenRouter', { 'X-Title': 'Central de noticias' });
   if (!out && process.env.GEMINI_API_KEY) out = await gemini(mensajes, process.env.GEMINI_API_KEY);
   if (!out) out = await compatible('https://text.pollinations.ai/openai', 'libre', ['openai'], mensajes, 'IA gratuita de respaldo');
