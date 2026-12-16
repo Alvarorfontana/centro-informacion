@@ -1,6 +1,7 @@
 {
   "_ayuda": "Agenda de la agencia: temas que se buscan a propósito cada hora, además de lo que aparece solo. 'palabras' sirve para marcar las notas que ya llegaron; 'consulta' (o la lista 'consultas') es la búsqueda en GDELT (medios argentinos). Para sumar un eje, copiá uno y cambiale id, nombre, palabras y consulta.",
   "ejes": [
+    {"id": "kicillof", "nombre": "Kicillof", "incluye": "Todo lo de Axel Kicillof y la Provincia", "palabras": ["Kicillof", "Kicilloff"], "consultas": ["Kicillof sourcecountry:AR", "Kicillof gobernador sourcecountry:AR"], "consulta": "Kicillof sourcecountry:AR", "prioridad": 0},
     {
       "id": "bolsillo",
       "nombre": "Economía de la gente (bolsillo y microeconomía)",

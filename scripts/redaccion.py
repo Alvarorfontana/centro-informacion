@@ -256,7 +256,8 @@ NO_NOMBRES = set("el la los las un una en por con para tras que como quien sin a
                  "o os as um uma no na nos nas do da dos das com pelo pela "
                  "gobierno presidente ministro ministra estado estados nacional provincia ciudad lunes martes miercoles jueves "
                  "viernes sabado domingo enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre "
-                 "governo presidente segunda terca quarta quinta sexta".split())
+                 "governo presidente segunda terca quarta quinta sexta "
+                 "axel kicil crist kirch javie milei sergi massa".split())
 
 
 def nombres(titulo):
@@ -345,6 +346,56 @@ def asegurar_minimos(menu, limpios, conf, prio, tope):
             menu.append(c)
             sumados += 1
     return sumados
+
+
+def se_puede_leer(tema):
+    total = 0
+    for n in tema["notas"][:4]:
+        try:
+            total += len(leer_fuente(n["url"])[1].split())
+        except Exception:  # noqa: BLE001
+            pass
+        if total >= 120:
+            return True
+    return False
+
+
+def garantizar(menu, noticias, conf, historial):
+    """Kicillof y el PJ no se caen: si las notas de un tema no se pueden leer, entra otro que sí."""
+    minimos = conf.get("minimos") or {}
+    recientes = [h["titulo"] for h in historial]
+    todas = list(AG.todas_las_notas(noticias))
+    primero = []
+    for eje in ("kicillof", "pj"):
+        falta = int(minimos.get(eje) or 0) - sum(1 for t in primero if eje in (t.get("ejes") or []))
+        if falta <= 0:
+            continue
+        notas = []
+        for n in todas:
+            ejes = set(n.get("ejes") or []) | set(REC.ejes_de((n.get("titulo") or "") + " " + (n.get("resumen") or "")))
+            if eje in ejes and not REC.es_ruido(n.get("titulo") or ""):
+                n["ejes"] = sorted(ejes)
+                notas.append(n)
+        if eje == "kicillof":  # que sea el protagonista, no una mención en el resumen
+            notas = [n for n in notas if "icillof" in n["titulo"]]
+        AG.MAXIMO, AG.MIN_MEDIOS = 400, 1  # también lo que cuenta un solo medio
+        grupos = AG.agrupar(notas)
+        grupos.sort(key=lambda g: max((n.get("fecha") or "" for n in g["notas"]), default=""), reverse=True)
+        for g in grupos[:25]:
+            if falta <= 0:
+                break
+            if any(parecidos(g["titulo"], t, 0.4) for t in recientes + [x["titulo"] for x in primero]):
+                continue
+            if not se_puede_leer(g):
+                print(f"Mínimo {eje}: no se puede leer, se busca otra · {g['titulo'][:80]}", flush=True)
+                continue
+            g.update({"seccion": "argentina", "prioridad": "alta", "por_que": f"Prioridad del diario: {eje}.",
+                      "id": 9000 + len(primero)})
+            primero.append(g)
+            falta -= 1
+    resto = [t for t in menu if not any(parecidos(t["titulo"], x["titulo"], 0.4) for x in primero)]
+    print(f"Garantizados de Kicillof y PJ: {len(primero)}", flush=True)
+    return primero + resto
 
 
 def jefe(candidatos, conf, ia, reg, historial):
@@ -874,6 +925,10 @@ def main():
     if sg is not None:
         reg.anotar("seguimiento", "funcionó", f"{len(sg)} temas de los últimos días con notas nuevas" if historial else "Todavía no hay temas de días anteriores para seguir", len(sg))
     menu, como = jefe(candidatos, conf, ia, reg, historial)
+    try:
+        menu = garantizar(menu, noticias, conf, historial)
+    except Exception as e:  # noqa: BLE001
+        print(f"Garantizados: falló ({e})", flush=True)
     print(f"Menú del día: {len(menu)} temas (elegidos por {como}) de {len(candidatos)} candidatos", flush=True)
 
     try:
