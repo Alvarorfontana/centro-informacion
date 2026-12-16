@@ -1,33 +1,32 @@
 {
- "generado": "2026-12-16T15:11:48+00:00",
+ "generado": "2026-12-16T19:02:27+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
+   "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
+   "region": "norte-grande",
+   "tema": "General",
    "ejes": [
-    "local",
-    "pj"
+    "politica"
    ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T13:37+00:00",
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-16T15:21+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "La Gaceta (Tucumán)",
+    "Río Negro"
    ],
    "notas": [
     {
-     "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-para-la-rehabilitacion-de-pacientes-en-el-sistema-de-salud-publica/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T13:37:46+00:00"
+     "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
+     "url": "https://www.lagaceta.com.ar/nota/1167279/deportes/psg-vencio-mamelodi-sundowns-se-consagro-bicampeon-mundo.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T15:21:00+00:00"
     },
     {
-     "titulo": "Tigre incorporó cascos de realidad virtual en el Centro de Rehabilitación Psicofísica para Adultos \"Juana Azurduy\"",
-     "url": "https://www.infoban.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-en-el-centro-de-rehabilitacion-psicofisica-para-adultos-juana-azurduy/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T13:43:54+00:00"
+     "titulo": "PSG venció a Mamelodi Sundowns y se consagró campeón de la Copa Intercontinental",
+     "url": "https://www.rionegro.com.ar/deportes/futbol/psg-vencio-a-mamelodi-sundowns-y-se-consagro-campeon-de-la-copa-intercontinental-4839149/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-16T17:58:26+00:00"
     }
    ],
    "avisado": false
@@ -62,84 +61,55 @@
    "avisado": false
   },
   {
-   "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
+   "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
    "region": "buenos-aires",
    "tema": "General",
-   "ejes": [
-    "local"
-   ],
+   "ejes": [],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T10:11+00:00",
+   "primera_hora": "2026-12-16T15:45+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/don-torcuato-detuvieron-a-un-hombre-que-le-robo-el-celular-a-una-persona-desvanecida-en-la-via-publica/",
+     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T10:11:00+00:00"
+     "fecha": "2026-12-16T15:45:31+00:00"
     },
     {
-     "titulo": "Un hombre le robó el celular a una persona desvanecida en Don Torcuato: fue detectado por las cámaras y detenido",
-     "url": "https://www.infoban.com.ar/16/12/2026/un-hombre-le-robo-el-celular-a-una-persona-desvanecida-en-don-torcuato-fue-detectado-por-las-camaras-y-detenido/",
+     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
+     "url": "https://www.infoban.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T12:23:37+00:00"
+     "fecha": "2026-12-16T16:17:05+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
+   "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
    "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-16T10:21+00:00",
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-16T13:06+00:00",
    "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
    ],
    "notas": [
     {
-     "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
-     "url": "https://www.lagaceta.com.ar/nota/1167227/sociedad/hallazgo-historico-rioja-completan-esqueleto-abuelo-dinosaurios.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T10:21:00+00:00"
+     "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
+     "url": "https://www.diarionorte.com/338414-la-fiesta-nacional-del-chamame-se-presentara-en-buenos-aires",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-16T13:06:50+00:00"
     },
     {
-     "titulo": "Hallan en La Rioja el esqueleto más completo del «abuelo de los dinosaurios»: medía un metro y cazaba de noche",
-     "url": "https://www.rionegro.com.ar/sociedad/hallan-en-la-rioja-el-esqueleto-mas-completo-del-abuelo-de-los-dinosaurios-media-un-metro-y-cazaba-de-noche-4838609/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-16T13:52:45+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-16T02:22+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
-     "url": "https://www.infoban.com.ar/15/12/2026/fuga-de-un-instituto-de-menores-en-pablo-nogues-escaparon-12-adolescentes-y-buscan-a-nueve/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T02:22:23+00:00"
-    },
-    {
-     "titulo": "Fuga masiva en un instituto de menores de Pablo Nogués: escaparon 12 adolescentes y nueve siguen prófugos",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/fuga-masiva-en-un-instituto-de-menores-de-pablo-nogues-escaparon-12-adolescentes-y-nueve-siguen-profugos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T10:06:00+00:00"
+     "titulo": "Abren la convocatoria para el Ballet Oficial de la 36ª Fiesta Nacional del Chamamé",
+     "url": "https://www.ellitoral.com.ar/cultura/2026-12-16-13-0-0-abren-la-convocatoria-para-el-ballet-oficial-de-la-36-fiesta-nacional-del-chamame",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T16:00:00+00:00"
     }
    ],
    "avisado": false
@@ -169,6 +139,62 @@
  ],
  "seguimiento": [
   {
+   "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T15:45+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T15:45:31+00:00"
+    },
+    {
+     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
+     "url": "https://www.infoban.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T16:17:05+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-16T15:21+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
+     "url": "https://www.lagaceta.com.ar/nota/1167279/deportes/psg-vencio-mamelodi-sundowns-se-consagro-bicampeon-mundo.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T15:21:00+00:00"
+    },
+    {
+     "titulo": "PSG venció a Mamelodi Sundowns y se consagró campeón de la Copa Intercontinental",
+     "url": "https://www.rionegro.com.ar/deportes/futbol/psg-vencio-a-mamelodi-sundowns-y-se-consagro-campeon-de-la-copa-intercontinental-4839149/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-16T17:58:26+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
    "region": "buenos-aires",
    "tema": "Sociedad",
@@ -194,6 +220,33 @@
      "url": "https://www.infoban.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-en-el-centro-de-rehabilitacion-psicofisica-para-adultos-juana-azurduy/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-16T13:43:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-16T13:06+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
+     "url": "https://www.diarionorte.com/338414-la-fiesta-nacional-del-chamame-se-presentara-en-buenos-aires",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-16T13:06:50+00:00"
+    },
+    {
+     "titulo": "Abren la convocatoria para el Ballet Oficial de la 36ª Fiesta Nacional del Chamamé",
+     "url": "https://www.ellitoral.com.ar/cultura/2026-12-16-13-0-0-abren-la-convocatoria-para-el-ballet-oficial-de-la-36-fiesta-nacional-del-chamame",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T16:00:00+00:00"
     }
    ],
    "avisado": false
@@ -954,39 +1007,6 @@
      "url": "https://www.diarionorte.com/338278-formosa-activa-un-operativo-preventivo-para-rescatar-la-hacienda-por-la-crecida-del-paraguay",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-14T07:30:03+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-13T16:10+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ El Centro Comunitario del barrio La Nueva Formosa llevó adelante su primer concurso de pesebres artesanales, una propuesta abierta y gratuita que convocó a vecinos, emprendedoras y asistentes a los distintos talleres que funcionan en la institución. ➡",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXZWlDbG5DNVBvMzR0M3FnTmZWMi1XLUx2TUlEUGIxZUNsalRZaEJKM2gyMThPbFFtTkJKNHBHc3l3bjZRZTE1MDN1cUVwNXYzWFE?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T16:10:19+00:00"
-    },
-    {
-     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
-     "url": "https://www.diarionorte.com/338266-el-centro-comunitario-la-nueva-formosa-realizo-su-primer-concurso-de-pesebres-artesanales",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-13T21:41:42+00:00"
-    },
-    {
-     "titulo": "El Centro Comunitario La Nueva Formosa realizó su primer concurso de pesebres artesanales",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzItRGFkd2szSURLQlZ6NzBmZEVNelI1eHlTRTNKMFdyRzRPcFdVc2NxbEZqcXFBR3JfdS0yMGYya1NMUzhGWnZRRVNiUjBnWFlJNVFYSWdiU1pVdGs1bTRDbkFzTmtUZmIyZXY1a1dQWC12UFp1TVYwNnNiQ2hPZzAxMjE5bFBXb2Q5Qzl5RTEtVmgwNjdIOUlnY3FNZUdBN1BkbGdPZ0stRWFEVEJTQjY0WmVGaDcxd3VpY1plZ1JhUQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T21:45:16+00:00"
     }
    ],
    "avisado": false
