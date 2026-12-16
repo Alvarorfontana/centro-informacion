@@ -1,6 +1,441 @@
 {
  "ediciones": [
   {
+   "fecha": "2026-12-16",
+   "revisado": "2026-12-16T01:26-03:00",
+   "total": 47,
+   "leidas": 47,
+   "fallidas": [],
+   "normas": [
+    {
+     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351902/20261216",
+     "puntos": 10,
+     "etiquetas": [
+      "Empresas del Estado",
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la",
+     "ia": {
+      "resumen": "El Banco de la Nación informó que, según el art. 1° del decreto 13.477/56, los préstamos con caución de certificados de obras se otorgarán como adelantos en cuentas corrientes y los intereses se calcularán mensualmente. A partir del 28/01/2026 se aplicarán distintas tasas TAMAR según la condición de la empresa.",
+      "por_que_importa": "Define el costo financiero que enfrentarán micro, pequeñas, medianas y grandes empresas al solicitar estos préstamos.",
+      "titulo": "Banco Nación inicia adelantos de préstamos con caución de certificados de obras a partir del 28/01/2026",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD · Ley 27829 · Disposiciones.",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351883/20261216",
+     "puntos": 10,
+     "etiquetas": [
+      "Ingresos",
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley: Capítulo I Disposiciones generales Artículo 1º- Objeto. La presente ley tiene por objeto superar la situación de emergencia y fortalecer de forma permanente la previsibilidad, transparencia y eficiencia de las políticas públicas destinadas a las personas con discapacidad, reafirmar y asegurar los derechos de las personas con discapacidad, la continuidad de las prestaciones comprendidas en la ley 24.901 y sus modificatorias, y establecer mecanismos permanentes de articulación federal, financiamiento, control, evaluación y sostenibilidad fiscal. Artículo 2º- Principios. La implementac",
+     "ia": {
+      "resumen": "La Ley 27829 tiene por objeto superar la situación de emergencia y fortalecer de forma permanente la previsibilidad, transparencia y eficiencia de las políticas públicas dirigidas a las personas con discapacidad, garantizando la continuidad de sus prestaciones y estableciendo mecanismos permanentes de articulación federal, financiamiento, control, evaluación y sostenibilidad fiscal. Además, autoriza al Poder Ejecutivo a otorgar una pensión inembargable a personas mayores de 70 años o con discapacidad que cumplan requisitos socioeconómicos específicos.",
+      "por_que_importa": "Refuerza derechos y protección social de las personas con discapacidad y define un marco financiero sostenible para el Estado.",
+      "titulo": "Se fija como objetivo superar la emergencia y fortalecer permanentemente el sistema de discapacidad",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ORGANISMO REGULADOR DEL SISTEMA NACIONAL DE AEROPUERTOS · Resolución 90/2026 · RESOL-2026-90-APN-ORSNA#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351895/20261216",
+     "puntos": 8,
+     "etiquetas": [
+      "Tarifas y combustibles",
+      "Inversión y recursos"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Dejar sin efecto el Reglamento “Mecanismos para la Revisión de la Proyección Financiera de Ingresos y Egresos de la Concesión” aprobado por la Resolución ORSNA N° 111/2008, sin perjuicio de lo dispuesto en el artículo 3° de la presente. ARTÍCULO 2°.- Aprobar el Reglamento denominado “Mecanismos de Revisión de la Proyección Financiera de Ingresos y Egresos de la Concesión del Grupo ‘A’ del Sistema Nacional de Aeropuertos”, que como Anexo (IF-2026-119167768-APN-GAJ#ORSNA) forma parte integrante de la presente medida. Dichos mecanismos constituyen el procedimiento previsto en la cláusula PRIMERA, apartados 1.2 y 1.5, y el Manual de Revisión Económica Financiera previsto en el punt",
+     "ia": {
+      "resumen": "La Resolución 90/2026 del ORSNA dispone el establecimiento del procedimiento para la revisión ordinaria trianual de la ecuación económico‑financiera de la concesión del Grupo “A” del Sistema Nacional de Aeropuertos. La medida se basa en la cláusula 1.2 del Acta de Readecuación Contractual y no requiere aprobación ministerial.",
+      "por_que_importa": "Es relevante porque define cómo se ajustarán los ingresos y gastos de la concesión aeroportuaria, afectando el 15 % de los ingresos totales que percibe el Estado.",
+      "titulo": "ORSNA establece procedimiento de revisión trianual de la concesión aeroportuaria",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA · Resolución 398/2026 · RESOL-2026-398-APN-CD#INTA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351885/20261216",
+     "puntos": 4,
+     "etiquetas": [
+      "Designaciones y renuncias",
+      "Deroga normas"
+     ],
+     "movimientos": [
+      "Desígnase a la Presidencia del Consejo Directivo como autoridad competente en el ámbito institucional con delegación expresa para la emisión de los actos administrativos previstos en la Ley N° 27.275 y su reglamentación aprobada por el Decreto N° 206/17 y sus modificatorios."
+     ],
+     "extracto": "ARTÍCULO 1° - Apruébase la modificación de la estructura organizativa de primer nivel operativo de la Unidad Central del INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA (INTA), conforme al organigrama y a las responsabilidades primarias y acciones que, como ANEXOS I (IF-2026-112761572-APN-GDOSYDC#INTA) y II (IF-2026-112858886-APN-GDOSYDC#INTA), forman parte integrante de la presente resolución. ARTÍCULO 2° - Apruébase la modificación de la estructura organizativa de segundo nivel operativo de la Unidad Central del INTA, conforme al organigrama y a las acciones que, como ANEXOS III (IF-2026-112762147-APN-GDOSYDC#INTA) y IV (IF-2026-112863925-APN-GDOSYDC#INTA), forman parte integrante de la pres"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA · Resolución 529/2026 · RESOL-2026-529-APN-SICYPYME#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351893/20261216",
+     "puntos": 4,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Continúase la investigación por presunto dumping en las operaciones de exportación hacia la REPÚBLICA ARGENTINA de “Torres eólicas industriales de acero —de forma cónica o no-, y sus partes, con una altura mínima de 50 metros, medida desde la base de la torre hasta la base de la góndola presentadas solas o con un grupo electrógeno de energía eólica (aerogenerador)”, originarias de la REPÚBLICA POPULAR CHINA, mercadería que clasifica en las posiciones arancelarias de la Nomenclatura Común del MERCOSUR (N.C.M.) 7308.20.00 y 8502.31.00, sin la aplicación de medidas antidumping provisionales, en virtud de lo dispuesto por el Artículo 15 del Decreto N° 33 de fecha 15 de enero de 202"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE MINERÍA · Resolución 107/2026 · RESOL-2026-107-APN-SM#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351894/20261216",
+     "puntos": 4,
+     "etiquetas": [
+      "Inversión y recursos"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Autorízase la solicitud de la empresa Vicuña Argentina SA (CUIT N° 30-71957925-2), titular del Proyecto Único denominado “Vicuña”, a fin de sustituir el listado de mercaderías identificado como IF-2026-89446311-APN-SCEYM#MEC, aprobado mediante la resolución 81 del 22 de septiembre de 2026 de esta Secretaría de Minería (RESOL-2026-81-APN-SM#MEC), por el listado de mercaderías detallado en el IF-2026-110898868-APN-SCEYM#MEC, para ser importadas al amparo de la franquicia establecida en el artículo 190 de la ley 27.742. ARTÍCULO 2°.- Notifíquese a Vicuña Argentina SA en su domicilio constituido, dentro del plazo de cinco (5) días de emitida la presente. ARTÍCULO 3°.- Comuníquese a"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 467/2026 · RESOL-2026-467-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351890/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Limítase, a partir del dictado de la presente medida, la asignación transitoria de las funciones de Coordinador de Infraestructura Tecnológica dependiente de la DIRECCIÓN DE OPERACIONES E INFRAESTRUCTURA de la DIRECCIÓN GENERAL DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES, dependiente de la SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA de la SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA del MINISTERIO DE CAPITAL HUMANO, en favor del Señor Mauricio Gonzalo D’ANDRADE (D.N.I. Nº29.756.765), dispuesta mediante la Resolución Nº 260/26 (RESOL-2026-260-APN-MCH) del MINISTERIO DE CAPITAL HUMANO. ARTÍCULO 2º.- Asígnase transitoriamente, a partir del dictado de la presente medida,"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE ENERGÍA · Resolución 347/2026 · RESOL-2026-347-APN-SE#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351892/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Autorízase la desvinculación como AGENTE GENERADOR del MERCADO ELÉCTRICO MAYORISTA (MEM) a la firma VIENTOS LAS PASTURAS SOCIEDAD ANÓNIMA (VIENTOS LAS PASTURAS S.A.), para su Parque Eólico Vientos las Pasturas de CINCUENTA MEGAVATIOS (50 MW) de potencia nominal, ubicada en el Departamento Coronel Rosales, Provincia de BUENOS AIRES a partir del 1° de mayo de 2027. ARTÍCULO 2°.- Instrúyase al ORGANISMO ENCARGADO DEL DESPACHO (OED) a notificar a VIENTOS LAS PASTURAS S.A., a la respectiva empresa Transportista o Prestadora de la Función Técnica de Transporte de Energía Eléctrica (FTT) e informar a todos los agentes del MEM lo resuelto en la presente resolución. ARTÍCULO 3°.- Notifí"
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7925/2026 · DI-2026-7925-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351897/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos identificados con la marca “AQUILO”, hasta tanto obtengan las autorizaciones sanitarias correspondientes. ARTÍCULO 2°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos de cryo compresión identificados con la marca “Game Ready”, números de serie LH19322-B014 y GC15352-B139, por las razones expuestas en el Considerando de la presente disposición. ARTÍCULO 3º. Hágase saber que el presente acto —en cuanto a las medidas dispuestas mencionadas en los artículos precedentes— agota la vía administrativa y que contra"
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7926/2026 · DI-2026-7926-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351898/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°: Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional, en todas sus presentaciones, lotes, vencimientos y contenidos netos, de los productos: “Shampoo Anticaída -Tratamiento Capilar Profesional con cafeína + niacinamida,- Estimula el cuero cabelludo- Ayuda a fortalecer el cabello, Aroma Verbena Herbal, marca RAGNAR”, sin datos de inscripción sanitaria, “Activador de raíces capilares- Tratamiento Capilar con cafeína + niacinamida, marca RAGNAR”, sin datos de inscripción sanitaria y “Tratamiento Capilar profesional-Favorece el crecimiento capilar-Para una melena tan fuerte, densa y vigorosa como u"
+    },
+    {
+     "nombre": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN · Disposición 11/2026 · DI-2026-11-APN-GCT#ANPYN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351901/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Categorízase como de MODERADA INCIDENCIA AMBIENTAL, en los términos de los artículos 8º, 9º, 11 y 14 del Anexo I de la Resolución ANPYN Nº 64 de fecha 30 de octubre de 2026, al proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre”, presentado por VÍA NAVEGABLE ARGENTINA S.A. mediante Declaración Jurada RE-2026-116944186-APN-DGDYD#JGM en el marco del Expediente N.º EX-2026-116944349-APN-DGDYD#JGM. ARTÍCULO 2º.- Instrúyase a VÍA NAVEGABLE ARGENTINA S.A., en su carácter de titular del proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre” a presentar un Estudio de Imp"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351903/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "La Aduana General Deheza (DI RACE) cita y emplaza a las personas que más abajo se mencionan para que, dentro de los diez (10) días hábiles de publicado el presente, comparezcan en los respectivos Sumarios Contenciosos, a presentar sus defensas y ofrecer todas las pruebas y acompañar la documental que estuviere en su poder y/o individualización, indicando su contenido, el lugar y/o la persona en cuyo poder se encontrare, por infracción al Código Aduanero, según el encuadre dado, bajo apercibimiento de declararse su rebeldía (Art. 1.105 C.A.). Además, deberán constituir domicilio procesal dentro del radio urbano de esta Aduana (Art. 1.001 C.A.), bajo apercibimiento de tenérselo por constituido"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351906/20261216",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "La SECRETARÍA de AGRICULTURA, GANADERIA y PESCA de la Nación publica la solicitud de registro para la Indicación Geográfica (IG) Queso Banquete Tandil efectuada por la Asociación Civil Cluster Quesero de Tandil, con el propósito de promover, defender y proteger la actividad y el sistema de producción. El Queso conocido como Banquete elaborado en Tandil se distingue porque posee sabor láctico característico a manteca, suave y ligeramente salado; dulce característico y aroma poco acentuado; de color blanco amarillento. Su textura es compacta, lisa, no granulosa, elástica; puede presentar aberturas mecánicas y algunos ojos pequeños; se destaca su forma característica de paralelepípedo rectangul"
+    },
+    {
+     "nombre": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN” · Ley 27832 · Disposiciones.",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351884/20261216",
+     "puntos": 2,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley: OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN” Artículo 1º- Objeto. La presente ley tiene por objeto establecer la obligatoriedad de medidas de seguridad relativas a la instalación, sujeción y mantenimiento de arcos, aros, postes y todo otro elemento deportivo o juegos de plaza instalados en espacios públicos y privados, destinados a prácticas deportivas y/o recreativas, para prevenir accidentes y resguardar la integridad física de niños, niñas y adolescentes y de toda persona que haga uso de dichos elementos. Artículo 2º- Sujetos alcanzado"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 455/2026 · RESOL-2026-455-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351886/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. César Alejandro JARDÍN (D.N.I. N°27.552.705) en el cargo de Analista Principal - Responsable de la Agencia Territorial PARANÁ de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 456/2026 · RESOL-2026-456-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351887/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 20 de junio de 2025 y hasta el 15 de julio de 2025, la Designación Transitoria del Sr. Sergio Nelson CERRIZUELA (D.N.I. Nº24.787.587) para cumplir funciones de ASESOR PRINCIPAL - RESPONSABLE de la AGENCIA TERRITORIAL SAN RAFAEL de la DIRECCIÓN REGIONAL CENTRO dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con carácter de excepción respecto a la"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 457/2026 · RESOL-2026-457-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351888/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. Octavio GRACIOSI (D.N.I. N° 37.157.638) en el cargo de Analista Principal - Responsable de la Agencia Territorial Resistencia de la Dirección Regional Norte, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcio"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 458/2026 · RESOL-2026-458-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351889/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 15 de abril de 2025 y hasta el 18 de mayo de 2025, la designación transitoria del Sr. Santiago Luis PINASCO (D.N.I. Nº 17.921.695), para cumplir funciones de Analista Principal - Responsable de la AGENCIA TERRITORIAL RÍO CUARTO de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08 sus modificatorios y complementarios, con carácter de excepción respecto a la"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 480/2026 · RESOL-2026-480-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351891/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Sustitúyese el artículo 1º de la Resolución Nº 1105/25 (RESOL-2025-1105-APN-MCH) del MINISTERIO DE CAPITAL HUMANO y su modificatoria, por el siguiente: “ARTÍCULO 1º.- Créase el Programa “CENTRO DE FORMACIÓN CAPITAL HUMANO”, cuyo funcionamiento se regirá por los lineamientos aprobados como ANEXO I (IF-2026-120380953-APN-UGA#MCH), que forma parte integrante de la presente medida.” ARTÍCULO 2º.- Comuníquese, publíquese, dése a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Sandra Pettovello NOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 16/12/2026 N° 94528/26 v. 16/12/2026"
+    },
+    {
+     "nombre": "SECRETARÍA GENERAL · Resolución 568/2026 · RESOL-2026-568-APN-SGP",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351896/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°. Prorrógase, a partir del 22 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por el DECTO-2024-260-APN-SGP y prorrogada en último término por la RESOL-2026-144-APN-SGP, del señor Alberto Oscar GARCÍA (D.N.I. N° 10.464.051), en el cargo de Director General de Gestión de la Documentación de la Subsecretaría de Asuntos Presidenciales de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel A - Grado 0, Función Ejecutiva I del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08 sus modificatorios y complementarios. Se autoriza el"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO DIRECCIÓN ADUANA DE BUENOS AIRES · Disposición 703/2026 · DI-2026-703-E-ARCA-DIABSA#SDGOAM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351899/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Ordenar la venta de la mercadería a los fines de su reexportación definitiva, en el estado en que se encuentra y exhibe -con la debida antelación y bajo modalidad electrónica- por intermedio del Banco de la Ciudad de Buenos Aires, de acuerdo al valor base y con las observaciones que se indican en el Anexo IF-2026-03890786-ARCA-SGRZDIABSA#SDGOAM, que forma parte integrante de la presente. ARTÍCULO 2°.- Dejar establecido que a efectos de trasladar el bien, el adquirente asumirá la obligación de cumplimentar todas las certificaciones, adecuaciones técnicas y recaudos exigidos por la Prefectura Naval Argentina y la legislación aplicable a nivel Nacional y de la Ciudad Autónoma de B"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO DIRECCIÓN REGIONAL MENDOZA · Disposición 74/2026 · DI-2026-74-E-ARCA-DIRMEN#SDGOPII",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351900/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°: Establecer el Régimen de Reemplazos para casos de ausencia u otro impedimento de las jefaturas correspondiente a las estructuras que se detallan a continuación, el que quedará establecido de la siguiente forma: CUIL APELLIDO Y NOMBRE DESCRIPCIÓN DE LA ESTRUCTURA QUE REEMPLAZA FUNCIÓN DE REEMPLAZO 27310289057 CUSIMANO, MARIANELA SEC. JUICIOS UNIVERSALES (DI RMEN) PRIMER REEMPLAZO 27355119454 CORCULL CANGIANI, DANIELA CRISTINA SEC. JUICIOS UNIVERSALES (DI RMEN) SEGUNDO REEMPLAZO 27293264525 BAGLINI, VERONICA SEC. JUICIOS UNIVERSALES (DI RMEN) TERCER REEMPLAZO 27280053703 BUSTOS FUNES, MARIA GUADALUPE SEC. PENAL TRIBUTARIO (DI RMEN) PRIMER REEMPLAZO 27364168360 HODAR, AMPARO SEC. P"
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351904/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Por ignorarse los domicilios se notifica a las personas que más abajo se mencionan, que en las actuaciones tramitadas por ante esta dependencia en las que se encuentran involucradas como imputados, han recaído Fallos de condena al pago de las multas – y tributos en caso de corresponder- referidas supra y/o al comiso de las mercaderías oportunamente secuestradas, por la comisión de la infracción o delito mencionado para cada caso, intimándose al pago de la multa impuesta dentro del plazo de quince (15) días bajo apercibimiento del procedimiento de ejecución establecido por el art. 1122 y sgtes. del citado texto legal, registrándose el antecedente infraccional correspondiente. Asimismo se les "
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE SEMILLAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351905/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "En cumplimiento del Art. 32 del Decreto N° 2183/91, se comunica a terceros interesados que, en relación con el aviso publicado en el Boletín Oficial N° 79111/24 de fecha 6 de noviembre de 2024 referido a la inscripción del cultivar denominado CRYSTAL MED AUTO, el solicitante de la inscripción del cultivar ha informado que la variedad corresponde a la especie Cannabis (Cannabis sativa L.), rectificando lo informado en el aviso mencionado. Se recibirán las impugnaciones que se presentan dentro de los Diez (10) días de aparecido este comunicado. Mariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades. e. 16/12/2026 N° 94182/26 v. 16/12/2026"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351907/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO En cumplimiento de lo dispuesto en la Resolución N° 55 del 7 de agosto de 2026 de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA, se hace saber a los interesados que la propuesta de modificación del servicio, conjuntamente con sus antecedentes y demás documentación pertinente, se encuentra disponible para su consulta en el sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte). Asimismo, se informa que toda persona humana o jurídica, pública o privada, podrá presentar sus opiniones, observaciones y/o sugerencias respecto de la presente propuesta, las cuales tendrán carácter no vinculante en el plazo de CINCO (5) días hábiles administrativos "
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351908/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se comunica a todos los agentes y participantes del MERCADO ELÉCTRICO MAYORISTA (MEM), de acuerdo con lo establecido en el Anexo 31 de la Resolución ex-SE 137/92, sus modificatorias y complementarias, que la firma GAUCHO ENERGY COMERCIALIZADORA S.A. ha presentado su solicitud para ser reconocida y habilitada como participante de dicho mercado en la condición de COMERCIALIZADOR. La presente solicitud se tramita bajo el expediente EX-2026-114295753- -APN-DGDA#MEC, EX-2026-113433195- -APN-DGDA#MEC y EX-2026-116391929- -APN-DGDA#MEC en tramitación conjunta. El plazo para la presentación de objeciones u oposiciones es de diez (10) días corridos a partir de la fecha de la presente publicación. Mar"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1102/2026 · DI-2026-1102-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351909/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y los anexos I, II y III obrantes en el documento Nº RE-2025-98267979-APN-DGDTEYSS#MCH del Expediente Nº EX-2025-98268151- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA (ALEARA), por la parte sindical, y la empresa CASINO VICTORIA SOCIEDAD ANÓNIMA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cump"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1112/2026 · DI-2026-1112-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351910/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos celebrados entre la UNION ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES, por la parte sindical, y CONFEDERACIONES RURALES ARGENTINAS (CRA), la SOCIEDAD RURAL ARGENTINA (SRA) y la CONFEDERACION ARGENTINA DE LA MEDIANA EMPRESA (CAME), por la parte empleadora, obrantes en el documento N° RE-2026-71874409-APN-DGDYD#JGM del Expediente N° EX-2026-71874764- -APN-DGDYD#JGM, conjuntamente con las actas complementarias de adhesión y ratificación de la FEDERACION AGRARIA ARGENTINA y la CONFEDERACIÓN INTERCOOPERATIVA AGROPECUARIA LIMITADA (CONINAGRO), obrantes en los documentos Nros. RE-2026-80156724-APN-CGDTEYS#MCH y RE-2026-80164033-APN-DGDYD#"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1124/2026 · DI-2026-1124-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351911/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y sus escalas salariales obrantes en los documentos Nros. RE-2026-73712166-APN-CGDTEYS#MCH y RE-2026-73712235-APN-CGDTEYS#MCH del Expediente Nº EX-2026-73712261- -APN-CGDTEYS#MCH, con los alcances y limitaciones que surgen del considerando cuarto de la presente, celebrados entre la FEDERACION ARGENTINA DE EMPLEADOS DE COMERCIO Y SERVICIOS (FAECYS), por la parte sindical, y la CAMARA ARGENTINA DE CENTROS DE CONTACTO (CACC), por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOC"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1125/2026 · DI-2026-1125-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351912/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y su anexo obrantes en el documento RE-2026-51377061-APN-DGDYD#JGM del Expediente Nº EX-2026-51377354- -APN-DGDYD#JGM celebrados entre la UNION TRABAJADORES DE ENTIDADES DEPORTIVAS Y CIVILES (UTEDYC), por la parte sindical, y la ASOCIACION BANCARIA (SOCIEDAD DE EMPLEADOS DE BANCO), por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de proceder al regist"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1126/2026 · DI-2026-1126-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351913/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo, su anexo y sus actas complementarias obrantes en los documentos Nros. RE-2025-62230242-APN-DGDTEYSS#MCH, RE-2025-73399663-APN-DGDTEYSS#MCH y RE-2026-38559263-APN-DGDTEYSS#MCH del Expediente N° EX-2025-62230542- -APN-DGDTEYSS#MCH, con los alcances y limitaciones que surgen de los considerandos cuarto y quinto de la presente, celebrados entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL HIELO Y DE MERCADOS PARTICULARES DE LA REPUBLICA ARGENTINA, por la parte sindical, y la CAMARA DE FRIGORIFICOS Y FABRICAS DE HIELO, por la parte empleadora, conforme lo dispuesto en la Ley de Negociación Colectiva N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1149/2026 · DI-2026-1149-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351914/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la ASOCIACION ARGENTINA DE ACTORES (CULTURAL- GREMIAL- MUTUAL), por la parte sindical, y la ASOCIACION ARGENTINA DE EMPRESARIOS TEATRALES (AADET), por la parte empleadora, obrante en el documento N° RE-2026-30552098-APN-DGDTEYSS#MCH del Expediente N° EX-2026-30553779- -APN-DGDTEYSS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de pr"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1161/2026 · DI-2026-1161-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351915/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo, el acuerdo Complementario y el acta complementaria obrantes en los documentos Nros. RE-2026-29042000-APN-DGDTEYSS#MCH, RE-2026-40719758-APN-DGDYD#JGM e IF-2026-87118597-APN-DNC#MCH del Expediente Nº EX-2025-126428806- -APN-DGDYD#JGM celebrados entre la UNIÓN TRANVIARIOS AUTOMOTOR (UTA), por la parte sindical, y la FEDERACIÓN ARGENTINA DE TRANSPORTADORES POR AUTOMOTOR DE PASAJEROS (FATAP), por la parte empleadora, con los alcances y limitaciones que surgen de los considerandos cuarto, quinto y sexto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1148/2026 · DI-2026-1148-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351916/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales celebrados entre el SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, por la parte sindical, y la CAMARA ARGENTINA DE VERIFICADORES DE AUTOMOTORES (CAVEA), por la parte empleadora, obrantes en el documento N° RE-2026-51172043-APN-DGDTEYSS#MCH del Expediente N° EX-2026-51172096- -APN-DGDTEYSS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL D"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1160/2026 · DI-2026-1160-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351917/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo celebrado entre el SINDICATO TRABAJADORES DE LA INDUSTRIA DEL GAS CAPITAL Y GRAN BUENOS AIRES, por la parte sindical, y la empresa EXGADET SOCIEDAD ANÓNIMA, por la parte empleadora, obrante en las páginas 3/6 del documento N° RE-2026-70454817-APN-CGDTEYS#MCH del Expediente N° EX-2026-70454930- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1150/2026 · DI-2026-1150-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351918/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el archivo embebido en el documento Nº IF-2024-127838131-APN-DGDTEYSS#MCH del Expediente Nº EX-2024-127838892- -APN-DGDTEYSS#MCH celebrados entre la FEDERACION ARGENTINA DE TRABAJADORES DE LUZ Y FUERZA, por la parte sindical, y la FEDERACION PAMPEANA DE COOPERATIVAS ELECTRICAS Y DE SERVICIOS PUBLICOS, COOPERATIVA LIMITADA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1151/2026 · DI-2026-1151-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351919/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en las páginas 2/3 del documento Nº IF-2024-67014118-APN-DGD#MT del Expediente Nº EX-2024-64255038- -APN-DGD#MT celebrado entre el SINDICATO ARGENTINO DE EMPLEADOS Y OBREROS DE LA ENSEÑANZA PRIVADA, por la parte sindical, y el CONSEJO DE RECTORES DE UNIVERSIDADES PRIVADAS (CRUP), por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004) con los alcances y limitaciones del considerando segundo, tercero, cuarto y quinto de la presente. ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO p"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1159/2026 · DI-2026-1159-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351920/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Regístrese el acuerdo obrante en las páginas 3/4 del documento Nº RE-2026-73196947-APN-CGDTEYS#MCH del Expediente Nº EX-2026-73197116- -APN-CGDTEYS#MCH celebrado entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL GAS CAPITAL Y GRAN BUENOS AIRES, por la parte sindical, y la empresa NELTEC SOCIEDAD DE RESPONSABILIDAD LIMITADA, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de proc"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1154/2026 · DI-2026-1154-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351921/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo, su escala salarial y actas complementarias obrantes en los documentos Nros. RE-2024-137836103-APN-DGDTEYSS#MCH, RE-2026-08229296-APN-DGDTEYSS#MCH y RE-2026-41250451-APN-DGDTEYSS#MCH del Expediente Nº EX-2024-137836371- -APN-DGDTEYSS#MCH, con los alcances y limitaciones que surgen de los considerandos cuarto y quinto de la presente, celebrados entre el SINDICATO DE PRENSA DE LA CIUDAD DE BUENOS AIRES (SIPREBA), por la parte sindical, y la ASOCIACION DE TELERADIODIFUSORAS ARGENTINAS (ATA), por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, E"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1158/2026 · DI-2026-1158-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351922/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y sus escalas salariales obrantes en el documento Nº RE-2026-00634130-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-00634284- -APN-DGDTEYSS#MCH, con los alcances y limitaciones que surgen de los considerandos cuarto y quinto de la presente, celebrados entre el SINDICATO DE OBREROS Y EMPLEADOS DE LA INDUSTRIA DEL CHACINADO, TRIPERÍA Y SUS DERIVADOS, por la parte sindical, y la CAMARA ARGENTINA DE LA INDUSTRIA DE CHACINADOS Y AFINES (CAICHA), por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1155/2026 · DI-2026-1155-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351923/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2026-04041024-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-04041573- -APN-DGDTEYSS#MCH celebrado entre el SINDICATO ARGENTINO DE LOCUTORES Y COMUNICADORES (SALCO), por la parte sindical, y la ASOCIACION ARGENTINA TIC, VIDEO & CONECTIVIDAD (ATVC), por la parte empleadora, con los alcances y limitaciones que surgen de los considerandos cuarto, quinto y sexto de la presente conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su reg"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1156/2026 · DI-2026-1156-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351924/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-100528272-APN-DGDTEYSS#MCH del Expediente N° EX-2025-100529146- -APN-DGDTEYSS#MCH celebrados entre la FEDERACION ARGENTINA DE AGENTES DE PROPAGANDA MEDICA (FAAPROME) y la ASOCIACION AGENTES DE PROPAGANDA MEDICA DE LA REPUBLICA ARGENTINA (AAPM de la R.A.), por la parte sindical, y la CÁMARA ARGENTINA DE ESPECIALIDADES MEDICINALES (CAEME), la CÁMARA INDUSTRIAL DE LABORATORIOS FARMACÉUTICOS ARGENTINOS (CILFA) y la CÁMARA EMPRESARIA DE LABORATORIOS FARMACÉUTICOS (COOPERALA), por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.-"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1142/2026 · DI-2026-1142-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351925/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la ASOCIACION DE SUPERVISORES DE LA INDUSTRIA METALMECANICA DE LA REPUBLICA ARGENTINA, por la parte sindical, y la empresa SCRAPSERVICE SOCIEDAD ANONIMA, por la parte empresaria, obrante en el documento N° RE-2026-79792314-APN-CGDTEYS#MCH del Expediente N° EX-2026-79796093- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1127/2026 · DI-2026-1127-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351926/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo celebrado entre la ASOCIACIÓN DE PROFESIONALES UNIVERSITARIOS DEL AGUA Y LA ENERGIA ELECTRICA (APUAYE), por la parte sindical, y la EMPRESA DISTRIBUIDORA SAN LUIS SOCIEDAD ANONIMA (EDESAL S.A.) obrante en el documento N° RE-2026-63779508-APN-CGDTEYS#MCH del Expediente N° EX-2026-63779647- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1152/2026 · DI-2026-1152-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351927/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo y escalas salariales obrantes en los documentos Nros. RE-2024-118429927-APN-DGD#MT y RE-2024-118429636-APN-DGD#MT del Expediente Nº EX-2024-118429986- -APN-DGD#MT con los alcances y limitaciones que surgen de los considerandos tercero, cuarto y quinto, celebrados entre la ASOCIACION DE MEDICOS DE LA ACTIVIDAD PRIVADA (AMAP), por la parte sindical, y la ASOCIACIÓN DE CLÍNICAS SANATORIOS Y HOSPITALES PRIVADOS DE LA REPÚBLICA ARGENTINA (ADECRA), por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL de"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1153/2026 · DI-2026-1153-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351928/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-55178319-APN-CGDTEYS#MCH del Expediente Nº EX-2026-55178533- -APN-CGDTEYS#MCH celebrado entre la ASOCIACION DE PROFESIONALES UNIVERSITARIOS DEL AGUA Y LA ENERGÍA ELECTRICA, por la parte sindical, y la EMPRESA DISTRIBUIDORA SAN LUIS SOCIEDAD ANÓNIMA (EDESAL S.A.), por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES D"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351929/20261216",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El Banco Central de la República Argentina, comunica al señor Emanuel Alejandro RASPANTI SANCHEZ (DNI N.º 33.776.066) que en el plazo de diez (10) días hábiles bancarios deberá comparecer en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar), a estar a derecho en el Expediente Electrónico N° EX-2022-00197489-- GDEBCRA-GFC#BCRA, Sumario N° 8730, caratulado “FIXON GROUP SA y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95) y presentar el descargo que hace a su derech"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-15",
    "revisado": "2026-12-15T07:58-03:00",
    "total": 81,
