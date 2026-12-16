@@ -1,95 +1,156 @@
 {
- "generado": "2026-12-16T09:50:12+00:00",
+ "generado": "2026-12-16T15:11:48+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+   "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
    "region": "buenos-aires",
    "tema": "Sociedad",
    "ejes": [
-    "industria",
-    "politica"
+    "local",
+    "pj"
    ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-15T22:24+00:00",
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T13:37+00:00",
    "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "La Gaceta (Tucumán)"
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
-     "url": "https://www.infoban.com.ar/15/12/2026/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:24:00+00:00"
+     "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-para-la-rehabilitacion-de-pacientes-en-el-sistema-de-salud-publica/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T13:37:46+00:00"
     },
     {
-     "titulo": "ATE convoca a un paro general de 24 horas para el próximo lunes",
-     "url": "https://www.lagaceta.com.ar/nota/1167190/politica/ate-convoca-paro-general-24-horas-para-proximo-lunes.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T00:00:00+00:00"
+     "titulo": "Tigre incorporó cascos de realidad virtual en el Centro de Rehabilitación Psicofísica para Adultos \"Juana Azurduy\"",
+     "url": "https://www.infoban.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-en-el-centro-de-rehabilitacion-psicofisica-para-adultos-juana-azurduy/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T13:43:54+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
+   "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
+   "region": "centro",
+   "tema": "Sociedad",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-16T12:24+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/bancarios-rios-no-atenderan-al-publico-11-13-el-21-n10297840.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-16T12:24:55+00:00"
+    },
+    {
+     "titulo": "Los bancarios acatarán el paro de la CGT del lunes 21 y atenderán solo hasta las 13",
+     "url": "https://www.infoban.com.ar/16/12/2026/los-bancarios-acataran-el-paro-de-la-cgt-del-lunes-21-y-atenderan-solo-hasta-las-13/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T14:25:40+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
     "local"
    ],
    "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T21:57+00:00",
+   "primera_hora": "2026-12-16T10:11+00:00",
    "medios_regionales": [
     "Zona Norte Diario",
     "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/tigre-mas-de-1-200-emprendedores-y-artesanos-renovaron-sus-credenciales-para-comercializar-en-ferias-municipales/",
+     "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/don-torcuato-detuvieron-a-un-hombre-que-le-robo-el-celular-a-una-persona-desvanecida-en-la-via-publica/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T21:57:17+00:00"
+     "fecha": "2026-12-16T10:11:00+00:00"
     },
     {
-     "titulo": "Más de 1200 emprendedores y artesanos del programa de Tigre renovaron sus credenciales",
-     "url": "https://www.infoban.com.ar/15/12/2026/mas-de-1200-emprendedores-y-artesanos-del-programa-de-tigre-renovaron-sus-credenciales/",
+     "titulo": "Un hombre le robó el celular a una persona desvanecida en Don Torcuato: fue detectado por las cámaras y detenido",
+     "url": "https://www.infoban.com.ar/16/12/2026/un-hombre-le-robo-el-celular-a-una-persona-desvanecida-en-don-torcuato-fue-detectado-por-las-camaras-y-detenido/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:05:05+00:00"
+     "fecha": "2026-12-16T12:23:37+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
-   "region": "buenos-aires",
+   "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
+   "region": "norte-grande",
    "tema": "General",
    "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T20:18+00:00",
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-16T10:21+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "La Gaceta (Tucumán)",
+    "Río Negro"
    ],
    "notas": [
     {
-     "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/escobar-suspende-el-estacionamiento-medido-por-las-fiestas-de-fin-de-ano/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T20:18:28+00:00"
+     "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
+     "url": "https://www.lagaceta.com.ar/nota/1167227/sociedad/hallazgo-historico-rioja-completan-esqueleto-abuelo-dinosaurios.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T10:21:00+00:00"
     },
     {
-     "titulo": "Por las Fiestas, desde el 15 de diciembre no regirá el estacionamiento medido en Escobar",
-     "url": "https://www.infoban.com.ar/15/12/2026/por-las-fiestas-desde-el-15-de-diciembre-no-regira-el-estacionamiento-medido-en-escobar/",
+     "titulo": "Hallan en La Rioja el esqueleto más completo del «abuelo de los dinosaurios»: medía un metro y cazaba de noche",
+     "url": "https://www.rionegro.com.ar/sociedad/hallan-en-la-rioja-el-esqueleto-mas-completo-del-abuelo-de-los-dinosaurios-media-un-metro-y-cazaba-de-noche-4838609/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-16T13:52:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
+   "region": "buenos-aires",
+   "tema": "Sociedad",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T02:22+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
+     "url": "https://www.infoban.com.ar/15/12/2026/fuga-de-un-instituto-de-menores-en-pablo-nogues-escaparon-12-adolescentes-y-buscan-a-nueve/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:15:46+00:00"
+     "fecha": "2026-12-16T02:22:23+00:00"
+    },
+    {
+     "titulo": "Fuga masiva en un instituto de menores de Pablo Nogués: escaparon 12 adolescentes y nueve siguen prófugos",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/fuga-masiva-en-un-instituto-de-menores-de-pablo-nogues-escaparon-12-adolescentes-y-nueve-siguen-profugos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T10:06:00+00:00"
     }
    ],
    "avisado": false
   }
  ],
  "quien_se_adelanta": [
+  {
+   "medio": "Diario Norte (Chaco)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 23.3
+  },
   {
    "medio": "Zona Norte Diario",
    "levantadas": 1,
@@ -104,14 +165,151 @@
    "medio": "El Territorio (Misiones)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 28.7
-  },
-  {
-   "medio": "Formosa (prensa local)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 17.5
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
+   "region": "buenos-aires",
+   "tema": "Sociedad",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T13:37+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-para-la-rehabilitacion-de-pacientes-en-el-sistema-de-salud-publica/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T13:37:46+00:00"
+    },
+    {
+     "titulo": "Tigre incorporó cascos de realidad virtual en el Centro de Rehabilitación Psicofísica para Adultos \"Juana Azurduy\"",
+     "url": "https://www.infoban.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-en-el-centro-de-rehabilitacion-psicofisica-para-adultos-juana-azurduy/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T13:43:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
+   "region": "centro",
+   "tema": "Sociedad",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-16T12:24+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
+     "url": "https://www.unoentrerios.com.ar/la-provincia/bancarios-rios-no-atenderan-al-publico-11-13-el-21-n10297840.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-16T12:24:55+00:00"
+    },
+    {
+     "titulo": "Los bancarios acatarán el paro de la CGT del lunes 21 y atenderán solo hasta las 13",
+     "url": "https://www.infoban.com.ar/16/12/2026/los-bancarios-acataran-el-paro-de-la-cgt-del-lunes-21-y-atenderan-solo-hasta-las-13/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T14:25:40+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "La Gaceta (Tucumán)",
+   "primera_hora": "2026-12-16T10:21+00:00",
+   "medios_regionales": [
+    "La Gaceta (Tucumán)",
+    "Río Negro"
+   ],
+   "notas": [
+    {
+     "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
+     "url": "https://www.lagaceta.com.ar/nota/1167227/sociedad/hallazgo-historico-rioja-completan-esqueleto-abuelo-dinosaurios.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-16T10:21:00+00:00"
+    },
+    {
+     "titulo": "Hallan en La Rioja el esqueleto más completo del «abuelo de los dinosaurios»: medía un metro y cazaba de noche",
+     "url": "https://www.rionegro.com.ar/sociedad/hallan-en-la-rioja-el-esqueleto-mas-completo-del-abuelo-de-los-dinosaurios-media-un-metro-y-cazaba-de-noche-4838609/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-16T13:52:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T10:11+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/don-torcuato-detuvieron-a-un-hombre-que-le-robo-el-celular-a-una-persona-desvanecida-en-la-via-publica/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T10:11:00+00:00"
+    },
+    {
+     "titulo": "Un hombre le robó el celular a una persona desvanecida en Don Torcuato: fue detectado por las cámaras y detenido",
+     "url": "https://www.infoban.com.ar/16/12/2026/un-hombre-le-robo-el-celular-a-una-persona-desvanecida-en-don-torcuato-fue-detectado-por-las-camaras-y-detenido/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T12:23:37+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
+   "region": "buenos-aires",
+   "tema": "Sociedad",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T02:22+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
+     "url": "https://www.infoban.com.ar/15/12/2026/fuga-de-un-instituto-de-menores-en-pablo-nogues-escaparon-12-adolescentes-y-buscan-a-nueve/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T02:22:23+00:00"
+    },
+    {
+     "titulo": "Fuga masiva en un instituto de menores de Pablo Nogués: escaparon 12 adolescentes y nueve siguen prófugos",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/fuga-masiva-en-un-instituto-de-menores-de-pablo-nogues-escaparon-12-adolescentes-y-nueve-siguen-profugos/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T10:06:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
    "region": "buenos-aires",
@@ -280,7 +478,13 @@
      "fecha": "2026-12-15T16:09:27+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/nea/corrientes-paga-el-medio-aguinaldo-y-el-primer-tramo-del-bono-de-600.000-entre-el-18-y-el-23-de-diciembre-aIsmP0R41hXa",
+    "fecha": "2026-12-16T14:23+00:00",
+    "horas_despues": 23.3
+   }
   },
   {
    "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
@@ -786,58 +990,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-13T10:31+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Uno Entre Ríos",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN05sVnRRQ1BRZGxKSWVTb1RCQTlka3lpUDBrWXB1R000bVdhWGZ1c2F1QTFjREtHRFpSUzBtZVVGSGtzMFZTcmN0TEZERzdfUnloMWh6Ny1hOHB0Szg0aVprVmFsRWdVOEhrZllMRGFfMnFPd3JZYkM3MmttZ0RoX05KQlFwT1RaUHJmaUlfUWJadXVzMnl6cjBoNDhQQlpjSHFma0pMMWxDWW9pRERXLUluWG9uUk81cEF5djN4bXc4MW1GcGxRT0tYc0M1Sm5PMUwwMERuOUltUdIB7gFBVV95cUxNS2dRVS1nTU1qZDVocmc3dkpMWHRuT1hJTEdEUU1TN1BqcFcycU1DUFNQaDJfSkFqOVBHWS02MFBla1ZDQVBTVTlzRUZabC1aQ0psNWxxY2tfOVNPOW80RXN0bHF2UEl6UUQxWkYwemxGYVJ1X25FdHhpUVI4YVJqLUJzNGFKWWFWNHJOQkdxZG5Cb25rTEI0dTQ1NWU2RUxXOVJJdTZnZnNvN1JobDJUQTZZWmhEemVoeXpwZWRST3drUlpCbktwSXJrQnZLbktoWHJmVlcyLXVYNUpNeWdRamxkcWlFel9SSjhRblh3?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T10:31:43+00:00"
-    },
-    {
-     "titulo": "SMN: Hay alerta amarilla para una parte de la provincia",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/smn-hay-alerta-amarilla-una-parte-la-provincia-n10297274.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-13T12:45:03+00:00"
-    },
-    {
-     "titulo": "Alerta amarilla por tormentas fuertes en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDJKaE5HRGxlY3R4cFF6NkE4UlNSZmRWRDl2N1Mzd09vYXRaU2tpVEdmOXNNWEwzQWF4NWktT1ZjR1BBTDhQQ3d2VTlmUG9lX1FBUnJ0ODI3ZzFJYWplMFRpaUEtMC1rQWNRQ2ZrVDlOUFBiT0xvTTREM0VJUHRBeUE4SGZmcnNsdllSb0FYTkFod1liLUo5U3hzbXhKOGt5ak9KelEzXzc?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T15:05:39+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas en Corrientes: hasta cuándo pronostican lluvias",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-13-16-0-0-doble-alerta-por-tormentas-en-corrientes-hasta-cuando-pronostican-lluvias",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-13T19:00:00+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas para este domingo 13 de diciembre en la ciudad de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1NWM052QjcwODV3RlE2OUY2bmFncXpud3dnNi1jX3pHR3I1a3laY2Nvc3ZlYTN4ai1ZZTJFQmxpU1dNc094VFEwYWhONDRjV1JyVDIweFJ3WVYyb1dkQmk3c0FMeXZRX2RBdlhvMExsd0ZKRm0tczNNV3ctOXhQMGpyY25VdEdaV2RHa2RKYjR5NVNMWHV5aWM1c1BUMDdqMG40dm05WHpNSFZnb1psSWMwWXNxaHFVUVRXVWxLNlVjS1FPY3ZUVExn0gHeAUFVX3lxTFBEQ1JoSEJVSnU5WUZWcVVKdXEzX2pHN2syRnBxR3YtTFNjck1rLVUxNXZVcl9UOUdCZUxzMWlZRUJ2dzRIb1hKUVBQcTY3eDY1VzNpT05CcWVZZEZWblB5b2JOSmRsaXpweDJTTG80WW80aUIyaUVjV0pILU1DNVo0d0xsVG5zeEhSX1oyQjBmUWE3c1JJSUpaVWhUMmkxV29Fdnk3c0NNUWtKYkhpMjVXRGNJZ1YzZHBscmQweE9JR0lrODZ0dTBseG5XTUZaMm5yTlRvNV9CZEptdWk4Zw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-13T23:30:32+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-14-de-diciembre-las-provincias-afectadas-nid14122026/",
-    "fecha": "2026-12-14T03:59+00:00",
-    "horas_despues": 17.5
-   }
   }
  ]
 }
