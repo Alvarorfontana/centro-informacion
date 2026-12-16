@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T16:30:31+00:00",
+ "generado": "2026-12-16T20:01:54+00:00",
  "series": {
   "ipc": {
    "id": "148.3_INIVELNAL_DICI_M_26",
@@ -113,7 +113,7 @@
    ],
    "var_periodo_pct": 2.17,
    "var_interanual_pct": 33.13,
-   "segundos": 0.8
+   "segundos": 0.9
   },
   "emae": {
    "id": "143.3_NO_PR_2004_A_21",
@@ -227,7 +227,7 @@
    ],
    "var_periodo_pct": -2.48,
    "var_interanual_pct": -1.74,
-   "segundos": 0.6
+   "segundos": 0.3
   },
   "emae_des": {
    "id": "143.3_NO_PR_2004_A_31",
@@ -341,7 +341,7 @@
    ],
    "var_periodo_pct": 0.07,
    "var_interanual_pct": -1.73,
-   "segundos": 0.6
+   "segundos": 1.7
   },
   "expo": {
    "id": "74.3_IET_0_M_16",
@@ -455,7 +455,7 @@
    ],
    "var_periodo_pct": 13.2,
    "var_interanual_pct": 23.47,
-   "segundos": 0.3
+   "segundos": 1.0
   },
   "impo": {
    "id": "74.3_IIT_0_M_25",
@@ -569,7 +569,7 @@
    ],
    "var_periodo_pct": 5.26,
    "var_interanual_pct": -1.83,
-   "segundos": 0.6
+   "segundos": 0.7
   },
   "desocupacion": {
    "id": "45.2_ECTDT_0_T_33",
@@ -682,7 +682,7 @@
     ]
    ],
    "variacion_puntos": 0.1,
-   "segundos": 0.6
+   "segundos": 0.7
   }
  }
 }
