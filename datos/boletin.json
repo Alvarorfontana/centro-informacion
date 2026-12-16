@@ -2,7 +2,7 @@
  "ediciones": [
   {
    "fecha": "2026-12-16",
-   "revisado": "2026-12-16T02:16-03:00",
+   "revisado": "2026-12-16T03:47-03:00",
    "total": 47,
    "leidas": 47,
    "fallidas": [],
@@ -126,6 +126,22 @@
      }
     },
     {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7925/2026 · DI-2026-7925-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351897/20261216",
+     "puntos": 4,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos identificados con la marca “AQUILO”, hasta tanto obtengan las autorizaciones sanitarias correspondientes. ARTÍCULO 2°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos de cryo compresión identificados con la marca “Game Ready”, números de serie LH19322-B014 y GC15352-B139, por las razones expuestas en el Considerando de la presente disposición. ARTÍCULO 3º. Hágase saber que el presente acto —en cuanto a las medidas dispuestas mencionadas en los artículos precedentes— agota la vía administrativa y que contra",
+     "ia": {
+      "resumen": "Se prohíbe el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos identificados con la marca “AQUILO”. La prohibición permanecerá vigente hasta que dichos productos obtengan las autorizaciones sanitarias correspondientes.",
+      "por_que_importa": "Impide que pacientes reciban esos productos sin la autorización sanitaria, protegiendo la salud pública.",
+      "titulo": "Se prohíbe el uso, la comercialización y la distribución de productos médicos marca “AQUILO”",
+      "noticia": "media"
+     }
+    },
+    {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 467/2026 · RESOL-2026-467-APN-MCH",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351890/20261216",
      "puntos": 3,
@@ -149,17 +165,13 @@
       "Provincias"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Autorízase la desvinculación como AGENTE GENERADOR del MERCADO ELÉCTRICO MAYORISTA (MEM) a la firma VIENTOS LAS PASTURAS SOCIEDAD ANÓNIMA (VIENTOS LAS PASTURAS S.A.), para su Parque Eólico Vientos las Pasturas de CINCUENTA MEGAVATIOS (50 MW) de potencia nominal, ubicada en el Departamento Coronel Rosales, Provincia de BUENOS AIRES a partir del 1° de mayo de 2027. ARTÍCULO 2°.- Instrúyase al ORGANISMO ENCARGADO DEL DESPACHO (OED) a notificar a VIENTOS LAS PASTURAS S.A., a la respectiva empresa Transportista o Prestadora de la Función Técnica de Transporte de Energía Eléctrica (FTT) e informar a todos los agentes del MEM lo resuelto en la presente resolución. ARTÍCULO 3°.- Notifí"
-    },
-    {
-     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7925/2026 · DI-2026-7925-APN-ANMAT#MS",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351897/20261216",
-     "puntos": 3,
-     "etiquetas": [
-      "Trabajo y social"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos identificados con la marca “AQUILO”, hasta tanto obtengan las autorizaciones sanitarias correspondientes. ARTÍCULO 2°. Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos médicos de cryo compresión identificados con la marca “Game Ready”, números de serie LH19322-B014 y GC15352-B139, por las razones expuestas en el Considerando de la presente disposición. ARTÍCULO 3º. Hágase saber que el presente acto —en cuanto a las medidas dispuestas mencionadas en los artículos precedentes— agota la vía administrativa y que contra"
+     "extracto": "ARTÍCULO 1°.- Autorízase la desvinculación como AGENTE GENERADOR del MERCADO ELÉCTRICO MAYORISTA (MEM) a la firma VIENTOS LAS PASTURAS SOCIEDAD ANÓNIMA (VIENTOS LAS PASTURAS S.A.), para su Parque Eólico Vientos las Pasturas de CINCUENTA MEGAVATIOS (50 MW) de potencia nominal, ubicada en el Departamento Coronel Rosales, Provincia de BUENOS AIRES a partir del 1° de mayo de 2027. ARTÍCULO 2°.- Instrúyase al ORGANISMO ENCARGADO DEL DESPACHO (OED) a notificar a VIENTOS LAS PASTURAS S.A., a la respectiva empresa Transportista o Prestadora de la Función Técnica de Transporte de Energía Eléctrica (FTT) e informar a todos los agentes del MEM lo resuelto en la presente resolución. ARTÍCULO 3°.- Notifí",
+     "ia": {
+      "resumen": "La Resolución 347/2026 autoriza la desvinculación de Vientos Las Pasturas S.A. como agente generador del Mercado Eléctrico Mayorista, con efecto a partir del 1 de mayo de 2027, para su parque eólico de 50 MW en Coronel Rosales, Buenos Aires. Además, se instruye al organismo encargado del despacho a notificar a la empresa y a los demás agentes del MEM sobre la medida.",
+      "por_que_importa": "La salida de un generador de 50 MW modifica ligeramente la oferta eléctrica del mercado mayorista, aunque el impacto es limitado para el público general.",
+      "titulo": "Autoriza la desvinculación de Vientos Las Pasturas del MEM a partir del 1 de mayo de 2027",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7926/2026 · DI-2026-7926-APN-ANMAT#MS",
@@ -169,7 +181,13 @@
       "Trabajo y social"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°: Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional, en todas sus presentaciones, lotes, vencimientos y contenidos netos, de los productos: “Shampoo Anticaída -Tratamiento Capilar Profesional con cafeína + niacinamida,- Estimula el cuero cabelludo- Ayuda a fortalecer el cabello, Aroma Verbena Herbal, marca RAGNAR”, sin datos de inscripción sanitaria, “Activador de raíces capilares- Tratamiento Capilar con cafeína + niacinamida, marca RAGNAR”, sin datos de inscripción sanitaria y “Tratamiento Capilar profesional-Favorece el crecimiento capilar-Para una melena tan fuerte, densa y vigorosa como u"
+     "extracto": "ARTÍCULO 1°: Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional, en todas sus presentaciones, lotes, vencimientos y contenidos netos, de los productos: “Shampoo Anticaída -Tratamiento Capilar Profesional con cafeína + niacinamida,- Estimula el cuero cabelludo- Ayuda a fortalecer el cabello, Aroma Verbena Herbal, marca RAGNAR”, sin datos de inscripción sanitaria, “Activador de raíces capilares- Tratamiento Capilar con cafeína + niacinamida, marca RAGNAR”, sin datos de inscripción sanitaria y “Tratamiento Capilar profesional-Favorece el crecimiento capilar-Para una melena tan fuerte, densa y vigorosa como u",
+     "ia": {
+      "resumen": "La Disposición 7926/2026 de la ANMAT prohíbe el uso, comercialización, publicidad y distribución en todo el país de varios productos capilares de la marca RAGNAR que no cuentan con inscripción sanitaria. La medida abarca shampoos y tratamientos con cafeína y niacinamida anunciados en plataformas de venta en línea.",
+      "por_que_importa": "Impide que productos sin registro sanitario lleguen al consumidor, protegiendo la salud pública.",
+      "titulo": "ANMAT prohíbe la comercialización de shampoos y tratamientos capilares RAGNAR sin inscripción sanitaria",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA",
@@ -179,7 +197,13 @@
       "Provincias"
      ],
      "movimientos": [],
-     "extracto": "La Aduana General Deheza (DI RACE) cita y emplaza a las personas que más abajo se mencionan para que, dentro de los diez (10) días hábiles de publicado el presente, comparezcan en los respectivos Sumarios Contenciosos, a presentar sus defensas y ofrecer todas las pruebas y acompañar la documental que estuviere en su poder y/o individualización, indicando su contenido, el lugar y/o la persona en cuyo poder se encontrare, por infracción al Código Aduanero, según el encuadre dado, bajo apercibimiento de declararse su rebeldía (Art. 1.105 C.A.). Además, deberán constituir domicilio procesal dentro del radio urbano de esta Aduana (Art. 1.001 C.A.), bajo apercibimiento de tenérselo por constituido"
+     "extracto": "La Aduana General Deheza (DI RACE) cita y emplaza a las personas que más abajo se mencionan para que, dentro de los diez (10) días hábiles de publicado el presente, comparezcan en los respectivos Sumarios Contenciosos, a presentar sus defensas y ofrecer todas las pruebas y acompañar la documental que estuviere en su poder y/o individualización, indicando su contenido, el lugar y/o la persona en cuyo poder se encontrare, por infracción al Código Aduanero, según el encuadre dado, bajo apercibimiento de declararse su rebeldía (Art. 1.105 C.A.). Además, deberán constituir domicilio procesal dentro del radio urbano de esta Aduana (Art. 1.001 C.A.), bajo apercibimiento de tenérselo por constituido",
+     "ia": {
+      "resumen": "La Aduana General Deheza citó y emplazó a las personas indicadas para que, dentro de diez días hábiles, comparezcan en los sumarios contenciosos y presenten sus defensas y pruebas por presunta infracción al Código Aduanero. Además, se les exige constituir domicilio procesal en el radio urbano de la Aduana bajo apercibimiento de ser declarados rebeldes.",
+      "por_que_importa": "El incumplimiento puede derivar en sanciones aduaneras y en la pérdida del derecho a defenderse.",
+      "titulo": "Aduana Deheza cita a contribuyentes para comparecer en sumario contencioso",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
@@ -189,15 +213,41 @@
       "Provincias"
      ],
      "movimientos": [],
-     "extracto": "La SECRETARÍA de AGRICULTURA, GANADERIA y PESCA de la Nación publica la solicitud de registro para la Indicación Geográfica (IG) Queso Banquete Tandil efectuada por la Asociación Civil Cluster Quesero de Tandil, con el propósito de promover, defender y proteger la actividad y el sistema de producción. El Queso conocido como Banquete elaborado en Tandil se distingue porque posee sabor láctico característico a manteca, suave y ligeramente salado; dulce característico y aroma poco acentuado; de color blanco amarillento. Su textura es compacta, lisa, no granulosa, elástica; puede presentar aberturas mecánicas y algunos ojos pequeños; se destaca su forma característica de paralelepípedo rectangul"
+     "extracto": "La SECRETARÍA de AGRICULTURA, GANADERIA y PESCA de la Nación publica la solicitud de registro para la Indicación Geográfica (IG) Queso Banquete Tandil efectuada por la Asociación Civil Cluster Quesero de Tandil, con el propósito de promover, defender y proteger la actividad y el sistema de producción. El Queso conocido como Banquete elaborado en Tandil se distingue porque posee sabor láctico característico a manteca, suave y ligeramente salado; dulce característico y aroma poco acentuado; de color blanco amarillento. Su textura es compacta, lisa, no granulosa, elástica; puede presentar aberturas mecánicas y algunos ojos pequeños; se destaca su forma característica de paralelepípedo rectangul",
+     "ia": {
+      "resumen": "La Secretaría de Agricultura, Ganadería y Pesca publicó la solicitud de registro de la Indicación Geográfica del Queso Banquete de Tandil presentada por la Asociación Civil Cluster Quesero de Tandil. El queso se describe como de sabor láctico a manteca, textura compacta y forma característica de paralelepípedo.",
+      "por_que_importa": "El registro de la IG protege el nombre y la reputación del producto, favoreciendo a los productores locales y al comercio del queso Tandilense.",
+      "titulo": "Se abre trámite de registro de la Indicación Geográfica del Queso Banquete de Tandil",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN” · Ley 27832 · Disposiciones.",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351884/20261216",
-     "puntos": 2,
+     "puntos": 3,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley: OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN” Artículo 1º- Objeto. La presente ley tiene por objeto establecer la obligatoriedad de medidas de seguridad relativas a la instalación, sujeción y mantenimiento de arcos, aros, postes y todo otro elemento deportivo o juegos de plaza instalados en espacios públicos y privados, destinados a prácticas deportivas y/o recreativas, para prevenir accidentes y resguardar la integridad física de niños, niñas y adolescentes y de toda persona que haga uso de dichos elementos. Artículo 2º- Sujetos alcanzado"
+     "extracto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley: OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN” Artículo 1º- Objeto. La presente ley tiene por objeto establecer la obligatoriedad de medidas de seguridad relativas a la instalación, sujeción y mantenimiento de arcos, aros, postes y todo otro elemento deportivo o juegos de plaza instalados en espacios públicos y privados, destinados a prácticas deportivas y/o recreativas, para prevenir accidentes y resguardar la integridad física de niños, niñas y adolescentes y de toda persona que haga uso de dichos elementos. Artículo 2º- Sujetos alcanzado",
+     "ia": {
+      "resumen": "La Ley Joaquín (Ley 27832) establece la obligatoriedad de medidas de seguridad en la instalación, sujeción y mantenimiento de arcos, aros, postes y demás equipos deportivos y recreativos en espacios públicos y privados. El objetivo es prevenir accidentes y resguardar la integridad física de niños, niñas, adolescentes y de cualquier persona que los utilice.",
+      "por_que_importa": "Reduce el riesgo de lesiones en lugares de juego y deporte, protegiendo a la población más vulnerable.",
+      "titulo": "Se establece la obligatoriedad de medidas de seguridad en equipos deportivos y recreativos",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 480/2026 · RESOL-2026-480-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351891/20261216",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Sustitúyese el artículo 1º de la Resolución Nº 1105/25 (RESOL-2025-1105-APN-MCH) del MINISTERIO DE CAPITAL HUMANO y su modificatoria, por el siguiente: “ARTÍCULO 1º.- Créase el Programa “CENTRO DE FORMACIÓN CAPITAL HUMANO”, cuyo funcionamiento se regirá por los lineamientos aprobados como ANEXO I (IF-2026-120380953-APN-UGA#MCH), que forma parte integrante de la presente medida.” ARTÍCULO 2º.- Comuníquese, publíquese, dése a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Sandra Pettovello NOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 16/12/2026 N° 94528/26 v. 16/12/2026",
+     "ia": {
+      "resumen": "El artículo 1º de la Resolución 480/2026 crea el Programa “Centro de Formación Capital Humano”. El programa se regirá por los lineamientos del Anexo I.",
+      "por_que_importa": "El nuevo programa ampliará la oferta de capacitación estatal, impactando a trabajadores y estudiantes.",
+      "titulo": "Crean el Programa “Centro de Formación Capital Humano”",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 455/2026 · RESOL-2026-455-APN-MCH",
@@ -205,7 +255,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. César Alejandro JARDÍN (D.N.I. N°27.552.705) en el cargo de Analista Principal - Responsable de la Agencia Territorial PARANÁ de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional"
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. César Alejandro JARDÍN (D.N.I. N°27.552.705) en el cargo de Analista Principal - Responsable de la Agencia Territorial PARANÁ de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional",
+     "ia": {
+      "resumen": "La Resolución 455/2026 prorroga, a partir del 17 de diciembre de 2025, la designación transitoria de César Alejandro Jardín como Analista Principal – Responsable de la Agencia Territorial Paraná, por 180 días hábiles. La extensión se otorga con autorización excepcional bajo el Convenio Colectivo del SINEP.",
+      "por_que_importa": "Garantiza la continuidad administrativa de la Dirección Regional Centro, aunque su impacto para la ciudadanía es limitado.",
+      "titulo": "Prorrogan 180 días hábiles la designación transitoria de César Alejandro Jardín como Analista Principal de la Agencia Territorial Paraná",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 456/2026 · RESOL-2026-456-APN-MCH",
@@ -213,7 +269,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 20 de junio de 2025 y hasta el 15 de julio de 2025, la Designación Transitoria del Sr. Sergio Nelson CERRIZUELA (D.N.I. Nº24.787.587) para cumplir funciones de ASESOR PRINCIPAL - RESPONSABLE de la AGENCIA TERRITORIAL SAN RAFAEL de la DIRECCIÓN REGIONAL CENTRO dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con carácter de excepción respecto a la"
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 20 de junio de 2025 y hasta el 15 de julio de 2025, la Designación Transitoria del Sr. Sergio Nelson CERRIZUELA (D.N.I. Nº24.787.587) para cumplir funciones de ASESOR PRINCIPAL - RESPONSABLE de la AGENCIA TERRITORIAL SAN RAFAEL de la DIRECCIÓN REGIONAL CENTRO dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con carácter de excepción respecto a la",
+     "ia": {
+      "resumen": "La Resolución 456/2026 del Ministerio de Capital Humano prorroga, del 20 de junio al 15 de julio de 2025, la designación transitoria del Sr. Sergio Nelson Cerrizuela como asesor principal de la Agencia Territorial San Rafael. La medida se realiza como excepción bajo el Convenio Colectivo del Sistema Nacional de Empleo Público.",
+      "por_que_importa": "La prórroga garantiza la continuidad del asesoramiento en la gestión laboral de la región.",
+      "titulo": "Se prorroga la designación transitoria de Sergio Nelson Cerrizuela como asesor principal de la Agencia Territorial San Rafael",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 457/2026 · RESOL-2026-457-APN-MCH",
@@ -221,7 +283,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. Octavio GRACIOSI (D.N.I. N° 37.157.638) en el cargo de Analista Principal - Responsable de la Agencia Territorial Resistencia de la Dirección Regional Norte, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcio"
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. Octavio GRACIOSI (D.N.I. N° 37.157.638) en el cargo de Analista Principal - Responsable de la Agencia Territorial Resistencia de la Dirección Regional Norte, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcio",
+     "ia": {
+      "resumen": "La Resolución 457/2026 del Ministerio de Capital Humano prorroga, a partir del 17 de diciembre de 2025, la designación transitoria de Octavio Graciosi como Analista Principal de la Agencia Territorial Resistencia. La prórroga tendrá una duración de 180 días hábiles.",
+      "por_que_importa": "Mantiene la continuidad administrativa en la Dirección Regional Norte, garantizando la gestión de la Agencia Territorial Resistencia.",
+      "titulo": "Se prorroga la designación transitoria de Octavio Graciosi como Analista Principal",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 458/2026 · RESOL-2026-458-APN-MCH",
@@ -229,15 +297,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 15 de abril de 2025 y hasta el 18 de mayo de 2025, la designación transitoria del Sr. Santiago Luis PINASCO (D.N.I. Nº 17.921.695), para cumplir funciones de Analista Principal - Responsable de la AGENCIA TERRITORIAL RÍO CUARTO de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08 sus modificatorios y complementarios, con carácter de excepción respecto a la"
-    },
-    {
-     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 480/2026 · RESOL-2026-480-APN-MCH",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351891/20261216",
-     "puntos": 0,
-     "etiquetas": [],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Sustitúyese el artículo 1º de la Resolución Nº 1105/25 (RESOL-2025-1105-APN-MCH) del MINISTERIO DE CAPITAL HUMANO y su modificatoria, por el siguiente: “ARTÍCULO 1º.- Créase el Programa “CENTRO DE FORMACIÓN CAPITAL HUMANO”, cuyo funcionamiento se regirá por los lineamientos aprobados como ANEXO I (IF-2026-120380953-APN-UGA#MCH), que forma parte integrante de la presente medida.” ARTÍCULO 2º.- Comuníquese, publíquese, dése a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Sandra Pettovello NOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar- e. 16/12/2026 N° 94528/26 v. 16/12/2026"
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 15 de abril de 2025 y hasta el 18 de mayo de 2025, la designación transitoria del Sr. Santiago Luis PINASCO (D.N.I. Nº 17.921.695), para cumplir funciones de Analista Principal - Responsable de la AGENCIA TERRITORIAL RÍO CUARTO de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08 sus modificatorios y complementarios, con carácter de excepción respecto a la",
+     "ia": {
+      "resumen": "La Resolución 458/2026 del Ministerio de Capital Humano prorroga, del 15 de abril al 18 de mayo de 2025, la designación transitoria del Sr. Santiago Luis Pinasco como Analista Principal de la Agencia Territorial Río Cuarto. La medida se otorga como excepción bajo el Convenio Colectivo del Sistema Nacional de Empleo Público.",
+      "por_que_importa": "Garantiza la continuidad administrativa de la Agencia Territorial Río Cuarto durante el periodo prorrogado.",
+      "titulo": "Se prorroga la designación transitoria de Santiago Luis Pinasco como Analista Principal en la Agencia Territorial Río Cuarto",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "SECRETARÍA GENERAL · Resolución 568/2026 · RESOL-2026-568-APN-SGP",
@@ -245,7 +311,13 @@
      "puntos": 0,
      "etiquetas": [],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°. Prorrógase, a partir del 22 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por el DECTO-2024-260-APN-SGP y prorrogada en último término por la RESOL-2026-144-APN-SGP, del señor Alberto Oscar GARCÍA (D.N.I. N° 10.464.051), en el cargo de Director General de Gestión de la Documentación de la Subsecretaría de Asuntos Presidenciales de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel A - Grado 0, Función Ejecutiva I del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08 sus modificatorios y complementarios. Se autoriza el"
+     "extracto": "ARTÍCULO 1°. Prorrógase, a partir del 22 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por el DECTO-2024-260-APN-SGP y prorrogada en último término por la RESOL-2026-144-APN-SGP, del señor Alberto Oscar GARCÍA (D.N.I. N° 10.464.051), en el cargo de Director General de Gestión de la Documentación de la Subsecretaría de Asuntos Presidenciales de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, Nivel A - Grado 0, Función Ejecutiva I del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08 sus modificatorios y complementarios. Se autoriza el",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución 568/2026 prorroga, a partir del 22 de diciembre de 2026, la designación transitoria de Alberto Oscar García como Director General de Gestión de la Documentación de la Subsecretaría de Asuntos Presidenciales. La prórroga tendrá una duración de ciento ochenta días hábiles.",
+      "por_que_importa": "Garantiza la continuidad en la gestión documental de la Subsecretaría de Asuntos Presidenciales.",
+      "titulo": "Se prorroga la designación transitoria de Alberto García como Director General de Gestión de la Documentación",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO DIRECCIÓN ADUANA DE BUENOS AIRES · Disposición 703/2026 · DI-2026-703-E-ARCA-DIABSA#SDGOAM",
