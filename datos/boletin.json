@@ -2,28 +2,11 @@
  "ediciones": [
   {
    "fecha": "2026-12-16",
-   "revisado": "2026-12-16T01:26-03:00",
+   "revisado": "2026-12-16T02:16-03:00",
    "total": 47,
    "leidas": 47,
    "fallidas": [],
    "normas": [
-    {
-     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351902/20261216",
-     "puntos": 10,
-     "etiquetas": [
-      "Empresas del Estado",
-      "Plata pública"
-     ],
-     "movimientos": [],
-     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la",
-     "ia": {
-      "resumen": "El Banco de la Nación informó que, según el art. 1° del decreto 13.477/56, los préstamos con caución de certificados de obras se otorgarán como adelantos en cuentas corrientes y los intereses se calcularán mensualmente. A partir del 28/01/2026 se aplicarán distintas tasas TAMAR según la condición de la empresa.",
-      "por_que_importa": "Define el costo financiero que enfrentarán micro, pequeñas, medianas y grandes empresas al solicitar estos préstamos.",
-      "titulo": "Banco Nación inicia adelantos de préstamos con caución de certificados de obras a partir del 28/01/2026",
-      "noticia": "baja"
-     }
-    },
     {
      "nombre": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD · Ley 27829 · Disposiciones.",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351883/20261216",
@@ -39,6 +22,23 @@
       "por_que_importa": "Refuerza derechos y protección social de las personas con discapacidad y define un marco financiero sostenible para el Estado.",
       "titulo": "Se fija como objetivo superar la emergencia y fortalecer permanentemente el sistema de discapacidad",
       "noticia": "media"
+     }
+    },
+    {
+     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351902/20261216",
+     "puntos": 10,
+     "etiquetas": [
+      "Empresas del Estado",
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la",
+     "ia": {
+      "resumen": "El Banco de la Nación informó que, según el art. 1° del decreto 13.477/56, los préstamos con caución de certificados de obras se otorgarán como adelantos en cuentas corrientes y los intereses se calcularán mensualmente. A partir del 28/01/2026 se aplicarán distintas tasas TAMAR según la condición de la empresa.",
+      "por_que_importa": "Define el costo financiero que enfrentarán micro, pequeñas, medianas y grandes empresas al solicitar estos préstamos.",
+      "titulo": "Banco Nación inicia adelantos de préstamos con caución de certificados de obras a partir del 28/01/2026",
+      "noticia": "baja"
      }
     },
     {
@@ -59,6 +59,22 @@
      }
     },
     {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA · Resolución 529/2026 · RESOL-2026-529-APN-SICYPYME#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351893/20261216",
+     "puntos": 5,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Continúase la investigación por presunto dumping en las operaciones de exportación hacia la REPÚBLICA ARGENTINA de “Torres eólicas industriales de acero —de forma cónica o no-, y sus partes, con una altura mínima de 50 metros, medida desde la base de la torre hasta la base de la góndola presentadas solas o con un grupo electrógeno de energía eólica (aerogenerador)”, originarias de la REPÚBLICA POPULAR CHINA, mercadería que clasifica en las posiciones arancelarias de la Nomenclatura Común del MERCOSUR (N.C.M.) 7308.20.00 y 8502.31.00, sin la aplicación de medidas antidumping provisionales, en virtud de lo dispuesto por el Artículo 15 del Decreto N° 33 de fecha 15 de enero de 202",
+     "ia": {
+      "resumen": "El Ministerio de Economía dispone que continúe la investigación por presunto dumping de torres eólicas industriales importadas de China. La medida se aplica a las operaciones de exportación sin medidas antidumping provisionales.",
+      "por_que_importa": "El caso puede afectar precios y competencia en el sector eólico argentino.",
+      "titulo": "Continúa investigación por presunto dumping de torres eólicas chinas",
+      "noticia": "media"
+     }
+    },
+    {
      "nombre": "INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA · Resolución 398/2026 · RESOL-2026-398-APN-CD#INTA",
      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351885/20261216",
      "puntos": 4,
@@ -69,17 +85,13 @@
      "movimientos": [
       "Desígnase a la Presidencia del Consejo Directivo como autoridad competente en el ámbito institucional con delegación expresa para la emisión de los actos administrativos previstos en la Ley N° 27.275 y su reglamentación aprobada por el Decreto N° 206/17 y sus modificatorios."
      ],
-     "extracto": "ARTÍCULO 1° - Apruébase la modificación de la estructura organizativa de primer nivel operativo de la Unidad Central del INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA (INTA), conforme al organigrama y a las responsabilidades primarias y acciones que, como ANEXOS I (IF-2026-112761572-APN-GDOSYDC#INTA) y II (IF-2026-112858886-APN-GDOSYDC#INTA), forman parte integrante de la presente resolución. ARTÍCULO 2° - Apruébase la modificación de la estructura organizativa de segundo nivel operativo de la Unidad Central del INTA, conforme al organigrama y a las acciones que, como ANEXOS III (IF-2026-112762147-APN-GDOSYDC#INTA) y IV (IF-2026-112863925-APN-GDOSYDC#INTA), forman parte integrante de la pres"
-    },
-    {
-     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA · Resolución 529/2026 · RESOL-2026-529-APN-SICYPYME#MEC",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351893/20261216",
-     "puntos": 4,
-     "etiquetas": [
-      "Impuestos y comercio"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Continúase la investigación por presunto dumping en las operaciones de exportación hacia la REPÚBLICA ARGENTINA de “Torres eólicas industriales de acero —de forma cónica o no-, y sus partes, con una altura mínima de 50 metros, medida desde la base de la torre hasta la base de la góndola presentadas solas o con un grupo electrógeno de energía eólica (aerogenerador)”, originarias de la REPÚBLICA POPULAR CHINA, mercadería que clasifica en las posiciones arancelarias de la Nomenclatura Común del MERCOSUR (N.C.M.) 7308.20.00 y 8502.31.00, sin la aplicación de medidas antidumping provisionales, en virtud de lo dispuesto por el Artículo 15 del Decreto N° 33 de fecha 15 de enero de 202"
+     "extracto": "ARTÍCULO 1° - Apruébase la modificación de la estructura organizativa de primer nivel operativo de la Unidad Central del INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA (INTA), conforme al organigrama y a las responsabilidades primarias y acciones que, como ANEXOS I (IF-2026-112761572-APN-GDOSYDC#INTA) y II (IF-2026-112858886-APN-GDOSYDC#INTA), forman parte integrante de la presente resolución. ARTÍCULO 2° - Apruébase la modificación de la estructura organizativa de segundo nivel operativo de la Unidad Central del INTA, conforme al organigrama y a las acciones que, como ANEXOS III (IF-2026-112762147-APN-GDOSYDC#INTA) y IV (IF-2026-112863925-APN-GDOSYDC#INTA), forman parte integrante de la pres",
+     "ia": {
+      "resumen": "El INTA aprobó la modificación de la estructura organizativa de primer nivel operativo de su Unidad Central, según lo dispuesto en la Resolución 398/2026. Los cambios se detallan en los Anexos I y II de la misma resolución.",
+      "por_que_importa": "La reorganización afecta la gestión interna del instituto y su capacidad de respuesta en proyectos agropecuarios.",
+      "titulo": "Aprueban la modificación de la estructura organizativa de primer nivel operativo de la Unidad Central del INTA",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE MINERÍA · Resolución 107/2026 · RESOL-2026-107-APN-SM#MEC",
@@ -89,7 +101,29 @@
       "Inversión y recursos"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1°.- Autorízase la solicitud de la empresa Vicuña Argentina SA (CUIT N° 30-71957925-2), titular del Proyecto Único denominado “Vicuña”, a fin de sustituir el listado de mercaderías identificado como IF-2026-89446311-APN-SCEYM#MEC, aprobado mediante la resolución 81 del 22 de septiembre de 2026 de esta Secretaría de Minería (RESOL-2026-81-APN-SM#MEC), por el listado de mercaderías detallado en el IF-2026-110898868-APN-SCEYM#MEC, para ser importadas al amparo de la franquicia establecida en el artículo 190 de la ley 27.742. ARTÍCULO 2°.- Notifíquese a Vicuña Argentina SA en su domicilio constituido, dentro del plazo de cinco (5) días de emitida la presente. ARTÍCULO 3°.- Comuníquese a"
+     "extracto": "ARTÍCULO 1°.- Autorízase la solicitud de la empresa Vicuña Argentina SA (CUIT N° 30-71957925-2), titular del Proyecto Único denominado “Vicuña”, a fin de sustituir el listado de mercaderías identificado como IF-2026-89446311-APN-SCEYM#MEC, aprobado mediante la resolución 81 del 22 de septiembre de 2026 de esta Secretaría de Minería (RESOL-2026-81-APN-SM#MEC), por el listado de mercaderías detallado en el IF-2026-110898868-APN-SCEYM#MEC, para ser importadas al amparo de la franquicia establecida en el artículo 190 de la ley 27.742. ARTÍCULO 2°.- Notifíquese a Vicuña Argentina SA en su domicilio constituido, dentro del plazo de cinco (5) días de emitida la presente. ARTÍCULO 3°.- Comuníquese a",
+     "ia": {
+      "resumen": "El artículo 1° autoriza a la empresa Vicuña Argentina SA a sustituir el listado de mercaderías aprobado previamente por uno nuevo, bajo la franquicia del artículo 190 de la ley 27.742. La sustitución se realizará mediante la solicitud presentada y será notificada a la empresa en cinco días.",
+      "por_que_importa": "El cambio de listado afecta las importaciones bajo la franquicia, lo que puede influir en la disponibilidad de productos y en el cumplimiento de la normativa aduanera.",
+      "titulo": "Autoriza solicitud de Vicuña Argentina para sustituir listado de mercaderías",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN · Disposición 11/2026 · DI-2026-11-APN-GCT#ANPYN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351901/20261216",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Categorízase como de MODERADA INCIDENCIA AMBIENTAL, en los términos de los artículos 8º, 9º, 11 y 14 del Anexo I de la Resolución ANPYN Nº 64 de fecha 30 de octubre de 2026, al proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre”, presentado por VÍA NAVEGABLE ARGENTINA S.A. mediante Declaración Jurada RE-2026-116944186-APN-DGDYD#JGM en el marco del Expediente N.º EX-2026-116944349-APN-DGDYD#JGM. ARTÍCULO 2º.- Instrúyase a VÍA NAVEGABLE ARGENTINA S.A., en su carácter de titular del proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre” a presentar un Estudio de Imp",
+     "ia": {
+      "resumen": "El proyecto de dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre, presentado por Vía Navegable Argentina S.A., ha sido clasificado como de moderada incidencia ambiental según la Resolución ANPYN Nº 64. Esta categorización se basa en los artículos 8, 9, 11 y 14 del Anexo I de dicha resolución.",
+      "por_que_importa": "La clasificación determina los requisitos ambientales que deberá cumplir el dragado, afectando la gestión del canal y la protección del ecosistema fluvial.",
+      "titulo": "Dragado del Canal Mitre se categoriza con incidencia ambiental moderada",
+      "noticia": "media"
+     }
     },
     {
      "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 467/2026 · RESOL-2026-467-APN-MCH",
@@ -99,7 +133,13 @@
       "Trabajo y social"
      ],
      "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Limítase, a partir del dictado de la presente medida, la asignación transitoria de las funciones de Coordinador de Infraestructura Tecnológica dependiente de la DIRECCIÓN DE OPERACIONES E INFRAESTRUCTURA de la DIRECCIÓN GENERAL DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES, dependiente de la SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA de la SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA del MINISTERIO DE CAPITAL HUMANO, en favor del Señor Mauricio Gonzalo D’ANDRADE (D.N.I. Nº29.756.765), dispuesta mediante la Resolución Nº 260/26 (RESOL-2026-260-APN-MCH) del MINISTERIO DE CAPITAL HUMANO. ARTÍCULO 2º.- Asígnase transitoriamente, a partir del dictado de la presente medida,"
+     "extracto": "ARTÍCULO 1º.- Limítase, a partir del dictado de la presente medida, la asignación transitoria de las funciones de Coordinador de Infraestructura Tecnológica dependiente de la DIRECCIÓN DE OPERACIONES E INFRAESTRUCTURA de la DIRECCIÓN GENERAL DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES, dependiente de la SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA de la SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA del MINISTERIO DE CAPITAL HUMANO, en favor del Señor Mauricio Gonzalo D’ANDRADE (D.N.I. Nº29.756.765), dispuesta mediante la Resolución Nº 260/26 (RESOL-2026-260-APN-MCH) del MINISTERIO DE CAPITAL HUMANO. ARTÍCULO 2º.- Asígnase transitoriamente, a partir del dictado de la presente medida,",
+     "ia": {
+      "resumen": "El artículo 1 de la Resolución 467/2026 del Ministerio de Capital Humano limita la asignación transitoria del cargo de Coordinador de Infraestructura Tecnológica a favor del Sr. Mauricio Gonzalo D’Andrade, según la Resolución 260/26. La medida rige a partir de su dictado y afecta la Dirección de Operaciones e Infraestructura de la Dirección General de Tecnologías de la Información y las Comunicaciones.",
+      "por_que_importa": "Modifica la organización interna del Ministerio y la continuidad de la gestión tecnológica, lo que puede influir en la eficiencia de los servicios públicos.",
+      "titulo": "Limita la asignación transitoria del cargo de Coordinador de Infraestructura Tecnológica a Mauricio D’Andrade",
+      "noticia": "baja"
+     }
     },
     {
      "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE ENERGÍA · Resolución 347/2026 · RESOL-2026-347-APN-SE#MEC",
@@ -130,16 +170,6 @@
      ],
      "movimientos": [],
      "extracto": "ARTÍCULO 1°: Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional, en todas sus presentaciones, lotes, vencimientos y contenidos netos, de los productos: “Shampoo Anticaída -Tratamiento Capilar Profesional con cafeína + niacinamida,- Estimula el cuero cabelludo- Ayuda a fortalecer el cabello, Aroma Verbena Herbal, marca RAGNAR”, sin datos de inscripción sanitaria, “Activador de raíces capilares- Tratamiento Capilar con cafeína + niacinamida, marca RAGNAR”, sin datos de inscripción sanitaria y “Tratamiento Capilar profesional-Favorece el crecimiento capilar-Para una melena tan fuerte, densa y vigorosa como u"
-    },
-    {
-     "nombre": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN · Disposición 11/2026 · DI-2026-11-APN-GCT#ANPYN",
-     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351901/20261216",
-     "puntos": 3,
-     "etiquetas": [
-      "Provincias"
-     ],
-     "movimientos": [],
-     "extracto": "ARTÍCULO 1º.- Categorízase como de MODERADA INCIDENCIA AMBIENTAL, en los términos de los artículos 8º, 9º, 11 y 14 del Anexo I de la Resolución ANPYN Nº 64 de fecha 30 de octubre de 2026, al proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre”, presentado por VÍA NAVEGABLE ARGENTINA S.A. mediante Declaración Jurada RE-2026-116944186-APN-DGDYD#JGM en el marco del Expediente N.º EX-2026-116944349-APN-DGDYD#JGM. ARTÍCULO 2º.- Instrúyase a VÍA NAVEGABLE ARGENTINA S.A., en su carácter de titular del proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre” a presentar un Estudio de Imp"
     },
     {
      "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA",
