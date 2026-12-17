@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T19:56:15+00:00",
+ "generado": "2026-12-17T16:38:18+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
@@ -74,112 +74,52 @@
   },
   "banco_mundial": {
    "nombre": "Banco Mundial",
-   "ok": true,
-   "segundos": 1.9,
-   "datos": [
-    {
-     "indicador": "SI.POV.NAHC",
-     "nombre": "Pobreza (línea nacional, % de la población)",
-     "datos": [
-      {
-       "pais": "Argentina",
-       "anio": "2025",
-       "valor": 28.2
-      }
-     ]
-    },
-    {
-     "indicador": "FP.CPI.TOTL.ZG",
-     "nombre": "Inflación anual (% , precios al consumidor)",
-     "datos": [
-      {
-       "pais": "Brazil",
-       "anio": "2025",
-       "valor": 5.01675279604836
-      },
-      {
-       "pais": "Chile",
-       "anio": "2025",
-       "valor": 4.21294031801535
-      },
-      {
-       "pais": "Uruguay",
-       "anio": "2025",
-       "valor": 4.65032720433323
-      }
-     ]
-    },
-    {
-     "indicador": "NY.GDP.PCAP.CD",
-     "nombre": "PBI per cápita (US$ corrientes)",
-     "datos": [
-      {
-       "pais": "Argentina",
-       "anio": "2025",
-       "valor": 14898.0885943842
-      },
-      {
-       "pais": "Brazil",
-       "anio": "2025",
-       "valor": 10713.2856869511
-      },
-      {
-       "pais": "Chile",
-       "anio": "2025",
-       "valor": 17994.5911957485
-      },
-      {
-       "pais": "Uruguay",
-       "anio": "2025",
-       "valor": 25215.8238152781
-      }
-     ]
-    }
-   ]
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   "open_meteo": {
    "nombre": "Open-Meteo (clima)",
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 0.6,
    "datos": [
     {
      "ciudad": "Corrientes",
-     "desde": "2026-12-16",
-     "hasta": "2026-12-22",
-     "lluvia_total_mm": 58.6,
-     "max_c": 35.9,
-     "min_c": 20.1
+     "desde": "2026-12-17",
+     "hasta": "2026-12-23",
+     "lluvia_total_mm": 64.1,
+     "max_c": 35.8,
+     "min_c": 22.7
     },
     {
      "ciudad": "Resistencia",
-     "desde": "2026-12-16",
-     "hasta": "2026-12-22",
-     "lluvia_total_mm": 63.3,
+     "desde": "2026-12-17",
+     "hasta": "2026-12-23",
+     "lluvia_total_mm": 54.5,
      "max_c": 36.4,
-     "min_c": 20.3
+     "min_c": 21.4
     },
     {
      "ciudad": "Posadas",
-     "desde": "2026-12-16",
-     "hasta": "2026-12-22",
-     "lluvia_total_mm": 104.6,
-     "max_c": 32.6,
-     "min_c": 20.8
+     "desde": "2026-12-17",
+     "hasta": "2026-12-23",
+     "lluvia_total_mm": 75.9,
+     "max_c": 33.4,
+     "min_c": 22.0
     },
     {
      "ciudad": "Formosa",
-     "desde": "2026-12-16",
-     "hasta": "2026-12-22",
-     "lluvia_total_mm": 107.6,
-     "max_c": 35.7,
-     "min_c": 19.8
+     "desde": "2026-12-17",
+     "hasta": "2026-12-23",
+     "lluvia_total_mm": 73.5,
+     "max_c": 35.8,
+     "min_c": 21.6
     }
    ]
   },
   "nasa_power": {
    "nombre": "NASA POWER (agro)",
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 0.4,
    "datos": {
     "lugar": "Corrientes",
     "anio": 2025,
@@ -239,10 +179,10 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.1,
+   "segundos": 0.2,
    "datos": {
-    "periodo": "2026-11-16 a 2026-12-16",
-    "cantidad": 44,
+    "periodo": "2026-11-17 a 2026-12-17",
+    "cantidad": 45,
     "mas_fuertes": [
      {
       "magnitud": 5.2,
@@ -266,8 +206,8 @@
      },
      {
       "magnitud": 4.8,
-      "lugar": "65 km W of Vallenar, Chile",
-      "fecha": "2026-11-24 13:22 UTC"
+      "lugar": "23 km ESE of Calingasta, Argentina",
+      "fecha": "2026-11-20 02:57 UTC"
      }
     ]
    }
