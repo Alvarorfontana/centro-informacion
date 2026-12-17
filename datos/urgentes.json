@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-17T02:23:12+00:00",
+ "generado": "2026-12-17T08:01:31+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Trump veta nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
+   "n_medios": 4,
+   "paises": [
+    "Argentina",
+    "España",
+    "Francia"
+   ],
+   "region": null,
+   "tema": "Geopolítica",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-12-17T08:01:31+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Trump veta el proyecto de ley sobre los archivos de Epstein minutos antes de que venciera el plazo",
+     "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-17T07:28:20+00:00"
+    },
+    {
+     "titulo": "Trump veta nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
+     "url": "https://www.infobae.com/america/agencias/2026/12/17/trump-veta-nueva-ley-para-desclasificar-mas-archivos-de-epstein-a-falta-de-minutos-para-que-entre-en-vigor/",
+     "medio": "Infobae",
+     "fecha": "2026-12-17T07:15:55+00:00"
+    },
+    {
+     "titulo": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+     "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+     "medio": "El País · Internacional",
+     "fecha": "2026-12-17T06:54:48+00:00"
+    },
+    {
+     "titulo": "Trump veta la nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
+     "url": "https://www.europapress.es/internacional/noticia-trump-veta-nueva-ley-desclasificar-mas-archivos-epstein-falta-minutos-vigor-20261217062406.html",
+     "medio": "Europa Press",
+     "fecha": "2026-12-17T05:24:06+00:00"
+    }
+   ]
+  }
+ ]
 }

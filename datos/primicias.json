@@ -1,7 +1,68 @@
 {
- "generado": "2026-12-17T02:23:12+00:00",
+ "generado": "2026-12-17T08:01:31+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-17T00:02+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/tres-de-febrero-presento-su-plan-de-obras-y-gestion-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T00:02:07+00:00"
+    },
+    {
+     "titulo": "Tres de Febrero presentó un ambicioso plan de obras para 2027",
+     "url": "https://www.infoban.com.ar/17/12/2026/tres-de-febrero-presento-un-ambicioso-plan-de-obras-para-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T04:15:25+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "economia",
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T23:45+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/san-isidro-aprobo-un-presupuesto-de-casi-496-000-millones-y-las-nuevas-tasas-municipales-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T23:45:45+00:00"
+    },
+    {
+     "titulo": "San Isidro aprobó el Presupuesto 2027 con apoyo de libertarios y possistas, pero con diferencias por las tasas",
+     "url": "https://www.infoban.com.ar/17/12/2026/san-isidro-aprobo-el-presupuesto-2027-con-apoyo-de-libertarios-y-possistas-pero-con-diferencias-por-las-tasas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T04:09:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
    "region": "buenos-aires",
@@ -35,6 +96,35 @@
    "avisado": false
   },
   {
+   "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-16T20:38+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQU0lqNE8xWmh5dWxTYTJhMXpFTzFTMjI4c1R5MXFUTG9XZUQ0TnZzTzFZTWV0S0I1SWFHSEFfemZNM3NraEdmWG52MUtiRi1OTDNHSDNGd2IzeFNpYTEzTG1XN3VjNjNVLVEyRlVjQ1k0dkNSUUd5amVoZk0xc0NUOHZjYnYxb0VWbXBlT04tbUdlcWMxV0FaSjFhbE41WkpnREdLSnV0U1FmOUlZZDdGMzdMSi1CSzlXUzdzaHFJb2lYcHk3akVyQmhOc1RtRmJtUmZzVEVSbUkwSEdEaF9nc0k0bWZSNHJBUkVFU2M5ODNBdWNib1Q4MlZyM2Q?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-16T20:38:43+00:00"
+    },
+    {
+     "titulo": "Operativo formoseño con más de 1.400 animales asistidos y 750 hectáreas de tierras altas",
+     "url": "https://www.diarionorte.com/338458-operativo-formoseno-con-mas-de-1400-animales-asistidos-y-750-hectareas-de-tierras-altas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T02:12:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
    "region": "buenos-aires",
    "tema": "General",
@@ -63,66 +153,12 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-16T17:05+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
-     "url": "https://www.diarionorte.com/338436-emocionada-mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-16T17:05:51+00:00"
-    },
-    {
-     "titulo": "Mirtha Legrand se retira de la TV tras el programa especial: “No voy a seguir trabajando\"",
-     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-16-16-54-0-mirtha-legrand-dijo-que-se-retirara-de-la-tv-tras-el-programa-especial-no-voy-a-seguir-trabajando-pero-no-lo-tomen-en-serio",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-16T19:54:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T15:45+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T15:45:31+00:00"
-    },
-    {
-     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-     "url": "https://www.infoban.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T16:17:05+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
   {
    "medio": "Diario Norte (Chaco)",
-   "levantadas": 1,
+   "levantadas": 2,
    "mediana_horas_de_ventaja": 23.3
   },
   {
@@ -138,6 +174,67 @@
  ],
  "seguimiento": [
   {
+   "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-17T00:02+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/tres-de-febrero-presento-su-plan-de-obras-y-gestion-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T00:02:07+00:00"
+    },
+    {
+     "titulo": "Tres de Febrero presentó un ambicioso plan de obras para 2027",
+     "url": "https://www.infoban.com.ar/17/12/2026/tres-de-febrero-presento-un-ambicioso-plan-de-obras-para-2027/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T04:15:25+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "economia",
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-16T23:45+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/san-isidro-aprobo-un-presupuesto-de-casi-496-000-millones-y-las-nuevas-tasas-municipales-para-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T23:45:45+00:00"
+    },
+    {
+     "titulo": "San Isidro aprobó el Presupuesto 2027 con apoyo de libertarios y possistas, pero con diferencias por las tasas",
+     "url": "https://www.infoban.com.ar/17/12/2026/san-isidro-aprobo-el-presupuesto-2027-con-apoyo-de-libertarios-y-possistas-pero-con-diferencias-por-las-tasas/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T04:09:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
    "region": "buenos-aires",
    "tema": "Energía",
@@ -165,6 +262,35 @@
      "url": "https://www.zonanortediario.com.ar/16/12/2026/villa-adelina-el-paseo-gastronomico-que-crece-y-atrae-a-vecinos-de-toda-la-zona-norte/",
      "medio": "Zona Norte Diario",
      "fecha": "2026-12-16T22:12:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-16T20:38+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQU0lqNE8xWmh5dWxTYTJhMXpFTzFTMjI4c1R5MXFUTG9XZUQ0TnZzTzFZTWV0S0I1SWFHSEFfemZNM3NraEdmWG52MUtiRi1OTDNHSDNGd2IzeFNpYTEzTG1XN3VjNjNVLVEyRlVjQ1k0dkNSUUd5amVoZk0xc0NUOHZjYnYxb0VWbXBlT04tbUdlcWMxV0FaSjFhbE41WkpnREdLSnV0U1FmOUlZZDdGMzdMSi1CSzlXUzdzaHFJb2lYcHk3akVyQmhOc1RtRmJtUmZzVEVSbUkwSEdEaF9nc0k0bWZSNHJBUkVFU2M5ODNBdWNib1Q4MlZyM2Q?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-16T20:38:43+00:00"
+    },
+    {
+     "titulo": "Operativo formoseño con más de 1.400 animales asistidos y 750 hectáreas de tierras altas",
+     "url": "https://www.diarionorte.com/338458-operativo-formoseno-con-mas-de-1400-animales-asistidos-y-750-hectareas-de-tierras-altas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T02:12:11+00:00"
     }
    ],
    "avisado": false
@@ -224,7 +350,13 @@
      "fecha": "2026-12-16T19:54:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Perfil",
+    "url": "https://www.perfil.com/entretenimiento/el-mensaje-de-mirtha-legrand-despues-de-anunciar-su-retiro-de-la-television-esta-condecoracion-es-algo-que-jamas-sone-aWZMi7M4NpZR",
+    "fecha": "2026-12-17T01:35+00:00",
+    "horas_despues": 8.5
+   }
   },
   {
    "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
