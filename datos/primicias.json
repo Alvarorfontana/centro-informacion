@@ -1,111 +1,90 @@
 {
- "generado": "2026-12-17T19:02:22+00:00",
+ "generado": "2026-12-17T23:09:18+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
-   "region": "cuyo",
-   "tema": "Política",
+   "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+   "region": "norte-grande",
+   "tema": "General",
    "ejes": [
-    "politica"
+    "industria"
    ],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-16T19:44+00:00",
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-17T21:42+00:00",
    "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "Uno Entre Ríos",
-    "Zona Norte Diario",
-    "Nueva Rioja (La Rioja)"
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2tnM1A1WTVraldqckQxeEg1NVdORU1PaFNranRxUjJpbVpfSjdJTFF3WjhEX1cxNW5ldGRRYjZ0NEx2LTlvMm8tNXRRM2g3alNwbEFXRmNET0dmeVVBQ2VXNkZTcFdNUld0dm5MT2VFdjFqcXhkVTN0SzQwbTNEQ1lQOXN3ZjhqT3lLa1JQdkdxbUMyaTdnLVBhM2M2R3BfZnprZTUwejFVSkNFaG5hTXN5ekhkNExVZ2s2X1BB?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-16T19:44:01+00:00"
+     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+     "url": "https://www.diarionorte.com/338495-con-el-primer-alto-horno-biosiderurgico-del-pais-formosa-convierte-una-plaga-en-insumo-para-el-acero",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T21:42:55+00:00"
     },
     {
-     "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones de 2027",
-     "url": "https://www.unoentrerios.com.ar/el-pais/diputados-aprobo-la-reforma-politica-y-no-habra-paso-las-elecciones-2027-n10297974.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-16T20:51:00+00:00"
-    },
-    {
-     "titulo": "Diputados aprobó la reforma política que suspende las PASO para las elecciones de 2027",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/diputados-aprobo-la-reforma-politica-que-suspende-las-paso-para-las-elecciones-de-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T01:26:07+00:00"
-    },
-    {
-     "titulo": "Tras la suspensión de las PASO, la sesión en Diputados continúa con el debate de la ley Malvinas",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeDBlV0J2Ykx0LV95UTY1Zkx5NlJES2ZDVUZkcHRoNjBwSE9ycERnRHV2andMOFZrNDN2dUg5V0gwOXFXNFhVcW8tQ1lEU21rd0hhRWZSYmt5U0RScTk4ODdZVlkteERldnBSNzVEeEk0bGJlTFA0SnFzSk9aVVJNYzduVnV0RDZrbVp1dk9lTzZTUGU1X3l2U3ZITUhnM0hERFVGTk1KeDZVTDZkSzlTSGJxODRFc3NvcGcxa1QtMEQza0xyejRuSWppaG1xSjDSAcgBQVVfeXFMTm9wVmMxTk5GYkJIUUg5LWh0dXhmOTBTODlkajNXTzlvY0ZhZ0RqM0J5ZzZZMG9sVjRTMjF4a3c0TlBvaG14Mi1WcURocVZWVG0xbWIwcGFRX1FNUmRnOFRTeEFmWDUzSTYtNWJTOEhmUE9hOFlLc1Y2N19HTVB0X1gyRm9sbmprZzM3cDZiLWJKRU5VeVJuTXJvU3h6MklrbTZVYy1SV2paNTBVcVNjVnpvQk5mNHljZUQ3bXdrMUw4R25zOXVmQmQ?oc=5",
-     "medio": "Nueva Rioja (La Rioja)",
-     "fecha": "2026-12-17T01:39:00+00:00"
-    },
-    {
-     "titulo": "En un largo debate, Diputados aprobó en general la Ley Malvinas",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHhpYW5Cbl84ZWk1a2lDVjNYajBHT19iMUZGMjJ1NEw0dmk0T25yVHpEbmR3V3UxRHJiQXBrTnFlVExISTdxQUxDVGNld2Iyd3NJR1g1aTl5WG93ZTM2b3dsNnlZVlpHMV8wZ0RGSmpNejRfSFotVzVmQ2xIbXFtb0Exb3hDcHhldHcwWjVXSnF4OWtYOXhSN3dUVDdfX2kxakp30gGcAUFVX3lxTE0zd1RmYVJtRXV6TW5wVFlydnBncE03WjVBWlJqRWk2VXpaazhPV19RdzFtOHZVZUo4WTBfdUtFR05JYXJaek5wR1JSNW5EemctOHdPWFExdHJfTGRnNXdWREhxSnFDZEhUTnNrLUczZVZVdm5iQzB3VGxmaFg5MlVwdTlKRy13dzFNLU5jQ3BOV2pGSXBOZmxXdF9rMw?oc=5",
-     "medio": "Nueva Rioja (La Rioja)",
-     "fecha": "2026-12-17T08:30:00+00:00"
+     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2traU9NMk1iQVZQNGZJSUk4RGdmazJ0d0NJS2ZiTTlTUGZabjkzMEEzWTRtc1IzbzEwanBlSTRtdEx1QmZ6SGhlc2RoSXhzNkRfWnE0cUI2QzZjTXpmdmhtV3o1aml0a0U1eUhFM0M2Z2taSjlMbGtadFhFR3Z3d0FITjE3SHBDcmVOVnUzNVBNd1BZdWg3SmN3NXZ5X25Ha2JIYTIxWFlPU054OU53TWRPNHNCMmh2c2FMRTZNOXZNSmRSUmtZWmFiUjBCYmhF?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T21:45:00+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
+   "titulo": "Detuvieron a dos ladrones de cables en Olivos",
    "region": "buenos-aires",
-   "tema": "Geopolítica",
+   "tema": "General",
    "ejes": [
     "local"
    ],
    "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-17T15:00+00:00",
+   "primera_hora": "2026-12-17T20:16+00:00",
    "medios_regionales": [
     "InfoBAN (zona norte)",
     "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
-     "url": "https://www.infoban.com.ar/17/12/2026/san-miguel-registro-la-tasa-de-delitos-mas-baja-del-conurbano-bonaerense-en-2025/",
+     "titulo": "Detuvieron a dos ladrones de cables en Olivos",
+     "url": "https://www.infoban.com.ar/17/12/2026/detuvieron-a-dos-ladrones-de-cables-en-olivos/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T15:00:16+00:00"
+     "fecha": "2026-12-17T20:16:58+00:00"
     },
     {
-     "titulo": "San Miguel registró la menor tasa de robos y hurtos del conurbano en 2025, según un relevamiento municipal",
-     "url": "https://www.zonanortediario.com.ar/17/12/2026/san-miguel-registro-la-menor-tasa-de-robos-y-hurtos-del-conurbano-en-2025-segun-un-relevamiento-municipal/",
+     "titulo": "Cayeron dos ladrones de cables en Olivos tras un seguimiento por las cámaras de ESCUDO",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/cayeron-dos-ladrones-de-cables-en-olivos-tras-un-seguimiento-por-las-camaras-de-escudo/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T15:40:45+00:00"
+     "fecha": "2026-12-17T20:35:36+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
+   "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local",
-    "pj"
+    "local"
    ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-17T11:07+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-17T16:51+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
-     "url": "https://www.zonanortediario.com.ar/17/12/2026/turismo-en-tigre-julio-zamora-lanzo-la-temporada-de-verano-2027-junto-a-prestadores-y-agencias/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T11:07:27+00:00"
+     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+     "url": "https://www.infoban.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T16:51:12+00:00"
     },
     {
-     "titulo": "Zamora lanzó la temporada turística de Tigre junto a prestadores y agencias",
-     "url": "https://www.infoban.com.ar/17/12/2026/zamora-lanzo-la-temporada-turistica-de-tigre-junto-a-prestadores-y-agencias/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T13:14:38+00:00"
+     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T21:00:01+00:00"
     }
    ],
    "avisado": false
@@ -129,6 +108,93 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-17T21:42+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+     "url": "https://www.diarionorte.com/338495-con-el-primer-alto-horno-biosiderurgico-del-pais-formosa-convierte-una-plaga-en-insumo-para-el-acero",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T21:42:55+00:00"
+    },
+    {
+     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2traU9NMk1iQVZQNGZJSUk4RGdmazJ0d0NJS2ZiTTlTUGZabjkzMEEzWTRtc1IzbzEwanBlSTRtdEx1QmZ6SGhlc2RoSXhzNkRfWnE0cUI2QzZjTXpmdmhtV3o1aml0a0U1eUhFM0M2Z2taSjlMbGtadFhFR3Z3d0FITjE3SHBDcmVOVnUzNVBNd1BZdWg3SmN3NXZ5X25Ha2JIYTIxWFlPU054OU53TWRPNHNCMmh2c2FMRTZNOXZNSmRSUmtZWmFiUjBCYmhF?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T21:45:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Detuvieron a dos ladrones de cables en Olivos",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-17T20:16+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Detuvieron a dos ladrones de cables en Olivos",
+     "url": "https://www.infoban.com.ar/17/12/2026/detuvieron-a-dos-ladrones-de-cables-en-olivos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T20:16:58+00:00"
+    },
+    {
+     "titulo": "Cayeron dos ladrones de cables en Olivos tras un seguimiento por las cámaras de ESCUDO",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/cayeron-dos-ladrones-de-cables-en-olivos-tras-un-seguimiento-por-las-camaras-de-escudo/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T20:35:36+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-17T16:51+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+     "url": "https://www.infoban.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T16:51:12+00:00"
+    },
+    {
+     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T21:00:01+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
    "region": "buenos-aires",
@@ -973,123 +1039,6 @@
      "url": "https://www.diarionorte.com/338341-vialidad-provincial-avanza-con-obras-y-trabajos-preventivos-ante-el-impacto-de-el-nino",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-15T01:23:05+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El gobernador Hugo Passalacqua decretó asueto para el 24 y 31 de diciembre",
-   "region": "norte-grande",
-   "tema": "Política",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-14T22:31+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "El gobernador Hugo Passalacqua decretó asueto para el 24 y 31 de diciembre",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelpXV29kaTZLcjJZWktBeFhUT3lUQ0o3b2dzYzQ3QzJqam1VVlU4a3hURE8tbnFTbFBqVDZHd3hjYTBzOF9ndXhGMkJJVjFmaGpHS1NWSk10RDlIMjNVWUVFNHlzSUJHVTFmR19yMlFzakx2N0ZEWEc1eVlTNTdBYWRJY1NpYnlDNTZ0cVFlWG1WTU9HN0FDRnZHRjVobVF5UlJWOUZFX0FKWnZqUDJSZ0luNkJxU2wyUG5Da2FHaWRvMWFUMjMwdnU3N09Wd9IB0wFBVV95cUxPcHpoUEY5NHVzZlE0SGQ1cHR6SmJXNXBGdjhuaUk0cFptS2FRNVZ1MExNc3lwRnNIZGIyS2xnMnY5LXUzUjRtMjBJWHRWTkhwM2s1YWNFRl9VakcwTTg4eDVVb0tvckxvSzZNZ19XdFY2LWk4UVdQR1JzRVpTUF82cHF0T3pNMWRwV2x5THctUHBzXzZINXoyR185OTJXUHE1RzFzZTA5bDRoSENmdHQxdTcxcGNCUWkyUVFXcDBhQU9mRV9ISVU1cThpRHVwdmxNSzE4?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-14T22:31:30+00:00"
-    },
-    {
-     "titulo": "El Gobierno decretó asueto administrativo para el 24 y el 31 de diciembre",
-     "url": "https://www.diarionorte.com/338365-el-gobierno-decreto-asueto-administrativo-para-el-24-y-el-31-de-diciembre",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T13:40:53+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro homenajeó a Los Pericos a 40 años de su debut en Martínez con una placa conmemorativa",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-14T20:14+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro homenajeó a Los Pericos a 40 años de su debut en Martínez con una placa conmemorativa",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/san-isidro-homenajeo-a-los-pericos-a-40-anos-de-su-debut-en-martinez-con-el-descubrimiento-de-una-placa-conmemorativa/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T20:14:21+00:00"
-    },
-    {
-     "titulo": "San Isidro homenajeó a Los Pericos por sus 40 años de trayectoria: “Es una banda que hoy ya es de todos los argentinos”",
-     "url": "https://www.infoban.com.ar/14/12/2026/san-isidro-homenajeo-a-los-pericos-por-sus-40-anos-de-trayectoria-es-una-banda-que-hoy-ya-es-de-todos-los-argentinos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T21:31:13+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Julio Zamora acompañó la presentación de un cuadro inspirado en Quinquela Martín en el Hospital Materno Infantil de Tigre",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-14T19:27+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Julio Zamora acompañó la presentación de un cuadro inspirado en Quinquela Martín en el Hospital Materno Infantil de Tigre",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/julio-zamora-acompano-la-presentacion-de-un-cuadro-inspirado-en-quinquela-martin-en-el-hospital-materno-infantil-de-tigre/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T19:27:09+00:00"
-    },
-    {
-     "titulo": "En el Hospital Materno Infantil, Julio Zamora acompañó la presentación de un cuadro inspirado en Benito Quinquela Martín",
-     "url": "https://www.infoban.com.ar/15/12/2026/en-el-hospital-materno-infantil-julio-zamora-acompano-la-presentacion-de-un-cuadro-inspirado-en-benito-quinquela-martin/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T12:33:38+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Universidad Nacional del Delta tendrá una sede en Escobar a partir de 2027",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-14T19:15+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Universidad Nacional del Delta tendrá una sede en Escobar a partir de 2027",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/la-universidad-nacional-del-delta-tendra-una-sede-en-escobar-a-partir-de-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T19:15:15+00:00"
-    },
-    {
-     "titulo": "La UNDelta tendrá sede en Escobar",
-     "url": "https://www.infoban.com.ar/14/12/2026/la-undelta-tendra-sede-en-escobar/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T21:14:38+00:00"
     }
    ],
    "avisado": false

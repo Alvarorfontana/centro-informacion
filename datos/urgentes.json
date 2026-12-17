@@ -1,16 +1,19 @@
 {
- "generado": "2026-12-17T19:02:22+00:00",
+ "generado": "2026-12-17T23:09:18+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-   "n_medios": 4,
+   "titulo": "EE.UU.: Congreso anula veto de Trump a nueva ley sobre el caso Epstein",
+   "n_medios": 7,
    "paises": [
+    "Alemania",
     "Argentina",
-    "España",
+    "Estados Unidos",
     "Francia",
-    "Italia"
+    "Italia",
+    "Reino Unido",
+    "Rusia"
    ],
    "region": null,
    "tema": "Política",
@@ -22,117 +25,179 @@
    "avisado": false,
    "notas": [
     {
-     "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-     "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-17T18:53:22+00:00"
+     "titulo": "¿Qué significa que el Congreso anulara el veto de Trump sobre Epstein?",
+     "url": "https://www.nytimes.com/es/2026/12/17/espanol/estados-unidos/trump-poder-republicanos-epstein.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-12-17T22:26:27+00:00"
     },
     {
-     "titulo": "Cámara Baja de EE. UU. anula veto de Trump a ley para revelar archivos Epstein",
-     "url": "https://www.france24.com/es/video/20261217-c%C3%A1mara-baja-de-ee-uu-anula-veto-de-trump-a-ley-para-revelar-archivos-epstein",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-17T18:21:53+00:00"
+     "titulo": "Senado de EEUU da revés a Trump: anula veto contra publicación de nuevos archivos de Epstein",
+     "url": "https://noticiaslatam.lat/20261217/senado-de-eeuu-da-reves-a-trump-anula-veto-contra-publicacion-de-nuevos-archivos-de-epstein-1176333370.html",
+     "medio": "Sputnik Mundo",
+     "fecha": "2026-12-17T22:10:39+00:00"
     },
     {
-     "titulo": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+     "titulo": "El Congreso de EE.UU anuló el veto de Trump sobre los archivos de Epstein",
+     "url": "https://www.pagina12.com.ar/2026/12/17/el-congreso-de-eeuu-anulo-el-veto-de-trump-sobre-los-archivos-de-epstein/",
+     "medio": "Página/12",
+     "fecha": "2026-12-17T21:35:33+00:00"
+    },
+    {
+     "titulo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
      "medio": "ANSA Latina",
-     "fecha": "2026-12-17T18:08:17+00:00"
+     "fecha": "2026-12-17T21:03:04+00:00"
     },
     {
-     "titulo": "EE.UU.: Cámara de Representantes anula veto de Trump a publicación de más archivos de Epstein y pasa al Senado",
-     "url": "https://noticiasargentinas.com/internacionales/trump-veto-un-proyecto-de-ley-que-exigia-divulgar-mas-archivos-sobre-epstein_a6b23d2d63bb6b747b83f14d1",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T17:00:48+00:00"
+     "titulo": "EE.UU.: Congreso anula veto de Trump a nueva ley sobre el caso Epstein",
+     "url": "https://www.dw.com/es/ee-uu-congreso-anula-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein/a-80260107?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-17T20:40:00+00:00"
     }
    ]
   },
   {
-   "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
+   "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
+   "n_medios": 8,
+   "paises": [
+    "Argentina",
+    "Brasil"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "pj",
+    "politica"
+   ],
+   "desde": "2026-12-17T23:09:18+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
+     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-17T22:39:59+00:00"
+    },
+    {
+     "titulo": "Casación ordenó retirarle la tobillera electrónica a Cristina Kirchner y la militancia celebró en la calle",
+     "url": "https://www.pagina12.com.ar/2026/12/17/casacion-ordeno-retirarle-la-tobillera-electronica-a-cristina-kirchner-y-la-militancia-celebro-en-la-calle/",
+     "medio": "Página/12",
+     "fecha": "2026-12-17T22:36:12+00:00"
+    },
+    {
+     "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
+     "url": "https://www.diarionorte.com/338499-ordenan-quitarle-la-tobillera-a-cristina-kirchner-y-se-flexibilizan-visitas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T21:59:25+00:00"
+    },
+    {
+     "titulo": "Cristina Kirchner salió al balcón a celebrar la orden de la Justicia de sacarle la tobillera electrónica",
+     "url": "https://www.clarin.com/politica/cristina-kirchner-salio-balcon-celebrar-orden-justicia-sacarle-tobillera-electronica_0_1EwQKxTVY5.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-17T21:43:02+00:00"
+    },
+    {
+     "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justica-da-argentina-libera-cristina-kirchner-de-tornozeleira-eletronica-e-flexibiliza-visitas.shtml",
+     "medio": "Folha · Mundo",
+     "fecha": "2026-12-17T21:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Celebra Milei, la inflación mayorista fue del 0% en noviembre según el Indec",
+   "n_medios": 7,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "brasil",
+    "economia",
+    "fmi",
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "desde": "2026-12-17T23:09:18+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-19-2-0-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-en-noviembre",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-17T22:02:00+00:00"
+    },
+    {
+     "titulo": "Celebra Milei, la inflación mayorista fue del 0% en noviembre según el Indec",
+     "url": "https://www.diarionorte.com/338494-celebra-milei-la-inflacion-mayorista-fue-del-0-en-noviembre-segun-el-indec",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T21:42:55+00:00"
+    },
+    {
+     "titulo": "Javier Milei celebró la baja de la inflación y lanzó una indirecta contra Lula da Silva en Miami",
+     "url": "https://www.ambito.com/politica/javier-milei-expone-empresarios-e-inversores-el-america-business-forum-miami-n6357159",
+     "medio": "Ámbito",
+     "fecha": "2026-12-17T21:26:00+00:00"
+    },
+    {
+     "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-17T20:59:00+00:00"
+    },
+    {
+     "titulo": "Milei y Caputo celebraron el 0% de inflación mayorista: “No más palabras, señor juez”",
+     "url": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-17T19:55:01+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Apagón masivo en el norte afectó a cinco provincias",
    "n_medios": 5,
    "paises": [
     "Argentina"
    ],
    "region": null,
-   "tema": "Economía",
+   "tema": "General",
    "ejes": [
-    "economia",
-    "fmi",
-    "internacional"
+    "energia"
    ],
-   "desde": "2026-12-17T19:02:22+00:00",
+   "desde": "2026-12-17T23:09:18+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
-     "url": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
+     "titulo": "Apagón masivo en el norte argentino: cinco provincias se quedaron sin luz por una falla en el sistema eléctrico",
+     "url": "https://www.perfil.com/sociedad/apagon-masivo-en-el-norte-argentino-cinco-provincias-se-quedaron-sin-luz-por-una-falla-en-el-sistema-electrico-aYoNF8T2QIZR",
+     "medio": "Perfil",
+     "fecha": "2026-12-17T22:56:51+00:00"
+    },
+    {
+     "titulo": "Apagón masivo en el norte afectó a cinco provincias",
+     "url": "https://noticiasargentinas.com/sociedad/apagon-masivo-en-el-norte-afecto-a-cinco-provincias_a6b245f5e3bb6b747b84b7191",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-17T22:29:53+00:00"
+    },
+    {
+     "titulo": "Masivo apagón en el NOA: cinco provincias sin luz",
+     "url": "https://www.pagina12.com.ar/2026/12/17/masivo-apagon-en-el-noa-cinco-provincias-sin-luz/",
+     "medio": "Página/12",
+     "fecha": "2026-12-17T21:44:39+00:00"
+    },
+    {
+     "titulo": "Masivo apagón en el norte argentino: investigan el origen del colapso de tensión que afectó a cinco provincias",
+     "url": "https://www.ambito.com/masivo-apagon-el-norte-argentino-cinco-provincias-afectadas-una-falla-en-el-sistema-transporte-electrico-n6357065",
      "medio": "Ámbito",
-     "fecha": "2026-12-17T18:31:00+00:00"
+     "fecha": "2026-12-17T19:37:00+00:00"
     },
     {
-     "titulo": "Caputo separa los tantos, los USD 20.000 millones del swap irán al dólar y busca otro mecanismo para recomprar deuda",
-     "url": "https://www.perfil.com/economia/caputo-separa-los-tantos-los-usd-20.000-millones-del-swap-iran-al-dolar-y-busca-otro-mecanismo-para-recomprar-deuda-aK7wI9C9yTyJ",
-     "medio": "Perfil",
-     "fecha": "2026-12-17T18:00:06+00:00"
-    },
-    {
-     "titulo": "Caputo aclaró que el swap con Estados Unidos se utilizará para sostener el tipo de cambio y no para pagar deuda",
-     "url": "https://noticiasargentinas.com/economia/caputo-aclaro-que-el-swap-con-estados-unidos-se-utilizara-para-sostener-el-tipo-de-cambio-y-no-para-pagar-deuda_a6b2415ba3bb6b747b843ee06",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T17:04:53+00:00"
-    },
-    {
-     "titulo": "Caputo aclaró qué pasará con el swap de Estados Unidos y anticipó otro mecanismo para recomprar deuda",
-     "url": "https://www.cronista.com/economia-politica/caputo-aclaro-que-pasara-con-el-swap-de-estados-unidos-y-anticipo-otro-mecanismo-para-recomprar-deuda/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-17T17:02:06+00:00"
-    },
-    {
-     "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
-     "url": "https://www.clarin.com/economia/caputo-dijo-swap-eeuu-solo-usara-intervenir-dolar-negocia-separado-recompra-bonos_0_WLmcJEI7uQ.html",
-     "medio": "Clarín",
-     "fecha": "2026-12-17T16:53:44+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-12-17T19:02:22+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”",
-     "url": "https://www.lanacion.com.ar/politica/milei-invito-a-pedro-rosemblat-a-entrevistarlo-en-vivo-en-la-casa-rosada-mano-a-mano-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T18:55:54+00:00"
-    },
-    {
-     "titulo": "Javier Milei invitó a Pedro Rosemblat a una entrevista en Casa Rosada: «Te espero para un mano a mano»",
-     "url": "https://www.rionegro.com.ar/politica/javier-milei-invito-a-pedro-rosemblat-a-una-entrevista-en-casa-rosada-te-espero-para-un-mano-a-mano-4840534/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-17T18:13:22+00:00"
-    },
-    {
-     "titulo": "Milei aceptó el mano a mano con Pedro Rosemblat en Casa Rosada y el conductor reaccionó al aire",
-     "url": "https://www.perfil.com/politica/milei-acepto-el-mano-a-mano-con-pedro-rosemblat-en-casa-rosada-y-el-conductor-reacciono-al-aire-aWzH86y6qOIy",
-     "medio": "Perfil",
-     "fecha": "2026-12-17T17:46:22+00:00"
-    },
-    {
-     "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
-     "url": "https://noticiasargentinas.com/politica/milei-invito-a-pedro-rosemblat-a-una-entrevista-en-vivo-en-la-casa-rosada_a6b241da43bb6b747b8445a86",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T17:37:00+00:00"
+     "titulo": "Cómo se originó el apagón que dejó sin luz a Tucumán y a las provincias del NOA",
+     "url": "https://www.lagaceta.com.ar/nota/1167470/sociedad/como-se-origino-apagon-dejo-sin-luz-tucuman-provincias-noa.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-17T19:27:00+00:00"
     }
    ]
   }
