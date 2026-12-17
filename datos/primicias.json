@@ -1,155 +1,59 @@
 {
- "generado": "2026-12-17T08:01:31+00:00",
+ "generado": "2026-12-17T15:26:09+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-17T00:02+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/tres-de-febrero-presento-su-plan-de-obras-y-gestion-para-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T00:02:07+00:00"
-    },
-    {
-     "titulo": "Tres de Febrero presentó un ambicioso plan de obras para 2027",
-     "url": "https://www.infoban.com.ar/17/12/2026/tres-de-febrero-presento-un-ambicioso-plan-de-obras-para-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T04:15:25+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "economia",
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T23:45+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "San Isidro aprobó un Presupuesto de casi $496.000 millones y las nuevas tasas municipales para 2027",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/san-isidro-aprobo-un-presupuesto-de-casi-496-000-millones-y-las-nuevas-tasas-municipales-para-2027/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T23:45:45+00:00"
-    },
-    {
-     "titulo": "San Isidro aprobó el Presupuesto 2027 con apoyo de libertarios y possistas, pero con diferencias por las tasas",
-     "url": "https://www.infoban.com.ar/17/12/2026/san-isidro-aprobo-el-presupuesto-2027-con-apoyo-de-libertarios-y-possistas-pero-con-diferencias-por-las-tasas/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T04:09:30+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
-   "region": "buenos-aires",
-   "tema": "Energía",
-   "ejes": [
-    "economia",
-    "estadisticas",
-    "industria",
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-16T21:06+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
-     "url": "https://www.infoban.com.ar/16/12/2026/de-un-clasico-de-barrio-a-polo-gastronomico-el-auge-de-villa-adelina-que-atrae-a-vecinos-de-todo-san-isidro-y-cruza-fronteras-en-zona-norte/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T21:06:59+00:00"
-    },
-    {
-     "titulo": "Villa Adelina: el paseo gastronómico que crece y atrae a vecinos de toda la zona norte",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/villa-adelina-el-paseo-gastronomico-que-crece-y-atrae-a-vecinos-de-toda-la-zona-norte/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T22:12:45+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
+   "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
    "region": "norte-grande",
    "tema": "Agro y clima",
    "ejes": [
     "latinoamerica"
    ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-16T20:38+00:00",
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-16T22:56+00:00",
    "medios_regionales": [
-    "Formosa (prensa local)",
+    "El Litoral (Corrientes)",
     "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "Crecida del río Paraguay: Con más de 1400 animales asistidos y 750 hectáreas altas, Formosa ejecuta un operativo preventivo de norte a sur",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQU0lqNE8xWmh5dWxTYTJhMXpFTzFTMjI4c1R5MXFUTG9XZUQ0TnZzTzFZTWV0S0I1SWFHSEFfemZNM3NraEdmWG52MUtiRi1OTDNHSDNGd2IzeFNpYTEzTG1XN3VjNjNVLVEyRlVjQ1k0dkNSUUd5amVoZk0xc0NUOHZjYnYxb0VWbXBlT04tbUdlcWMxV0FaSjFhbE41WkpnREdLSnV0U1FmOUlZZDdGMzdMSi1CSzlXUzdzaHFJb2lYcHk3akVyQmhOc1RtRmJtUmZzVEVSbUkwSEdEaF9nc0k0bWZSNHJBUkVFU2M5ODNBdWNib1Q4MlZyM2Q?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-16T20:38:43+00:00"
+     "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-16-19-56-0-el-rio-parana-supero-el-nivel-de-evacuacion-en-corrientes",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T22:56:00+00:00"
     },
     {
-     "titulo": "Operativo formoseño con más de 1.400 animales asistidos y 750 hectáreas de tierras altas",
-     "url": "https://www.diarionorte.com/338458-operativo-formoseno-con-mas-de-1400-animales-asistidos-y-750-hectareas-de-tierras-altas",
+     "titulo": "El Paraná superó los siete metros en Barranqueras y hay más de 1.700 personas evacuadas",
+     "url": "https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-17T02:12:11+00:00"
+     "fecha": "2026-12-17T13:33:55+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
-   "region": "buenos-aires",
+   "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+   "region": "norte-grande",
    "tema": "General",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-16T19:37+00:00",
+   "ejes": [],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-17T13:33+00:00",
    "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
+    "Río Negro",
+    "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
-     "url": "https://www.infoban.com.ar/16/12/2026/ituzaingo-fortalecio-en-2026-la-formacion-para-la-insercion-laboral/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T19:37:43+00:00"
+     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+     "url": "https://www.rionegro.com.ar/energia/el-parque-solar-de-pirane-ya-toma-forma-en-formosa-avanzan-las-obras-clave-rumbo-a-mayo-de-2027-4839979/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-17T13:33:52+00:00"
     },
     {
-     "titulo": "Ituzaingó: más de 150 vecinos finalizaron los cursos de formación laboral",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/ituzaingo-mas-de-150-vecinos-finalizaron-los-cursos-de-formacion-laboral/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T21:39:16+00:00"
+     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVmxxSUhjbkZNU2NRa1JsVDNqMWRLWTR1SHFpWnR1cjJNQ3pzRVdTWnJIN0FIUThqRWZ1eFVuOS1hYUU2OGtHNGJTaUdXcGpLX2VMVENCNV8zNmJJNDhPaUc1cW5Oc1ptSzBYcVdNTzBiaFVPSnZGY1VrYzRrSDZKMFhieGFyRmY4NVN3Q01nalphYmthS3QtMUxDNS10bzMtaDB6M0J0ZnBSWGx2b0EwYnBHX3dvbHZFZktNYjZPVVF6VXZ1QThMc3FDaWRIMTl3a1V3MEphVdIB3wFBVV95cUxPLVVxRUotRGloQnhKMVpMSUxqYlRpYzJfNFNFNUxKU0NUajhRVDgzZkVzWkhEM0xkdkFkcFgtcGZLbmpGOW5ZOEd4c0gxYVoySkVCdVdkbDNOSEYzOXpyemI3UkhPdzFUaWxoTUI0cFRLYzJxa1BfODNOYUFaakJQZWpsYzBlai1QVjdlV05BVzl0Q3N2cGRnV1lNMUVpajNpYkYtM2d6ODFmcUtjVGRzSGpMYzdYY0M2R1l0dlZTU0VqR3pKMXFfM0FGc0NZRXVvdWhzVFNGOHR0cG1sdVVV?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T13:33:52+00:00"
     }
    ],
    "avisado": false
@@ -165,14 +69,36 @@
    "medio": "Zona Norte Diario",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 15.0
-  },
-  {
-   "medio": "El Litoral (Corrientes)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 41.9
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Río Negro",
+   "primera_hora": "2026-12-17T13:33+00:00",
+   "medios_regionales": [
+    "Río Negro",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+     "url": "https://www.rionegro.com.ar/energia/el-parque-solar-de-pirane-ya-toma-forma-en-formosa-avanzan-las-obras-clave-rumbo-a-mayo-de-2027-4839979/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-17T13:33:52+00:00"
+    },
+    {
+     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVmxxSUhjbkZNU2NRa1JsVDNqMWRLWTR1SHFpWnR1cjJNQ3pzRVdTWnJIN0FIUThqRWZ1eFVuOS1hYUU2OGtHNGJTaUdXcGpLX2VMVENCNV8zNmJJNDhPaUc1cW5Oc1ptSzBYcVdNTzBiaFVPSnZGY1VrYzRrSDZKMFhieGFyRmY4NVN3Q01nalphYmthS3QtMUxDNS10bzMtaDB6M0J0ZnBSWGx2b0EwYnBHX3dvbHZFZktNYjZPVVF6VXZ1QThMc3FDaWRIMTl3a1V3MEphVdIB3wFBVV95cUxPLVVxRUotRGloQnhKMVpMSUxqYlRpYzJfNFNFNUxKU0NUajhRVDgzZkVzWkhEM0xkdkFkcFgtcGZLbmpGOW5ZOEd4c0gxYVoySkVCdVdkbDNOSEYzOXpyemI3UkhPdzFUaWxoTUI0cFRLYzJxa1BfODNOYUFaakJQZWpsYzBlai1QVjdlV05BVzl0Q3N2cGRnV1lNMUVpajNpYkYtM2d6ODFmcUtjVGRzSGpMYzdYY0M2R1l0dlZTU0VqR3pKMXFfM0FGc0NZRXVvdWhzVFNGOHR0cG1sdVVV?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T13:33:52+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Tres de Febrero presentó su plan de obras y gestión para 2027",
    "region": "buenos-aires",
@@ -230,6 +156,35 @@
      "url": "https://www.infoban.com.ar/17/12/2026/san-isidro-aprobo-el-presupuesto-2027-con-apoyo-de-libertarios-y-possistas-pero-con-diferencias-por-las-tasas/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-17T04:09:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-16T22:56+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-16-19-56-0-el-rio-parana-supero-el-nivel-de-evacuacion-en-corrientes",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T22:56:00+00:00"
+    },
+    {
+     "titulo": "El Paraná superó los siete metros en Barranqueras y hay más de 1.700 personas evacuadas",
+     "url": "https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-17T13:33:55+00:00"
     }
    ],
    "avisado": false
@@ -1000,128 +955,6 @@
      "url": "https://www.infoban.com.ar/14/12/2026/el-municipio-entrego-computadoras-y-ventiladores-a-escuelas-publicas-de-escobar/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-14T21:25:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-14T15:16+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Vicente López transformó en un paseo, el terreno junto a las vías del Belgrano en Munro",
-     "url": "https://www.infoban.com.ar/14/12/2026/vicente-lopez-transformo-en-un-paseo-el-terreno-junto-a-las-vias-del-belgrano-en-munro/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T15:16:35+00:00"
-    },
-    {
-     "titulo": "Vicente López transformó un terreno abandonado en un nuevo paseo junto a las vías del tren en Munro",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/vicente-lopez-transformo-un-terreno-abandonado-en-un-nuevo-paseo-junto-a-las-vias-del-tren-en-munro/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T18:46:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-14T14:41+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "La Noche de Libros de San Miguel celebró a \"Alicia en el País de las Maravillas\"",
-     "url": "https://www.infoban.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T14:41:55+00:00"
-    },
-    {
-     "titulo": "La Noche de Libros de San Miguel celebró a Alicia en el País de las Maravillas",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/la-noche-de-libros-de-san-miguel-celebro-a-alicia-en-el-pais-de-las-maravillas/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T18:34:48+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "migracion"
-   ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-14T10:13+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Uno Entre Ríos"
-   ],
-   "notas": [
-    {
-     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-14-7-13-0-el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-14T10:13:00+00:00"
-    },
-    {
-     "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
-     "url": "https://www.unoentrerios.com.ar/el-pais/el-gobierno-promulgo-la-ley-inviolabilidad-la-propiedad-privada-n10297413.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-14T11:18:31+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
-    "fecha": "2026-12-16T04:08+00:00",
-    "horas_despues": 41.9
-   }
-  },
-  {
-   "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "bolsillo",
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-14T09:00+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/el-frente-renovador-de-san-isidro-rechazo-el-aumento-de-tasas-impulsado-por-ramon-lanus/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T09:00:00+00:00"
-    },
-    {
-     "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
-     "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T18:46:40+00:00"
     }
    ],
    "avisado": false
