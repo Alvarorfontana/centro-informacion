@@ -1,6 +1,999 @@
 {
  "ediciones": [
   {
+   "fecha": "2026-12-17",
+   "revisado": "2026-12-17T12:54-03:00",
+   "total": 79,
+   "leidas": 79,
+   "fallidas": [],
+   "normas": [
+    {
+     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351961/20261217",
+     "puntos": 11,
+     "etiquetas": [
+      "Empresas del Estado",
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la",
+     "ia": {
+      "resumen": "El Banco de la Nación Argentina comunica, conforme al art. 1° del decreto 13.477/56, la puesta en marcha de un nuevo esquema de tasas de interés para préstamos con caución de certificados de obra a partir del 28/01/2026, diferenciando entre MiPyMEs y grandes empresas. Además detalla las tasas nominales y efectivas, tanto adelantadas como vencidas, para distintos plazos entre el 11/12/2026 y el 17/12/2026.",
+      "por_que_importa": "Define el costo del crédito para empresas y afecta la disponibilidad de financiamiento en la economía nacional.",
+      "titulo": "Banco de la Nación inicia nuevo esquema de tasas para préstamos con caución de obras",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351962/20261217",
+     "puntos": 10,
+     "etiquetas": [
+      "Impuestos y comercio",
+      "Migración y defensa",
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento de Luis Miguel GONZALEZ (DNI N° 38.025.927 ) que en el marco de la Actuación Nº 12459-154-2022/42 / 013-SC-1-2026/4 y mediante RESOL-2025-562-E-ARCA-ADCOLO#SDGOAI (de fecha 26/12/25) / RESOL-2026-60-E-ARCA-ADCOLO#SDGOAI (de fecha 3/3/26), se ha resuelto APERTURARLE sumario contencioso y CORRERLE VISTA de todo lo actuado (artículo 1.090 inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415-), a los efectos de que en el plazo de (10) días hábiles perentorios contados a partir de la publicación de este acto, presente su defensa y acompañe la documental que estuviere en su poder o, en su caso, la individualice indicando su contenido, lugar y persona en cuyo poder",
+     "ia": {
+      "resumen": "La Aduana Colón notificó a Luis Miguel González la apertura de un sumario contencioso y le concedió diez días hábiles para presentar su defensa y la documentación correspondiente. La causa se origina por la supuesta importación irregular de neumáticos de origen chino detectados en una inspección de la Gendarmería en agosto de 2022.",
+      "por_que_importa": "El procedimiento puede derivar en sanciones penales y la incautación de mercancías, afectando derechos del contribuyente y la seguridad del comercio exterior.",
+      "titulo": "Se abre sumario contencioso contra Luis Miguel González por presunta importación irregular de neumáticos",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351972/20261217",
+     "puntos": 10,
+     "etiquetas": [
+      "Empresas del Estado",
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "EDICTO Habiéndose diligenciado las notificaciones por vía postal a los domicilios constituidos o denunciados por las personas que más abajo se detallan —habiéndose registrado devoluciones del correo oficial o bien habiendo vencido los plazos de emplazamiento notificatorio fijados sin que los interesados hayan comparecido—, de conformidad con lo establecido en el artículo 1013 del Código Aduanero (Ley N° 22.415), se cita y emplaza a las personas consignadas a continuación para que en el plazo de diez (10) días hábiles administrativos, contados a partir del primer día hábil siguiente la publicación del presente, comparezcan ante la Zona Primaria Aduanera de esta División Aduana, sita en MZA 49",
+     "ia": {
+      "resumen": "La Aduana La Rioja citó a varias personas para que, en un plazo de diez días hábiles, comparezcan y presencien la verificación, clasificación y valoración de mercaderías incautadas, específicamente hojas de coca. La incomparecencia autoriza la realización de la verificación de oficio, sin posibilidad de impugnar el resultado.",
+      "por_que_importa": "El procedimiento busca controlar y sancionar el tráfico de sustancias ilícitas en la frontera.",
+      "titulo": "Se citan a varios implicados a comparecer ante la Aduana La Rioja para verificación de hojas de coca",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA · Resolución 420/2026 · RESOL-2026-420-APN-SCLYA#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351931/20261217",
+     "puntos": 9,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Dase por designado con carácter transitorio, a partir del 15 de octubre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, al abogado Alberto Germán CZERNIKOWSKI, D.N.I. N° 34.705.230, en el cargo de Director Nacional de Evaluación y Control Ambiental dependiente de la SUBSECRETARÍA DE AMBIENTE de la SECRET"
+     ],
+     "extracto": "ARTÍCULO 1°.- Dase por designado con carácter transitorio, a partir del 15 de octubre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, al abogado Alberto Germán CZERNIKOWSKI, D.N.I. N° 34.705.230, en el cargo de Director Nacional de Evaluación y Control Ambiental dependiente de la SUBSECRETARÍA DE AMBIENTE de la SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES, perteneciente a la VICEJEFATURA DE GABINETE de la JEFATURA DE GABINETE DE MINISTROS, Nivel A - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08 y sus modificatorios. Se autoriza el correspondiente pago del Suplemento por Funció",
+     "ia": {
+      "resumen": "El Gobierno designa al abogado Alberto Germán Czernikowski como Director Nacional de Evaluación y Control Ambiental de manera transitoria, con vigencia a partir del 15 de octubre de 2026 y por 180 días hábiles.",
+      "por_que_importa": "Esta designación afecta la gestión ambiental y la supervisión de la actividad turística y deportiva, sectores clave para la economía y el medio ambiente del país.",
+      "titulo": "Gobierno designa a abogado Czernikowski como Director Nacional de Evaluación y Control Ambiental",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE OBRAS PÚBLICAS · Resolución 296/2026 · RESOL-2026-296-APN-SOP#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351943/20261217",
+     "puntos": 7,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Autorízase la convocatoria mediante el procedimiento de Subasta Pública N° 504-0011-SPU26 para la venta del inmueble denominado predio “LINCOLN”, ubicado en Av. 25 de Mayo S/N y calle Río Bermejo, Localidad de Lincoln, Provincia de Buenos Aires, identificado catastralmente como Circunscripción II, Sección F, Chacra 594, Parcelas 2A y 2B, con una superficie según mensura de DOSCIENTOS CUATRO MIL CUATROCIENTOS NOVENTA Y CINCO METROS CUADRADOS (204.495,00 m2), identificado en el RENABE con el CIE N° 06-0041699-5, de conformidad con lo dispuesto en el artículo 24 del Régimen de Contrataciones de la Administración Nacional aprobado por el decreto 1023 del 13 de agosto del 2001 y sus",
+     "ia": {
+      "resumen": "El Ministerio de Economía inicia el procedimiento de Subasta Pública N° 504‑0011‑SPU26 para la venta del inmueble denominado predio “LINCOLN”. Se trata de un trámite de venta de un bien público bajo la normativa de contratación estatal.",
+      "por_que_importa": "La subasta implica la disposición de un activo estatal de gran valor, afectando la gestión de recursos públicos y la posible reubicación de la comunidad local.",
+      "titulo": "Ministerio de Economía inicia subasta pública del predio “Lincoln”",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7972/2026 · DI-2026-7972-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351955/20261217",
+     "puntos": 6,
+     "etiquetas": [
+      "Trabajo y social",
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prohíbese el uso, comercialización y distribución en todo el territorio nacional de todos los lotes del producto domisanitario ECONOR. DESTAPA CAÑERIAS. RESTRINGIDO A USO PROFESIONAL. COMPOSICIÓN Hidróxido de sodio, Agua desmineralizada ultra filtrada. RNE N° 020035254. ECONOR. Juan Jáuregui 1735 – B1714AAA – Ituzaingó – Provincia de Buenos Aires, por las razones expuesta en el Considerando de la presente Disposición. ARTÍCULO 2º.- Instrúyase sumario sanitario a la firma ECONOR S.A. (CUIT 33-67607271-9), con domicilio en la calle Jauregui N° 1735/37, localidad y partido de Ituzaingó, provincia de Buenos Aires, y a quien resulte ser su Director Técnico por presunto incumplimient",
+     "ia": {
+      "resumen": "La ANMAT ordenó el retiro del mercado del destapacañerías ECONOR por falta de registro sanitario y citó a la empresa para iniciar un sumario sanitario. Además, se prohibió la comercialización de todos los lotes del producto en todo el país y se comunicó a las autoridades competentes.",
+      "por_que_importa": "Garantiza la protección de la salud pública al impedir la venta de un producto no registrado y sanciona a la empresa infractora.",
+      "titulo": "ANMAT inicia sumario sanitario y prohíbe comercialización de destapacañerías ECONOR sin registro",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7974/2026 · DI-2026-7974-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351957/20261217",
+     "puntos": 6,
+     "etiquetas": [
+      "Trabajo y social",
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°. Prohíbese el uso, la comercialización, la publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional, de los siguientes productos de las marcas ANZA y AZBA, y de todo otro producto cosmético de las referidas marcas, en todas sus presentaciones, lotes, vencimientos y contenidos netos: “Sérum Tensor con Ácido Hialurónico y DMAE, marca AZBA”; “Ácido lactobiónico y tartárico pH 2.5-3.5, marca AZBA”; “Espuma de Limpieza Facial, marca AZBA”; “Crema facial regeneradora, marca AZBA”, sin datos de inscripción sanitario; “Crema despigmentante, marca AZBA”; “Bálsamo con color, marca AZBA”; “Crema Regeneradora Facial con Retinol Liposomado + Vitam",
+     "ia": {
+      "resumen": "ANMAT verificó que los productos cosméticos bajo las marcas ANZA y AZBA no están registrados ni la empresa cuenta con habilitación sanitaria, y constató la difusión pública de su comercialización. Como consecuencia, la autoridad inició el procedimiento correspondiente para sancionar la venta y publicidad de dichos productos.",
+      "por_que_importa": "La falta de registro y habilitación sanitaria implica riesgos para la salud de los consumidores.",
+      "titulo": "ANMAT inicia trámite contra ANZA y AZBA por comercializar cosméticos no registrados",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1140/2026 · DI-2026-1140-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351989/20261217",
+     "puntos": 6,
+     "etiquetas": [
+      "Empresas del Estado"
+     ],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la ASOCIACION DEL PERSONAL DE DIRECCION DE LOS FERROCARRILES ARGENTINOS (APDFA), por la parte sindical, y la empresa FERROVIAS SOCIEDAD ANÓNIMA CONCESIONARIA, por la parte empresaria, obrante en el documento N° RE-2026-79796937-APN-CGDTEYS#MCH del Expediente Nº EX-2026-79797053- -APN-CGDTEYS#MCH, con los alcances y limitaciones que surgen del Considerando Cuarto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro",
+     "ia": {
+      "resumen": "La Dirección Nacional de Relaciones y Regulaciones del Trabajo homologó el acuerdo colectivo firmado entre la Asociación del Personal de Dirección de los Ferrocarriles Argentinos y la empresa Ferrocarriles S.A. La medida se dictó conforme a la Ley 14.250 y demás normas laborales aplicables.",
+      "por_que_importa": "La homologación permite que las condiciones pactadas tengan fuerza vinculante y sean ejecutables legalmente.",
+      "titulo": "Se declara homologado el acuerdo entre la Asociación del Personal de Dirección de los Ferrocarriles Argentinos y Ferrocarriles S.A.",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "COMISIÓN NACIONAL DE VALORES · Resolución General 1183/2026 · RESGC-2026-1183-APN-DIR#CNV - Normas (N.T. 2013 y mod.). Modificación.",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351950/20261217",
+     "puntos": 5,
+     "etiquetas": [
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Sustituir los artículos 13 y 14 de la Sección IX del Capítulo IV del Título V de las NORMAS (N.T. 2013 y mod.), por el siguiente texto: “ARTÍCULO 13.- La solicitud de oferta pública, o la notificación cuando se trate de oferta pública automática, deberá estar acompañada de la siguiente documentación, según corresponda a cada uno de los regímenes dispuestos en el artículo 11 del presente Capítulo: 1. Copia de la resolución social del Fiduciante por la cual se resuelve la constitución del FF, consignándose expresamente la denominación de este, el monto máximo de emisión y la decisión de transferir los bienes fideicomitidos con indicación del monto máximo a ser cedido en propiedad",
+     "ia": {
+      "resumen": "La CNV modifica las normas de los fondos fiduciarios para que el informe de calificación preliminar esté disponible al inicio del período de difusión. Esta medida busca mayor previsibilidad y claridad para los inversores.",
+      "por_que_importa": "Garantiza que los potenciales inversores cuenten con la información necesaria antes de decidirse a invertir.",
+      "titulo": "CNV exige disponibilidad inmediata de informes de calificación preliminar en fondos fiduciarios",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA DIRECCIÓN NACIONAL DE GESTIÓN DE POLÍTICA INDUSTRIAL · Disposición 531/2026 · DI-2026-531-APN-DNGPI#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351959/20261217",
+     "puntos": 5,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°: Asígnanse el cupo de importación de vehículos automotores correspondientes al período 2027, en el marco del Decreto N° 49 de fecha 30 de enero de 2025 y sus modificatorios, la Resolución N° 29 de fecha 28 de febrero de 2025 de la ex SECRETARÍA DE INDUSTRIA Y COMERCIO del MINISTERIO DE ECONOMÍA y sus modificatorias, y la convocatoria formalizada por la Disposición N° 451 de fecha 6 de noviembre de 2026 de esta DIRECCIÓN NACIONAL DE GESTIÓN DE POLÍTICA INDUSTRIAL, dependiente de la SUBSECRETARÍA DE INDUSTRIA Y ECONOMÍA DEL CONOCIMIENTO de la SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA del MINISTERIO DE ECONOMÍA, a los solicitantes comprendidos en la categor",
+     "ia": {
+      "resumen": "El Ministerio de Economía inicia el trámite de aplicación del Decreto N° 49/2025, que establece un 0 % de Derecho de Importación Extrazona para vehículos de motorización alternativa, con un cupo anual de 50 000 unidades. Se designa a la ex Secretaría de Industria y Comercio como autoridad de aplicación.",
+      "por_que_importa": "Permite la entrada de vehículos alternativos sin arancel, fomentando la movilidad sostenible y la competitividad industrial argentina.",
+      "titulo": "Ministerio de Economía inicia trámite para aplicar 0 % de D.I.E. a vehículos alternativos",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA · Resolución 419/2026 · RESOL-2026-419-APN-SCLYA#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351930/20261217",
+     "puntos": 4,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Asígnase transitoriamente, a partir del 1° de mayo de 2026, la función correspondiente al cargo de Directora de Evaluación Técnica de Proyectos de Investigación, Nivel B, Grado 0, Función Ejecutiva III, dependiente de la Dirección Nacional del Fondo para la Investigación Científica y Tecnológica, de la AGENCIA NACIONAL DE PROMOCIÓN DE LA INVESTIGACIÓN, EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, organismo descentralizado actuante en la órbita de la SECRETARÍA DE INNOVACIÓN, CIENCIA Y TECNOLOGÍA de la VICEJEFATURA DE GABINETE de la JEFATURA DE GABINETE DE MINISTROS, a la licenciada Valentina CATTANEO, D.N.I. N° 26.894.404, quien revista en el cargo de Planta Permanente Nivel A, G",
+     "ia": {
+      "resumen": "El Gobierno asigna transitoriamente a la licenciada Valentina Cattaneo al cargo de Directora de Evaluación Técnica de Proyectos de Investigación de la Agencia Nacional de Promoción de la Investigación. La decisión se basa en la normativa presupuestaria y en la estructura organizativa del organismo descentralizado.",
+      "por_que_importa": "Garantiza la continuidad y eficiencia de la gestión de proyectos de investigación en el marco del presupuesto nacional.",
+      "titulo": "Gobierno asigna transitoriamente a Valentina Cattaneo como Directora de Evaluación Técnica de Proyectos de Investigación",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA · Disposición 7973/2026 · DI-2026-7973-APN-ANMAT#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351956/20261217",
+     "puntos": 4,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prohíbese la comercialización y distribución con destino a tránsito interjurisdiccional de todos los productos comercializados por la firma P. K. DISTRIBUIDORA S.A. con domicilio en Av. San Martín Sur 192, Godoy Cruz, Mendoza, CUIT n° 30-71018635-5 hasta tanto obtenga la habilitación para realizar tránsito interjurisdiccional de productos médicos. ARTÍCULO 2°. Hágase saber a la firma que el presente acto (en cuanto a la prohibición) agota la vía administrativa y que contra tal disposición podrá interponer, a su opción, recurso de reconsideración o de alzada o acción judicial de conformidad a lo establecido por los artículos 84, 94 y cdtes. Del Reglamento de Procedimientos Admin",
+     "ia": {
+      "resumen": "La ANMAT ha iniciado un procedimiento administrativo contra P. K. DISTRIBUIDORA S.A. por haber efectuado tránsito interjurisdiccional de productos médicos sin la habilitación correspondiente. Se constató que la empresa vendió microcubetas HemoCue a un hospital sin contar con la autorización sanitaria exigida por la ley.",
+      "por_que_importa": "El incumplimiento de la habilitación sanitaria pone en riesgo la calidad y trazabilidad de los productos médicos, afectando la salud pública y la confianza en el sistema regulatorio.",
+      "titulo": "ANMAT inicia procedimiento contra distribuidor por tránsito sin habilitación",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SALTA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351960/20261217",
+     "puntos": 4,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "El día 18 de diciembre de 2026, por CUENTA Y ORDEN DE ARCA-DGI, en el marco de las actuaciones S.C. N.º 30/362663/2023 - EX-2026-03583237-ARCA-DVADSA#SDGOPII (BRUSQUETI, GUILLERMO ANGEL Y OTRO ARCA-DGI, N.O.- 2026-03585724-ARCA-DVADSA#SDGOPII), guardador / representante Sr. José Luis Gallardo, en virtud de las facultades y finalidades previstas en la Ley de Procedimiento Fiscal N° 11.683 y Disposiciones complementarias y resolución administrativa de decomiso, en Barrio 365 Viviendas, manzana 22, casa 1, de la ciudad de Tartagal, Departamento San Martín, Provincia de Salta, a horas 9:00 y con la base de $ 4.000.000, se procederá a la venta por subasta pública de seiscientas (600) bolsas de ci",
+     "ia": {
+      "resumen": "La Agencia de Recaudación y Control Aduanero iniciará una subasta pública de 600 bolsas de maíz de segunda calificación en Tartagal, Salta, con venta a contado y comisión del 10% más IVA. La subasta se llevará a cabo el 18 de diciembre de 2026 a las 9:00 a.m. en el domicilio indicado.",
+      "por_que_importa": "Esta medida permite recuperar fondos públicos mediante la venta de bienes confiscados, reforzando la fiscalización y el control aduanero.",
+      "titulo": "Agencia de Recaudación y Control Aduanero abre subasta pública de maíz en Tartagal",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351985/20261217",
+     "puntos": 4,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "EDICTO DE CITACIÓN La SECRETARÍA NACIONAL DE DISCAPACIDAD del MINISTERIO DE SALUD, en los términos del artículo 10, inciso h), del Anexo I del Decreto N.º 432/1997 y sus modificatorios y complementarios, cita a comparecer a las personas titulares de Pensiones No Contributivas por Invalidez Laboral cuyas prestaciones se encuentren suspendidas como consecuencia de los procedimientos de auditoría y revisión desarrollados, en ejercicio de las facultades conferidas por los artículos 15 y 16 del citado Anexo, incluidas aquellas alcanzadas por las Resoluciones Nros. 3695 de fecha 27 de octubre de 2026 (RESOL-2026-3695-APN-SND#MS), 3697 de fecha 28 de octubre de 2026 (RESOL-2026-3697-APN-SND#MS) y 3",
+     "ia": {
+      "resumen": "La Secretaría Nacional de Discapacidad cita a comparecer a personas con pensiones no contributivas por invalidez laboral que tienen sus prestaciones suspendidas por auditoría. Se les da 60 días para presentar documentación y solicitar la rehabilitación de su prestación.",
+      "por_que_importa": "Permite a los beneficiarios recuperar sus derechos y acceder a la prestación que les corresponde.",
+      "titulo": "Secretaría de Discapacidad cita a beneficiarios de pensiones por invalidez laboral",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución Conjunta 10/2026 · RESFC-2026-10-APN-SGS#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351954/20261217",
+     "puntos": 4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Incorpórase al Artículo 1417 del Código Alimentario Argentino, el inciso 27, que quedará redactado de la siguiente manera: “27. – L-glutation reducido. Nombre común: glutation. Identificación y pureza según lo establecido en USP, UE u otras farmacopeas. Uso: como ingrediente en suplementos dietarios.”. ARTÍCULO 2°.- Sustitúyese el inciso 14 del Artículo 1417 del Código Alimentario Argentino, que quedará redactado de la siguiente manera: “14. COLÁGENO HIDROLIZADO Se entiende por colágeno hidrolizado, el subproducto concentrado, seco y sometido a procesos de hidrólisis tales que no presenta propiedades de formar gel en solución acuosa; obtenido a partir de las siguientes materias",
+     "ia": {
+      "resumen": "La Secretaría de Gestión Sanitaria y la de Agricultura, Ganadería y Pesca han iniciado un trámite para incorporar el glutation y ampliar el uso del colágeno hidrolizado en el Código Alimentario Argentino. El proceso se basa en normativas internacionales y precedentes técnicos que respaldan la seguridad y la armonización de las regulaciones.",
+      "por_que_importa": "Permite la inclusión de nuevos ingredientes en alimentos, ampliando opciones para la industria y la salud pública.",
+      "titulo": "Secretaría abre trámite para incorporar glutation y colágeno hidrolizado al Código Alimentario",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 462/2026 · RESOL-2026-462-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351938/20261217",
+     "puntos": 3,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 27 de octubre de 2026, la asignación transitoria de la función de Coordinador de Estudios y Estadísticas de Relaciones del Trabajo dependiente de la DIRECCIÓN NACIONAL DE ESTUDIOS Y ESTADÍSTICAS LABORALES de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B, al Señor David Edgardo TRAJTEMBERG (D.N.I. Nº22.651.303), quien revista en UN (1) cargo de Planta Permanente, Nivel A - Grado 13, Agrupamiento Profesional, Tramo Avanzado, en los términos del Título X del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, sus modificato",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano decide prorrogar la asignación transitoria del señor David Edgardo Trajtemberg como Coordinador de Estudios y Estadísticas de Relaciones del Trabajo. La medida se fundamenta en la falta de cobertura definitiva del cargo y en la continuidad de las razones de servicio que lo originaron.",
+      "por_que_importa": "Permite mantener la continuidad operativa en un puesto clave del Ministerio mientras se busca una solución definitiva.",
+      "titulo": "Ministerio de Capital Humano prorroga cargo de Coordinador de Estudios y Estadísticas",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "REGISTRO NACIONAL DE ARMAS · Resolución 85/2026 · RESOL-2026-85-APN-RENAR#MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351945/20261217",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "ARTICULO 1°.- Autorizar la destrucción de los Materiales de Usos Especiales (M.U.Es.) consistentes en MIL CIENTO DIECIOCHO (1118) chalecos antibalas y Baja Registral -Lote 11-, registrados a nombre de la POLICIA DE LA PROVINCIA DE SANTA FE, cuya identificación surge del el Anexo I (IF-2026-118994834-APN-DNFRYDMC#RENAR) que forma parte integrante de la presente, a llevarse a cabo por la firma TECNOLOGIA ANTIBALAS SA (Legajo 4-9736306). ARTÍCULO 2°.- Autorizar a los solicitantes a trasladar de manera directa a la firma TECNOLOGIA ANTIBALAS SA (Legajo 4-9736306) el material mencionado a efectos de proceder a su destrucción, emitiéndose la Autorización de Traslado con el listado del material. AR",
+     "ia": {
+      "resumen": "El RENAR inicia trámite administrativo para autorizar la destrucción de 1.122 chalecos de protección balística. Se solicita permiso para el undécimo lote, con la empresa Tecnología Antibalas S.A. como ejecutora.",
+      "por_que_importa": "La decisión regula la disposición de material de defensa, asegurando cumplimiento de normas y control de inventario.",
+      "titulo": "RENAR inicia trámite para destruir 1.122 chalecos balísticos",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO DIRECCIÓN REGIONAL SANTA FE · Disposición 56/2026 · DI-2026-56-E-ARCA-DIRSFE#SDGOPII",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351958/20261217",
+     "puntos": 3,
+     "etiquetas": [
+      "Deroga normas"
+     ],
+     "movimientos": [],
+     "extracto": "Santa Fe, Santa Fe, 16/12/2026 VISTO la nota número: NO-2026-03951255-ARCA-DIRSFE#SDGOPII de los registros de esta AGENCIA DE RECAUDACIÓN CONTROL ADUANERO; y CONSIDERANDO Que por intermedio de las Disposiciones N° DI-2025-13-E-AFIP-DIRSFE#SDGOPII y N° DI-2025-29-EARCA-DIRSFE#SDGOPII, emanadas de la Dirección Regional Santa Fe, se estableció el régimen de reemplazos para casos de ausencia o impedimento de jefaturas de unidades de estructura en jurisdicción de la Dirección Regional Santa Fe. Que atendiendo a las razones consignadas en la nota referenciada en el visto de la presente, deviene necesaria la modificación del actual régimen de reemplazos transitorios para casos de ausencia o impedim",
+     "ia": {
+      "resumen": "El Director de la Dirección Regional Santa Fe modifica el régimen de reemplazos transitorios para la Jefatura del Distrito Reconquista y la Oficina Recaudación y Verificaciones, designando nuevos reemplazantes. Se derogan las disposiciones previas que establecían el régimen anterior.",
+      "por_que_importa": "Esta medida garantiza la continuidad administrativa en la región, evitando vacíos de mando que podrían afectar la recaudación y el control aduanero.",
+      "titulo": "Modifica Régimen de Reemplazos en el Distrito Reconquista y Oficina de Recaudación y Verificaciones",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA · Resolución 427/2026 · RESOL-2026-427-APN-SCLYA#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351933/20261217",
+     "puntos": 2,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase con carácter transitorio a partir del dictado de la presente y por el término de CIENTO OCHENTA (180) días hábiles al Doctor Gustavo Juan SCHÖTZ, C.U.I.L. N° 20-17198424-7, como GERENTE DE VINCULACIÓN TECNOLÓGICA del CONSEJO NACIONAL DE INVESTIGACIONES CIENTÍFICAS Y TÉCNICAS (CONICET), organismo descentraliza"
+     ],
+     "extracto": "ARTÍCULO 1°.- Desígnase con carácter transitorio a partir del dictado de la presente y por el término de CIENTO OCHENTA (180) días hábiles al Doctor Gustavo Juan SCHÖTZ, C.U.I.L. N° 20-17198424-7, como GERENTE DE VINCULACIÓN TECNOLÓGICA del CONSEJO NACIONAL DE INVESTIGACIONES CIENTÍFICAS Y TÉCNICAS (CONICET), organismo descentralizado actuante en la órbita de la SECRETARÍA DE INNOVACIÓN, CIENCIA Y TECNOLOGÍA de la VICEJEFATURA DE GABINETE de la JEFATURA DE GABINETE DE MINISTROS, Nivel A, Grado 0, del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial, homologado por el Decreto N° 2098/08 y sus modificatorios, autorizándose el correspondiente p",
+     "ia": {
+      "resumen": "El Gobierno autoriza la designación transitoria del Dr. Gustavo Juan Schötz como Gerente de Vinculación Tecnológica del CONICET. Esta medida se basa en la normativa de designaciones transitorias del sector público.",
+      "por_que_importa": "Permite cubrir una vacante clave en el organismo científico sin pasar por proceso de selección permanente, agilizando la continuidad de la investigación nacional.",
+      "titulo": "Gobierno aprueba designación transitoria de nuevo gerente del CONICET",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE DEFENSA · Resolución 907/2026 · RESOL-2026-907-APN-MD",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351940/20261217",
+     "puntos": 2,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase, con carácter transitorio, a partir del 14 de diciembre de 2026, como Director de Gestión de Adquisiciones dependiente de la DIRECCIÓN GENERAL DE ADMINISTRACIÓN PARA LA LOGÍSTICA de la SUBSECRETARÍA DE PLANEAMIENTO OPERATIVO Y SERVICIO LOGÍSTICO DE LA DEFENSA del MINISTERIO DE DEFENSA, al Mayor Marcos Sebasti"
+     ],
+     "extracto": "ARTÍCULO 1º.- Desígnase, con carácter transitorio, a partir del 14 de diciembre de 2026, como Director de Gestión de Adquisiciones dependiente de la DIRECCIÓN GENERAL DE ADMINISTRACIÓN PARA LA LOGÍSTICA de la SUBSECRETARÍA DE PLANEAMIENTO OPERATIVO Y SERVICIO LOGÍSTICO DE LA DEFENSA del MINISTERIO DE DEFENSA, al Mayor Marcos Sebastián CEJAS (D.N.I. N° 29.074.472), por el término de CIENTO OCHENTA (180) días hábiles, revistando en los términos del artículo 38, inciso 1°, apartado b) de la Ley para el Personal Militar N° 19.101, y sus modificaciones. El cargo aludido se equipara al Nivel B – Grado 0, Función Ejecutiva Nivel III del Convenio Colectivo de Trabajo Sectorial del Personal del SISTE",
+     "ia": {
+      "resumen": "El Ministerio de Defensa autoriza la designación transitoria del Mayor Marcos Sebastián CEJAS como Director de Gestión de Adquisiciones a partir del 14 de diciembre de 2026. Esta medida se realiza conforme a la Ley N° 27.798 y los decretos correspondientes, sin implicar asignación de recursos extraordinarios.",
+      "por_que_importa": "Garantiza la continuidad operativa en la gestión de adquisiciones del Ministerio, esencial para la defensa nacional.",
+      "titulo": "Ministerio de Defensa designa temporalmente al Mayor Marcos CEJAS como Director de Gestión de Adquisiciones",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE JUSTICIA · Resolución 610/2026 · RESOL-2026-610-APN-MJ",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351944/20261217",
+     "puntos": 2,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase a la UNIDAD GABINETE DE ASESORES de este Ministerio como Autoridad de Aplicación del SISTEMA DE PLANIFICACIÓN ESTRATÉGICA INSTITUCIONAL (SPEI) y, en tal carácter, queda facultada para dictar las normas aclaratorias, operativas y complementarias necesarias para su implementación."
+     ],
+     "extracto": "ARTÍCULO 1°.- Apruébase el “SISTEMA DE PLANIFICACIÓN ESTRATÉGICA INSTITUCIONAL” (SPEI) del MINISTERIO DE JUSTICIA, que como ANEXO I (IF-2026-115378519-APN-UGA#MJ) forma parte integrante de la presente Resolución. ARTÍCULO 2°.- Desígnase a la UNIDAD GABINETE DE ASESORES de este Ministerio como Autoridad de Aplicación del SISTEMA DE PLANIFICACIÓN ESTRATÉGICA INSTITUCIONAL (SPEI) y, en tal carácter, queda facultada para dictar las normas aclaratorias, operativas y complementarias necesarias para su implementación. ARTÍCULO 3°.- Apruébase el “PLAN ESTRATÉGICO INSTITUCIONAL DEL MINISTERIO DE JUSTICIA 2026-2027”, que como ANEXO II (IF-2026-115378342-APN-UGA#MJ) forma parte integrante de la present",
+     "ia": {
+      "resumen": "El Ministerio de Justicia aprueba la creación de un Sistema de Gestión Estratégica para coordinar planes, proyectos y programas del ministerio. El nuevo sistema busca optimizar la gestión pública y orientar la acción gubernamental hacia resultados concretos.",
+      "por_que_importa": "Esta medida fortalece la capacidad institucional del Estado y mejora la eficiencia en la entrega de servicios a la ciudadanía.",
+      "titulo": "Ministerio de Justicia aprueba Sistema de Gestión Estratégica",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE CULTURA · Resolución 1342/2026 · RESOL-2026-1342-APN-SC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351946/20261217",
+     "puntos": 2,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase jurados de los Premios Nacionales del RÉGIMEN DE PREMIOS A LA PRODUCCIÓN CIENTÍFICA, ARTÍSTICA Y LITERARIA, Convocatoria 2026 (Producción 2021-2024), aprobado por Resolución SC N° 687/26 (RESOL-2026-687-APN-SC), a los especialistas que se detallan en el ANEXO (IF-2026-110131392-APN-DNPC#SC), que forma parte i"
+     ],
+     "extracto": "ARTÍCULO 1°.- Desígnase jurados de los Premios Nacionales del RÉGIMEN DE PREMIOS A LA PRODUCCIÓN CIENTÍFICA, ARTÍSTICA Y LITERARIA, Convocatoria 2026 (Producción 2021-2024), aprobado por Resolución SC N° 687/26 (RESOL-2026-687-APN-SC), a los especialistas que se detallan en el ANEXO (IF-2026-110131392-APN-DNPC#SC), que forma parte integrante de la presente medida. ARTÍCULO 2°.- Asígnanse a cada uno de los jurados titulares designados conforme el ANEXO citado en el artículo precedente, en concepto de honorarios por su labor, la suma de PESOS SEISCIENTOS MIL ($ 600.000.-). ARTÍCULO 3°.- Exclúyase del pago de los antedichos honorarios al jurado titular que en virtud de encontrarse comprendido e",
+     "ia": {
+      "resumen": "El Secretario de Cultura designa a los jurados que evaluarán las obras para los Premios Nacionales 2026. Se indica la lista de especialistas que formarán el jurado según el Anexo.",
+      "por_que_importa": "Define quiénes decidirán la premiación de la producción cultural del país.",
+      "titulo": "Designación de jurados para los Premios Nacionales 2026",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES · Resolución 319/2026 · RESOL-2026-319-APN-STAYD#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351934/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Créase el “PROGRAMA DE FORMACIÓN Y DESARROLLO INTEGRAL DE JÓVENES TALENTOS DEPORTIVOS” en el ámbito del Centro Nacional de Alto Rendimiento Deportivo (CeNARD) de la SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES, que tiene como objetivo general promover y acompañar, con carácter excepcional y previa evaluación de las circunstancias particulares de cada caso, el desarrollo integral de deportistas menores de DIECIOCHO (18) años con condiciones de talento y especial proyección, que practican disciplinas deportivas individuales comprendidas en los programas Olímpico, Panamericano o Suramericano, facilitando, cuando resulte debidamente justificado, su acceso a las condiciones de entrena",
+     "ia": {
+      "resumen": "El Gobierno argentino inicia un trámite para aprobar el Programa de Formación y Desarrollo Integral de Jóvenes Talentos Deportivos, que busca facilitar el acceso de menores de 18 años a entrenamiento, alojamiento y asistencia en el CeNARD. La medida pretende acompañar el desarrollo deportivo y educativo de estos jóvenes con talento y proyección.",
+      "por_que_importa": "Permite a deportistas menores de 18 años superar barreras logísticas y continuar su formación deportiva y educativa en un marco institucional.",
+      "titulo": "Gobierno inicia trámite para aprobar programa de formación de jóvenes talentos deportivos",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 461/2026 · RESOL-2026-461-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351937/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 22 de octubre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Señor Tomás BASIL (D.N.I. Nº 38.842.485), en el cargo de Director Nacional de Articulación Territorial, dependiente de la SUBSECRETARÍA DE POLÍTICAS TERRITORIALES Y DESARROLLO HUMANO de la SECRETARÍA NACIONAL DE NIÑEZ, ADOLESCENCIA Y FAMILIA del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, en iguales términos al nombramiento original, autorizándose el correspondient",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano prorroga la designación transitoria del Sr. Tomás Basil como Director Nacional de Articulación Territorial. La prórroga se mantiene en los mismos términos y vigencia que la designación original.",
+      "por_que_importa": "Garantiza la continuidad de la gestión en un cargo clave de la administración pública, evitando vacíos que pudieran afectar la ejecución de políticas territoriales.",
+      "titulo": "Ministerio de Capital Humano prorroga designación transitoria de Tomás Basil",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO · Resolución 65/2026 · RESOL-2026-65-APN-SRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351948/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Establécese en PESOS NOVENTA Y NUEVE MIL OCHOCIENTOS TREINTA Y CINCO CON 27/100 ($ 99.835,27) el importe que surge de aplicar la equivalencia contenida en el primer párrafo del artículo 15 del Decreto N° 1.694 de fecha 05 de noviembre de 2009, de conformidad con lo dispuesto en la Resolución de la ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL (ANSES) N° 327 de fecha 30 de noviembre de 2026. ARTÍCULO 2°.- Establécese que los efectos de la presente resolución serán aplicables a partir del 01 de diciembre de 2026. ARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Gustavo Dario Moron e. 17/12/2026 N° 94711/26 v. 17/12/2026",
+     "ia": {
+      "resumen": "La Superintendencia de Riesgos del Trabajo inicia un trámite para actualizar las multas aplicables a empleadores y aseguradoras por incumplimiento de obligaciones laborales. El proceso contempla la sustitución de referencias al MOPRE por el Haber Mínimo Garantizado y la aplicación de nuevos índices de movilidad y remuneración.",
+      "por_que_importa": "Garantiza que las sanciones reflejen el valor real de la remuneración y la inflación, protegiendo la estabilidad financiera de los trabajadores y la coherencia normativa.",
+      "titulo": "Superintendencia inicia trámite para actualizar multas por incumplimiento de riesgos laborales",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución Conjunta 7/2026 · RESFC-2026-7-APN-SGS#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351951/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Incorpórese al Artículo 1417 del Código Alimentario Argentino (CAA), el ítem 30, que quedará redactado de la siguiente manera: “30. Sulfato de condroitina sódica: es la sal sódica del glicosaminoglicano lineal sulfatado. El glicosaminoglicano se encuentra presente en forma natural en los tejidos conectivos como cartílagos, tendones, huesos, trozos de cuero, fascias, aponeurosis y productos de la pesca. Apariencia: Polvo de color blanco a blanquecino Número CAS: CAS 9082-07-9 Identificación y pureza: según lo establecido en USP. Ingesta diaria máxima: 600 mg/día Uso: como ingrediente para utilizar en suplementos dietarios.” ARTÍCULO 2°.- La presente resolución entrará en vigenci",
+     "ia": {
+      "resumen": "El Gobierno autoriza la incorporación del sulfato de condroitina sódica al Código Alimentario Argentino como ingrediente de suplementos dietarios. Se establece su uso con la misma ingesta máxima que la normativa internacional.",
+      "por_que_importa": "Permite la comercialización de suplementos con este compuesto, alineando la normativa argentina con estándares internacionales y fomentando la innovación en la industria alimentaria.",
+      "titulo": "Gobierno aprueba sulfato de condroitina sódica como ingrediente de suplementos dietarios",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución Conjunta 8/2026 · RESFC-2026-8-APN-SGS#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351952/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Incorpórase el ítem 29 al Artículo 1417 del Código Alimentario Argentino (CAA), el que quedará redactado de la siguiente manera: “29. ALULOSA Sinónimos: D-alulosa; D-psicosa Definición: Monosacárido de bajo aporte calórico, epímero de la D-fructosa en posición C-3, obtenido por conversión enzimática de azúcares provenientes de fuentes vegetales. Características: Se presenta como polvo cristalino blanco o casi blanco, o como solución acuosa (jarabe), ambos de sabor dulce. Uso: ingrediente alimentario con función edulcorante en alimentos. Rotulado: Deberá declararse en la lista de ingredientes como “alulosa” o “jarabe de alulosa”, según corresponda. Leyenda obligatoria: “Puede pr",
+     "ia": {
+      "resumen": "El Gobierno argentino decide incorporar la alulosa al Código Alimentario Argentino, añadiéndola como ingrediente edulcorante bajo el ítem 29 del Artículo 1417. La medida busca actualizar la normativa con avances científicos y proteger la salud pública.",
+      "por_que_importa": "Esta incorporación regula el uso de un nuevo edulcorante en alimentos, afectando a la industria y a los consumidores.",
+      "titulo": "Incorporación de alulosa al Código Alimentario Argentino",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución Conjunta 9/2026 · RESFC-2026-9-APN-SGS#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351953/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Incorpórase el fenogreco o alholva (Trigonella foenum-graecum L.) en la tabla del Artículo 822 del Código Alimentario Argentino, bajo el título HORTALIZAS DE HOJAS (EXCEPTO LAS DEL GÉNERO BRASSICA), de la siguiente manera: “Nombre común: Fenogreco o alholva, hojas y/o semillas germinadas. Nombre taxonómico: Trigonella foenum-graecum L.” ARTÍCULO 2°.- Incorpórese el Artículo 1221 bis al Código Alimentario Argentino, el que quedará redactado de la siguiente manera “Artículo 1221 bis: Se entiende por Fenogreco o alholva a las semillas sanas, limpias y secas de Trigonella foenum-graecum L. enteras o molidas. Las semillas deben satisfacer las siguientes exigencias: Humedad (100-105 ",
+     "ia": {
+      "resumen": "El Gobierno argentino decide incorporar la semilla de fenogreco al Código Alimentario Argentino, añadiéndola al Artículo 822 bajo la categoría de hortalizas de hojas. Se crea también el Artículo 1221 bis para regular su uso.",
+      "por_que_importa": "Esta medida ampliará la oferta de especias y vegetales en la normativa alimentaria, facilitando su comercialización y consumo en el país.",
+      "titulo": "Gobierno argentino incorpora fenogreco al Código Alimentario Argentino",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351963/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento de William Eduardo LARROSA MONTIEL (C.I. ROU N.º 4.502.214-2) que en el marco de la Actuación Nº 12459-173-2022 / 013-SC-27-2024/9 y mediante RESOL-2024-293-E-ARCA-ADCOLO#SDGOAI (de fecha 14/5/24) / RESOL-2026-238-E-ARCA-ADCOLO#SDGOAI (de fecha 16/9/26), se ha resuelto APERTURARLE sumario contencioso y CORRERLE VISTA de todo lo actuado (artículo 1.090 inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415-), a los efectos de que en el plazo de (10) días hábiles perentorios contados a partir de la publicación de este acto, presente su defensa y acompañe la documental que estuviere en su poder o, en su caso, la individualice indicando su contenido, lugar y perso",
+     "ia": {
+      "resumen": "Se abre sumario contencioso contra William Eduardo Larrosa Montiel y se le exige presentar defensa en 10 días hábiles. Se le recuerda la posibilidad de declarar rebeldía y la aplicación de penalidades aduaneras accesorias.",
+      "por_que_importa": "Es un procedimiento administrativo que puede acarrear sanciones adicionales a la condena penal ya impuesta.",
+      "titulo": "Apertura de sumario contencioso a William Larrosa Montiel por infracción aduanera",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351964/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento de la Sra. Bianca VITORIA DE CERQUEIRA (DNI Nº 95.475.094) que en el marco del Alcance Nº 12459-154-2022/56 (013-SC-69-2025/5) y mediante RESOL-2026-253-E-ARCA-ADCOLO#SDGOAI de fecha 30 de Septiembre de 2026, se ha resuelto el ARCHIVO por la presunta comisión de la infracción prevista y penada en el art. 987 del Código Aduanero (conf. aps. “D” Y “E” de la IG-2023-2-E-AFIP-DGADUA). Asimismo, se le HACE SABER que dentro del término perentorio de TREINTA (30) DÍAS hábiles contados a partir de la publicación del presente, previo pago de los tributos liquidados, podrá retirar la mercadería involucrada en el estado en que se encuentra, bajo apercibimiento de tener a l",
+     "ia": {
+      "resumen": "Se informa que la Sra. Bianca Vitoría de Cerqueira tiene su archivo cerrado por presunta infracción aduanera. Puede retirar la mercadería en 30 días hábiles tras el pago de tributos.",
+      "por_que_importa": "Indica la finalización de un procedimiento administrativo y la posibilidad de recuperar la mercadería, afectando derechos y obligaciones del titular.",
+      "titulo": "Archivo cerrado por infracción aduanera: titular puede retirar mercadería en 30 días",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351965/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se pone en conocimiento de las personas individualizadas al pie del presente, que en el marco de las Actuaciones que se referencian, se ha resuelto APERTURARLES sumario contencioso y CORRERLES VISTA de todo lo actuado (artículo 1.090 inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415) a los efectos de que dentro del plazo perentorio de DIEZ (10) DÍAS hábiles contados desde la fecha de la notificación de este acto, presenten su defensa y acompañen la documental que estuviere en su poder o, en su caso, la individualicen indicando su contenido, lugar y persona en cuyo poder se encontrare, bajo apercibimiento de declarar sus rebeldías, en los términos del artículo 1105 del Código Aduanero ",
+     "ia": {
+      "resumen": "El organismo aduanero abre sumario contencioso a personas señaladas, exigiéndoles presentar defensa y documentación en diez días hábiles.",
+      "por_que_importa": "Permite iniciar un proceso legal por presunta infracción aduanera.",
+      "titulo": "Apertura de sumario contencioso por infracción aduanera en Puente General Artigas",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351966/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento de las personas individualizadas al pie del presente, que en el marco de las Actuaciones que se referencian, atento la incomparecencia a contestar la vista oportunamente conferida en los términos del art. 1101 del Código Aduanero (Ley 22.415), se ha resuelto declarar sus REBELDÍAS de acuerdo con el art. 1105 del mismo cuerpo legal. En consecuencia, se les hace saber que el procedimiento continuara aún sin su intervención y que se tiene por constituido sus domicilios en la sede de la Aduana de Colón, donde en adelante quedarán notificadas de pleno derecho todas las providencias y/o resoluciones que se dicten, de conformidad con lo establecido en lo arts. 1004 y 1",
+     "ia": {
+      "resumen": "El administrador de la Aduana de Colón declara rebeldía a varias personas que no contestaron la vista en el marco del art. 1101 del Código Aduanero, y les informa que el procedimiento continuará sin su intervención. Se les notifica que sus domicilios se considerarán en la sede de la Aduana y que todas las providencias se les enviarán allí.",
+      "por_que_importa": "La medida de rebeldía puede implicar sanciones y afecta la capacidad de los involucrados para participar en el proceso aduanero.",
+      "titulo": "Aduana de Colón declara rebeldía a varios importadores por incomparecencia",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351967/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento de José Luis ABRAHAM PUGA (C.I. R.O.U. Nº 3.515.841-2 ) que en el marco de la Actuación Nº 17549-52-2026 / 013-SC-15-2026/0 y mediante RESOL-2026-140-E-ARCA-ADCOLO#SDGOAI (de fecha 30/4/26) / RESOL-2026-252-E-ARCA-ADCOLO#SDGOAI (de fecha 22/9/26), se ha resuelto APERTURARLE sumario contencioso y CORRERLE VISTA de todo lo actuado (artículo 1.090 inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415-), a los efectos de que en el plazo de (10) días hábiles perentorios contados a partir de la publicación de este acto, presente su defensa y acompañe la documental que estuviere en su poder o, en su caso, la individualice indicando su contenido, lugar y persona en c",
+     "ia": {
+      "resumen": "La Agencia de Recaudación y Control Aduanero abre un sumario contencioso contra José Luis Abraham Puga por contrabando menor, ordenando que presente defensa y documentación en 10 días hábiles. Se le exige constituir domicilio en el radio urbano de la aduana y, en caso de no hacerlo, se le considerará rebeldía.",
+      "por_que_importa": "Esta medida inicia un proceso legal que puede culminar en sanciones penales y administrativas por contrabando, afectando la reputación y finanzas del implicado.",
+      "titulo": "Apertura de sumario contencioso por contrabando menor contra José Luis Abraham Puga",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351968/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "“-----Se pone en conocimiento del Sr. Matías Martín ÁVILA (DNI Nº 29.329.785) que, en el marco del Alcance N° 17549-5-2023/27 (013-SC-54-2023/0), mediante RESOL-2026-353-E-ARCA-ADCOLO#SDGOAI de fecha 25/8/26 y su aprobatoria RESOL-2026-359-E-ARCA-DILEGA#SDGTLA de fecha 14/4/26 (emitida conf. al art. 1115 inc. “a” del C.A.), se ha resuelto su ABSOLUCIÓN de la comisión de la infracción al art. 987 del Cód. Aduanero (Ley N°22.415). Asimismo, se ordenó PONER la mercadería involucrada a disposición de la SECRETARIA GENERAL DE LA PRESIDENCIA DE LA NACIÓN y/o, en su defecto, ordenar su COMERCIALIZACIÓN, conforme al trámite previsto en la Ley N° 25.603 y -supletoriamente- en los arts. 417 inc. c), 4",
+     "ia": {
+      "resumen": "El Administrador de Aduana de Colón ha comunicado la absolución de Matías Martín Ávila de una infracción aduanera y la disposición de su mercadería para la Secretaría General o su comercialización. Se ordena la posible destrucción si la mercadería no es apta para comercializarse.",
+      "por_que_importa": "Esta resolución afecta directamente la gestión de la mercancía y la responsabilidad de los involucrados en el proceso aduanero.",
+      "titulo": "Aduana de Colón absolve a Matías Ávila y dispone su mercadería",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351969/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "De conformidad con lo dispuesto en los artículos 1090 inciso c) y 1101 del Código Aduanero (Ley N.º 22.415), se dispone la APERTURA del sumario contencioso y la CORRIDA DE VISTA de todo lo actuado a las personas que seguidamente se individualizan, a fin de que, dentro del plazo perentorio de DIEZ (10) DÍAS HÁBILES administrativos contados desde la publicación del presente, comparezcan a ejercer su defensa, ofrezcan prueba y acompañen la documentación pertinente o, en su defecto, la individualicen indicando su contenido, localización y persona en cuyo poder se encontrare, bajo apercibimiento de ser declaradas en rebeldía, conforme lo dispuesto en el artículo 1105 del citado cuerpo legal. La i",
+     "ia": {
+      "resumen": "La Aduana de Gualeguaychú abre un sumario contencioso y convoca a las personas señaladas a presentar defensa en diez días hábiles. Se indica la multa mínima y la posibilidad de extinguir la acción penal mediante allanamiento y pago voluntario.",
+      "por_que_importa": "Es un trámite administrativo que puede generar antecedentes penales y afecta la posesión de mercancías.",
+      "titulo": "Aduana de Gualeguaychú abre sumario contencioso y convoca a los implicados a defenderse en diez días",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA IGUAZÚ",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351971/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Por desconocerse el domicilio de las personas que más abajo se detallan y/o por encontrarse en el extranjero, se cita a las mismas, en los términos del Art. 1013 inc. i) del Código Aduanero - Ley 22.415. Se ha ordenado notificarles lo siguiente: “IGUAZÚ... VISTO: La instrucción del Sumario Contencioso y atento el estado del mismo, CÓRRASE VISTA..., para que en el perentorio plazo de (10) diez días hábiles, comparezcan en los Sumarios Contenciosos respectivos, a presentar defensa y ofrecer pruebas que hagan a sus dichos y acompañen la documental que estuvieren en su poder. Si no la tuvieren, la individualizarán indicando su contenido, el lugar y la persona en cuyo poder se encontraren (art.11",
+     "ia": {
+      "resumen": "El Juez Administrativo de la Aduana de Iguazú cita a personas desconocidas o en el extranjero a comparecer en sumarios contenciosos en un plazo de diez días hábiles, con la posibilidad de declarar rebelde si no lo hacen. Se les informa sobre la obligación de notificar y pagar multas mínimas, y de constituir domicilio dentro del radio urbano de la aduana.",
+      "por_que_importa": "Esta citación inicia un procedimiento aduanero que puede resultar en la confiscación de mercancías y la imposición de sanciones económicas.",
+      "titulo": "Aduana de Iguazú cita a personas desconocidas a sumarios contenciosos",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351973/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se hace saber a los abajo nombrados que se ha dispuesto correr vista en los términos del art. 1101 de la ley 22.415 (Código Aduanero), para que dentro del plazo de diez (10) días hábiles perentorios comparezcan en los Sumarios Contenciosos respectivos a presentar su defensa y ofrecer pruebas por la presunta infracción imputada, bajo apercibimiento de Rebeldía (art. 1005) deberán constituir domicilio, dentro del radio de esta Aduana,(art. 1001), bajo apercibimiento de lo normado en el art. 1.004 y 1.005 del citado cuerpo legal. Se les notifica que en caso de concurrir a estar a derecho por interpósita persona deberán observar la exigencia de el art. 1.034 del C. A y que si dentro del menciona",
+     "ia": {
+      "resumen": "El organismo aduanero ha iniciado un proceso de vista y sumario contencioso contra varios importadores por presuntas infracciones aduaneras, ordenándoles comparecer en diez días hábiles y presentar defensa. Se les advierte que el pago de la multa y el abandono de la mercancía podrían extinguir la acción penal y evitar antecedentes.",
+      "por_que_importa": "La medida afecta directamente a la actividad comercial y la recaudación estatal, pues determina la posible sanción y la pérdida de bienes.",
+      "titulo": "Aduana Paso de los Libres inicia sumarios contenciosos contra importadores por infracciones aduaneras",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351974/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Por ignorarse los domicilios se notifica a las personas que más abajo se mencionan, que en las actuaciones tramitadas por ante esta dependencia en las que se encuentran involucradas como imputados, han recaído Fallos de condena al pago de las multas – y tributos en caso de corresponder- referidas supra y/o al comiso de las mercaderías oportunamente secuestradas, por la comisión de la infracción o delito mencionado para cada caso, intimándose al pago de la multa impuesta dentro del plazo de quince (15) días bajo apercibimiento del procedimiento de ejecución establecido por el art. 1122 y sgtes. del citado texto legal, registrándose el antecedente infraccional correspondiente. Asimismo se les ",
+     "ia": {
+      "resumen": "La Agencia de Recaudación y Control Aduanero notifica a los imputados que se han dictado fallos de condena por multas y comiso de mercaderías, exigiendo el pago en quince días bajo apercibimiento de ejecución. Se les informa que pueden interponer demanda contenciosa o recurso de apelación ante la Justicia Federal o el Tribunal Fiscal en el plazo establecido.",
+      "por_que_importa": "La notificación inicia un proceso de cobro y permite a los imputados ejercer sus derechos de defensa ante la autoridad.",
+      "titulo": "Autoridad Aduanera inicia proceso de cobro de multas a imputados",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTIAGO DEL ESTERO",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351975/20261217",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO En los Sumarios Contenciosos de referencia que se tramitan por ante esta Aduana de Santiago del Estero se NOTIFICA Y HACE SABER que los interesados que se detallan en las Resoluciones Fallos recaídas en las distintas causas y cuyo texto expresa: “La Banda, Stgo del Estero, ...Y VISTO... Y CONSIDERANDO... RESUELVO: ART. 1º. CONDENAR a .....ART. 2º CONDENAR A ...... con el COMISO IRREVERSIBLE de la mercadería involucrada….... ART. 3º INTIMAR a ....... INTIMAR a ………. y de demás datos personales obrante en autos, a efectivizar el pago de la multa impuesta por el artículo 1 del presente, dentro del plazo de QUINCE (15) días bajo apercibimiento de las acciones establecidas en las disposicio",
+     "ia": {
+      "resumen": "El expediente de la Aduana de Santiago del Estero notifica la condena de varios importadores y la obligación de pagar multas dentro de 15 días. Se registra la resolución y se deja abierta la posibilidad de recurso ante el Tribunal Fiscal.",
+      "por_que_importa": "Es un trámite aduanero que impone sanciones económicas y establece los pasos para su cumplimiento, afectando la actividad comercial de los involucrados.",
+      "titulo": "Aduana de Santiago del Estero notifica condenas y multas a importadores",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA · Resolución 421/2026 · RESOL-2026-421-APN-SCLYA#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351932/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada la designación transitoria del señor Héctor Nicolás MASSINI, D.N.I. N° 28.452.146, en el cargo de Director de la Dirección de Articulación Estratégica de Turismo y Ambiente dependiente de la SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES de la VICEJEFATURA DE GABINETE de la JEFATURA DE GABINETE DE MINISTROS, Nivel A, Grado 0, autorizándose el correspondiente pago de la Función Ejecutiva Nivel II del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08 y sus modificatorios, a partir del día 17 de septiembre de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles y en las mism",
+     "ia": {
+      "resumen": "El Gobierno aprueba la prórroga de la designación transitoria de Héctor Nicolás Massini como Director de Coordinación de Políticas de Turismo, Ambiente y Deportes, por 180 días hábiles a partir del 17 de septiembre de 2026. Se autoriza el pago correspondiente bajo el Convenio Colectivo del SINEP.",
+      "por_que_importa": "Mantiene la continuidad en la dirección de la Secretaría de Turismo, Ambiente y Deportes, garantizando la estabilidad operativa del sector.",
+      "titulo": "Gobierno autoriza prórroga de designación transitoria de Héctor Nicolás Massini",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 459/2026 · RESOL-2026-459-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351935/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 20 de junio de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la Sra. María Inés RAMOS (D.N.I. N.º 26.711.405) en el cargo de Asesora Principal - Responsable de la Agencia Territorial Mendoza de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional por",
+     "ia": {
+      "resumen": "El Decreto Nº 8/23 crea el Ministerio de Capital Humano, sustituyendo el artículo 1º de la Ley de Ministerios Nº 22.520. La resolución confirma la creación y la estructura organizativa del nuevo ministerio.",
+      "por_que_importa": "La creación del ministerio implica la reorganización de la administración pública y la asignación de recursos y personal a nuevas competencias.",
+      "titulo": "Ministerio de Capital Humano creado por decreto 8/23",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 460/2026 · RESOL-2026-460-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351936/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria y “ad-honorem” del Sr. Roberto Miguel PRCHLIK (D.N.I. N° 24.993.979) en el cargo de Analista Principal - Responsable de la AGENCIA TERRITORIAL SANTA ROSA de la DIRECCIÓN GENERAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2.098/08, sus modificatorios y complementarios, con ",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano inicia el trámite de creación y organización del nuevo ministerio, estableciendo su estructura y designaciones transitorias. Se detallan los decretos y resoluciones que respaldan la creación y el organigrama del ministerio.",
+      "por_que_importa": "Es el primer paso formal para establecer una nueva entidad gubernamental que gestionará políticas de capital humano.",
+      "titulo": "Ministerio de Capital Humano inicia trámite de creación y organización",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 469/2026 · RESOL-2026-469-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351939/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del señor Pablo Javier ROCA JALIL (D.N.I. Nº 23.287.008), en el cargo de Director Regional AUSTRAL dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, en iguales términos al nombramiento original, autorizándose el correspondiente pago del Suplemen",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano aprueba la designación transitoria de Pablo Javier Rocajalil como Director Regional Austral, conforme a la estructura organizativa aprobada por el Decreto 862/24. La resolución también confirma la facultad del Jefe de Gabinete para efectuar designaciones transitorias en cargos de planta permanente y extraescalafonarios.",
+      "por_que_importa": "Esta medida formaliza la incorporación de un funcionario a un cargo clave dentro de la administración pública, garantizando la continuidad operativa del sector.",
+      "titulo": "Ministerio de Capital Humano aprueba designación transitoria de Pablo Rocajalil como Director Regional Austral",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE DEFENSA · Resolución 912/2026 · RESOL-2026-912-APN-MD",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351941/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Dase por prorrogada, en idénticas condiciones y por CIENTO OCHENTA (180) días hábiles contados a partir del 27 de noviembre de 2026, la designación transitoria de la Cdra. Verónica VEGA (D.N.I. N° 32.244.007) en el cargo de Directora General de Administración del SERVICIO METEOROLÓGICO NACIONAL, Nivel A, Grado 0, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva I del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), aprobado por el CONVENIO COLECTIVO DE TRABAJO SECTORIAL homologado por el Decreto N° 2098/08, sus modificatorios y complementarios. ARTÍCULO 2°.- El cargo involucrado en el artículo 1° de la presente Resolución deberá ser cubierto de conformidad ",
+     "ia": {
+      "resumen": "El Ministerio de Defensa prorroga la designación de la Cdra. Verónica Vega como Directora General de Administración del Servicio Meteorológico Nacional por 180 días hábiles, a partir del 27 de noviembre de 2026. La medida se basa en la continuidad operativa y la disponibilidad presupuestaria del organismo.",
+      "por_que_importa": "Garantiza la estabilidad administrativa del Servicio Meteorológico Nacional, esencial para la planificación y respuesta ante fenómenos climáticos que afectan la defensa nacional.",
+      "titulo": "Prórroga de la designación de la Directora General de Administración del Servicio Meteorológico Nacional",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA · Resolución 263/2026 · RESOL-2026-263-APN-SAGYP#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351942/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Concédese el derecho de uso gratuito y sin exclusividad del Sello “BIOPRODUCTO ARGENTINO”, categorías Sostenibilidad e Innovación, a la firma ECOTOWN S.A. (C.U.I.T. N° 30-71648994-5) para la línea de bandejas y platos, conformada por los productos que se detallan en el Anexo (IF-2026-50175303-APN-DNB#MEC) que forma parte integrante de la presente resolución. ARTÍCULO 2°.- Establécese que los bioproductos referidos en el Artículo 1° de la presente medida contendrán el CIEN POR CIENTO (100 %) de material biobasado. ARTÍCULO 3°.- El derecho de uso cedido por el Artículo 1° de la presente medida se otorga por el plazo de CUATRO (4) años contados a partir de la fecha de publicación ",
+     "ia": {
+      "resumen": "El Ministerio de Economía, Secretaría de Agricultura, Ganadería y Pesca concede a ECOTOWN S.A. el derecho de uso gratuito y sin exclusividad del Sello BIOPRODUCTO ARGENTINO, categorías Sostenibilidad e Innovación. La decisión se basa en la recomendación de la Comisión Nacional Asesora en Biomateriales y el dictamen favorable de la Coordinación de Innovación y Biotecnología.",
+      "por_que_importa": "El otorgamiento del sello permite a ECOTOWN identificar sus productos como biobasados, lo que puede mejorar su posicionamiento en el mercado y cumplir con normativas de sostenibilidad.",
+      "titulo": "Concede derecho de uso del sello BIOPRODUCTO ARGENTINO a ECOTOWN",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA GENERAL · Resolución 576/2026 · RESOL-2026-576-APN-SGP",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351947/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°. – Dánse por prorrogadas, a partir de las fechas que en cada caso se indica y por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias de los agentes que se detallan en el Anexo que, como IF-2026-118201188-APN-DGRRHH#SGP, forma parte integrante de la presente medida, en los cargos y niveles allí consignados, del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), aprobado por el CONVENIO COLECTIVO DE TRABAJO SECTORIAL, homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios. Se autoriza el correspondiente pago de los Suplementos por Función Ejecutiva del mencionado Anexo del citado Convenio Colectivo de Trabajo Sectorial y se efectúan las pre",
+     "ia": {
+      "resumen": "La Secretaría General inicia la designación transitoria de funcionarios en la Secretaría de Presidencia por un plazo de 180 días hábiles. Se basa en la normativa vigente y en los decretos que modifican la estructura organizativa y el convenio colectivo.",
+      "por_que_importa": "Este trámite afecta la organización interna del gobierno y la asignación de recursos humanos en la Presidencia.",
+      "titulo": "Se inicia designación transitoria de funcionarios en la Secretaría General",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE SERVICIOS DE SALUD · Resolución 2109/2026 · RESOL-2026-2109-APN-SSS#MS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351949/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Recházase la solicitud de inscripción definitiva de la entidad OBRA SOCIAL DE LA FEDERACIÓN DE CÁMARAS Y CENTROS COMERCIALES ZONALES DE LA REPÚBLICA ARGENTINA (RNEMP Provisorio Nº 6-1799-8) en el Registro Nacional de Entidades de Medicina Prepaga (RNEMP). ARTÍCULO 2°.- Dispónese la baja de la entidad OBRA SOCIAL DE LA FEDERACIÓN DE CÁMARAS Y CENTROS COMERCIALES ZONALES DE LA REPÚBLICA ARGENTINA (RNEMP Provisorio Nº 6-1799-8) de la inscripción provisoria oportunamente otorgada en el Registro Nacional de Entidades de Medicina Prepaga (RNEMP). ARTÍCULO 3°.- Instrúyese a la GERENCIA DE SISTEMAS DE INFORMACIÓN y a la Coordinación de Registros de Agentes del Seguro a efectuar las reg",
+     "ia": {
+      "resumen": "La Superintendencia de Servicios de Salud inicia un procedimiento para rechazar la inscripción definitiva y dar de baja la provisional de la obra social. Se notificó a la entidad y se publicaron edictos en el Boletín Oficial.",
+      "por_que_importa": "Es un trámite interno que afecta únicamente a la entidad, sin repercusión directa sobre el público en general.",
+      "titulo": "Superintendencia inicia trámite de rechazo de inscripción definitiva y baja provisional de obra social",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351970/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se hace saber que se ha dictado Resolución en las actuaciones mencionadas mas abajo, referentes a procedimientos realizados por personal de Gendarmería Nacional en Ruta, donde se procedió a interdictar mercaderías en infracción a las normativas aduaneras. Así mismo se hace saber a los/las causantes que podrán interponer demanda contenciosa ante el Juzgado Federal o recurso de apelación ante el Tribunal Fiscal de la Nación en el plazo de quince (15) días a contar desde el día hábil siguiente al de la publicación de la presente, caso en el cual debe comunicarse dicha circunstancia a esta Aduana, en los términos del Art. 1132 2a ap. y 1138 del Código Aduanero. DENUNCIA ENCARTADO FECHA RESOL. Nº",
+     "ia": {
+      "resumen": "La Aduana de Gualeguaychú dictó una resolución que interdicte mercancías infractoras y notificó a los implicados, quienes pueden interponer demanda o apelación en 15 días.",
+      "por_que_importa": "Es un trámite aduanero que afecta la legalidad de importaciones y puede generar sanciones.",
+      "titulo": "Aduana Gualeguaychú interdicte mercancías y notifique a los infractores",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTO TOMÉ",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351976/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO DE NOTIFICACIÓN (ART. 1013 INC.“I” COD. ADUANERO) Por desconocerse el domicilio de las personas que se detallan a continuación, se les notifica por este medio que han recaído fallos definitivos en las actuaciones en las que se encuentran involucradas. Asimismo, se les hace saber que contra los actos jurídicos que por la presente se notifican podrá interponerse: a) Demanda contenciosa ante el Juzgado Federal de Primera Instancia de Paso de los Libres (Corrientes), dentro del plazo de quince (15) días de notificada la presente, cuando el monto controvertido sea superior a mil (1.000) UVA, conforme art. 1024 del Código Aduanero; b) Cuando el monto controvertido sea superior a cien (100) "
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA TINOGASTA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351977/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Cítase por Diez (10) días hábiles, a las personas en las actuaciones detalladas, para que comparezcan a presentar sus defensas y ofrecer prueba por presunta infracción a los arts. 986/987 C.A., bajo apercibimiento de Rebeldía (Art. 1105 C.A.). En su presentación deberá constituir domicilio en el radio urbano de la Aduana (Art. 1001 C.A.) - calle Copiapó esq. Pte. Perón, Ciudad de Tinogasta, Catamarca- teniendo presente lo prescripto en el Art. 1034 C.A., bajo apercibimiento de los Art. 1004, 1005 y 1013 inc. h) C.A. Las presentes se encuentran sujetas al Art 439 C.A. El pago voluntario del mínimo de la multa impuesta (Art.930/932 C.A.) y el abandono de la mercadería a favor del estado, extin"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “A” 8522/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351978/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "15/12/2026 A LAS ENTIDADES FINANCIERAS: Ref.: Circular SERVI 1-92: Pago de Beneficios de la Seguridad Social por Cuenta de la Administración Nacional de la Seguridad Social (ANSES). Actualización. Nos dirigimos a Uds. a fin de hacerles llegar en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en el texto ordenado sobre Pago de Beneficios de la Seguridad Social por Cuenta de la Administración Nacional de la Seguridad Social (ANSES) en función de las disposiciones divulgadas mediante la Comunicación A 8474. No obstante la fecha de vigencia operativa prevista, no existirán impedimentos a que las entidades que así lo deseen puedan presentar las rendicione",
+     "ia": {
+      "resumen": "El Banco Central envía a las entidades financieras una actualización de la circular SERVI 1‑92, incorporando nuevas hojas para el pago de beneficios de la Seguridad Social y permitiendo presentar rendiciones bajo el nuevo procedimiento antes del 1 de abril de 2027. La información y los anexos están disponibles en la página web del BCRA y en el Boletín Oficial.",
+      "por_que_importa": "Facilita a los bancos anticipar la adopción del nuevo proceso de pago de beneficios, evitando retrasos y posibles sanciones.",
+      "titulo": "Entidades financieras pueden presentar rendiciones bajo nuevo procedimiento antes del 1 de abril de 2027",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “B” 13271/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351979/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "15/12/2026 A LAS ENTIDADES FINANCIERAS: Ref.: Circular OPASI 2 – Coeficiente de estabilización de referencia (CER). Nos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios del Coeficiente de Estabilización de Referencia (CER). Saludamos a Uds. atentamente. BANCO CENTRAL DE LA REPUBLICA ARGENTINA María Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias. ANEXO Toda la información disponible (incluyendo más decimales de los que pueden visualizarse en el siguiente cuadro) puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores/ Monetarias y Financieras / Tasas de interés / Tasas y coef"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “B” 13272/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351980/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "15/12/2026 A LAS ENTIDADES FINANCIERAS Ref.: Unidad de Valor Adquisitivo actualizable por “CER” - Ley 25.827 (“UVA”). Nos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios de la Unidad de Valor Adquisitivo (UVA). Saludamos a Uds. atentamente. BANCO CENTRAL DE LA REPÚBLICA ARGENTINA María Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias. ANEXO Toda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Unidad de Valor Adquisitivo (UVA), series diarias. Archivo"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “B” 13273/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351981/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "16/12/2026 A LAS ENTIDADES FINANCIERAS: Ref.: Índice para Contratos de Locación - Ley 27.551 (“ICL”). Nos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios del Índice para Contratos de Locación (ICL). Saludamos a Uds. atentamente. BANCO CENTRAL DE LA REPÚBLICA ARGENTINA María Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias. Toda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Índice para Contratos de Locación (ICL), series diarias. Archivos de datos: "
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE SEMILLAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351982/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de Cardo de Castilla (Cynara cardunculus L.) de nombre CAPA-01 obtenida por Héctor Roberto Huarte. Solicitante: Héctor Roberto Huarte Representante legal: Héctor Roberto Huarte Ing. Agr. Patrocinante: María del Rosario Pereyra Zorraquín Fundamentación de novedad: CAPA-01 es una variedad con Hojas de porte: Semierecto, Nervio central: Blanquecino y Altura de la base del capítulo central del tallo principal: Alto. Fecha de verificación de estabilidad: 30/03/2018 Se recibirán las impugnaciones que se"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351983/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO En cumplimiento de lo dispuesto en la Resolución N° 55 del 7 de agosto de 2026 de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA, se hace saber a los interesados que la propuesta de modificación del servicio, conjuntamente con sus antecedentes y demás documentación pertinente, se encuentra disponible para su consulta en el sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte). Asimismo, se informa que toda persona humana o jurídica, pública o privada, podrá presentar sus opiniones, observaciones y/o sugerencias respecto de la presente propuesta, las cuales tendrán carácter no vinculante en el plazo de CINCO (5) días hábiles administrativos "
+    },
+    {
+     "nombre": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351984/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "De conformidad a lo previsto por el artículo 59 de la ley 11.723 y sus modificatorias, se procede a la publicación del listado de Obras Publicadas presentadas a inscripción los días 09/12/2026, 10/12/2026 y 11/12/2026 a las cuales se accederá consultando los Anexos GDE IF-2026-120496030-APN-DNDA#MJ, GDE IF-2026-120496690-APN-DNDA#MJ, GDE IF-2026-120497425-APN-DNDA#MJ del presente. Firmado: Dr. Lucas Rizzo Arrivillaga - Director Nacional - Direccion Nacional del Derecho de Autor- Ministerio de Justicia. El presente ha sido remitido por el debajo firmante. Jorge Mario Viglianti, Asesor Técnico. NOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www"
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351986/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Establecer que el Sr. Eduardo Julio CARRAL (DNI N° 20.213.797), se encuentra impedido en orden al ejercicio de cargos en los Órganos de Administración, de Fiscalización y/o de la Alta Gerencia de Entidades Aseguradoras y Reaseguradoras, por encontrarse incurso en la causal prevista en el inciso d) del apartado 2.1. del Anexo al punto 9.1.3. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014). Fdo. Guillermo PLATE – Superintendente de Seguros de la Nación. NOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires."
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351987/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Establecer que DEMING CONSULTING S.R.L. (CUIT 30-71570988-7), se encuentra impedida para ser accionista de entidades aseguradoras y reaseguradoras, por encontrarse incursa en la causal de impedimentos prevista en el punto 7.1.2.1. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014). Fdo. Guillermo PLATE – Superintendente de Seguros de la Nación. NOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires. Ramon Luis Conde, a cargo de Despacho, Gerencia Administrativa. e. 17/12/2026 N° 94869/26 v. 17/12/2026"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1141/2026 · DI-2026-1141-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351988/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo celebrado entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), por la parte sindical, y la EMPRESA DISTRIBUIDORA SAN LUIS SOCIEDAD ANONIMA (EDESAL S.A.), obrante en el documento N° RE-2026-55181847-APN-CGDTEYS#MCH del Expediente N° EX-2026-55182011- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de que proceda al"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1139/2026 · DI-2026-1139-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351990/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES, por la parte empleadora, y la UNIÓN CORTADORES DE LA INDUMENTARIA (UCI), por la parte sindical, obrante en las páginas 01/08 del documento Nº RE-2026-70606956-APN-CGDTEYS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECRETARÍA DE COORDIN"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1138/2026 · DI-2026-1138-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351991/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la firma TAXICOOP COOPERATIVA DE PROVISIÓN, CONSUMO, VIVIENDA Y CRÉDITO PARA TAXISTAS LIMITADA, por la parte empleadora y el SINDICATO DE EMPLEADOS DE COMERCIO DE MAR DEL PLATA – ZONA ATLÁNTICA, por la parte sindical, obrante en las páginas 1/3 del documento N° RE-2026-19093772-APN-DGDTEYSS#MCH de autos, en el marco del artículo 223 bis de la Ley N° 20.744 (T.O.1976), con los alcances y limitaciones del considerando séptimo de la presente. ARTÍCULO 2°. - Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestió"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1137/2026 · DI-2026-1137-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351992/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en el documento N° RE-2026-70121901-APN-CGDTEYS#MCH, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECRETARÍA DE "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1144/2026 · DI-2026-1144-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351993/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-74872812-APN-CGDTEYS#MCH del Expediente EX-2026-74873121- -APN-CGDTEYS#MCH celebrado entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), por la parte sindical, y la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DE SALTA EDESA SOCIEDAD ANONIMA, por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TR"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1136/2026 · DI-2026-1136-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351994/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en las páginas 01/07 del Documento Nº RE-2026-70128717-APN-CGDTEYS#MCH de autos, en el marco del Artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transp"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1135/2026 · DI-2026-1135-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351995/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárense homologados el acuerdo y actas aclaratorias celebrados entre la empresa PROTEÍNAS ARGENTINAS SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO DE TRABAJADORES DE INDUSTRIAS DE LA ALIMENTACIÓN FILIAL BUENOS AIRES, por la parte sindical, obrantes en los documentos Nº RE-2026-51041753-APN-DTD#JGM, Nº RE-2026-72356244-APN-CGDTEYS#MCH y Nº IF-2026-82403562-APN-DNC#MCH, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando séptimo de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Direcció"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1134/2026 · DI-2026-1134-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351996/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa ESCOBAR SANTA FE SOCIEDAD ANÓNIMA COMERCIAL, INDUSTRIAL, FINANCIERA E INMOBILIARIA, por la parte empleadora y el SINDICATO DE MECÁNICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPÚBLICA ARGENTINA por la parte sindical, obrante en las páginas Nros.1/2 del documento N° RE-2026-77413714-APN-DTD#JGM de los autos de referencia, en el marco del artículo 4° del Decreto 633/2018, con los alcances y limitaciones del considerando octavo de la presente. ARTÍCULO 2º.- Declárase homologado el acuerdo celebrado entre la empresa ESCOBAR AUTOMOTORES SOCIEDAD ANÓNIMA, por la parte empleadora y el SINDICATO DE MECÁNICOS Y AFINES DEL TRAN"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1145/2026 · DI-2026-1145-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351997/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-10451085-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-10451426- -APN-DGDTEYSS#MCH celebrado entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA, por la parte sindical y la empresa AES ARGENTINA GENERACIÓN SOCIEDAD ANÓNIMA, por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de proceder "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1147/2026 · DI-2026-1147-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351998/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y su anexo I obrantes en el documento Nº RE-2026-11592306-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-11592910- -APN-DGDTEYSS#MCH celebrados entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), por la parte sindical, y la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANÓNIMA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGUL"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1133/2026 · DI-2026-1133-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351999/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en las páginas 01/07 del documento Nº RE-2026-70109532-APN-CGDTEYS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transp"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1146/2026 · DI-2026-1146-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352000/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y escalas salariales obrantes en el documento Nº RE-2026-38481359-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-38481525- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO TRABAJADORES DE LA INDUSTRIA DEL GAS CAPITAL Y GRAN BUENOS AIRES, por la parte sindical, y la empresa NELTEC SOCIEDAD DE RESPONSABILIDAD LIMITADA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1143/2026 · DI-2026-1143-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352001/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y escalas salariales obrantes en el documento Nº RE-2024-107488472-APN-DGD#MT del Expediente Nº EX-2024-107488533- -APN-DGD#MT celebrados entre el SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACIÓN Y AFINES DE LA REPÚBLICA ARGENTINA (ALEARA), por la parte sindical, y la empresa CASINO BUENOS AIRES SOCIEDAD ANÓNIMA - COMPAÑÍA DE INVERSIONES EN ENTRETENIMIENTOS SOCIEDAD ANÓNIMA - UNION TRANSITORIA DE EMPRESAS, por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIA"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1132/2026 · DI-2026-1132-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352002/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en el Documento Nº RE-2026-70125661-APN-CGDTEYS#MCH de autos, en el marco del Artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECRE"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1162/2026 · DI-2026-1162-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352003/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en el documento Nº RE-2026-70113076-APN-CGDTEYS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECRE"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1163/2026 · DI-2026-1163-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352004/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa SIAT SOCIEDAD ANÓNIMA, por la parte empleadora, y la Seccional Villa Constitución de la UNIÓN OBRERA METALÚRGICA DE LA REPUBLICA ARGENTINA, obrante en páginas 01/05 del documento N° RE-2026-36802747-APN-DGDTEYSS#MCH de autos, ratificado por el interventor de la entidad sindical en el documento N° RE-2026-69245372-APN-CGDTEYS#MCH, en el marco del artículo 223 bis de la Ley N° 20.744 (T.O.1976), con los alcances y limitaciones del considerando séptimo de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despac"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1129/2026 · DI-2026-1129-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352005/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DEL VESTIDO Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (F.O.N.I.V.A.), por la parte sindical, obrante en el documento N° RE-2026-48032097-APN-DGDTEYSS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho, para su registro. Cumplido, pase a la Dirección Nacional de Relaciones y Regulacion"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1128/2026 · DI-2026-1128-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352006/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa GALANTE D ANTONIO SOCIEDAD ANONIMA, por la parte empleadora, y el SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en las páginas 01/02 del documento N° RE-2026-26281598-APN-DGDTEYSS#MCH de autos, en el marco del artículo 223 bis de la Ley N° 20.744 (t.o.1976), con los alcances y limitaciones del considerando octavo de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de la Gestión Documental, Integridad y Tran"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1130/2026 · DI-2026-1130-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352007/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA), por la parte sindical, obrante en el documento Nº RE-2026-44563343-APN-DGDTEYSS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente. ARTÍCULO 2°.- Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECR"
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352008/20261217",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El Banco Central de la República Argentina, comunica al señor Emanuel Alejandro RASPANTI SANCHEZ (DNI N.º 33.776.066) que en el plazo de diez (10) días hábiles bancarios deberá comparecer en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar), a estar a derecho en el Expediente Electrónico N° EX-2022-00197489-- GDEBCRA-GFC#BCRA, Sumario N° 8730, caratulado “FIXON GROUP SA y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95) y presentar el descargo que hace a su derech"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-16",
    "revisado": "2026-12-16T16:31-03:00",
    "total": 47,
