@@ -59,17 +59,17 @@ ol.pasos li{margin-bottom:6px}
   </div>
 
   <section class="caja">
-    <h2>1 · Bajar un video</h2>
+    <h2>1 · Bajar videos y fotos</h2>
     <form id="form">
-      <input id="url" type="url" inputmode="url" placeholder="Pegá el link del video" aria-label="Link del video" required>
+      <input id="url" type="url" inputmode="url" placeholder="Pegá el link del video o la foto" aria-label="Link del video o la foto" required>
       <button class="btn pri" type="submit">Bajar</button>
     </form>
     <div class="redes"><span>Instagram</span><span>X / Twitter</span><span>YouTube</span><span>TikTok</span><span>Facebook</span><span>Senado y Diputados</span></div>
-    <p class="sub" style="margin-top:12px">Tarda uno o dos minutos. Se guardan los últimos 15 videos.</p>
+    <p class="sub" style="margin-top:12px">Tarda uno o dos minutos. Se guardan los últimos 15 archivos.</p>
   </section>
 
   <section class="caja">
-    <h2>2 · Videos bajados</h2>
+    <h2>2 · Material bajado</h2>
     <ul class="lista" id="lista"><li class="vacio">Cargando…</li></ul>
   </section>
 
@@ -102,10 +102,11 @@ async function api(q, opt){
   return d;
 }
 function nombreLindo(n){
-  const m = n.replace(/\.mp4$/, '').split('-');
+  const foto = /\.(jpe?g|png|webp|gif)$/i.test(n);
+  const m = n.replace(/\.\w+$/, '').split('-');
   const red = { Instagram:'Instagram', twitter:'X', Twitter:'X', youtube:'YouTube', Youtube:'YouTube', TikTok:'TikTok', facebook:'Facebook' }[m[0]] || m[0];
   const f = m[1] && /^\d{8}$/.test(m[1]) ? `${m[1].slice(6)}/${m[1].slice(4,6)}/${m[1].slice(0,4)}` : '';
-  return `${red}${f ? ' · ' + f : ''}`;
+  return `${foto ? 'Foto' : 'Video'} · ${red}${f ? ' · ' + f : ''}`;
 }
 async function listar(){
   const ul = $('lista');
@@ -116,7 +117,7 @@ async function listar(){
     if (!enCurso && d.corridas[0] && d.corridas[0].resultado === 'failure')
       h += '<li class="error"><span class="n">El último no se pudo bajar</span><small>¿post privado o que pide login?</small></li>';
     h += d.videos.map(v => `<li><span class="n" title="${esc(v.nombre)}">${esc(nombreLindo(v.nombre))}</span><small>${v.mb} MB</small><button class="btn chico" data-id="${v.id}">Abrir</button></li>`).join('');
-    ul.innerHTML = h || '<li class="vacio">Todavía no bajaste videos.</li>';
+    ul.innerHTML = h || '<li class="vacio">Todavía no bajaste nada.</li>';
     clearTimeout(listar.h); if (enCurso) listar.h = setTimeout(listar, 15000);
   } catch(e){ ul.innerHTML = `<li class="error"><span class="n">${esc(e.message)}</span></li>`; }
 }
