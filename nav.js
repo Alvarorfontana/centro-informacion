@@ -7,7 +7,8 @@
     ['index.html#edicion', 'Hoy', '📰', 'index.html'],
     ['linea.html', 'Línea', '🎤', 'linea.html'],
     ['mesa-redaccion-operativa.html', 'Mesa', '🗂️', 'mesa-redaccion-operativa.html'],
-    ['redactor.html', 'Redactor', '✍️', 'redactor.html']
+    ['redactor.html', 'Redactor', '✍️', 'redactor.html'],
+    ['editor/index.html', 'Video', '🎬', 'editor']
   ];
   var otras = [['montaje.html', '🎬 Montaje de video'], ['pj.html', 'Partido Justicialista'], ['mundo.html', 'Mundo'], ['boletin.html', 'Boletín Oficial'], ['datos.html', 'Datos abiertos'], ['tablero-indec.html', 'Tablero INDEC'], ['agentes.html', 'Agentes'], ['index.html#mapa', 'Mapa'], ['vigia.html', 'Vigía de copias'], ['centro-mando.html', 'Tablero general'], ['https://www.diariofederal.com.ar/admin/', 'Administrador del diario ↗']];
 
