@@ -1,59 +1,111 @@
 {
- "generado": "2026-12-17T17:13:12+00:00",
+ "generado": "2026-12-17T19:02:22+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
+   "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
+   "region": "cuyo",
+   "tema": "Política",
    "ejes": [
-    "latinoamerica"
+    "politica"
    ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-16T22:56+00:00",
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-16T19:44+00:00",
    "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Diario Norte (Chaco)"
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos",
+    "Zona Norte Diario",
+    "Nueva Rioja (La Rioja)"
    ],
    "notas": [
     {
-     "titulo": "El río Paraná superó el nivel de evacuación en Corrientes",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-16-19-56-0-el-rio-parana-supero-el-nivel-de-evacuacion-en-corrientes",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-16T22:56:00+00:00"
+     "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2tnM1A1WTVraldqckQxeEg1NVdORU1PaFNranRxUjJpbVpfSjdJTFF3WjhEX1cxNW5ldGRRYjZ0NEx2LTlvMm8tNXRRM2g3alNwbEFXRmNET0dmeVVBQ2VXNkZTcFdNUld0dm5MT2VFdjFqcXhkVTN0SzQwbTNEQ1lQOXN3ZjhqT3lLa1JQdkdxbUMyaTdnLVBhM2M2R3BfZnprZTUwejFVSkNFaG5hTXN5ekhkNExVZ2s2X1BB?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-16T19:44:01+00:00"
     },
     {
-     "titulo": "El Paraná superó los siete metros en Barranqueras y hay más de 1.700 personas evacuadas",
-     "url": "https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-17T13:33:55+00:00"
+     "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones de 2027",
+     "url": "https://www.unoentrerios.com.ar/el-pais/diputados-aprobo-la-reforma-politica-y-no-habra-paso-las-elecciones-2027-n10297974.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-16T20:51:00+00:00"
+    },
+    {
+     "titulo": "Diputados aprobó la reforma política que suspende las PASO para las elecciones de 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/diputados-aprobo-la-reforma-politica-que-suspende-las-paso-para-las-elecciones-de-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T01:26:07+00:00"
+    },
+    {
+     "titulo": "Tras la suspensión de las PASO, la sesión en Diputados continúa con el debate de la ley Malvinas",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeDBlV0J2Ykx0LV95UTY1Zkx5NlJES2ZDVUZkcHRoNjBwSE9ycERnRHV2andMOFZrNDN2dUg5V0gwOXFXNFhVcW8tQ1lEU21rd0hhRWZSYmt5U0RScTk4ODdZVlkteERldnBSNzVEeEk0bGJlTFA0SnFzSk9aVVJNYzduVnV0RDZrbVp1dk9lTzZTUGU1X3l2U3ZITUhnM0hERFVGTk1KeDZVTDZkSzlTSGJxODRFc3NvcGcxa1QtMEQza0xyejRuSWppaG1xSjDSAcgBQVVfeXFMTm9wVmMxTk5GYkJIUUg5LWh0dXhmOTBTODlkajNXTzlvY0ZhZ0RqM0J5ZzZZMG9sVjRTMjF4a3c0TlBvaG14Mi1WcURocVZWVG0xbWIwcGFRX1FNUmRnOFRTeEFmWDUzSTYtNWJTOEhmUE9hOFlLc1Y2N19HTVB0X1gyRm9sbmprZzM3cDZiLWJKRU5VeVJuTXJvU3h6MklrbTZVYy1SV2paNTBVcVNjVnpvQk5mNHljZUQ3bXdrMUw4R25zOXVmQmQ?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-17T01:39:00+00:00"
+    },
+    {
+     "titulo": "En un largo debate, Diputados aprobó en general la Ley Malvinas",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHhpYW5Cbl84ZWk1a2lDVjNYajBHT19iMUZGMjJ1NEw0dmk0T25yVHpEbmR3V3UxRHJiQXBrTnFlVExISTdxQUxDVGNld2Iyd3NJR1g1aTl5WG93ZTM2b3dsNnlZVlpHMV8wZ0RGSmpNejRfSFotVzVmQ2xIbXFtb0Exb3hDcHhldHcwWjVXSnF4OWtYOXhSN3dUVDdfX2kxakp30gGcAUFVX3lxTE0zd1RmYVJtRXV6TW5wVFlydnBncE03WjVBWlJqRWk2VXpaazhPV19RdzFtOHZVZUo4WTBfdUtFR05JYXJaek5wR1JSNW5EemctOHdPWFExdHJfTGRnNXdWREhxSnFDZEhUTnNrLUczZVZVdm5iQzB3VGxmaFg5MlVwdTlKRy13dzFNLU5jQ3BOV2pGSXBOZmxXdF9rMw?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-17T08:30:00+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Río Negro",
-   "primera_hora": "2026-12-17T13:33+00:00",
+   "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
+   "region": "buenos-aires",
+   "tema": "Geopolítica",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-17T15:00+00:00",
    "medios_regionales": [
-    "Río Negro",
-    "Formosa (prensa local)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
-     "url": "https://www.rionegro.com.ar/energia/el-parque-solar-de-pirane-ya-toma-forma-en-formosa-avanzan-las-obras-clave-rumbo-a-mayo-de-2027-4839979/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-17T13:33:52+00:00"
+     "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
+     "url": "https://www.infoban.com.ar/17/12/2026/san-miguel-registro-la-tasa-de-delitos-mas-baja-del-conurbano-bonaerense-en-2025/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T15:00:16+00:00"
     },
     {
-     "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVmxxSUhjbkZNU2NRa1JsVDNqMWRLWTR1SHFpWnR1cjJNQ3pzRVdTWnJIN0FIUThqRWZ1eFVuOS1hYUU2OGtHNGJTaUdXcGpLX2VMVENCNV8zNmJJNDhPaUc1cW5Oc1ptSzBYcVdNTzBiaFVPSnZGY1VrYzRrSDZKMFhieGFyRmY4NVN3Q01nalphYmthS3QtMUxDNS10bzMtaDB6M0J0ZnBSWGx2b0EwYnBHX3dvbHZFZktNYjZPVVF6VXZ1QThMc3FDaWRIMTl3a1V3MEphVdIB3wFBVV95cUxPLVVxRUotRGloQnhKMVpMSUxqYlRpYzJfNFNFNUxKU0NUajhRVDgzZkVzWkhEM0xkdkFkcFgtcGZLbmpGOW5ZOEd4c0gxYVoySkVCdVdkbDNOSEYzOXpyemI3UkhPdzFUaWxoTUI0cFRLYzJxa1BfODNOYUFaakJQZWpsYzBlai1QVjdlV05BVzl0Q3N2cGRnV1lNMUVpajNpYkYtM2d6ODFmcUtjVGRzSGpMYzdYY0M2R1l0dlZTU0VqR3pKMXFfM0FGc0NZRXVvdWhzVFNGOHR0cG1sdVVV?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T13:33:52+00:00"
+     "titulo": "San Miguel registró la menor tasa de robos y hurtos del conurbano en 2025, según un relevamiento municipal",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/san-miguel-registro-la-menor-tasa-de-robos-y-hurtos-del-conurbano-en-2025-segun-un-relevamiento-municipal/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T15:40:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-17T11:07+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/turismo-en-tigre-julio-zamora-lanzo-la-temporada-de-verano-2027-junto-a-prestadores-y-agencias/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T11:07:27+00:00"
+    },
+    {
+     "titulo": "Zamora lanzó la temporada turística de Tigre junto a prestadores y agencias",
+     "url": "https://www.infoban.com.ar/17/12/2026/zamora-lanzo-la-temporada-turistica-de-tigre-junto-a-prestadores-y-agencias/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T13:14:38+00:00"
     }
    ],
    "avisado": false
@@ -66,12 +118,46 @@
    "mediana_horas_de_ventaja": 23.3
   },
   {
+   "medio": "InfoBAN (zona norte)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 41.8
+  },
+  {
    "medio": "Zona Norte Diario",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 15.0
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
+   "region": "buenos-aires",
+   "tema": "Geopolítica",
+   "ejes": [
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-17T15:00+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "San Miguel registró la tasa de delitos más baja del conurbano bonaerense en 2025",
+     "url": "https://www.infoban.com.ar/17/12/2026/san-miguel-registro-la-tasa-de-delitos-mas-baja-del-conurbano-bonaerense-en-2025/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T15:00:16+00:00"
+    },
+    {
+     "titulo": "San Miguel registró la menor tasa de robos y hurtos del conurbano en 2025, según un relevamiento municipal",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/san-miguel-registro-la-menor-tasa-de-robos-y-hurtos-del-conurbano-en-2025-segun-un-relevamiento-municipal/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T15:40:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "El parque solar de Pirané ya toma forma en Formosa: avanzan las obras clave rumbo a mayo de 2027",
    "region": "norte-grande",
@@ -95,6 +181,36 @@
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVmxxSUhjbkZNU2NRa1JsVDNqMWRLWTR1SHFpWnR1cjJNQ3pzRVdTWnJIN0FIUThqRWZ1eFVuOS1hYUU2OGtHNGJTaUdXcGpLX2VMVENCNV8zNmJJNDhPaUc1cW5Oc1ptSzBYcVdNTzBiaFVPSnZGY1VrYzRrSDZKMFhieGFyRmY4NVN3Q01nalphYmthS3QtMUxDNS10bzMtaDB6M0J0ZnBSWGx2b0EwYnBHX3dvbHZFZktNYjZPVVF6VXZ1QThMc3FDaWRIMTl3a1V3MEphVdIB3wFBVV95cUxPLVVxRUotRGloQnhKMVpMSUxqYlRpYzJfNFNFNUxKU0NUajhRVDgzZkVzWkhEM0xkdkFkcFgtcGZLbmpGOW5ZOEd4c0gxYVoySkVCdVdkbDNOSEYzOXpyemI3UkhPdzFUaWxoTUI0cFRLYzJxa1BfODNOYUFaakJQZWpsYzBlai1QVjdlV05BVzl0Q3N2cGRnV1lNMUVpajNpYkYtM2d6ODFmcUtjVGRzSGpMYzdYY0M2R1l0dlZTU0VqR3pKMXFfM0FGc0NZRXVvdWhzVFNGOHR0cG1sdVVV?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-17T13:33:52+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-17T11:07+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada de verano 2027 junto a prestadores y agencias",
+     "url": "https://www.zonanortediario.com.ar/17/12/2026/turismo-en-tigre-julio-zamora-lanzo-la-temporada-de-verano-2027-junto-a-prestadores-y-agencias/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T11:07:27+00:00"
+    },
+    {
+     "titulo": "Zamora lanzó la temporada turística de Tigre junto a prestadores y agencias",
+     "url": "https://www.infoban.com.ar/17/12/2026/zamora-lanzo-la-temporada-turistica-de-tigre-junto-a-prestadores-y-agencias/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-17T13:14:38+00:00"
     }
    ],
    "avisado": false
@@ -246,6 +362,55 @@
      "url": "https://www.diarionorte.com/338458-operativo-formoseno-con-mas-de-1400-animales-asistidos-y-750-hectareas-de-tierras-altas",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-17T02:12:11+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
+   "region": "cuyo",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-16T19:44+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos",
+    "Zona Norte Diario",
+    "Nueva Rioja (La Rioja)"
+   ],
+   "notas": [
+    {
+     "titulo": "Diputados aprobó la reforma electoral que suspende las PASO",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2tnM1A1WTVraldqckQxeEg1NVdORU1PaFNranRxUjJpbVpfSjdJTFF3WjhEX1cxNW5ldGRRYjZ0NEx2LTlvMm8tNXRRM2g3alNwbEFXRmNET0dmeVVBQ2VXNkZTcFdNUld0dm5MT2VFdjFqcXhkVTN0SzQwbTNEQ1lQOXN3ZjhqT3lLa1JQdkdxbUMyaTdnLVBhM2M2R3BfZnprZTUwejFVSkNFaG5hTXN5ekhkNExVZ2s2X1BB?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-16T19:44:01+00:00"
+    },
+    {
+     "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones de 2027",
+     "url": "https://www.unoentrerios.com.ar/el-pais/diputados-aprobo-la-reforma-politica-y-no-habra-paso-las-elecciones-2027-n10297974.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-16T20:51:00+00:00"
+    },
+    {
+     "titulo": "Diputados aprobó la reforma política que suspende las PASO para las elecciones de 2027",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/diputados-aprobo-la-reforma-politica-que-suspende-las-paso-para-las-elecciones-de-2027/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-17T01:26:07+00:00"
+    },
+    {
+     "titulo": "Tras la suspensión de las PASO, la sesión en Diputados continúa con el debate de la ley Malvinas",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeDBlV0J2Ykx0LV95UTY1Zkx5NlJES2ZDVUZkcHRoNjBwSE9ycERnRHV2andMOFZrNDN2dUg5V0gwOXFXNFhVcW8tQ1lEU21rd0hhRWZSYmt5U0RScTk4ODdZVlkteERldnBSNzVEeEk0bGJlTFA0SnFzSk9aVVJNYzduVnV0RDZrbVp1dk9lTzZTUGU1X3l2U3ZITUhnM0hERFVGTk1KeDZVTDZkSzlTSGJxODRFc3NvcGcxa1QtMEQza0xyejRuSWppaG1xSjDSAcgBQVVfeXFMTm9wVmMxTk5GYkJIUUg5LWh0dXhmOTBTODlkajNXTzlvY0ZhZ0RqM0J5ZzZZMG9sVjRTMjF4a3c0TlBvaG14Mi1WcURocVZWVG0xbWIwcGFRX1FNUmRnOFRTeEFmWDUzSTYtNWJTOEhmUE9hOFlLc1Y2N19HTVB0X1gyRm9sbmprZzM3cDZiLWJKRU5VeVJuTXJvU3h6MklrbTZVYy1SV2paNTBVcVNjVnpvQk5mNHljZUQ3bXdrMUw4R25zOXVmQmQ?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-17T01:39:00+00:00"
+    },
+    {
+     "titulo": "En un largo debate, Diputados aprobó en general la Ley Malvinas",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHhpYW5Cbl84ZWk1a2lDVjNYajBHT19iMUZGMjJ1NEw0dmk0T25yVHpEbmR3V3UxRHJiQXBrTnFlVExISTdxQUxDVGNld2Iyd3NJR1g1aTl5WG93ZTM2b3dsNnlZVlpHMV8wZ0RGSmpNejRfSFotVzVmQ2xIbXFtb0Exb3hDcHhldHcwWjVXSnF4OWtYOXhSN3dUVDdfX2kxakp30gGcAUFVX3lxTE0zd1RmYVJtRXV6TW5wVFlydnBncE03WjVBWlJqRWk2VXpaazhPV19RdzFtOHZVZUo4WTBfdUtFR05JYXJaek5wR1JSNW5EemctOHdPWFExdHJfTGRnNXdWREhxSnFDZEhUTnNrLUczZVZVdm5iQzB3VGxmaFg5MlVwdTlKRy13dzFNLU5jQ3BOV2pGSXBOZmxXdF9rMw?oc=5",
+     "medio": "Nueva Rioja (La Rioja)",
+     "fecha": "2026-12-17T08:30:00+00:00"
     }
    ],
    "avisado": false
@@ -566,7 +731,13 @@
      "fecha": "2026-12-16T00:00:00+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Noticias Argentinas",
+    "url": "https://noticiasargentinas.com/politica/ate-se-movilizara-el-proximo-lunes-hacia-aeroparque-en-el-marco-de-un-paro-nacional-por-24-horas_a6b24087f3bb6b747b8432945",
+    "fecha": "2026-12-17T16:10+00:00",
+    "horas_despues": 41.8
+   }
   },
   {
    "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",

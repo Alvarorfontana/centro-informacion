@@ -1,141 +1,138 @@
 {
- "generado": "2026-12-17T17:13:12+00:00",
+ "generado": "2026-12-17T19:02:22+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
-   "n_medios": 5,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "economia",
-    "internacional",
-    "mercosur",
-    "politica"
-   ],
-   "desde": "2026-12-17T15:26:09+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
-     "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
-     "medio": "Infobae",
-     "fecha": "2026-12-17T15:19:29+00:00"
-    },
-    {
-     "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
-     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T15:04:41+00:00"
-    },
-    {
-     "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
-     "url": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T14:36:06+00:00"
-    },
-    {
-     "titulo": "El Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
-     "url": "https://noticiasargentinas.com/politica/senado-sesionara-para-aprobar-el-presupuesto--con-el-aumento-para-las-universidades_a6b2321cdce9db62e4a071276",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T14:10:00+00:00"
-    },
-    {
-     "titulo": "El Senado sesiona por el Presupuesto 2027 en una jornada que incluye el Súper RIGI",
-     "url": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T14:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Choque fatal en Brasil | Un colectivo de turistas argentinos chocó contra un camión: hay tres muertos y decenas de heridos",
-   "n_medios": 5,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "brasil"
-   ],
-   "desde": "2026-12-17T15:26:09+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y murieron dos personas",
-     "url": "https://www.perfil.com/cordoba/tragedia-en-brasil-un-colectivo-con-53-argentinos-choco-contra-un-camion-y-murieron-dos-personas-aienn9D6bXvk",
-     "medio": "Perfil",
-     "fecha": "2026-12-17T15:08:33+00:00"
-    },
-    {
-     "titulo": "Un ómnibus con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y varios heridos",
-     "url": "https://www.lanacion.com.ar/seguridad/un-micro-con-turistas-argentinos-choco-contra-un-camion-en-brasil-al-menos-dos-muertos-y-varios-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T14:52:17+00:00"
-    },
-    {
-     "titulo": "Un micro en el que viajaban argentinos a Brasil chocó con un camión: al menos dos muertos y varios heridos",
-     "url": "https://noticiasargentinas.com/sociedad/un-micro-en-el-que-viajaban-argentinos-a-brasil-choco-con-un-camion--al-menos-dos-muertos-y-varios-heridos_a6b23e7813bb6b747b8407f1f",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T13:49:11+00:00"
-    },
-    {
-     "titulo": "Choque del micro que trasladaba argentinos en Brasil: ya son tres los muertos y hay decenas de heridos",
-     "url": "https://www.ambito.com/informacion-general/brasil-un-muerto-y-20-heridos-un-micro-que-trasladaba-argentinos-camboriu-n6356816",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T13:44:00+00:00"
-    },
-    {
-     "titulo": "Choque fatal en Brasil | Un colectivo de turistas argentinos chocó contra un camión: hay tres muertos y decenas de heridos",
-     "url": "https://www.rionegro.com.ar/sociedad/choque-fatal-en-brasil-un-colectivo-que-trasladaba-turistas-argentinos-choco-contra-un-camion-hay-un-muerto-y-decenas-de-heridos-4839931/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-17T13:21:50+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado",
+   "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
    "n_medios": 4,
    "paises": [
     "Argentina",
-    "Francia"
+    "España",
+    "Francia",
+    "Italia"
    ],
    "region": null,
    "tema": "Política",
    "ejes": [
+    "internacional",
     "politica"
    ],
-   "desde": "2026-12-17T15:26:09+00:00",
+   "desde": "2026-12-17T19:02:22+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado",
-     "url": "https://www.lanacion.com.ar/el-mundo/burnham-anuncio-que-gran-bretana-eliminara-su-historica-camara-de-los-lores-y-la-reemplazara-por-un-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T15:02:00+00:00"
+     "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+     "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-17T18:53:22+00:00"
     },
     {
-     "titulo": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
-     "url": "https://www.france24.com/es/europa/20261217-el-primer-ministro-brit%C3%A1nico-propone-reemplazar-la-c%C3%A1mara-de-los-lores-por-un-senado-electo",
+     "titulo": "Cámara Baja de EE. UU. anula veto de Trump a ley para revelar archivos Epstein",
+     "url": "https://www.france24.com/es/video/20261217-c%C3%A1mara-baja-de-ee-uu-anula-veto-de-trump-a-ley-para-revelar-archivos-epstein",
      "medio": "France 24 Español",
-     "fecha": "2026-12-17T13:58:44+00:00"
+     "fecha": "2026-12-17T18:21:53+00:00"
     },
     {
-     "titulo": "Burnham tiene un plan para eliminar la Cámara de los Lores y reformar el Estado",
-     "url": "https://noticiasargentinas.com/internacionales/burnham-tiene-un-plan-para-eliminar-la-camara-de-los-lores-y-reformar-el-estado_a6b23e49c3bb6b747b8404245",
+     "titulo": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+     "medio": "ANSA Latina",
+     "fecha": "2026-12-17T18:08:17+00:00"
+    },
+    {
+     "titulo": "EE.UU.: Cámara de Representantes anula veto de Trump a publicación de más archivos de Epstein y pasa al Senado",
+     "url": "https://noticiasargentinas.com/internacionales/trump-veto-un-proyecto-de-ley-que-exigia-divulgar-mas-archivos-sobre-epstein_a6b23d2d63bb6b747b83f14d1",
      "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T13:48:45+00:00"
+     "fecha": "2026-12-17T17:00:48+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Economía",
+   "ejes": [
+    "economia",
+    "fmi",
+    "internacional"
+   ],
+   "desde": "2026-12-17T19:02:22+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
+     "url": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
+     "medio": "Ámbito",
+     "fecha": "2026-12-17T18:31:00+00:00"
     },
     {
-     "titulo": "Reino Unido: Andy Burnham prometió eliminar la Cámara de los Lores y reemplazarla por un Senado electo",
-     "url": "https://www.ambito.com/mundo/reino-unido-andy-burnham-prometio-eliminar-la-camara-los-lores-y-reemplazarla-un-senado-electo-n6356869",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T13:27:00+00:00"
+     "titulo": "Caputo separa los tantos, los USD 20.000 millones del swap irán al dólar y busca otro mecanismo para recomprar deuda",
+     "url": "https://www.perfil.com/economia/caputo-separa-los-tantos-los-usd-20.000-millones-del-swap-iran-al-dolar-y-busca-otro-mecanismo-para-recomprar-deuda-aK7wI9C9yTyJ",
+     "medio": "Perfil",
+     "fecha": "2026-12-17T18:00:06+00:00"
+    },
+    {
+     "titulo": "Caputo aclaró que el swap con Estados Unidos se utilizará para sostener el tipo de cambio y no para pagar deuda",
+     "url": "https://noticiasargentinas.com/economia/caputo-aclaro-que-el-swap-con-estados-unidos-se-utilizara-para-sostener-el-tipo-de-cambio-y-no-para-pagar-deuda_a6b2415ba3bb6b747b843ee06",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-17T17:04:53+00:00"
+    },
+    {
+     "titulo": "Caputo aclaró qué pasará con el swap de Estados Unidos y anticipó otro mecanismo para recomprar deuda",
+     "url": "https://www.cronista.com/economia-politica/caputo-aclaro-que-pasara-con-el-swap-de-estados-unidos-y-anticipo-otro-mecanismo-para-recomprar-deuda/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-17T17:02:06+00:00"
+    },
+    {
+     "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
+     "url": "https://www.clarin.com/economia/caputo-dijo-swap-eeuu-solo-usara-intervenir-dolar-negocia-separado-recompra-bonos_0_WLmcJEI7uQ.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-17T16:53:44+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-12-17T19:02:22+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”",
+     "url": "https://www.lanacion.com.ar/politica/milei-invito-a-pedro-rosemblat-a-entrevistarlo-en-vivo-en-la-casa-rosada-mano-a-mano-nid17122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-17T18:55:54+00:00"
+    },
+    {
+     "titulo": "Javier Milei invitó a Pedro Rosemblat a una entrevista en Casa Rosada: «Te espero para un mano a mano»",
+     "url": "https://www.rionegro.com.ar/politica/javier-milei-invito-a-pedro-rosemblat-a-una-entrevista-en-casa-rosada-te-espero-para-un-mano-a-mano-4840534/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-17T18:13:22+00:00"
+    },
+    {
+     "titulo": "Milei aceptó el mano a mano con Pedro Rosemblat en Casa Rosada y el conductor reaccionó al aire",
+     "url": "https://www.perfil.com/politica/milei-acepto-el-mano-a-mano-con-pedro-rosemblat-en-casa-rosada-y-el-conductor-reacciono-al-aire-aWzH86y6qOIy",
+     "medio": "Perfil",
+     "fecha": "2026-12-17T17:46:22+00:00"
+    },
+    {
+     "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
+     "url": "https://noticiasargentinas.com/politica/milei-invito-a-pedro-rosemblat-a-una-entrevista-en-vivo-en-la-casa-rosada_a6b241da43bb6b747b8445a86",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-17T17:37:00+00:00"
     }
    ]
   }
