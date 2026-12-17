@@ -1,57 +1,8 @@
 {
- "generado": "2026-12-17T15:26:09+00:00",
+ "generado": "2026-12-17T16:06:21+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
-  {
-   "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
-   "n_medios": 7,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "economia",
-    "internacional",
-    "mercosur",
-    "politica"
-   ],
-   "desde": "2026-12-17T15:26:09+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
-     "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
-     "medio": "Infobae",
-     "fecha": "2026-12-17T15:19:29+00:00"
-    },
-    {
-     "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
-     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T15:04:41+00:00"
-    },
-    {
-     "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
-     "url": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T14:36:06+00:00"
-    },
-    {
-     "titulo": "El Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
-     "url": "https://noticiasargentinas.com/politica/senado-sesionara-para-aprobar-el-presupuesto--con-el-aumento-para-las-universidades_a6b2321cdce9db62e4a071276",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T14:10:00+00:00"
-    },
-    {
-     "titulo": "El Senado sesiona por el Presupuesto 2027 en una jornada que incluye el Súper RIGI",
-     "url": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T14:00:00+00:00"
-    }
-   ]
-  },
   {
    "titulo": "Un micro con turistas argentinos chocó contra un camión en Brasil: un muerto y heridos",
    "n_medios": 7,
@@ -95,6 +46,55 @@
      "url": "https://www.rionegro.com.ar/sociedad/choque-fatal-en-brasil-un-colectivo-que-trasladaba-turistas-argentinos-choco-contra-un-camion-hay-un-muerto-y-decenas-de-heridos-4839931/",
      "medio": "Río Negro",
      "fecha": "2026-12-17T13:21:50+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "economia",
+    "internacional",
+    "mercosur",
+    "politica"
+   ],
+   "desde": "2026-12-17T15:26:09+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
+     "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
+     "medio": "Infobae",
+     "fecha": "2026-12-17T15:19:29+00:00"
+    },
+    {
+     "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-17T15:04:41+00:00"
+    },
+    {
+     "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
+     "url": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
+     "medio": "Página/12",
+     "fecha": "2026-12-17T14:36:06+00:00"
+    },
+    {
+     "titulo": "El Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
+     "url": "https://noticiasargentinas.com/politica/senado-sesionara-para-aprobar-el-presupuesto--con-el-aumento-para-las-universidades_a6b2321cdce9db62e4a071276",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-17T14:10:00+00:00"
+    },
+    {
+     "titulo": "El Senado sesiona por el Presupuesto 2027 en una jornada que incluye el Súper RIGI",
+     "url": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
+     "medio": "Ámbito",
+     "fecha": "2026-12-17T14:00:00+00:00"
     }
    ]
   },

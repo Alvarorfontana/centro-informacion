@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:26:09+00:00",
+ "generado": "2026-12-17T16:06:22+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -919,42 +919,6 @@
      "url": "https://www.infoban.com.ar/14/12/2026/la-undelta-tendra-sede-en-escobar/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-14T21:14:38+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Escuela Municipal de Formación Pública: un año de avances y nuevas oportunidades",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "El Sureño (Tierra del Fuego)",
-   "primera_hora": "2026-12-14T15:45+00:00",
-   "medios_regionales": [
-    "El Sureño (Tierra del Fuego)",
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Escuela Municipal de Formación Pública: un año de avances y nuevas oportunidades",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1hGMDRuc0NsQ1Q3ZWlJc2tTZkNaNXhYMlpjV3Y5SGozRjZEazd5bUc3cWZXeDZyN0FYajhHSjJOZF9vM0hpVFB0NEVrOGdHNHlZSEVMSm8wOUtTb0FWWGFxSmdUdzBQWDktOW5odGx2MlBVTWhsUkFHT1k2b2tFY2Q3M2FMM1MydUVJZ19BUDlub1pJcUlIWUhRaUlLSWlwbHlqSU50QXR6M2c?oc=5",
-     "medio": "El Sureño (Tierra del Fuego)",
-     "fecha": "2026-12-14T15:45:31+00:00"
-    },
-    {
-     "titulo": "Escobar entregó computadoras y ventiladores a escuelas públicas del distrito",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/escobar-entrego-computadoras-y-ventiladores-a-escuelas-publicas-del-distrito/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-14T18:40:53+00:00"
-    },
-    {
-     "titulo": "El municipio entregó computadoras y ventiladores a escuelas públicas de Escobar",
-     "url": "https://www.infoban.com.ar/14/12/2026/el-municipio-entrego-computadoras-y-ventiladores-a-escuelas-publicas-de-escobar/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-14T21:25:00+00:00"
     }
    ],
    "avisado": false
