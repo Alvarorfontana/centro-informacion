@@ -1,18 +1,16 @@
 {
- "generado": "2026-12-17T23:09:18+00:00",
+ "generado": "2026-12-17T23:53:51+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "EE.UU.: Congreso anula veto de Trump a nueva ley sobre el caso Epstein",
-   "n_medios": 7,
+   "titulo": "El Congreso de EE.UU anuló el veto de Trump sobre los archivos de Epstein",
+   "n_medios": 5,
    "paises": [
     "Alemania",
     "Argentina",
     "Estados Unidos",
-    "Francia",
     "Italia",
-    "Reino Unido",
     "Rusia"
    ],
    "region": null,
@@ -57,8 +55,8 @@
    ]
   },
   {
-   "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
-   "n_medios": 8,
+   "titulo": "Ordenan sacarle la tobillera a Cristina Kirchner y anulan la restricción de las visitas",
+   "n_medios": 7,
    "paises": [
     "Argentina",
     "Brasil"
@@ -105,19 +103,15 @@
    ]
   },
   {
-   "titulo": "Celebra Milei, la inflación mayorista fue del 0% en noviembre según el Indec",
-   "n_medios": 7,
+   "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+   "n_medios": 4,
    "paises": [
     "Argentina"
    ],
    "region": null,
-   "tema": "Política",
+   "tema": "Economía",
    "ejes": [
-    "brasil",
     "economia",
-    "fmi",
-    "internacional",
-    "mercosur",
     "politica"
    ],
    "desde": "2026-12-17T23:09:18+00:00",
@@ -136,12 +130,6 @@
      "fecha": "2026-12-17T21:42:55+00:00"
     },
     {
-     "titulo": "Javier Milei celebró la baja de la inflación y lanzó una indirecta contra Lula da Silva en Miami",
-     "url": "https://www.ambito.com/politica/javier-milei-expone-empresarios-e-inversores-el-america-business-forum-miami-n6357159",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T21:26:00+00:00"
-    },
-    {
      "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
      "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
      "medio": "Uno Entre Ríos",
@@ -152,52 +140,6 @@
      "url": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/",
      "medio": "El Cronista",
      "fecha": "2026-12-17T19:55:01+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Apagón masivo en el norte afectó a cinco provincias",
-   "n_medios": 5,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "energia"
-   ],
-   "desde": "2026-12-17T23:09:18+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Apagón masivo en el norte argentino: cinco provincias se quedaron sin luz por una falla en el sistema eléctrico",
-     "url": "https://www.perfil.com/sociedad/apagon-masivo-en-el-norte-argentino-cinco-provincias-se-quedaron-sin-luz-por-una-falla-en-el-sistema-electrico-aYoNF8T2QIZR",
-     "medio": "Perfil",
-     "fecha": "2026-12-17T22:56:51+00:00"
-    },
-    {
-     "titulo": "Apagón masivo en el norte afectó a cinco provincias",
-     "url": "https://noticiasargentinas.com/sociedad/apagon-masivo-en-el-norte-afecto-a-cinco-provincias_a6b245f5e3bb6b747b84b7191",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T22:29:53+00:00"
-    },
-    {
-     "titulo": "Masivo apagón en el NOA: cinco provincias sin luz",
-     "url": "https://www.pagina12.com.ar/2026/12/17/masivo-apagon-en-el-noa-cinco-provincias-sin-luz/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T21:44:39+00:00"
-    },
-    {
-     "titulo": "Masivo apagón en el norte argentino: investigan el origen del colapso de tensión que afectó a cinco provincias",
-     "url": "https://www.ambito.com/masivo-apagon-el-norte-argentino-cinco-provincias-afectadas-una-falla-en-el-sistema-transporte-electrico-n6357065",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T19:37:00+00:00"
-    },
-    {
-     "titulo": "Cómo se originó el apagón que dejó sin luz a Tucumán y a las provincias del NOA",
-     "url": "https://www.lagaceta.com.ar/nota/1167470/sociedad/como-se-origino-apagon-dejo-sin-luz-tucuman-provincias-noa.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-17T19:27:00+00:00"
     }
    ]
   }
