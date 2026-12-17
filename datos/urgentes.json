@@ -1,54 +1,8 @@
 {
- "generado": "2026-12-17T16:06:21+00:00",
+ "generado": "2026-12-17T17:13:12+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
-  {
-   "titulo": "Un micro con turistas argentinos chocó contra un camión en Brasil: un muerto y heridos",
-   "n_medios": 7,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "brasil"
-   ],
-   "desde": "2026-12-17T15:26:09+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y murieron dos personas",
-     "url": "https://www.perfil.com/cordoba/tragedia-en-brasil-un-colectivo-con-53-argentinos-choco-contra-un-camion-y-murieron-dos-personas-aienn9D6bXvk",
-     "medio": "Perfil",
-     "fecha": "2026-12-17T15:08:33+00:00"
-    },
-    {
-     "titulo": "Un ómnibus con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y varios heridos",
-     "url": "https://www.lanacion.com.ar/seguridad/un-micro-con-turistas-argentinos-choco-contra-un-camion-en-brasil-al-menos-dos-muertos-y-varios-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T14:52:17+00:00"
-    },
-    {
-     "titulo": "Un micro en el que viajaban argentinos a Brasil chocó con un camión: al menos dos muertos y varios heridos",
-     "url": "https://noticiasargentinas.com/sociedad/un-micro-en-el-que-viajaban-argentinos-a-brasil-choco-con-un-camion--al-menos-dos-muertos-y-varios-heridos_a6b23e7813bb6b747b8407f1f",
-     "medio": "Noticias Argentinas",
-     "fecha": "2026-12-17T13:49:11+00:00"
-    },
-    {
-     "titulo": "Choque del micro que trasladaba argentinos en Brasil: ya son tres los muertos y hay decenas de heridos",
-     "url": "https://www.ambito.com/informacion-general/brasil-un-muerto-y-20-heridos-un-micro-que-trasladaba-argentinos-camboriu-n6356816",
-     "medio": "Ámbito",
-     "fecha": "2026-12-17T13:44:00+00:00"
-    },
-    {
-     "titulo": "Choque fatal en Brasil | Un colectivo de turistas argentinos chocó contra un camión: hay tres muertos y decenas de heridos",
-     "url": "https://www.rionegro.com.ar/sociedad/choque-fatal-en-brasil-un-colectivo-que-trasladaba-turistas-argentinos-choco-contra-un-camion-hay-un-muerto-y-decenas-de-heridos-4839931/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-17T13:21:50+00:00"
-    }
-   ]
-  },
   {
    "titulo": "Senado, en vivo: comenzó la sesión para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
    "n_medios": 5,
@@ -95,6 +49,52 @@
      "url": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
      "medio": "Ámbito",
      "fecha": "2026-12-17T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Choque fatal en Brasil | Un colectivo de turistas argentinos chocó contra un camión: hay tres muertos y decenas de heridos",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "brasil"
+   ],
+   "desde": "2026-12-17T15:26:09+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y murieron dos personas",
+     "url": "https://www.perfil.com/cordoba/tragedia-en-brasil-un-colectivo-con-53-argentinos-choco-contra-un-camion-y-murieron-dos-personas-aienn9D6bXvk",
+     "medio": "Perfil",
+     "fecha": "2026-12-17T15:08:33+00:00"
+    },
+    {
+     "titulo": "Un ómnibus con turistas argentinos chocó contra un camión en Brasil: al menos dos muertos y varios heridos",
+     "url": "https://www.lanacion.com.ar/seguridad/un-micro-con-turistas-argentinos-choco-contra-un-camion-en-brasil-al-menos-dos-muertos-y-varios-nid17122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-17T14:52:17+00:00"
+    },
+    {
+     "titulo": "Un micro en el que viajaban argentinos a Brasil chocó con un camión: al menos dos muertos y varios heridos",
+     "url": "https://noticiasargentinas.com/sociedad/un-micro-en-el-que-viajaban-argentinos-a-brasil-choco-con-un-camion--al-menos-dos-muertos-y-varios-heridos_a6b23e7813bb6b747b8407f1f",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-17T13:49:11+00:00"
+    },
+    {
+     "titulo": "Choque del micro que trasladaba argentinos en Brasil: ya son tres los muertos y hay decenas de heridos",
+     "url": "https://www.ambito.com/informacion-general/brasil-un-muerto-y-20-heridos-un-micro-que-trasladaba-argentinos-camboriu-n6356816",
+     "medio": "Ámbito",
+     "fecha": "2026-12-17T13:44:00+00:00"
+    },
+    {
+     "titulo": "Choque fatal en Brasil | Un colectivo de turistas argentinos chocó contra un camión: hay tres muertos y decenas de heridos",
+     "url": "https://www.rionegro.com.ar/sociedad/choque-fatal-en-brasil-un-colectivo-que-trasladaba-turistas-argentinos-choco-contra-un-camion-hay-un-muerto-y-decenas-de-heridos-4839931/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-17T13:21:50+00:00"
     }
    ]
   },
