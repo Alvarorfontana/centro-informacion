@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f0f10">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>DF Montaje</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: herramienta de edición profesional, sobria y rápida, en manos de un periodista
+   IDEA: la isla de montaje de un canal de noticias — monitor de salida arriba, tira de película abajo
+   PICTURE: el monitor que muestra la escena tal como va a salir (placa, zócalo, marca) y se reproduce
+   COLOUR and TYPE: grafito profundo, rojo Diario Federal, ámbar para fotos; Archivo + Archivo Narrow
+   LAYOUT: app de una columna con barra inferior en el teléfono; monitor a la izquierda y paneles a la derecha en pantallas anchas */
+:root{color-scheme:dark;--bg:#0f0f10;--s1:#18181a;--s2:#222225;--s3:#2c2c30;--ink:#f3f1ed;--mute:#9a978f;--line:#2f2f33;--red:#e0182f;--red2:#b30f22;--amber:#e6a23c;--slate:#8c96a8;--r:14px;--sb:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-top,0px)}
+:root[data-theme=light]{color-scheme:light;--bg:#f2f0ec;--s1:#fff;--s2:#f4f2ee;--s3:#e7e4de;--ink:#141414;--mute:#6a675f;--line:#dcd8d0;--slate:#5c6678}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+svg{display:block}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* barra superior */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + var(--st)) 16px 10px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--red);display:grid;place-items:center}
+.logo b{font:700 17px/1 "Archivo Narrow",sans-serif;letter-spacing:.02em}
+.logo small{display:block;font-size:12px;color:var(--mute);font-weight:500;margin-top:2px;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ibtn{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--ink)}
+.ibtn:disabled{opacity:.3}
+.ibtn:active{background:var(--s2)}
+
+/* estructura */
+.app{max-width:1240px;margin:0 auto;padding:0 0 calc(96px + var(--sb))}
+.stage{padding:14px 16px 0}
+.panel{padding:6px 16px 16px}
+@media(min-width:980px){
+  .app{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;padding:20px 28px 40px}
+  .stage{position:sticky;top:84px;align-self:start;padding:0}
+  .panel{padding:0}
+  nav.tabs{position:static!important;border:1px solid var(--line)!important;border-radius:var(--r);margin-bottom:16px;padding:6px!important;background:var(--s1)!important}
+}
+
+/* monitor */
+.mon-wrap{background:#000;border-radius:var(--r);padding:10px;border:1px solid #222;box-shadow:0 18px 40px -20px #000}
+.monitor{position:relative;width:100%;margin:0 auto;aspect-ratio:16/9;max-height:52vh;overflow:hidden;border-radius:6px;background:#111;container-type:inline-size;color:#fff}
+.monitor.v{aspect-ratio:9/16;width:auto;height:52vh}
+.monitor.c{aspect-ratio:1/1;width:auto;height:min(52vh,100%)}
+@media(max-width:979px){.monitor.v,.monitor.c{height:44vh}}
+.ly{position:absolute;inset:0;display:grid;place-items:center;text-align:center;animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.pl-t{font:800 8cqw/1.02 Archivo,sans-serif;white-space:pre-line;padding:0 8cqw;text-wrap:balance}
+.monitor.v .pl-t{font-size:11cqw}
+.pl-r{width:12cqw;height:.7cqw;background:var(--red);margin:3.4cqw auto 2.4cqw}
+.pl-s{font:500 3.1cqw/1.3 Archivo,sans-serif;color:#bbb;padding:0 8cqw}
+.monitor.v .pl-s{font-size:4.6cqw}
+.clipbg{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 20%,#3a4150,#151820 70%)}
+.fotobg{position:absolute;inset:-6%;background:radial-gradient(90% 80% at 70% 30%,#c99a5b,#5b3a22 60%,#24160d)}
+.playing .fotobg{animation:kb 6s linear forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.ph{position:relative;display:grid;justify-items:center;gap:1.6cqw;color:#ffffffb3;font:600 2.8cqw/1.2 Archivo,sans-serif}
+.ph svg{width:9cqw;height:9cqw;stroke-width:1.4}
+.zoc{position:absolute;left:0;bottom:7%;display:flex;align-items:stretch;max-width:66%;text-align:left}
+.zoc i{width:1.3cqw;background:var(--red)}
+.zoc div{background:#000000c4;padding:1.5cqw 3cqw 1.6cqw 2.2cqw}
+.zoc b{display:block;font:800 3.6cqw/1.15 Archivo,sans-serif}
+.zoc span{display:block;font:500 2.5cqw/1.25 Archivo,sans-serif;color:#ddd;margin-top:.5cqw}
+.monitor.v .zoc{max-width:88%}.monitor.v .zoc b{font-size:5.4cqw}.monitor.v .zoc span{font-size:3.8cqw}
+.mrk{position:absolute;top:4%;right:3%;background:#e0182fe0;font:700 2.1cqw/1 Archivo,sans-serif;padding:.9cqw 1.3cqw;letter-spacing:.02em}
+.monitor.v .mrk{font-size:3.2cqw}
+.empty{color:#777;font-size:3cqw}
+
+/* transporte */
+.trans{display:flex;align-items:center;gap:6px;margin-top:10px;color:#ddd}
+.tc{font:600 15px/1 ui-monospace,Menlo,monospace;margin-left:4px;font-variant-numeric:tabular-nums}
+.tc small{color:#777}
+.play{width:48px;height:48px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;margin-left:auto}
+.play svg{fill:#fff;stroke:none;width:20px;height:20px}
+.trans .ibtn{color:#ddd}
+
+/* línea de tiempo */
+.tl{margin-top:14px;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:12px 0 12px}
+.tl-h{display:flex;justify-content:space-between;align-items:baseline;padding:0 14px 8px;font-size:13px;color:var(--mute)}
+.tl-h b{color:var(--ink);font:700 15px "Archivo Narrow",sans-serif}
+.strip{position:relative;overflow-x:auto;scroll-snap-type:x proximity;padding:0 14px 4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.track{position:relative;display:flex;gap:3px;height:68px;width:max-content}
+.blk{position:relative;flex:none;height:100%;border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;text-align:left;overflow:hidden;scroll-snap-align:start}
+.blk.placa{background:linear-gradient(180deg,#4a4f5c,#33363f)}
+.blk.clip{background:linear-gradient(180deg,var(--red),var(--red2))}
+.blk.foto{background:linear-gradient(180deg,#e9ac4c,#c27f1d)}
+.blk.clip::after{content:"";position:absolute;left:0;right:0;top:3px;height:4px;background:repeating-linear-gradient(90deg,#ffffff55 0 6px,transparent 6px 11px)}
+.blk.sel{outline:2px solid var(--ink);outline-offset:2px}
+.blk small{font:700 11px/1 "Archivo Narrow",sans-serif;opacity:.9;margin-top:4px;white-space:nowrap}
+.blk span{font:600 12px/1.15 Archivo,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.head{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);pointer-events:none;border-radius:2px;transition:left .08s linear}
+.head::before{content:"";position:absolute;top:-4px;left:-5px;border:6px solid transparent;border-top:7px solid var(--ink)}
+
+/* pestañas */
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 8px calc(6px + var(--sb));background:color-mix(in srgb,var(--s1) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+nav.tabs button{display:grid;justify-items:center;gap:2px;padding:6px 0;border-radius:10px;font:600 12px/1.2 Archivo,sans-serif;color:var(--mute);min-height:52px}
+nav.tabs button[aria-selected=true]{color:var(--ink)}
+nav.tabs button[aria-selected=true] .ico{color:var(--red)}
+.view{display:none}.view.on{display:block;animation:fadein .2s}
+h2{font:700 20px/1.2 "Archivo Narrow",sans-serif;margin:14px 0 4px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
+
+/* lista de escenas */
+.scn{display:flex;align-items:center;gap:12px;width:100%;padding:10px;border-radius:12px;background:var(--s1);border:1px solid var(--line);margin-bottom:8px;text-align:left;min-height:64px}
+.scn.sel{border-color:var(--ink)}
+.chip{flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.chip.placa{background:#3d414c}.chip.clip{background:var(--red)}.chip.foto{background:var(--amber)}
+.scn .tx{flex:1;overflow:hidden}
+.scn .tx b{display:block;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scn .tx span{display:block;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scn .du{font:600 14px ui-monospace,Menlo,monospace;color:var(--mute);font-variant-numeric:tabular-nums}
+.addrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.addrow button{display:grid;justify-items:center;gap:6px;padding:14px 6px;border-radius:12px;border:1px dashed var(--line);font-weight:600;font-size:14px;color:var(--ink)}
+.addrow button:active{background:var(--s2)}
+.addrow .ico{color:var(--mute)}
+
+/* IA */
+.ia-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ia{padding:14px;border-radius:14px;background:var(--s1);border:1px solid var(--line);text-align:left;display:grid;gap:8px;align-content:start;min-height:132px}
+.ia i{width:38px;height:38px;border-radius:10px;background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red);display:grid;place-items:center}
+.ia b{font-weight:600;font-size:15px;line-height:1.25}
+.ia span{font-size:13px;color:var(--mute);line-height:1.35}
+.note{display:flex;gap:10px;padding:12px;border-radius:12px;background:var(--s2);font-size:13px;color:var(--mute);margin-top:14px}
+.note .ico{flex:none;color:var(--amber);width:20px;height:20px}
+
+/* guion y formularios */
+pre{margin:0;overflow:auto;max-height:52vh;background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,monospace;color:var(--ink)}
+.k{color:var(--mute)}.v{color:#e9ac4c}
+:root[data-theme=light] .v{color:#9a5b00}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;font-weight:600;background:var(--s2);border:1px solid var(--line)}
+.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+.btn.full{width:100%}
+.btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btns .btn{flex:1}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-bottom:6px}
+.fld input,.fld textarea{width:100%;font:16px Archivo,sans-serif;color:var(--ink);background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+.fld textarea{min-height:96px;resize:vertical;line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg button{display:grid;justify-items:center;gap:8px;padding:12px 4px;border-radius:12px;border:1px solid var(--line);background:var(--s1);font-size:13px;font-weight:600}
+.seg button[aria-pressed=true]{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.seg u{display:block;border:2px solid currentColor;border-radius:3px;text-decoration:none}
+.steps{margin:14px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--s3);display:grid;place-items:center;font-weight:700;font-size:13px}
+code{font:13px ui-monospace,Menlo,monospace;background:var(--s2);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+
+/* hoja inferior */
+.veil{position:fixed;inset:0;background:#0009;z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;max-height:88vh;overflow:auto;background:var(--s1);border-radius:20px 20px 0 0;padding:8px 18px calc(20px + var(--sb));transform:translateY(calc(100% + 60px));transition:transform .28s cubic-bezier(.2,.8,.2,1);border-top:1px solid var(--line)}
+.sheet.on{transform:none}
+@media(min-width:700px){.sheet{left:50%;right:auto;width:560px;margin-left:-280px}}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--s3);margin:4px auto 12px}
+.sh-h{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sh-h h3{margin:0;font:700 19px "Archivo Narrow",sans-serif;flex:1}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:4px}
+.tools button{display:grid;justify-items:center;gap:4px;padding:10px 4px;border-radius:12px;background:var(--s2);font-size:12px;font-weight:600}
+.tools button.del{color:var(--red)}
+.tools button:disabled{opacity:.35}
+.toast{position:fixed;left:50%;bottom:calc(92px + var(--sb));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;font-size:14px;opacity:0;transition:.25s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+video.media{object-fit:contain;background:#000}
+.playing img.media{animation:kb 6s linear forwards}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.mit{background:var(--s1);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.mit .th{aspect-ratio:4/3;background:var(--s2);position:relative;overflow:hidden}
+.mit .th img,.mit .th video{width:100%;height:100%;object-fit:cover;display:block}
+.mit .th em{position:absolute;left:6px;top:6px;background:#000a;color:#fff;font:600 11px Archivo,sans-serif;padding:2px 6px;border-radius:5px;font-style:normal}
+.mit .in{padding:8px 10px;font-size:12px;color:var(--mute);flex:1}
+.mit .in b{display:block;color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mit .ac{display:flex;border-top:1px solid var(--line)}
+.mit .ac button{flex:1;min-height:42px;font-weight:600;font-size:13px}
+.mit .ac button+button{border-left:1px solid var(--line);color:var(--mute)}
+.srch{display:flex;gap:8px;margin-top:18px}
+.srch input{flex:1;font:16px Archivo,sans-serif;color:var(--ink);background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+h3{font:700 16px "Archivo Narrow",sans-serif;margin:22px 0 0}
+.bj{list-style:none;padding:0;margin:10px 0 0}.bj li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--s2);margin-bottom:8px;font-size:14px}.bj li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bj small{color:var(--mute)}
+.upl{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:14px;background:var(--red);color:#fff;font-weight:600;cursor:pointer}
+.demo{font-size:12px;color:var(--mute);margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.track{display:flex;flex-direction:column;gap:4px;height:auto;width:max-content;position:relative}
+.strip{scroll-snap-type:none}
+.regla{position:relative;height:18px}
+.regla span{position:absolute;top:0;border-left:1px solid var(--line);padding-left:4px;font:500 10px/16px ui-monospace,monospace;color:var(--mute)}
+.pista{display:flex;height:40px}
+.pista.txt{height:34px}
+.pista.vacia{border:1px dashed var(--line);border-radius:6px;height:28px;align-items:center;padding-left:10px;font-size:11px;color:var(--mute)}
+.seg-i{flex:none;height:100%;overflow:hidden;text-align:left;padding:5px 8px;border-radius:6px;border-right:2px solid var(--s1);color:#fff;white-space:nowrap}
+.seg-i b{display:block;font-size:12px;line-height:1.2}.seg-i small{display:block;font-size:10px;opacity:.75}
+.seg-i.on{box-shadow:inset 0 0 0 2px #fff}
+.track .blk{height:100%;display:block;padding:0 6px;font:500 11px/34px Archivo,sans-serif;white-space:nowrap;text-overflow:ellipsis;border-radius:6px;border-right:2px solid var(--s1);background:var(--s3);color:var(--ink)}
+.track .blk.sel{outline:2px solid var(--red);outline-offset:-2px}
+.c1{background:linear-gradient(135deg,#7a5a35,#1d150d)}
+.c2{background:#101a26 url(mapa-gaza.jpg) center/cover}
+.c3{background:linear-gradient(135deg,#2f5d50,#0d1a17)}
+.c4{background:linear-gradient(135deg,#5b4a78,#15101f)}
+.c5{background:linear-gradient(135deg,#8a2b2b,#1c0b0b)}
+.c6{background:linear-gradient(135deg,#333,#000)}
+.pista .seg-i.c2{background-position:center}
+.pl-n{font:700 2.6cqw/1 "Archivo Narrow",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#ddd;margin-bottom:2.4cqw}
+.sub-doc{position:absolute;left:0;right:0;bottom:0;padding:9cqw 7cqw 4cqw;background:linear-gradient(transparent,#000e 55%);text-align:center}
+.sub-doc p{margin:0;font:600 3.9cqw/1.3 Archivo,sans-serif}
+
+.barra{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:10px 0}
+.barra button{display:grid;justify-items:center;gap:2px;padding:8px 0;border-radius:10px;background:var(--s1);border:1px solid var(--line);font:600 10px/1.2 Archivo,sans-serif;min-height:56px}
+.barra i{font-style:normal;font-size:18px}
+.barra .rec{background:var(--red);color:#fff}
+.pista.son{display:block;position:relative;height:28px}
+.voz{position:absolute;top:0;height:100%;background:#15803d;color:#fff;border-radius:6px;font-size:11px;overflow:hidden}
+.mus{background:#1d4ed8;border-style:solid;color:#fff;text-align:left}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-placa" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 10h8M9.5 14h5"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5v4M12 5v4M17 5v4M10.5 12.5v4l3.5-2z"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-5 4 4 3-3 6 6"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 15h18M8 4v16M16 4v16"/></symbol>
+  <symbol id="i-ia" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9.5l-4.7 1.9L12 16l-1.8-4.6L5.5 9.5l4.7-1.9z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+  <symbol id="i-ajustes" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M18 6l-8 6 8 6zM6 6v12"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M6 6l8 6-8 6zM18 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-dup" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></symbol>
+  <symbol id="i-del" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 011-1h10"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6h14M12 6v13M9 19h6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-cc" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></symbol>
+  <symbol id="i-up2" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="logo"><i><svg class="ico" style="width:18px;height:18px;stroke:#fff"><use href="#i-film"/></svg></i>
+    <div><b>DF MONTAJE</b><small id="hTitulo"></small></div></div>
+  <button class="ibtn" id="undo" aria-label="Deshacer" disabled><svg class="ico"><use href="#i-undo"/></svg></button>
+</header>
+
+<div class="app">
+  <section class="stage">
+    <div class="mon-wrap">
+      <div class="monitor" id="monitor"></div>
+      <div class="trans">
+        <button class="ibtn" id="prev" aria-label="Escena anterior"><svg class="ico"><use href="#i-prev"/></svg></button>
+        <button class="ibtn" id="next" aria-label="Escena siguiente"><svg class="ico"><use href="#i-next"/></svg></button>
+        <span class="tc" id="tc">0:00 <small>/ 0:00</small></span>
+        <button class="play" id="play" aria-label="Reproducir"><svg><use href="#i-play"/></svg></button>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="tl-h"><b>Línea de tiempo</b><span id="tlInfo"></span></div>
+      <div class="strip" id="strip"><div class="track" id="track"></div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="montaje" aria-selected="true"><svg class="ico"><use href="#i-film"/></svg>Montaje</button>
+      <button role="tab" data-tab="material" aria-selected="false"><svg class="ico"><use href="#i-foto"/></svg>Material</button>
+      <button role="tab" data-tab="ia" aria-selected="false"><svg class="ico"><use href="#i-ia"/></svg>IA</button>
+      <button role="tab" data-tab="guion" aria-selected="false"><svg class="ico"><use href="#i-code"/></svg>Guion</button>
+      <button role="tab" data-tab="proyecto" aria-selected="false"><svg class="ico"><use href="#i-ajustes"/></svg>Proyecto</button>
+    </nav>
+
+    <div class="view on" id="v-montaje">
+      <h2>Escenas</h2>
+      <p class="sub">Tocá una escena para editarla. El orden de la lista es el orden del video.</p>
+      <div id="lista"></div>
+      <div class="addrow">
+        <button data-add="placa"><svg class="ico"><use href="#i-placa"/></svg>Placa</button>
+        <button data-add="clip"><svg class="ico"><use href="#i-clip"/></svg>Clip</button>
+        <button data-add="foto"><svg class="ico"><use href="#i-foto"/></svg>Foto</button>
+      </div>
+      <p class="demo">Borrador de Gaza 1972. Los cambios quedan guardados en este teléfono.</p>
+    </div>
+
+    <div class="view" id="v-material">
+      <h2>Material</h2>
+      <p class="sub">Subí fotos y videos desde el teléfono o buscá imágenes de uso libre. Tocá "Usar" para sumarlas al video.</p>
+      <label class="upl" for="up"><svg class="ico"><use href="#i-up2"/></svg>Subir fotos o videos</label>
+      <input type="file" id="up" accept="image/*,video/*" multiple hidden>
+      <form class="srch" id="srch"><input id="q" type="search" placeholder="Buscar imágenes libres" aria-label="Buscar imágenes libres"><button class="btn pri" type="submit" aria-label="Buscar"><svg class="ico"><use href="#i-search"/></svg></button></form>
+      <div class="mgrid" id="res"></div>
+      <h3>Bajar de un link</h3>
+      <p class="sub">Pegá el link de Instagram, X, YouTube o TikTok. El módulo lo baja solo y aparece abajo en uno o dos minutos.</p>
+      <form class="srch" id="bjForm" style="margin-top:8px"><input id="bjUrl" type="url" inputmode="url" placeholder="https://…" aria-label="Link del video"><button class="btn pri" type="submit">Bajar</button></form>
+      <ul class="bj" id="bjLista"></ul>
+      <h3>Tu material</h3>
+      <div class="mgrid" id="mat"></div>
+    </div>
+
+    <div class="view" id="v-ia">
+      <h2>Asistente IA</h2>
+      <p class="sub">Elegí una tarea. El asistente trabaja sobre el guion que estás armando.</p>
+      <div class="ia-grid" id="iaGrid"></div>
+      <div class="note"><svg class="ico"><use href="#i-info"/></svg><span>Por ahora cada tarea arma el pedido y lo pegás en tu chat con Claude. Cuando el panel esté publicado en Vercel, la respuesta va a llegar acá mismo.</span></div>
+    </div>
+
+    <div class="view" id="v-guion">
+      <h2>Guion para el motor</h2>
+      <p class="sub">Se arma solo mientras editás. Es lo que el motor convierte en video.</p>
+      <pre id="yaml"></pre>
+      <div class="btns"><button class="btn pri" id="copyYaml"><svg class="ico"><use href="#i-copy"/></svg>Copiar guion</button></div>
+      <ol class="steps">
+        <li><span>Guardá el guion como <code>guion.yaml</code> junto a la carpeta <code>material</code> del disco.</span></li>
+        <li><span>En la computadora corré <code>python3 montaje.py guion.yaml --rapido</code> para ver un borrador.</span></li>
+        <li><span>Cuando esté bien, sacá el final sin <code>--rapido</code>. Queda en la carpeta <code>salida</code>.</span></li>
+      </ol>
+    </div>
+
+    <div class="view" id="v-proyecto">
+      <h2>Proyecto</h2>
+      <p class="sub">Datos generales del video.</p>
+      <div class="fld"><label for="pTitulo">Título del video</label><input id="pTitulo"></div>
+      <div class="fld"><label>Formato</label>
+        <div class="seg" id="seg">
+          <button data-f="horizontal"><u style="width:38px;height:22px"></u>YouTube</button>
+          <button data-f="vertical"><u style="width:16px;height:28px"></u>Reels</button>
+          <button data-f="cuadrado"><u style="width:24px;height:24px"></u>Cuadrado</button>
+        </div></div>
+      <div class="fld"><label for="pMarca">Marca de agua (vacío para quitarla)</label><input id="pMarca"></div>
+      <div class="btns"><button class="btn" id="reset">Volver al ejemplo</button></div>
+    </div>
+  </section>
+</div>
+
+<div class="veil" id="veil"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const CLAVE = 'dfmontaje-gaza';
+const MUESTRA = {"titulo": "Gaza 1972", "formato": "horizontal", "marca": "BORRADOR DF", "escenas": [{"tipo": "placa", "texto": "1. Gaza 1972", "subtitulo": "Imagen: tu video de apertura (recreación)", "duracion": 4}, {"tipo": "placa", "texto": "Gaza, 1972. Hace cinco años que manda el\nejército israelí. En las calles", "subtitulo": "Imagen pendiente: tu video de apertura (recreación)", "duracion": 12.9}, {"tipo": "placa", "texto": "hay un enemigo declarado: la\nOrganización para la Liberación de", "subtitulo": "Imagen pendiente: tu video de apertura (recreación)", "duracion": 11.28}, {"tipo": "placa", "texto": "Palestina. Y hay otra fuerza que todavía\nno preocupa a casi nadie.", "subtitulo": "Imagen pendiente: tu video de apertura (recreación)", "duracion": 11.82}, {"tipo": "placa", "texto": "2. La ocupación", "subtitulo": "Imagen: mapa de la Franja y archivo desde 1967", "duracion": 4}, {"tipo": "placa", "texto": "Hasta 1967, Gaza estuvo bajo\nadministración egipcia. La Guerra de los", "subtitulo": "Imagen pendiente: mapa de la Franja y archivo desde 1967", "duracion": 16.37}, {"tipo": "placa", "texto": "Seis Días cambió todo. Israel ocupó la\nFranja y puso un gobierno", "subtitulo": "Imagen pendiente: mapa de la Franja y archivo desde 1967", "duracion": 15.19}, {"tipo": "placa", "texto": "militar. Desde entonces, abrir una\nescuela, una asociación o un centro", "subtitulo": "Imagen pendiente: mapa de la Franja y archivo desde 1967", "duracion": 16.61}, {"tipo": "placa", "texto": "religioso dependía de su permiso.", "subtitulo": "Imagen pendiente: mapa de la Franja y archivo desde 1967", "duracion": 7.83}, {"tipo": "placa", "texto": "3. Los Hermanos", "subtitulo": "Imagen: fotos de época: mezquitas, escuelas, barrios", "duracion": 4}, {"tipo": "placa", "texto": "El islamismo no nació con la ocupación.\nLa Hermandad Musulmana, fundada", "subtitulo": "Imagen pendiente: fotos de época: mezquitas, escuelas, barrios", "duracion": 14.95}, {"tipo": "placa", "texto": "en Egipto, tenía presencia en Gaza desde\nlos años cuarenta. Nasser la", "subtitulo": "Imagen pendiente: fotos de época: mezquitas, escuelas, barrios", "duracion": 14.53}, {"tipo": "placa", "texto": "había perseguido. Su apuesta era de\nlargo plazo: educar, asistir,", "subtitulo": "Imagen pendiente: fotos de época: mezquitas, escuelas, barrios", "duracion": 13.68}, {"tipo": "placa", "texto": "predicar. Primero la sociedad. La lucha\narmada podía esperar.", "subtitulo": "Imagen pendiente: fotos de época: mezquitas, escuelas, barrios", "duracion": 12.84}, {"tipo": "placa", "texto": "4. Yassin y la Mujama", "subtitulo": "Imagen: retratos de Yassin, documentos, mezquitas en obra", "duracion": 4}, {"tipo": "placa", "texto": "En 1973, un maestro en silla de ruedas,\nel jeque Ahmed Yassin, crea la", "subtitulo": "Imagen pendiente: retratos de Yassin, documentos, mezquitas en obra", "duracion": 17.63}, {"tipo": "placa", "texto": "Mujama al-Islamiya, el Centro Islámico.\nLevanta mezquitas, clubes,", "subtitulo": "Imagen pendiente: retratos de Yassin, documentos, mezquitas en obra", "duracion": 16.63}, {"tipo": "placa", "texto": "escuelas, una biblioteca. En 1979 Israel\nla reconoce como entidad de", "subtitulo": "Imagen pendiente: retratos de Yassin, documentos, mezquitas en obra", "duracion": 17.13}, {"tipo": "placa", "texto": "beneficencia. La red crece y suma la\nUniversidad Islámica.", "subtitulo": "Imagen pendiente: retratos de Yassin, documentos, mezquitas en obra", "duracion": 14.61}, {"tipo": "placa", "texto": "5. El rival", "subtitulo": "Imagen: archivo de Arafat y actos de la OLP", "duracion": 4}, {"tipo": "placa", "texto": "Para Israel, el problema tenía nombre:\nYasser Arafat. Su organización", "subtitulo": "Imagen pendiente: archivo de Arafat y actos de la OLP", "duracion": 11.29}, {"tipo": "placa", "texto": "era nacionalista, armada y cada vez más\nreconocida en el mundo. Los", "subtitulo": "Imagen pendiente: archivo de Arafat y actos de la OLP", "duracion": 10.96}, {"tipo": "placa", "texto": "islamistas la combatían. Para varios\nfuncionarios israelíes, eran un", "subtitulo": "Imagen pendiente: archivo de Arafat y actos de la OLP", "duracion": 11.13}, {"tipo": "placa", "texto": "contrapeso útil.", "subtitulo": "Imagen pendiente: archivo de Arafat y actos de la OLP", "duracion": 2.62}, {"tipo": "placa", "texto": "6. La frase", "subtitulo": "Imagen: cita de Segev (falta verificar la fuente original)", "duracion": 4}, {"tipo": "placa", "texto": "En 1981, el gobernador militar israelí,\nYitzhak Segev, lo dijo a The New", "subtitulo": "Imagen pendiente: cita de Segev (falta verificar la fuente original)", "duracion": 9.5}, {"tipo": "placa", "texto": "York Times: el gobierno le daba un\npresupuesto, y la administración", "subtitulo": "Imagen pendiente: cita de Segev (falta verificar la fuente original)", "duracion": 8.84}, {"tipo": "placa", "texto": "militar le daba a las mezquitas. ¿Qué\nestaban alimentando?", "subtitulo": "Imagen pendiente: cita de Segev (falta verificar la fuente original)", "duracion": 7.65}]};
+const NOM = {placa:'Placa', clip:'Clip', foto:'Foto'};
+const CAMPOS = {
+  placa:[['texto','Texto en pantalla (Enter = nueva línea)','area'],['subtitulo','Subtítulo'],['duracion','Duración en segundos','num']],
+  clip:[['archivo','Archivo de video'],['desde','Desde (min:seg)','t'],['hasta','Hasta (min:seg)','t'],['zocalo','Zócalo: Nombre | Cargo']],
+  foto:[['archivo','Archivo de foto'],['duracion','Duración en segundos','num'],['texto','Texto: Título | Fuente']]
+};
+const IA = [
+  ['estructura','i-film','Armar estructura','Desde una transcripción, propone escenas y cortes','Transcripción de la entrevista','Te paso la transcripción de una entrevista para un documental de Diario Federal. Proponé una estructura de escenas (placas, clips con minuto de inicio y fin, fotos) y devolvela en el formato de guion de DF Montaje.'],
+  ['zocalos','i-user','Escribir zócalos','Nombre y cargo prolijos para cada voz','Datos de los entrevistados','Revisá los zócalos de este guion de DF Montaje. Escribí cada uno como "Nombre | Cargo", corto y prolijo.'],
+  ['placas','i-text','Títulos y placas','Apertura, intertítulos y cierre','Tema o enfoque del video','Proponé título, placa de apertura, placas intermedias y cierre para este guion de DF Montaje. Tono periodístico, con datos, sin opinión.'],
+  ['fotos','i-search','Buscar archivo','Fotos y videos libres para cada escena','Qué imágenes necesitás','Sugerí fotos y videos de archivo de uso libre y gratuito para las escenas de este guion de DF Montaje, con fuente y dónde encaja cada uno.'],
+  ['subtitulos','i-cc','Subtítulos','Transcribe el audio y los agrega','Archivo de audio o video','Necesito subtítulos en español para este video de DF Montaje. Indicame cómo generarlos gratis y sumalos al guion.'],
+  ['redes','i-share','Texto para redes','Descripción de YouTube y copete de WhatsApp','Notas para el texto','Escribí la descripción para YouTube y un copete corto para WhatsApp de este video de Diario Federal, a partir del guion.']
+];
+
+let st; try { st = JSON.parse(localStorage.getItem(CLAVE)) || structuredClone(MUESTRA); } catch(e){ st = structuredClone(MUESTRA); }
+let sel = 0, t = 0, playing = false, last = 0, hist = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const seg = v => (v === '' || v == null) ? 0 : String(v).split(':').reduce((a,p) => a*60 + (parseFloat(p)||0), 0);
+const dur = e => e.tipo === 'clip' ? Math.max(seg(e.hasta) - seg(e.desde), 0) : Math.max(parseFloat(e.duracion)||0, 0);
+const mmss = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+const total = () => st.escenas.reduce((a,e) => a + dur(e), 0);
+const inicio = i => st.escenas.slice(0,i).reduce((a,e) => a + dur(e), 0);
+const ico = (id, cls='ico') => `<svg class="${cls}"><use href="#${id}"/></svg>`;
+const titulo = e => e.tipo === 'placa' ? (String(e.texto||'Placa sin texto').replace(/\n/g,' ')) : e.tipo === 'clip' ? (String(e.zocalo||'').split('|')[0].trim() || e.archivo || 'Clip sin archivo') : (String(e.texto||'').split('|')[0].trim() || e.archivo || 'Foto sin archivo');
+const detalle = e => e.tipo === 'clip' ? `${e.archivo||'sin archivo'} · ${e.desde||'0:00'} a ${e.hasta||'?'}` : e.tipo === 'foto' ? (e.archivo||'sin archivo') : (e.subtitulo || 'Placa');
+
+function guardar(){ try { localStorage.setItem(CLAVE, JSON.stringify(st)); } catch(e){} }
+function snap(){ hist.push(JSON.stringify(st)); if (hist.length > 60) hist.shift(); $('undo').disabled = false; }
+function toast(m){ const el = $('toast'); el.textContent = m; el.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('on'), 1800); }
+
+// ---- monitor
+function zocalo(txt){
+  if (!txt) return '';
+  const [a, b] = String(txt).split('|').map(s => s.trim());
+  return `<div class="zoc"><i></i><div><b>${esc(a)}</b>${b ? `<span>${esc(b)}</span>` : ''}</div></div>`;
+}
+function pintarMonitor(){
+  const m = $('monitor');
+  m.className = 'monitor' + (st.formato === 'vertical' ? ' v' : st.formato === 'cuadrado' ? ' c' : '') + (playing ? ' playing' : '');
+  const e = st.escenas[sel];
+  let h = '';
+  if (!e) h = `<div class="ly"><span class="empty">Sin escenas. Agregá una abajo.</span></div>`;
+  else if (e.tipo === 'placa') { const c = capDe(sel), cab = /^\d+\. (.*)/.exec(e.texto || '');
+    h = `<div class="ly fondo c${c}"></div>` + (cab ? `<div class="ly"><div><div class="pl-n">Capítulo ${c}</div><div class="pl-t">${esc(cab[1])}</div><div class="pl-r"></div></div></div>` : `<div class="sub-doc"><p>${esc((e.texto || '').replace(/\n/g,' '))}</p></div>`); }
+  else if (0) h = `<div class="ly"><div><div class="pl-t">${esc(e.texto || ' ')}</div><div class="pl-r"></div>${e.subtitulo ? `<div class="pl-s">${esc(e.subtitulo)}</div>` : ''}</div></div>`;
+  else if (e.tipo === 'clip'){ const s = fuente(e.archivo);
+    h = `<div class="ly">${s ? `<video class="media" src="${esc(s)}" playsinline preload="auto"></video>` : `<div class="clipbg"></div><div class="ph">${ico('i-clip')}${esc(e.archivo || 'Sin archivo')}</div>`}${zocalo(e.zocalo)}</div>`; }
+  else { const s = fuente(e.archivo);
+    h = `<div class="ly">${s ? `<img class="media" src="${esc(s)}" alt="">` : `<div class="fotobg"></div><div class="ph">${ico('i-foto')}${esc(e.archivo || 'Sin archivo')}</div>`}${zocalo(e.texto)}</div>`; }
+  if (st.marca) h += `<div class="mrk">${esc(st.marca)}</div>`;
+  m.innerHTML = h;
+  const v = m.querySelector('video');
+  if (v && e){ v.addEventListener('loadedmetadata', () => { try { v.currentTime = seg(e.desde) + Math.max(0, t - inicio(sel)); } catch(x){} if (playing) v.play().catch(() => {}); }, {once:true}); }
+}
+// Fotos y videos reales: subidos al teléfono (MAT) o con link de internet
+function fuente(a){ if (!a) return null; if (/^https?:\/\//.test(a)) return a; return MAT[a] ? MAT[a].src : null; }
+
+// ---- línea de tiempo
+const PPS = 9;
+const ancho = e => dur(e) * PPS;
+const capDe = i => { let c = 0; for (let k = 0; k <= i; k++){ const m = /^(\d+)\. /.exec(st.escenas[k]?.texto || ''); if (m) c = +m[1]; } return c; };
+function capitulos(){
+  const out = [];
+  st.escenas.forEach((e,i) => {
+    const m = /^(\d+)\. (.*)/.exec(e.texto || '');
+    if (m || !out.length) out.push({n: m ? +m[1] : 0, nombre: m ? m[2] : 'Video', i, d: 0, img: (e.subtitulo || '').replace(/^Imagen[^:]*: /, '')});
+    out.at(-1).d += dur(e);
+  });
+  return out;
+}
+function pintarTira(){
+  const caps = capitulos(), T = total();
+  let regla = ''; for (let s = 0; s <= T; s += 10) regla += `<span style="left:${s*PPS}px">${mmss(s)}</span>`;
+  const img = caps.map(c => `<button class="seg-i c${c.n}${c.i <= sel && capDe(sel) === c.n ? ' on' : ''}" data-i="${c.i}" style="width:${c.d*PPS}px"><b>${c.n ? c.n + ' · ' : ''}${esc(c.nombre)}</b><small>${esc(c.img)}</small></button>`).join('');
+  const txt = st.escenas.map((e,i) => `<button class="blk ${e.tipo}${i===sel?' sel':''}" data-i="${i}" style="width:${ancho(e)}px" aria-label="Escena ${i+1}">${esc(titulo(e))}</button>`).join('');
+  $('track').innerHTML = `<div class="regla" style="width:${T*PPS}px">${regla}</div><div class="pista">${img}</div><div class="pista txt">${txt}</div>${typeof VOCES !== 'undefined' && VOCES.length ? `<div class="pista son" style="width:${T*PPS}px">${VOCES.map(v => `<button data-voz class="voz" style="left:${v.en*PPS}px;width:${v.buf.duration*PPS}px">Voz</button>`).join('')}</div>` : `<div class="pista vacia" style="width:${T*PPS}px">Voz en off · falta grabar</div>`}${typeof MUSICA !== 'undefined' && MUSICA ? `<button data-mus class="pista vacia mus" style="width:${T*PPS}px">♪ ${esc(MUSICA.nombre)}</button>` : `<div class="pista vacia" style="width:${T*PPS}px">Música · falta elegir</div>`}<div class="head" id="head"></div>`;
+  $('tlInfo').textContent = `${caps.length} capítulos · ${mmss(T)}`;
+  moverCabezal();
+}
+function moverCabezal(){
+  const hd = $('head'); if (!hd) return;
+  hd.style.left = t * PPS + 'px';
+  $('tc').innerHTML = `${mmss(t)} <small>/ ${mmss(total())}</small>`;
+}
+function seguir(){ $('strip').scrollTo({left: Math.max(t * PPS - $('strip').clientWidth * .35, 0), behavior: 'smooth'}); }
+
+// ---- lista
+function pintarLista(){
+  $('lista').innerHTML = st.escenas.map((e,i) =>
+    `<button class="scn${i===sel?' sel':''}" data-i="${i}"><span class="chip ${e.tipo}">${ico('i-'+e.tipo)}</span><span class="tx"><b>${i+1}. ${esc(titulo(e))}</b><span>${esc(detalle(e))}</span></span><span class="du">${mmss(dur(e))}</span></button>`).join('');
+}
+
+// ---- guion
+const q = s => '"' + String(s ?? '').replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\n/g,'\\n') + '"';
+function aYaml(){
+  let y = `titulo: ${q(st.titulo)}\nformato: ${st.formato}\nmaterial: material\nsalida: salida/video.mp4\nmarca: ${q(st.marca)}\n\nescenas:\n`;
+  for (const e of st.escenas){
+    y += `  - tipo: ${e.tipo}\n`;
+    for (const [k,,tp] of CAMPOS[e.tipo]){ const v = e[k]; if (v === '' || v == null) continue; y += `    ${k}: ${tp==='num' ? (parseFloat(v)||0) : q(v)}\n`; }
+  }
+  return y;
+}
+function pintarYaml(){
+  $('yaml').innerHTML = esc(aYaml()).replace(/^(\s*-?\s*)([a-z]+):(.*)$/gm, (_, a, k, v) => `${a}<span class="k">${k}:</span><span class="v">${v}</span>`);
+}
+
+function cabecera(){ $('hTitulo').textContent = st.titulo || 'Sin título'; }
+function todo(){ if (sel >= st.escenas.length) sel = st.escenas.length - 1; if (sel < 0) sel = 0; t = Math.min(t, total()); pintarMonitor(); pintarTira(); pintarLista(); pintarYaml(); cabecera(); guardar(); }
+function ir(i, scroll=true){
+  sel = Math.max(0, Math.min(i, st.escenas.length-1)); t = inicio(sel);
+  pintarMonitor(); pintarTira(); pintarLista();
+  if (scroll){ seguir(); }
+}
+
+// ---- reproducción
+function frame(ts){
+  if (!playing) return;
+  t += (ts - last) / 1000; last = ts;
+  if (t >= total()){ t = total(); pausar(); moverCabezal(); return; }
+  let acc = 0, i = 0;
+  for (; i < st.escenas.length; i++){ acc += dur(st.escenas[i]); if (t < acc) break; }
+  if (i !== sel){ sel = i; pintarMonitor(); pintarTira(); pintarLista(); seguir(); }
+  moverCabezal();
+  requestAnimationFrame(frame);
+}
+function reproducir(){ if (!st.escenas.length) return; if (t >= total() - .05) ir(0, true); playing = true; last = performance.now(); $('play').innerHTML = ico('i-pause',''); $('play').setAttribute('aria-label','Pausar'); pintarMonitor(); audioCtx().resume(); callar(); sonar(t, audioCtx().destination); requestAnimationFrame(frame); }
+function pausar(){ typeof callar === 'function' && callar(); const v = $('monitor').querySelector('video'); v && v.pause(); playing = false; $('play').innerHTML = ico('i-play',''); $('play').setAttribute('aria-label','Reproducir'); $('monitor').classList.remove('playing'); }
+
+// ---- hoja inferior
+function abrir(html){ $('sheet').innerHTML = `<div class="grab"></div>${html}`; $('sheet').classList.add('on'); $('veil').classList.add('on'); }
+function cerrar(){ $('sheet').classList.remove('on'); $('veil').classList.remove('on'); }
+
+function editor(i){
+  pausar(); ir(i);
+  const e = st.escenas[i];
+  const flds = CAMPOS[e.tipo].map(([k,l,tp]) => {
+    const id = 'e_' + k;
+    const c = tp === 'area' ? `<textarea id="${id}" data-k="${k}">${esc(e[k])}</textarea>` : `<input id="${id}" data-k="${k}" value="${esc(e[k])}" ${tp==='num'?'inputmode="decimal"':''} ${tp==='t'?'inputmode="numeric" placeholder="0:00"':''}>`;
+    return {k, html:`<div class="fld"><label for="${id}">${l}</label>${c}</div>`};
+  });
+  let cuerpo = '';
+  if (e.tipo === 'clip') cuerpo = flds[0].html + `<div class="two">${flds[1].html}${flds[2].html}</div>` + flds[3].html;
+  else cuerpo = flds.map(f => f.html).join('');
+  abrir(`<div class="sh-h"><span class="chip ${e.tipo}">${ico('i-'+e.tipo)}</span><h3>Escena ${i+1} · ${NOM[e.tipo]}</h3><button class="ibtn" data-x aria-label="Cerrar">${ico('i-x')}</button></div>
+    <div id="edf" data-i="${i}">${cuerpo}</div>
+    <div class="tools">
+      <button data-act="up" ${i===0?'disabled':''}>${ico('i-up')}Subir</button>
+      <button data-act="down" ${i===st.escenas.length-1?'disabled':''}>${ico('i-down')}Bajar</button>
+      <button data-act="dup">${ico('i-dup')}Duplicar</button>
+      <button data-act="del" class="del">${ico('i-del')}Borrar</button>
+    </div>
+    <div class="btns"><button class="btn pri full" data-x>Listo</button></div>`);
+}
+
+function iaHoja(k){
+  const [, icon, nom, , lbl, txt] = IA.find(x => x[0] === k);
+  abrir(`<div class="sh-h"><span class="chip clip">${ico(icon)}</span><h3>${esc(nom)}</h3><button class="ibtn" data-x aria-label="Cerrar">${ico('i-x')}</button></div>
+    <div class="fld"><label for="iaExtra">${esc(lbl)} (opcional)</label><textarea id="iaExtra" placeholder="Pegá acá lo que quieras sumar"></textarea></div>
+    <div class="fld"><label>Pedido que se va a enviar</label><pre id="iaTxt" style="max-height:30vh"></pre></div>
+    <div class="btns"><button class="btn pri" id="iaGo">${ico('i-ia')}Pedir a la IA</button><button class="btn" id="iaCopy">${ico('i-copy')}Copiar</button></div>
+    <div id="iaOut" style="display:none;margin-top:16px"><div class="fld"><label>Respuesta de la IA</label><pre id="iaResp" style="max-height:40vh;white-space:pre-wrap"></pre></div>
+      <div class="btns"><button class="btn" id="iaRespCopy">${ico('i-copy')}Copiar respuesta</button><button class="btn" id="iaAplicar" style="display:none">${ico('i-film')}Aplicar al guion</button></div></div>`);
+  const pinta = () => { const x = $('iaExtra').value.trim(); $('iaTxt').textContent = `${txt}\n\n--- GUION ACTUAL ---\n${aYaml()}${x ? `\n--- ${lbl.toUpperCase()} ---\n${x}\n` : ''}`; };
+  pinta();
+  $('iaExtra').addEventListener('input', pinta);
+  $('iaCopy').addEventListener('click', () => copiar($('iaTxt').textContent));
+  $('iaGo').addEventListener('click', () => preguntarIA($('iaTxt').textContent));
+  $('iaRespCopy').addEventListener('click', () => copiar($('iaResp').textContent));
+  $('iaAplicar').addEventListener('click', aplicarYaml);
+}
+
+// ---- IA real (cuando el panel corre en Vercel)
+let ultimoYaml = null;
+async function preguntarIA(pedido){
+  const b = $('iaGo'); b.disabled = true; b.textContent = 'Pensando…';
+  $('iaOut').style.display = 'block'; $('iaResp').textContent = 'La IA está trabajando…'; $('iaAplicar').style.display = 'none';
+  let clave = ''; try { clave = localStorage.getItem('dfmontaje-clave') || ''; } catch(e){}
+  try {
+    let r = await fetch('api/ia', {method:'POST', headers:{'Content-Type':'application/json','x-panel-clave':clave}, body:JSON.stringify({pedido})});
+    if (r.status === 401){ pedirClave(pedido); return; }
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || 'Error');
+    $('iaResp').textContent = d.respuesta;
+    const m = d.respuesta.match(/```ya?ml\s*([\s\S]*?)```/);
+    ultimoYaml = m ? m[1] : null;
+    if (ultimoYaml && /escenas:/.test(ultimoYaml)) $('iaAplicar').style.display = '';
+  } catch(e){
+    $('iaResp').textContent = 'La IA directa funciona cuando el panel está publicado en Vercel. Mientras tanto, tocá "Copiar" y pegalo en tu chat con Claude.';
+  } finally { b.disabled = false; b.innerHTML = `${ico('i-ia')}Pedir a la IA`; }
+}
+function pedirClave(pedido){
+  $('iaResp').innerHTML = `<span>El panel pide su contraseña (la que cargaste en Vercel como PANEL_CLAVE).</span>`;
+  const w = document.createElement('div'); w.className = 'btns';
+  w.innerHTML = `<input id="iaClave" type="password" placeholder="Contraseña del panel" style="flex:2;font:16px Archivo;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--s2);color:var(--ink)"><button class="btn pri" id="iaClaveOk">Entrar</button>`;
+  $('iaResp').after(w);
+  $('iaClaveOk').addEventListener('click', () => { try { localStorage.setItem('dfmontaje-clave', $('iaClave').value); } catch(e){} w.remove(); preguntarIA(pedido); });
+  $('iaGo').disabled = false; $('iaGo').innerHTML = `${ico('i-ia')}Pedir a la IA`;
+}
+// Convierte el YAML que devuelve la IA en escenas del panel (formato simple de DF Montaje)
+function aplicarYaml(){
+  try {
+    const val = v => { v = v.trim(); if (/^".*"$/.test(v)) return JSON.parse(v); if (/^'.*'$/.test(v)) return v.slice(1,-1); return v; };
+    const nuevo = {titulo:st.titulo, formato:st.formato, marca:st.marca, escenas:[]};
+    let cur = null;
+    for (const linea of ultimoYaml.split('\n')){
+      const m = linea.match(/^(\s*)(-\s*)?([a-z_]+):\s*(.*)$/); if (!m) continue;
+      const [, ind, guion, k, v] = m;
+      if (guion){ cur = {}; nuevo.escenas.push(cur); }
+      if (cur && (guion || ind.length >= 2)) cur[k] = val(v);
+      else if (!ind && ['titulo','formato','marca'].includes(k) && v) nuevo[k] = val(v);
+    }
+    nuevo.escenas = nuevo.escenas.filter(e => CAMPOS[e.tipo]);
+    if (!nuevo.escenas.length) throw 0;
+    snap(); st = nuevo; sel = 0; t = 0; sincProyecto(); todo(); cerrar(); toast('Guion actualizado · podés deshacer');
+  } catch(e){ toast('No pude leer el guion de la respuesta'); }
+}
+
+async function copiar(txt){
+  try { await navigator.clipboard.writeText(txt); toast('Copiado'); }
+  catch(e){ toast('Mantené apretado el texto para copiarlo'); }
+}
+
+// ---- material: guardado en el teléfono (IndexedDB) + buscador de imágenes libres
+let MAT = {}, RES = [];
+const DB = (() => {
+  let db;
+  const abrirDB = () => new Promise((ok, ko) => { if (db) return ok(db); const r = indexedDB.open('dfmontaje', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('mat', {keyPath:'nombre'});
+    r.onsuccess = () => ok(db = r.result); r.onerror = () => ko(r.error); });
+  const tx = (modo, fn) => abrirDB().then(d => new Promise(ok => { const t = d.transaction('mat', modo); const q = fn(t.objectStore('mat')); t.oncomplete = () => ok(q && q.result); t.onerror = () => ok(null); })).catch(() => null);
+  return { todos: () => tx('readonly', s => s.getAll()), poner: o => tx('readwrite', s => s.put(o)), sacar: n => tx('readwrite', s => s.delete(n)) };
+})();
+async function cargarMaterial(){
+  const items = await DB.todos() || [];
+  for (const k in MAT) if (MAT[k].blob) URL.revokeObjectURL(MAT[k].src);
+  MAT = {};
+  for (const it of items) MAT[it.nombre] = {...it, src: it.blob ? URL.createObjectURL(it.blob) : it.url};
+  pintarMaterial(); pintarMonitor();
+}
+function tarjeta(it, i, desdeBusqueda){
+  const media = it.tipo === 'clip' ? `<video src="${esc(it.src)}#t=0.5" muted playsinline preload="metadata"></video>` : `<img src="${esc(it.thumb || it.src)}" alt="" loading="lazy">`;
+  return `<div class="mit"><div class="th">${media}<em>${it.tipo === 'clip' ? 'Video' : 'Foto'}</em></div>
+    <div class="in"><b>${esc(it.titulo || it.nombre)}</b>${esc(it.credito || '')}</div>
+    <div class="ac"><button data-usar="${i}" data-b="${desdeBusqueda ? 1 : 0}">Usar</button>${desdeBusqueda ? `<button data-guardar="${i}">Guardar</button>` : `<button data-sacar="${i}">Quitar</button>`}</div></div>`;
+}
+function pintarMaterial(){
+  const l = Object.values(MAT);
+  $('mat').innerHTML = l.length ? l.map((it, i) => tarjeta(it, i, false)).join('') : '<p class="sub" style="grid-column:1/-1">Todavía no subiste material.</p>';
+}
+async function subir(files){
+  let n = 0;
+  for (const f of files){
+    const tipo = f.type.startsWith('video') ? 'clip' : f.type.startsWith('image') ? 'foto' : null; if (!tipo) continue;
+    await DB.poner({nombre: f.name, titulo: f.name, tipo, blob: f, credito: `${(f.size/1e6).toFixed(1)} MB`}); n++;
+  }
+  await cargarMaterial(); toast(n ? `${n} archivo${n > 1 ? 's' : ''} subido${n > 1 ? 's' : ''}` : 'No reconocí esos archivos');
+}
+const sinTags = s => String(s || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+async function buscar(q){
+  $('res').innerHTML = '<p class="sub" style="grid-column:1/-1">Buscando…</p>';
+  try {
+    const u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=24'
+      + '&gsrsearch=' + encodeURIComponent(q + ' filetype:bitmap') + '&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280';
+    const d = await (await fetch(u)).json();
+    RES = Object.values(d.query?.pages || {}).sort((a, b) => a.index - b.index).map(p => {
+      const ii = p.imageinfo?.[0] || {}, md = ii.extmetadata || {};
+      const autor = sinTags(md.Artist?.value).slice(0, 50), lic = sinTags(md.LicenseShortName?.value);
+      return {nombre: ii.thumburl, url: ii.thumburl, thumb: ii.thumburl, tipo: 'foto', titulo: p.title.replace(/^(File|Archivo):/i, '').replace(/\.[a-z0-9]+$/i, ''),
+        credito: ['Wikimedia Commons', autor, lic].filter(Boolean).join(' · ')};
+    }).filter(x => x.url);
+    $('res').innerHTML = RES.length ? RES.map((it, i) => tarjeta({...it, src: it.url}, i, true)).join('') : '<p class="sub" style="grid-column:1/-1">Sin resultados. Probá con otras palabras.</p>';
+  } catch(e){
+    $('res').innerHTML = '<p class="sub" style="grid-column:1/-1">El buscador funciona cuando el panel está publicado en Vercel. Desde esta vista previa no puede salir a internet.</p>';
+  }
+}
+function usar(it){
+  snap();
+  let n;
+  if (it.tipo === 'foto') n = {tipo:'foto', archivo: it.url || it.nombre, duracion: 5, texto: it.credito && it.url ? `${it.titulo} | ${it.credito.split(' · ').slice(0, 2).join(' · ')}` : ''};
+  else { const d = MAT[it.nombre]?.dur || 10; n = {tipo:'clip', archivo: it.nombre, desde:'0:00', hasta: mmss(d), zocalo:''}; }
+  st.escenas.splice(sel + 1, 0, n); sel = Math.min(sel + 1, st.escenas.length - 1); t = inicio(sel); todo(); toast('Agregado al montaje');
+}
+$('up').addEventListener('change', ev => { subir([...ev.target.files]); ev.target.value = ''; });
+$('srch').addEventListener('submit', ev => { ev.preventDefault(); const q = $('q').value.trim(); q && buscar(q); });
+$('res').addEventListener('click', async ev => {
+  const u = ev.target.closest('[data-usar]'), g = ev.target.closest('[data-guardar]');
+  if (u) usar(RES[+u.dataset.usar]);
+  if (g){ const it = RES[+g.dataset.guardar]; await DB.poner({nombre: it.url, titulo: it.titulo, tipo: 'foto', url: it.url, thumb: it.thumb, credito: it.credito}); await cargarMaterial(); toast('Guardado en tu material'); }
+});
+$('mat').addEventListener('click', async ev => {
+  const l = Object.values(MAT);
+  const u = ev.target.closest('[data-usar]'), s = ev.target.closest('[data-sacar]');
+  if (u) usar(l[+u.dataset.usar]);
+  if (s){ await DB.sacar(l[+s.dataset.sacar].nombre); await cargarMaterial(); toast('Quitado'); }
+});
+// duración real de los videos subidos, para armar el clip completo
+$('mat').addEventListener('loadedmetadata', ev => { const v = ev.target; if (v.tagName !== 'VIDEO') return; const it = Object.values(MAT).find(x => v.src.startsWith(x.src)); if (it) it.dur = v.duration; }, true);
+
+// ---- eventos
+$('iaGrid').innerHTML = IA.map(([k,icon,n,d]) => `<button class="ia" data-ia="${k}"><i>${ico(icon)}</i><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join('');
+$('iaGrid').addEventListener('click', ev => { const b = ev.target.closest('[data-ia]'); b && iaHoja(b.dataset.ia); });
+
+document.querySelector('nav.tabs').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-tab]'); if (!b) return;
+  document.querySelectorAll('nav.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + b.dataset.tab));
+  if (innerWidth < 980) window.scrollTo({top: document.querySelector('.panel').offsetTop - 70, behavior:'smooth'});
+});
+
+$('lista').addEventListener('click', ev => { const b = ev.target.closest('[data-i]'); b && editor(+b.dataset.i); });
+$('track').addEventListener('click', ev => { const b = ev.target.closest('[data-i]'); if (!b) return; pausar(); ir(+b.dataset.i); });
+document.querySelector('.addrow').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-add]'); if (!b) return; snap();
+  const tp = b.dataset.add;
+  const n = tp === 'placa' ? {tipo:'placa', texto:'', subtitulo:'', duracion:4} : tp === 'clip' ? {tipo:'clip', archivo:'', desde:'0:00', hasta:'0:10', zocalo:''} : {tipo:'foto', archivo:'', duracion:5, texto:''};
+  st.escenas.splice(sel + 1, 0, n); sel = sel + 1; todo(); editor(sel);
+});
+
+$('sheet').addEventListener('focusin', ev => { if (ev.target.dataset.k) snap(); });
+$('sheet').addEventListener('input', ev => {
+  const k = ev.target.dataset.k; if (!k) return;
+  const i = +$('edf').dataset.i; st.escenas[i][k] = ev.target.value;
+  pintarMonitor(); pintarTira(); pintarLista(); pintarYaml(); guardar();
+});
+$('sheet').addEventListener('click', ev => {
+  if (ev.target.closest('[data-x]')) return cerrar();
+  const a = ev.target.closest('[data-act]'); if (!a) return;
+  const i = +$('edf').dataset.i; snap();
+  if (a.dataset.act === 'del'){ st.escenas.splice(i,1); sel = Math.max(0, i-1); todo(); cerrar(); toast('Escena borrada · podés deshacer'); return; }
+  if (a.dataset.act === 'dup'){ st.escenas.splice(i+1, 0, structuredClone(st.escenas[i])); sel = i+1; }
+  if (a.dataset.act === 'up' && i > 0){ [st.escenas[i-1], st.escenas[i]] = [st.escenas[i], st.escenas[i-1]]; sel = i-1; }
+  if (a.dataset.act === 'down' && i < st.escenas.length-1){ [st.escenas[i+1], st.escenas[i]] = [st.escenas[i], st.escenas[i+1]]; sel = i+1; }
+  todo(); editor(sel);
+});
+$('veil').addEventListener('click', cerrar);
+addEventListener('keydown', ev => { if (ev.key === 'Escape') cerrar(); });
+
+$('undo').addEventListener('click', () => { const s = hist.pop(); if (!s) return; st = JSON.parse(s); $('undo').disabled = !hist.length; sincProyecto(); todo(); toast('Deshecho'); });
+$('play').addEventListener('click', () => playing ? pausar() : reproducir());
+$('prev').addEventListener('click', () => { pausar(); ir(sel - 1); });
+$('next').addEventListener('click', () => { pausar(); ir(sel + 1); });
+$('copyYaml').addEventListener('click', () => copiar(aYaml()));
+
+function sincProyecto(){
+  $('pTitulo').value = st.titulo || ''; $('pMarca').value = st.marca || '';
+  document.querySelectorAll('#seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === st.formato));
+}
+$('pTitulo').addEventListener('focus', snap); $('pMarca').addEventListener('focus', snap);
+$('pTitulo').addEventListener('input', ev => { st.titulo = ev.target.value; cabecera(); pintarYaml(); guardar(); });
+$('pMarca').addEventListener('input', ev => { st.marca = ev.target.value; pintarMonitor(); pintarYaml(); guardar(); });
+$('seg').addEventListener('click', ev => { const b = ev.target.closest('[data-f]'); if (!b) return; snap(); st.formato = b.dataset.f; sincProyecto(); todo(); });
+$('reset').addEventListener('click', () => { snap(); st = structuredClone(MUESTRA); sel = 0; t = 0; sincProyecto(); todo(); toast('Ejemplo restaurado · podés deshacer'); });
+
+sincProyecto(); todo(); cargarMaterial();
+
+// Instalable como app (solo funciona publicado en Vercel)
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !location.hostname.endsWith('claude.ai')) {
+  try { Promise.resolve().catch(() => {}); } catch(e){}
+}
+
+// ---- audio, fotos, cortar y exportar
+const caja = (() => { let db;
+  const abrir = () => new Promise((ok, ko) => { if (db) return ok(db); const r = indexedDB.open('dfm-extra', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('k'); r.onsuccess = () => ok(db = r.result); r.onerror = () => ko(r.error); });
+  const op = (modo, f) => abrir().then(d => new Promise((ok, ko) => { const q = f(d.transaction('k', modo).objectStore('k')); q.onsuccess = () => ok(q.result); q.onerror = () => ko(q.error); }));
+  return { leer: k => op('readonly', s => s.get(k)), poner: (k, v) => op('readwrite', s => s.put(v, k)).catch(() => toast('No entra en el teléfono')), borrar: k => op('readwrite', s => s.delete(k)) };
+})();
+const FONDOS = {};   // capítulo -> {url, img}
+var VOCES = [], MUSICA = null; let ac = null, fuentes = [], grab = null;
+const COLORES = [['#333','#111'],['#7a5a35','#1d150d'],['#101a26','#101a26'],['#2f5d50','#0d1a17'],['#5b4a78','#15101f'],['#8a2b2b','#1c0b0b'],['#333','#000']];
+const mapaImg = new Image(); mapaImg.src = 'mapa-gaza.jpg';
+const audioCtx = () => (ac = ac || new AudioContext());
+const decodificar = async blob => audioCtx().decodeAudioData(await blob.arrayBuffer());
+function ponerFondo(c, blob){
+  const url = URL.createObjectURL(blob), img = new Image(); img.src = url; FONDOS[c] = {url, img};
+  $('estiloFondos').textContent = Object.entries(FONDOS).map(([k, f]) => `.c${k}{background:#000 url(${f.url}) center/cover !important}`).join('');
+}
+function callar(){ fuentes.forEach(f => { try { f.stop(); } catch(e){} }); fuentes = []; }
+// Programa voz y música desde el segundo "desde". La música queda baja debajo de la voz.
+function sonar(desde, destino){
+  const a = audioCtx(), ya = a.currentTime + .05;
+  const tocar = (buf, cuando, salto, vol, loop) => { const s = a.createBufferSource(), g = a.createGain(); s.buffer = buf; s.loop = !!loop; g.gain.value = vol; s.connect(g).connect(destino); s.start(cuando, salto); fuentes.push(s); return s; };
+  for (const v of VOCES){ if (v.en + v.buf.duration <= desde) continue; tocar(v.buf, ya + Math.max(v.en - desde, 0), Math.max(desde - v.en, 0), 1); }
+  if (MUSICA){ const m = tocar(MUSICA.buf, ya, desde % MUSICA.buf.duration, VOCES.length ? .14 : .5, true); m.stop(ya + Math.max(total() - desde, 0)); }
+}
+function cortar(){
+  const e = st.escenas[sel]; if (!e) return;
+  const x = t - inicio(sel), d = dur(e);
+  if (x < 1 || d - x < 1) return toast('Poné la línea en medio de la escena');
+  snap(); const a = structuredClone(e), b = structuredClone(e);
+  if (e.tipo === 'clip'){ const c = seg(e.desde) + x; a.hasta = b.desde = mmss(c); }
+  else { a.duracion = +x.toFixed(2); b.duracion = +(d - x).toFixed(2);
+    if (e.tipo === 'placa' && !/^\d+\. /.test(e.texto || '')){ const p = String(e.texto || '').split(/\s+/), n = Math.max(1, Math.round(p.length * x / d)); a.texto = p.slice(0, n).join(' '); b.texto = p.slice(n).join(' '); } }
+  st.escenas.splice(sel, 1, a, b); ir(sel + 1); pintarYaml(); guardar(); toast('Cortado');
+}
+async function cargarVoz(blob, en){
+  try { const buf = await decodificar(blob); VOCES.push({blob, en, buf}); await caja.poner('voz', VOCES.map(v => ({blob: v.blob, en: v.en}))); pintarTira(); toast('Voz agregada'); }
+  catch(e){ toast('No pude leer ese audio'); }
+}
+async function grabarVoz(){
+  if (grab) return grab.stop();
+  let flujo; try { flujo = await navigator.mediaDevices.getUserMedia({audio: {noiseSuppression: true, echoCancellation: true}}); }
+  catch(e){ return toast('Falta permiso para el micrófono'); }
+  const partes = [], en = t; grab = new MediaRecorder(flujo);
+  grab.ondataavailable = ev => partes.push(ev.data);
+  grab.onstop = () => { flujo.getTracks().forEach(x => x.stop()); const tipo = grab.mimeType; grab = null; $('bVoz').classList.remove('rec'); $('bVoz').querySelector('span').textContent = 'Grabar voz'; pausar(); cargarVoz(new Blob(partes, {type: tipo}), en); };
+  pausar(); VOCES.length && toast('La voz nueva se suma a la anterior');
+  grab.start(); $('bVoz').classList.add('rec'); $('bVoz').querySelector('span').textContent = 'Parar'; reproducir();
+}
+// Dibuja el cuadro del segundo actual para exportar
+function cubrir(g, m, W, H){ const w = m.videoWidth || m.naturalWidth, h = m.videoHeight || m.naturalHeight; if (!w) return; const k = Math.max(W / w, H / h); g.drawImage(m, (W - w*k)/2, (H - h*k)/2, w*k, h*k); }
+function renglones(g, texto, max){ const out = []; for (const par of String(texto).split('\n')){ let l = ''; for (const p of par.split(' ')){ const n = l ? l + ' ' + p : p; if (g.measureText(n).width > max && l){ out.push(l); l = p; } else l = n; } out.push(l); } return out; }
+function cuadro(g, W, H, i, medios){
+  const e = st.escenas[i], c = capDe(i), u = Math.min(W, H) / 100;
+  const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, COLORES[c % 7][0]); gr.addColorStop(1, COLORES[c % 7][1]); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  if (FONDOS[c]) cubrir(g, FONDOS[c].img, W, H); else if (c === 2) cubrir(g, mapaImg, W, H);
+  if (e.tipo !== 'placa' && medios[e.archivo]) cubrir(g, medios[e.archivo], W, H);
+  g.textAlign = 'center'; g.fillStyle = '#fff';
+  const cab = e.tipo === 'placa' && /^\d+\. (.*)/.exec(e.texto || '');
+  if (cab){ g.font = `800 ${u*10}px Archivo, sans-serif`; renglones(g, cab[1], W*.85).forEach((l, k) => g.fillText(l, W/2, H/2 + k*u*11)); g.fillStyle = '#e0182f'; g.fillRect(W/2 - u*7, H/2 + u*6, u*14, u); }
+  else { const tx = e.tipo === 'placa' ? String(e.texto || '').replace(/\n/g, ' ') : String((e.tipo === 'clip' ? e.zocalo : e.texto) || '').replace('|', ' · ');
+    if (tx){ g.font = `600 ${u*5.4}px Archivo, sans-serif`; const ls = renglones(g, tx, W*.86), alto = ls.length*u*7;
+      g.fillStyle = 'rgba(0,0,0,.66)'; g.fillRect(0, H - alto - u*9, W, alto + u*9); g.fillStyle = '#fff'; ls.forEach((l, k) => g.fillText(l, W/2, H - alto - u*2 + k*u*7)); } }
+  if (st.marca){ g.font = `700 ${u*3.2}px Archivo, sans-serif`; g.textAlign = 'right'; const w = g.measureText(st.marca).width; g.fillStyle = '#e0182f'; g.fillRect(W - w - u*7, u*4, w + u*3, u*5.4); g.fillStyle = '#fff'; g.fillText(st.marca, W - u*5.5, u*8); }
+}
+async function exportar(){
+  pausar(); callar();
+  const tipo = ['video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a', 'video/mp4;codecs=avc1', 'video/webm;codecs=vp9,opus', 'video/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported(x));
+  if (!tipo || !st.escenas.length) return toast('Este navegador no puede exportar. Probá con Chrome.');
+  const [W, H] = st.formato === 'vertical' ? [720, 1280] : st.formato === 'cuadrado' ? [1080, 1080] : [1280, 720];
+  abrir(`<div class="sh-h"><h3>Exportar video</h3></div><p class="sub">Tarda lo mismo que dura el video (${mmss(total())}). Dejá la pantalla prendida y no cambies de app.</p><progress id="exBarra" max="1" value="0" style="width:100%"></progress><div id="exFin"></div><div class="btns"><button class="btn" id="exNo">Cancelar</button></div>`);
+  const medios = {};
+  for (const e of st.escenas){ const s = e.tipo !== 'placa' && fuente(e.archivo); if (!s || medios[e.archivo]) continue;
+    const m = e.tipo === 'clip' ? Object.assign(document.createElement('video'), {muted: false, playsInline: true, preload: 'auto'}) : new Image(); m.crossOrigin = 'anonymous';
+    await new Promise(ok => { m.onloadeddata = m.onload = m.onerror = ok; m.src = s; }); medios[e.archivo] = m; }
+  await document.fonts.ready;
+  const a = audioCtx(); await a.resume();
+  const lienzo = Object.assign(document.createElement('canvas'), {width: W, height: H}), g = lienzo.getContext('2d');
+  const salida = a.createMediaStreamDestination();
+  const silencio = a.createConstantSource(); silencio.offset.value = 0; silencio.connect(salida); silencio.start();
+  for (const m of Object.values(medios)) if (m.tagName === 'VIDEO') a.createMediaElementSource(m).connect(salida);
+  let candado; try { candado = await navigator.wakeLock?.request('screen'); } catch(e){}
+  cuadro(g, W, H, 0, medios);
+  const flujo = new MediaStream([...lienzo.captureStream(30).getVideoTracks(), ...salida.stream.getAudioTracks()]);
+  const rec = new MediaRecorder(flujo, {mimeType: tipo, videoBitsPerSecond: 2_500_000}), partes = [];
+  rec.ondataavailable = ev => partes.push(ev.data);
+  let cancelado = false, actual = -1, reloj;
+  const fin = () => { clearInterval(reloj); callar(); Object.values(medios).forEach(m => m.pause?.()); rec.state !== 'inactive' && rec.stop(); candado?.release(); };
+  $('exNo').onclick = () => { cancelado = true; fin(); cerrar(); };
+  rec.onstop = () => {
+    silencio.stop(); if (cancelado) return;
+    const ext = tipo.startsWith('video/mp4') ? 'mp4' : 'webm', blob = new Blob(partes, {type: tipo.split(';')[0]}), url = URL.createObjectURL(blob);
+    $('exFin').innerHTML = `<div class="btns"><a class="btn pri" id="exBajar" href="${url}" download="diario-federal.${ext}">Descargar ${ext.toUpperCase()} (${(blob.size/1e6).toFixed(1)} MB)</a></div>`;
+    $('exNo').textContent = 'Cerrar'; $('exNo').onclick = cerrar;
+  };
+  rec.start(1000); sonar(0, salida); const t0 = a.currentTime + .05;
+  reloj = setInterval(() => {
+    const x = a.currentTime - t0; if (x >= total()) return fin();
+    let acc = 0, i = 0; for (; i < st.escenas.length - 1; i++){ if (x < acc + dur(st.escenas[i])) break; acc += dur(st.escenas[i]); }
+    const e = st.escenas[i], m = medios[e.archivo];
+    if (i !== actual){ Object.values(medios).forEach(v => v.pause?.()); if (e.tipo === 'clip' && m){ m.currentTime = seg(e.desde); m.play().catch(() => {}); } actual = i; }
+    cuadro(g, W, H, i, medios); const b = $('exBarra'); if (b) b.value = x / total();
+  }, 1000/30);
+}
+// barra de herramientas
+document.body.insertAdjacentHTML('beforeend', '<style id="estiloFondos"></style><input type="file" id="fFondo" accept="image/*" hidden><input type="file" id="fMusica" accept="audio/*" hidden><input type="file" id="fVoz" accept="audio/*" hidden>');
+document.querySelector('.tl').insertAdjacentHTML('afterend', `<div class="barra">${[['bCortar','✂️','Cortar'],['bTexto','🔤','Texto'],['bFoto','🖼️','Foto'],['bVoz','🎙️','Grabar voz'],['bAudio','📁','Subir voz'],['bMusica','🎵','Música']].map(([id,i,n]) => `<button id="${id}"><i>${i}</i><span>${n}</span></button>`).join('')}</div><button class="btn pri full" id="bExportar">Exportar video</button>`);
+$('bCortar').onclick = () => { pausar(); cortar(); };
+$('bTexto').onclick = () => { pausar(); snap(); st.escenas.splice(sel + 1, 0, {tipo:'placa', texto:'Escribí acá', subtitulo:'', duracion:4}); ir(sel + 1); pintarYaml(); guardar(); editor(sel); };
+$('bFoto').onclick = () => $('fFondo').click();
+$('bVoz').onclick = grabarVoz;
+$('bAudio').onclick = () => $('fVoz').click();
+$('bMusica').onclick = () => $('fMusica').click();
+$('bExportar').onclick = exportar;
+$('fFondo').onchange = async ev => { const f = ev.target.files[0]; if (!f) return; const c = capDe(sel); ponerFondo(c, f); await caja.poner('bg' + c, f); pintarMonitor(); pintarTira(); toast(`Foto puesta en el capítulo ${c}`); ev.target.value = ''; };
+$('fVoz').onchange = ev => { const f = ev.target.files[0]; if (f) cargarVoz(f, t); ev.target.value = ''; };
+$('fMusica').onchange = async ev => { const f = ev.target.files[0]; ev.target.value = ''; if (!f) return; try { MUSICA = {nombre: f.name, blob: f, buf: await decodificar(f)}; await caja.poner('musica', {nombre: f.name, blob: f}); pintarTira(); toast('Música agregada'); } catch(e){ toast('No pude leer esa música'); } };
+$('track').addEventListener('click', async ev => {
+  if (ev.target.closest('[data-voz]') && confirm('¿Borrar toda la voz grabada?')){ callar(); VOCES = []; await caja.borrar('voz'); pintarTira(); }
+  if (ev.target.closest('[data-mus]') && confirm('¿Quitar la música?')){ callar(); MUSICA = null; await caja.borrar('musica'); pintarTira(); }
+});
+(async () => { try {
+  for (let c = 0; c <= 12; c++){ const f = await caja.leer('bg' + c); if (f) ponerFondo(c, f); }
+  for (const v of (await caja.leer('voz')) || []) VOCES.push({...v, buf: await decodificar(v.blob)});
+  const m = await caja.leer('musica'); if (m) MUSICA = {...m, buf: await decodificar(m.blob)};
+  pintarMonitor(); pintarTira();
+} catch(e){} })();
+
+}
+/* Bajar videos de un link (Instagram, X, YouTube, TikTok) */
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function claveBj(){ try { return localStorage.getItem('df_mesa_token') || ''; } catch(e){ return ''; } }
+async function apiBj(q, opt){
+  const r = await fetch('/api/montaje' + (q||''), Object.assign({headers:{'Content-Type':'application/json','x-mesa-token':claveBj()}}, opt||{}));
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || 'Error ' + r.status);
+  return d;
+}
+async function listarBj(){
+  const ul = document.getElementById('bjLista');
+  try {
+    const d = await apiBj();
+    const enCurso = d.corridas.some(c => c.estado !== 'completed');
+    const fallo = d.corridas[0] && d.corridas[0].resultado === 'failure';
+    let h = enCurso ? '<li><span>Bajando…</span><small>puede tardar un par de minutos</small></li>' : '';
+    if (fallo && !enCurso) h += '<li><span>El último no se pudo bajar</span><small>¿post privado o que pide login?</small></li>';
+    h += d.videos.map(v => `<li><span>${esc(v.nombre)}</span><small>${v.mb} MB</small><button class="btn" data-bj="${v.id}" style="min-height:38px">Abrir</button></li>`).join('');
+    ul.innerHTML = h || '<li><span>Todavía no bajaste videos.</span></li>';
+    clearTimeout(listarBj.h); if (enCurso) listarBj.h = setTimeout(listarBj, 15000);
+  } catch(e){ ul.innerHTML = `<li><span>${esc(e.message)}</span></li>`; }
+}
+document.getElementById('bjForm').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const url = document.getElementById('bjUrl').value.trim();
+  if (!url) return;
+  try { await apiBj('', {method:'POST', body:JSON.stringify({url})}); document.getElementById('bjUrl').value=''; toast('Pedido enviado, ya lo baja'); setTimeout(listarBj, 4000); }
+  catch(e){ toast(e.message); }
+});
+document.getElementById('bjLista').addEventListener('click', async ev => {
+  const b = ev.target.closest('[data-bj]'); if (!b) return;
+  try { const d = await apiBj('?id=' + b.dataset.bj); window.open(d.link, '_blank'); } catch(e){ toast(e.message); }
+});
+listarBj();
+</script>
+</body>
+</html>
