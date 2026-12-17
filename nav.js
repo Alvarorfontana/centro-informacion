@@ -43,7 +43,7 @@
 
   var css = document.createElement('style');
   css.textContent =
-    '.df-barra{display:none}' +
+    '.df-barra,.df-hoja{display:none}' +
     '@media(max-width:820px){' +
     'body{padding-bottom:72px!important}' +
     '.df-barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff;border-top:1px solid #E2E8F0;box-shadow:0 -4px 16px rgba(15,23,42,.06);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}' +
