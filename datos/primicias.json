@@ -1,61 +1,92 @@
 {
- "generado": "2026-12-16T20:17:39+00:00",
+ "generado": "2026-12-17T01:08:56+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
-   "region": "norte-grande",
-   "tema": "General",
+   "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
+   "region": "buenos-aires",
+   "tema": "Energía",
    "ejes": [
-    "politica"
+    "economia",
+    "estadisticas",
+    "industria",
+    "local"
    ],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-16T15:21+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T21:06+00:00",
    "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
-     "url": "https://www.lagaceta.com.ar/nota/1167279/deportes/psg-vencio-mamelodi-sundowns-se-consagro-bicampeon-mundo.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T15:21:00+00:00"
+     "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
+     "url": "https://www.infoban.com.ar/16/12/2026/de-un-clasico-de-barrio-a-polo-gastronomico-el-auge-de-villa-adelina-que-atrae-a-vecinos-de-todo-san-isidro-y-cruza-fronteras-en-zona-norte/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T21:06:59+00:00"
     },
     {
-     "titulo": "PSG venció a Mamelodi Sundowns y se consagró campeón de la Copa Intercontinental",
-     "url": "https://www.rionegro.com.ar/deportes/futbol/psg-vencio-a-mamelodi-sundowns-y-se-consagro-campeon-de-la-copa-intercontinental-4839149/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-16T17:58:26+00:00"
+     "titulo": "Villa Adelina: el paseo gastronómico que crece y atrae a vecinos de toda la zona norte",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/villa-adelina-el-paseo-gastronomico-que-crece-y-atrae-a-vecinos-de-toda-la-zona-norte/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T22:12:45+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
-   "region": "centro",
-   "tema": "Sociedad",
+   "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
+   "region": "buenos-aires",
+   "tema": "General",
    "ejes": [
-    "industria"
+    "local",
+    "pj"
    ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-16T12:24+00:00",
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T19:37+00:00",
    "medios_regionales": [
-    "Uno Entre Ríos",
-    "InfoBAN (zona norte)"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/bancarios-rios-no-atenderan-al-publico-11-13-el-21-n10297840.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-16T12:24:55+00:00"
+     "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
+     "url": "https://www.infoban.com.ar/16/12/2026/ituzaingo-fortalecio-en-2026-la-formacion-para-la-insercion-laboral/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T19:37:43+00:00"
     },
     {
-     "titulo": "Los bancarios acatarán el paro de la CGT del lunes 21 y atenderán solo hasta las 13",
-     "url": "https://www.infoban.com.ar/16/12/2026/los-bancarios-acataran-el-paro-de-la-cgt-del-lunes-21-y-atenderan-solo-hasta-las-13/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T14:25:40+00:00"
+     "titulo": "Ituzaingó: más de 150 vecinos finalizaron los cursos de formación laboral",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/ituzaingo-mas-de-150-vecinos-finalizaron-los-cursos-de-formacion-laboral/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T21:39:16+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-16T17:05+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
+     "url": "https://www.diarionorte.com/338436-emocionada-mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-16T17:05:51+00:00"
+    },
+    {
+     "titulo": "Mirtha Legrand se retira de la TV tras el programa especial: “No voy a seguir trabajando\"",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-16-16-54-0-mirtha-legrand-dijo-que-se-retirara-de-la-tv-tras-el-programa-especial-no-voy-a-seguir-trabajando-pero-no-lo-tomen-en-serio",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T19:54:00+00:00"
     }
    ],
    "avisado": false
@@ -86,33 +117,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-16T13:06+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
-     "url": "https://www.diarionorte.com/338414-la-fiesta-nacional-del-chamame-se-presentara-en-buenos-aires",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-16T13:06:50+00:00"
-    },
-    {
-     "titulo": "Abren la convocatoria para el Ballet Oficial de la 36ª Fiesta Nacional del Chamamé",
-     "url": "https://www.ellitoral.com.ar/cultura/2026-12-16-13-0-0-abren-la-convocatoria-para-el-ballet-oficial-de-la-36-fiesta-nacional-del-chamame",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-16T16:00:00+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -130,14 +134,98 @@
    "medio": "El Litoral (Corrientes)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 41.9
-  },
-  {
-   "medio": "El Territorio (Misiones)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 28.7
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [
+    "economia",
+    "estadisticas",
+    "industria",
+    "local"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T21:06+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
+     "url": "https://www.infoban.com.ar/16/12/2026/de-un-clasico-de-barrio-a-polo-gastronomico-el-auge-de-villa-adelina-que-atrae-a-vecinos-de-todo-san-isidro-y-cruza-fronteras-en-zona-norte/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T21:06:59+00:00"
+    },
+    {
+     "titulo": "Villa Adelina: el paseo gastronómico que crece y atrae a vecinos de toda la zona norte",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/villa-adelina-el-paseo-gastronomico-que-crece-y-atrae-a-vecinos-de-toda-la-zona-norte/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T22:12:45+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-16T19:37+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Ituzaingó fortaleció en 2026 la formación para la inserción laboral",
+     "url": "https://www.infoban.com.ar/16/12/2026/ituzaingo-fortalecio-en-2026-la-formacion-para-la-insercion-laboral/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-16T19:37:43+00:00"
+    },
+    {
+     "titulo": "Ituzaingó: más de 150 vecinos finalizaron los cursos de formación laboral",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/ituzaingo-mas-de-150-vecinos-finalizaron-los-cursos-de-formacion-laboral/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-16T21:39:16+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-16T17:05+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Emocionada, Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando\"",
+     "url": "https://www.diarionorte.com/338436-emocionada-mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-16T17:05:51+00:00"
+    },
+    {
+     "titulo": "Mirtha Legrand se retira de la TV tras el programa especial: “No voy a seguir trabajando\"",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-16-16-54-0-mirtha-legrand-dijo-que-se-retirara-de-la-tv-tras-el-programa-especial-no-voy-a-seguir-trabajando-pero-no-lo-tomen-en-serio",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-16T19:54:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
    "region": "buenos-aires",
@@ -902,82 +990,6 @@
      "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-14T18:46:40+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "El Territorio (Misiones)",
-   "primera_hora": "2026-12-13T22:17+00:00",
-   "medios_regionales": [
-    "El Territorio (Misiones)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "Misiones en alerta naranja por posibles tormentas fuertes",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGhLYnp2WURTN3lOOFhXN1A2Tzg0Z0RGRko1c3JOejRyT3c4bXNmbm9hVUp5M20zT3NVSFlTVUlfb29VcVpUdkNOQVdUdU9ta3BmOTVoMnF3SUM2dUI5OHVpeDBMekZCWEREUkhQUUJ0UFlQLVVfeGd5cERvMWRITW5jUGJJTncyalRhOG5SRkV4b2F6dEM3YlBqMzFWYVhmTEZMYU1WUnlBSmZDdXEyck9vM2ptM0nSAbwBQVVfeXFMT0laUDBqdXhsOTFIWFdMT0dOVGdXaHdtY0xFTllTanR4cEZTZDFSQjZ4c3UwZVZIc082aEpnaFF1bTRhWWJidnQ1eEl2a2lRNll5VkNjS2RtTEFsWTdYM3RhTlp0WjVJUzFwT0dmVDFaX0g0OGtRSjg0Qmo1QUZEeEpDZEhuVG5uR3FUNjVOMXBKOURfUmczMFpJaWE0R3JnZnpUQXUtLUNnV3U0VFVyaWxNMFlwOEN0cndEWDU?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-13T22:17:13+00:00"
-    },
-    {
-     "titulo": "Hay alerta naranja por tormentas para este lunes 14 de diciembre en Formosa: las zonas afectadas",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEx5UHFrYUFGQnIyY2ZDUlZKbVVWMVN4RlVvOEhyb1pOY29ma1BMTDdZLXNDQjUzRjJHWjFwUHdUd2dDOXZpak9VdFRQdjBCU19KbldaX0JpWTlqMlYzLUNYUzZBTlFCMmN3YUFkUjQzenZGN2c3U2hveXd0eUtiRmtkSnQ4eUp1NHNMODNvVllDYTlSYXl4RTRhbU9pMWRLbTRNTFQ1RlhoZFNUZnl5U0FTZWE5cnpBWlhITHNSTnhicFItczVzanBWSkdSRW1penNmUEFnY9IB6wFBVV95cUxPaE4wT2pyRDRYbnNHNFQxQ1NCcm5vam9fU3ZVeU1faElfdGQ5WGRrbm81cjhKYWpTQW5MNnJfXzF6eF9xWnRGa2dlWUFZZVpTR21KcDdIbGNjUmM4aTgydXhNa1ZYZmxRMFVPOTZsX3JpOTRzQ3dna2NmLWd1RE9VaWx3bUF2WDJmLTRya1FPQ3hLOXdOeks0UERnNmlXY19DS0lPNkdFaVF2bExMbi1KVXZRTmg5bXNfRVRMLTRqYjlPcnR2ZFFVY1FpVS1jeUdTTFBwWEJBa05iM1R3QUR4NnhQSUxtWXJuVUo4?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-14T04:32:17+00:00"
-    },
-    {
-     "titulo": "Alerta roja por tormentas severas en toda la provincia de Misiones",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2dDZ1U1dzU4Y19RekhIdHhyTjZQampSNU9qLW1sMG5LaG44MURzNlJrNlhVdXYtYW9RSF9YZUVscU81ZDEtMUM2NjFZOXAyd3VWUHRJcHgwLWg3MmFwVElHVHJMWDlVWE5SbUZZVXF4ajRCc21RUHRrVHVmdXFBLW43b2tWTGlNbzRYZ0tHYTZQVEEzVTJtNGFzVGJseFQ1S1pvRUZiY3htTk1MdzRTOGNNTERxbExySW9XVXpiNnFleEHSAcgBQVVfeXFMTmZDUXVxSGxVMTRqY0hsSnF1aGRHMFcyNW1qWkZhNmNXTzZrcVJ3ZVc0QmFuNy0xNkRxS21ldXp5VVVlZjVNVDFaRldBWTQxb1NpVWRYQzJmNjZuU0tuRDBfR1c1TFFiSGM4ZFptQldUam5SVm1QaVRQeTZTN1pqX091T2VocGxHTmxRdl9feFg3c0FPYjBxQTFadW5KaW4ydlFwLVZZcksyRlBtSlI5eWltM1RLbmtFRTl0UHZsZHVLbzVfZm5hbXQ?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-14T16:08:43+00:00"
-    },
-    {
-     "titulo": "Alerta naranja por tormentas severas en Formosa",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWx3MU1HY2w1Y201Q1hja19wN1lVM3p6bHU1eU9xU3FtbG1uRmx3RkNCdmF0THh6cXQ1aWJ6bjE2aVByZjRJakthUy12Zy05WGhZOTEyUkQ5bW04MHJJd0p1Vk9XbEFmMG5KSmtYME5Rck1UZS1BVTh4RjNpajdEUnZrSEpUZnpwQ2RVaWtDem1ZaG5Oc3hrc2xsZl9OSkwxMU0xdkJtMA?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-14T18:06:13+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "La Nación",
-    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-naranja-y-roja-por-tormentas-para-este-martes-15-de-diciembre-las-provincias-nid15122026/",
-    "fecha": "2026-12-15T03:01+00:00",
-    "horas_despues": 28.7
-   }
-  },
-  {
-   "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-13T21:01+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Juan Andreotti inauguró el nuevo Parque “La Carbonilla” en San Fernando",
-     "url": "https://www.zonanortediario.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-13T21:01:29+00:00"
-    },
-    {
-     "titulo": "Juan Andreotti inauguró el Nuevo Parque “La Carbonilla” en San Fernando",
-     "url": "https://www.infoban.com.ar/13/12/2026/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-13T21:58:26+00:00"
     }
    ],
    "avisado": false
