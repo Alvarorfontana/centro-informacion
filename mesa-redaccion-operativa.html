@@ -312,7 +312,7 @@ $('miMdCargar').onclick=()=>{if(!md){$('miEstado').textContent='Elegí primero e
 <div class="field"><label>Categorías (separadas por coma)</label><input id="grCats" placeholder="Actividad, Empleo, Desocupación"></div>
 <div class="field"><label>Series, una por línea: Nombre: valor; valor; valor</label><textarea id="grSeries" style="min-height:84px" placeholder="3T 2025: 45,4; 6,6&#10;3T 2026: 44,6; 8,3"></textarea></div>
 <div id="grVista" style="margin:8px 0;border:1px solid #DEDAD2;background:#fff;border-radius:6px;padding:6px;min-height:60px"></div>
-<div class="acciones"><span class="estado" id="grEstado"></span><button class="btn ghost" id="grCerrar" type="button">Cancelar</button><button class="btn" id="grBajar" type="button">Bajar ficha .json</button><button class="btn red" id="grInsertar" type="button">Insertar en la nota</button></div>
+<div class="acciones"><span class="estado" id="grEstado"></span><button class="btn ghost" id="grCerrar" type="button">Cancelar</button><button class="btn ghost" id="grCargar" type="button">Abrir ficha .json</button><input type="file" id="grArchivo" accept=".json,application/json" hidden><button class="btn ghost" id="grGuardar" type="button">Guardar en la Mesa</button><button class="btn" id="grBajar" type="button">Bajar ficha .json</button><button class="btn red" id="grInsertar" type="button">Insertar en la nota</button></div>
 </div></div>
 
 <script>
@@ -340,15 +340,23 @@ const pintar=()=>{$('grVista').innerHTML=svg(leer())};
 $('grTitulo').addEventListener('input',()=>{fichaId=''});
 const coma=v=>String(v).replace('.',',');
 function cargarFicha(g,id){fichaId=id||'';$('grTipo').value=g.tipo||'barras';$('grPeriodo').value=g.periodo||'';$('grTitulo').value=g.titulo||'';fichaId=id||'';$('grBajada').value=g.bajada||'';$('grUnidad').value=g.unidad||'';$('grSufijo').value=g.sufijo||'';$('grFuente').value=g.fuente||'';$('grOrigen').value=g.origen||'';$('grCats').value=(g.categorias||[]).join(', ');$('grSeries').value=(g.series||[]).map(s=>s.nombre+': '+s.valores.map(coma).join('; ')).join('\n');pintar()}
-fetch('datos/graficos/index.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(l=>{l.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.titulo+' · '+x.periodo;$('grGuardadas').appendChild(o)})}).catch(()=>{});
-$('grGuardadas').onchange=e=>{const id=e.target.value;if(!id)return;fetch('datos/graficos/'+id+'.json',{cache:'no-store'}).then(r=>r.json()).then(g=>{cargarFicha(g,id);$('grEstado').textContent='Ficha cargada. Insertala en la nota o bajala.'}).catch(()=>{$('grEstado').textContent='No pude cargar esa ficha.'})};
+const LSG='df_mesa_fichas';const propias=()=>{try{return JSON.parse(localStorage.getItem(LSG)||'[]')}catch{return[]}};
+const guardarPropia=(id,g)=>{try{localStorage.setItem(LSG,JSON.stringify([{id,ficha:g},...propias().filter(x=>x.id!==id)].slice(0,200)))}catch{}};
+let repoFichas=[];
+function llenarSel(){const sel=$('grGuardadas');sel.innerHTML='<option value="">Elegí una ficha para cargarla…</option>';const p=propias();if(p.length){const og=document.createElement('optgroup');og.label='Mis gráficos';p.forEach(x=>{const o=document.createElement('option');o.value='L:'+x.id;o.textContent=x.ficha.titulo+' · '+x.ficha.periodo;og.appendChild(o)});sel.appendChild(og)}if(repoFichas.length){const og=document.createElement('optgroup');og.label='Fichas de la Central';repoFichas.forEach(x=>{const o=document.createElement('option');o.value='R:'+x.id;o.textContent=x.titulo+' · '+x.periodo;og.appendChild(o)});sel.appendChild(og)}}
+llenarSel();
+fetch('datos/graficos/index.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(l=>{repoFichas=l;llenarSel()}).catch(()=>{});
+$('grGuardadas').onchange=e=>{const v=e.target.value;if(!v)return;const id=v.slice(2);if(v[0]==='L'){const x=propias().find(y=>y.id===id);if(x){cargarFicha(x.ficha,id);$('grEstado').textContent='Ficha cargada. Insertala en la nota o editala.'}return}fetch('datos/graficos/'+id+'.json',{cache:'no-store'}).then(r=>r.json()).then(g=>{cargarFicha(g,id);$('grEstado').textContent='Ficha cargada. Insertala en la nota o editala.'}).catch(()=>{$('grEstado').textContent='No pude cargar esa ficha.'})};
+$('grGuardar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}const id=idActual(g);guardarPropia(id,g);fichaId=id;llenarSel();$('grGuardadas').value='L:'+id;$('grEstado').textContent='Guardado en la Mesa. Lo vas a ver en «Mis gráficos».'};
+$('grCargar').onclick=()=>$('grArchivo').click();
+$('grArchivo').onchange=e=>{const fl=e.target.files[0];if(!fl)return;fl.text().then(t=>{const g=JSON.parse(t);cargarFicha(g,slug(fl.name.replace(/\.json$/i,'')));$('grEstado').textContent='Ficha abierta desde el archivo.'}).catch(()=>{$('grEstado').textContent='Ese archivo no es una ficha válida.'});e.target.value=''};
 ['grTipo','grPeriodo','grTitulo','grBajada','grUnidad','grSufijo','grFuente','grOrigen','grCats','grSeries'].forEach(i=>$(i).addEventListener('input',pintar));
 const abrir=()=>{$('grEstado').textContent='';f.classList.add('abierto');pintar()},cerrar=()=>f.classList.remove('abierto');
 const b=document.createElement('button');b.className='btn';b.type='button';b.id='grAbrir';b.textContent='📊 Gráficos';const ref=$('miNota');ref.parentNode.insertBefore(b,ref);b.onclick=abrir;
 $('grCerrar').onclick=cerrar;f.addEventListener('click',e=>{if(e.target===f)cerrar()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.classList.contains('abierto'))cerrar()});
 $('grBajar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}download(idActual(g)+'.json',JSON.stringify(g,null,2)+'\n','application/json');$('grEstado').textContent='Ficha bajada. Va en data/graficos/ del diario.'};
 $('grInsertar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}if(!current()){$('grEstado').textContent='Elegí primero una nota de la bandeja.';return}
- if($('eTitle'))saveNote();const n=current(),id=idActual(g);n.body=(n.body||'')+'\n'+figuraGrafico(id,g.titulo);n.graficos=[...(n.graficos||[]).filter(x=>x.id!==id),{id,ficha:g}];n.updated=new Date().toISOString();n.localEdited=true;persist();render();cerrar();
+ if($('eTitle'))saveNote();const n=current(),id=idActual(g);n.body=(n.body||'')+'\n'+figuraGrafico(id,g.titulo);n.graficos=[...(n.graficos||[]).filter(x=>x.id!==id),{id,ficha:g}];guardarPropia(id,g);n.updated=new Date().toISOString();n.localEdited=true;persist();render();cerrar();
  toast('Gráfico insertado. Falta subir su ficha al diario: id «'+id+'»')};
 })();
 </script>
