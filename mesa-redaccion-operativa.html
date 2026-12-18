@@ -45,8 +45,14 @@
 <p style="font-size:.9em">Para que salga perfecta, pegala <b>con rótulos</b> (Volanta:, Título:, Copete:, Texto:, Fuentes:) o <b>en código</b> (Python, JSON o Markdown). Así se lee directo, sin IA. <button class="btn ghost" id="miFormato" type="button" style="padding:4px 10px;font-size:.9em">📋 Copiar formato para la IA</button></p>
 <label for="miTexto">Texto de la nota</label><textarea id="miTexto" placeholder="Pegá acá la nota completa…" style="min-height:220px"></textarea>
 <label for="miPedido">Algo más (opcional)</label><input id="miPedido" placeholder="Ej.: va en Economía, la foto que sea de Kicillof…">
+<div id="miMdBloque" style="margin:10px 0;padding:10px 12px;border:1px solid #EBE9E6;border-radius:8px">
+<label for="miMdArchivo">Subir la nota en .md</label><input type="file" id="miMdArchivo" accept=".md,.markdown,.txt,text/markdown,text/plain">
+<label for="miFotoArchivo">Foto (aparte, opcional)</label><input type="file" id="miFotoArchivo" accept="image/*">
+<label for="miFotoCredito">Crédito de la foto</label><input id="miFotoCredito" placeholder="Ej.: Yahoo">
+<small id="miMdInfo" style="display:block;margin-top:6px"></small>
+</div>
 <label for="miFirma">Firma</label><select id="miFirma"></select>
-<div class="acciones"><span class="estado" id="miEstado"></span><button class="btn ghost" id="miCerrar" type="button">Cancelar</button><button class="btn red" id="miIr" type="button">📄 Ordenar y buscar foto</button></div>
+<div class="acciones"><span class="estado" id="miEstado"></span><button class="btn ghost" id="miCerrar" type="button">Cancelar</button><button class="btn" id="miMdCargar" type="button">📥 Cargar .md tal cual</button><button class="btn red" id="miIr" type="button">📄 Ordenar y buscar foto</button></div>
 </div></div>
 <div class="toast" id="toast"></div>
 <script>
@@ -246,5 +252,38 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  fetchMesa('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({solo_fotos:true,titulo:n.title||'',texto})}).then(r=>r.json()).then(j=>{const nuevas=(j.fotos||[]).filter(f=>f&&f.url);if(!nuevas.length){toast('No encontré fotos. Pegá un enlace de foto.');return}
   const vistas=new Set();n.photos=(n.photos||[]).concat(nuevas).filter(f=>!vistas.has(f.url)&&vistas.add(f.url));n.localEdited=true;persist();render();toast(nuevas.length+' fotos encontradas · elegí una en «Fuentes y verificación»')})
  .catch(()=>toast('No se pudieron buscar fotos. Probá de nuevo.')).finally(()=>{b.disabled=false;b.textContent='📷 Buscar fotos'})});
-</script><script src="nav.js" defer></script>
+</script><script>
+// Agregado: "Subir .md". Lee la nota en Markdown con sus datos de arriba (título, volanta, sección, firma, etiquetas),
+// no la reescribe ni usa IA, y deja la foto en un lugar aparte con su crédito.
+(function(){const f=$('miFondo');if(!f||!$('miMdCargar'))return;
+const SEC={politica:'Argentina',internacional:'Internacional',argentina:'Argentina',economia:'Economía',deportes:'Deportes',cultura:'Cultura',tecnologia:'Tecnología',opinion:'Opinión'};
+let md=null,foto='';
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const inline=t=>esc(t).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<em>$2</em>');
+const mdAHtml=t=>t.replace(/\r/g,'').split(/\n{2,}/).map(b=>b.trim()).filter(Boolean).map(b=>{
+ if(b[0]==='<')return b;
+ let m=b.match(/^(#{1,4})\s+(.+)$/);if(m)return '<h'+(m[1].length>2?3:2)+'>'+inline(m[2])+'</h'+(m[1].length>2?3:2)+'>';
+ if(/^[-*]\s/.test(b))return '<ul>'+b.split('\n').map(l=>'<li>'+inline(l.replace(/^[-*]\s+/,''))+'</li>').join('')+'</ul>';
+ if(/^>\s?/.test(b))return '<blockquote>'+inline(b.replace(/^>\s?/gm,''))+'</blockquote>';
+ return '<p>'+inline(b).replace(/ {2,}\n/g,'<br>').replace(/\n/g,' ')+'</p>'}).join('\n');
+const quitar=v=>String(v||'').trim().replace(/^(["'])(.*)\1$/,'$2');
+function leer(t){const m=t.replace(/^\uFEFF/,'').match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);const d={};let cuerpo=t;
+ if(m){cuerpo=m[2];let k='';m[1].split('\n').forEach(l=>{const it=l.match(/^\s+-\s+(.*)$/);if(it&&k){(d[k]=Array.isArray(d[k])?d[k]:[]).push(quitar(it[1]));return}const kv=l.match(/^([A-Za-z_]+):\s*(.*)$/);if(kv){k=kv[1];d[k]=quitar(kv[2])}})}
+ else{const h=t.match(/^#\s+(.+)$/m);if(h){d.title=h[1].trim();cuerpo=t.replace(h[0],'')}}
+ return {d,cuerpo:cuerpo.trim()}}
+$('miMdArchivo').onchange=e=>{const a=e.target.files[0];if(!a)return;const r=new FileReader();r.onload=()=>{md=leer(String(r.result));const p=md.cuerpo.split(/\s+/).filter(Boolean).length;
+ $('miMdInfo').textContent='Leída: «'+(md.d.title||'sin título')+'» · '+p+' palabras'+(md.d.volanta?' · '+md.d.volanta:'')+'. Ahora tocá «Cargar .md tal cual».';
+ if(!$('miFotoCredito').value&&md.d.imageCaption){const c=md.d.imageCaption.match(/Cr[eé]dito:\s*(.+?)\.?$/i);if(c)$('miFotoCredito').value=c[1]}};r.readAsText(a,'utf-8')};
+$('miFotoArchivo').onchange=e=>{const a=e.target.files[0];if(!a)return;const img=new Image(),u=URL.createObjectURL(a);img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);foto=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);$('miMdInfo').textContent=($('miMdInfo').textContent+' Foto lista.').trim()};img.onerror=()=>{$('miMdInfo').textContent='No pude leer esa foto.'};img.src=u};
+$('miMdCargar').onclick=()=>{if(!md){$('miEstado').textContent='Elegí primero el archivo .md.';return}
+ const d=md.d,body=cleanHtml(mdAHtml(md.cuerpo)),firma=d.author||$('miFirma').value.trim()||'Redacción',cred=$('miFotoCredito').value.trim();
+ makeNote({title:d.title||'Nota sin título',summary:d.description||bajadaRespaldo(body),body,section:SEC[d.section]||siteSection(d.section)||'Argentina',author:firma});
+ const n=current();if(n){const hero=/^https:\/\//.test(d.heroImage||'')?d.heroImage:'';
+  const pie=cred?('Crédito: '+cred+'.'):'';const base=String(d.imageCaption||'').replace(/\s*Cr[eé]dito:.*$/i,'').trim();
+  Object.assign(n,{volanta:d.volanta||'',tags:Array.isArray(d.tags)?d.tags:[],image:foto||hero,caption:(foto||hero)?[base,pie].filter(Boolean).join(' '):'',status:'En edición',updatedBy:'Cargada desde .md',localEdited:true});persist();render()}
+ const conFoto=!!foto;md=null;foto='';$('miMdArchivo').value='';$('miFotoArchivo').value='';$('miFotoCredito').value='';$('miMdInfo').textContent='';f.classList.remove('abierto');
+ toast(conFoto?'Nota cargada con su foto':'Nota cargada · la foto se puede sumar en el editor')};
+})();
+</script>
+<script src="nav.js" defer></script>
 </body></html>
