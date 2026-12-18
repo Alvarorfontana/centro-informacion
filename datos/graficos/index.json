@@ -1,0 +1,37 @@
+[
+  {
+    "id": "desocupacion-3t-2026-tasas",
+    "titulo": "Las tres tasas principales del mercado de trabajo",
+    "periodo": "tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-evolucion",
+    "titulo": "Actividad, empleo y desocupación en un año",
+    "periodo": "tercer trimestre de 2025 a tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-formalidad",
+    "titulo": "Formalidad e informalidad laboral",
+    "periodo": "tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-regiones",
+    "titulo": "Tasa de desocupación por región",
+    "periodo": "tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-presion-laboral",
+    "titulo": "Desocupados, subocupados y ocupados que buscan otro empleo",
+    "periodo": "tercer trimestre de 2025 a tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-ocupados",
+    "titulo": "Población ocupada",
+    "periodo": "tercer trimestre de 2025 a tercer trimestre de 2026"
+  },
+  {
+    "id": "desocupacion-3t-2026-empleo-informal",
+    "titulo": "Empleo informal",
+    "periodo": "tercer trimestre de 2025 a tercer trimestre de 2026"
+  }
+]

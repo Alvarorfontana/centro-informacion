@@ -1,0 +1,32 @@
+{
+  "fuente": "INDEC, Encuesta Permanente de Hogares · Gráfico: Diario Federal",
+  "origen": "Encuesta Permanente de Hogares (EPH) del INDEC, 31 aglomerados urbanos",
+  "corte": "2026-12-18",
+  "sufijo": "%",
+  "tipo": "barras",
+  "titulo": "Tasa de desocupación por región",
+  "bajada": "Pampeana y Gran Buenos Aires encabezan la desocupación; el Noroeste tiene la más baja.",
+  "periodo": "tercer trimestre de 2026",
+  "unidad": "porcentaje de la población económicamente activa",
+  "categorias": [
+    "Pampeana",
+    "Gran Buenos Aires",
+    "Patagonia",
+    "Cuyo",
+    "Noreste",
+    "Noroeste"
+  ],
+  "series": [
+    {
+      "nombre": "Desocupación",
+      "valores": [
+        9.2,
+        9.1,
+        7.0,
+        6.4,
+        6.3,
+        4.5
+      ]
+    }
+  ]
+}

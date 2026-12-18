@@ -303,6 +303,7 @@ $('miMdCargar').onclick=()=>{if(!md){$('miEstado').textContent='Elegí primero e
 <div class="traer-fondo" id="grFondo" role="dialog" aria-modal="true" aria-labelledby="grTit"><div class="traer">
 <h3 id="grTit" style="margin:0 0 4px">📊 Gráfico para la nota</h3>
 <p style="font-size:.9em;margin:0 0 8px">Cargá los datos, mirá cómo queda e insertalo en la nota. Se guarda como una ficha del diario (barras o líneas, con las series que quieras).</p>
+<div class="field"><label>Fichas guardadas en la Mesa</label><select id="grGuardadas"><option value="">Elegí una ficha para cargarla…</option></select></div>
 <div class="two"><div class="field"><label>Tipo</label><select id="grTipo"><option value="barras">Barras</option><option value="lineas">Líneas</option></select></div><div class="field"><label>Período</label><input id="grPeriodo" placeholder="tercer trimestre de 2026"></div></div>
 <div class="field"><label>Título (en oración)</label><input id="grTitulo" placeholder="Empleo y desocupación: un año después"></div>
 <div class="field"><label>Bajada (una frase, opcional)</label><input id="grBajada"></div>
@@ -319,7 +320,8 @@ $('miMdCargar').onclick=()=>{if(!md){$('miEstado').textContent='Elegí primero e
 const COL=['#B91C1C','#264653','#2a9d8f','#e9c46a','#6c757d'];
 const slug=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60);
 const num=v=>parseFloat(String(v).trim().replace(',','.'));
-const fmt=(v,suf)=>String(Math.round(v*10)/10).replace('.',',')+(suf||'');
+const fmt=(v,suf)=>(Math.abs(v)>=1000?Math.round(v).toLocaleString('es-AR'):String(Math.round(v*10)/10).replace('.',','))+(suf||'');
+let fichaId='';const idActual=g=>fichaId||slug(g.titulo);
 function leer(){const cats=$('grCats').value.split(',').map(x=>x.trim()).filter(Boolean);
  const series=$('grSeries').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.indexOf(':');if(i<1)return null;const nombre=l.slice(0,i).trim();const resto=l.slice(i+1);const partes=resto.indexOf(';')>=0?resto.split(';'):resto.split(/\s+/);return {nombre,valores:partes.filter(x=>x.trim()!=='').map(num)}}).filter(Boolean);
  const hoy=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
@@ -327,7 +329,7 @@ function leer(){const cats=$('grCats').value.split(',').map(x=>x.trim()).filter(
  const b=$('grBajada').value.trim();if(b)g.bajada=b;const sf=$('grSufijo').value.trim();if(sf)g.sufijo=sf;return g}
 function errores(g){const e=[];['titulo','periodo','unidad','fuente','origen'].forEach(k=>{if(!g[k])e.push('falta '+k)});if(!g.categorias.length)e.push('faltan categorías');if(!g.series.length)e.push('falta al menos una serie');g.series.forEach(s=>{if(s.valores.length!==g.categorias.length||s.valores.some(v=>!isFinite(v)))e.push('la serie «'+s.nombre+'» no tiene un número por categoría')});return e}
 function svg(g){const W=640,H=300,L=40,R=10,T=14,B=48,n=g.categorias.length,S=g.series.length;if(!n||!S||g.series.some(s=>s.valores.length!==n||s.valores.some(v=>!isFinite(v))))return '<p style="font-size:12px;color:#5B5F66;margin:8px">La vista previa aparece cuando categorías y series están completas.</p>';
- const mx=Math.max(...g.series.flatMap(s=>s.valores))*1.15||1,y=v=>T+(H-T-B)*(1-v/mx),bw=(W-L-R)/n;let o='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;font:11px Inter,sans-serif">';
+ const raw=(Math.max(...g.series.flatMap(s=>s.valores))*1.08||1)/4,mag=Math.pow(10,Math.floor(Math.log10(raw))),stp=[1,2,2.5,5,10].map(m=>m*mag).find(x=>x>=raw),mx=stp*4,y=v=>T+(H-T-B)*(1-v/mx),bw=(W-L-R)/n;let o='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;font:11px Inter,sans-serif">';
  for(let i=0;i<=4;i++){const v=mx*i/4,yy=y(v);o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#eee"/><text x="'+(L-4)+'" y="'+(yy+4)+'" text-anchor="end" fill="#666">'+fmt(v,'')+'</text>'}
  g.categorias.forEach((c,i)=>{o+='<text x="'+(L+bw*i+bw/2)+'" y="'+(H-B+16)+'" text-anchor="middle" fill="#333">'+c.replace(/[<&]/g,'')+'</text>'});
  if(g.tipo==='lineas'){g.series.forEach((s,k)=>{const pts=s.valores.map((v,i)=>(L+bw*i+bw/2)+','+y(v));o+='<polyline fill="none" stroke="'+COL[k%5]+'" stroke-width="2.5" points="'+pts.join(' ')+'"/>';s.valores.forEach((v,i)=>{o+='<circle cx="'+(L+bw*i+bw/2)+'" cy="'+y(v)+'" r="3.5" fill="'+COL[k%5]+'"/>'})})}
@@ -335,13 +337,18 @@ function svg(g){const W=640,H=300,L=40,R=10,T=14,B=48,n=g.categorias.length,S=g.
  if(S>1)g.series.forEach((s,k)=>{o+='<rect x="'+(L+k*110)+'" y="'+(H-14)+'" width="10" height="10" fill="'+COL[k%5]+'"/><text x="'+(L+k*110+14)+'" y="'+(H-5)+'" fill="#333">'+s.nombre.replace(/[<&]/g,'')+'</text>'});
  return o+'</svg>'}
 const pintar=()=>{$('grVista').innerHTML=svg(leer())};
+$('grTitulo').addEventListener('input',()=>{fichaId=''});
+const coma=v=>String(v).replace('.',',');
+function cargarFicha(g,id){fichaId=id||'';$('grTipo').value=g.tipo||'barras';$('grPeriodo').value=g.periodo||'';$('grTitulo').value=g.titulo||'';fichaId=id||'';$('grBajada').value=g.bajada||'';$('grUnidad').value=g.unidad||'';$('grSufijo').value=g.sufijo||'';$('grFuente').value=g.fuente||'';$('grOrigen').value=g.origen||'';$('grCats').value=(g.categorias||[]).join(', ');$('grSeries').value=(g.series||[]).map(s=>s.nombre+': '+s.valores.map(coma).join('; ')).join('\n');pintar()}
+fetch('datos/graficos/index.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(l=>{l.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.titulo+' · '+x.periodo;$('grGuardadas').appendChild(o)})}).catch(()=>{});
+$('grGuardadas').onchange=e=>{const id=e.target.value;if(!id)return;fetch('datos/graficos/'+id+'.json',{cache:'no-store'}).then(r=>r.json()).then(g=>{cargarFicha(g,id);$('grEstado').textContent='Ficha cargada. Insertala en la nota o bajala.'}).catch(()=>{$('grEstado').textContent='No pude cargar esa ficha.'})};
 ['grTipo','grPeriodo','grTitulo','grBajada','grUnidad','grSufijo','grFuente','grOrigen','grCats','grSeries'].forEach(i=>$(i).addEventListener('input',pintar));
 const abrir=()=>{$('grEstado').textContent='';f.classList.add('abierto');pintar()},cerrar=()=>f.classList.remove('abierto');
 const b=document.createElement('button');b.className='btn';b.type='button';b.id='grAbrir';b.textContent='📊 Gráficos';const ref=$('miNota');ref.parentNode.insertBefore(b,ref);b.onclick=abrir;
 $('grCerrar').onclick=cerrar;f.addEventListener('click',e=>{if(e.target===f)cerrar()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.classList.contains('abierto'))cerrar()});
-$('grBajar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}download(slug(g.titulo)+'.json',JSON.stringify(g,null,2)+'\n','application/json');$('grEstado').textContent='Ficha bajada. Va en data/graficos/ del diario.'};
+$('grBajar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}download(idActual(g)+'.json',JSON.stringify(g,null,2)+'\n','application/json');$('grEstado').textContent='Ficha bajada. Va en data/graficos/ del diario.'};
 $('grInsertar').onclick=()=>{const g=leer(),e=errores(g);if(e.length){$('grEstado').textContent='Revisá: '+e[0]+'.';return}if(!current()){$('grEstado').textContent='Elegí primero una nota de la bandeja.';return}
- if($('eTitle'))saveNote();const n=current(),id=slug(g.titulo);n.body=(n.body||'')+'\n'+figuraGrafico(id,g.titulo);n.graficos=[...(n.graficos||[]).filter(x=>x.id!==id),{id,ficha:g}];n.updated=new Date().toISOString();n.localEdited=true;persist();render();cerrar();
+ if($('eTitle'))saveNote();const n=current(),id=idActual(g);n.body=(n.body||'')+'\n'+figuraGrafico(id,g.titulo);n.graficos=[...(n.graficos||[]).filter(x=>x.id!==id),{id,ficha:g}];n.updated=new Date().toISOString();n.localEdited=true;persist();render();cerrar();
  toast('Gráfico insertado. Falta subir su ficha al diario: id «'+id+'»')};
 })();
 </script>

@@ -1,0 +1,50 @@
+{
+  "tipo": "lineas",
+  "titulo": "Actividad, empleo y desocupación en un año",
+  "bajada": "La desocupación sube trimestre a trimestre y el empleo cae, mientras la actividad casi no se mueve.",
+  "periodo": "tercer trimestre de 2025 a tercer trimestre de 2026",
+  "unidad": "porcentaje",
+  "sufijo": "%",
+  "origen": "EPH del INDEC, Cuadro 1.1, 31 aglomerados urbanos",
+  "categorias": [
+    "3T 2025",
+    "4T 2025",
+    "1T 2026",
+    "2T 2026",
+    "3T 2026"
+  ],
+  "series": [
+    {
+      "nombre": "Actividad",
+      "valores": [
+        48.6,
+        48.6,
+        48.6,
+        48.9,
+        48.6
+      ]
+    },
+    {
+      "nombre": "Empleo",
+      "valores": [
+        45.4,
+        45.0,
+        44.8,
+        45.0,
+        44.6
+      ]
+    },
+    {
+      "nombre": "Desocupación",
+      "valores": [
+        6.6,
+        7.5,
+        7.8,
+        7.9,
+        8.3
+      ]
+    }
+  ],
+  "fuente": "INDEC, Encuesta Permanente de Hogares · Gráfico: Diario Federal",
+  "corte": "2026-12-18"
+}

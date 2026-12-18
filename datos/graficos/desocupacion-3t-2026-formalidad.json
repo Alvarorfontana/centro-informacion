@@ -1,0 +1,25 @@
+{
+  "fuente": "INDEC, Encuesta Permanente de Hogares · Gráfico: Diario Federal",
+  "origen": "Encuesta Permanente de Hogares (EPH) del INDEC, 31 aglomerados urbanos",
+  "corte": "2026-12-18",
+  "sufijo": "%",
+  "tipo": "barras",
+  "titulo": "Formalidad e informalidad laboral",
+  "bajada": "Más de cuatro de cada diez ocupados están en la informalidad.",
+  "periodo": "tercer trimestre de 2026",
+  "unidad": "porcentaje de los ocupados",
+  "nota": "Los porcentajes pueden no sumar 100 por redondeo.",
+  "categorias": [
+    "Formalidad laboral",
+    "Informalidad laboral"
+  ],
+  "series": [
+    {
+      "nombre": "Ocupados",
+      "valores": [
+        55.8,
+        44.1
+      ]
+    }
+  ]
+}

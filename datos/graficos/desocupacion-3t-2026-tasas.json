@@ -1,0 +1,26 @@
+{
+  "fuente": "INDEC, Encuesta Permanente de Hogares · Gráfico: Diario Federal",
+  "origen": "Encuesta Permanente de Hogares (EPH) del INDEC, 31 aglomerados urbanos",
+  "corte": "2026-12-18",
+  "sufijo": "%",
+  "tipo": "barras",
+  "titulo": "Las tres tasas principales del mercado de trabajo",
+  "bajada": "Actividad y empleo se calculan sobre la población total; la desocupación, sobre la población económicamente activa.",
+  "periodo": "tercer trimestre de 2026",
+  "unidad": "porcentaje",
+  "categorias": [
+    "Actividad",
+    "Empleo",
+    "Desocupación"
+  ],
+  "series": [
+    {
+      "nombre": "Tasa",
+      "valores": [
+        48.6,
+        44.6,
+        8.3
+      ]
+    }
+  ]
+}
