@@ -1,62 +1,11 @@
 {
- "generado": "2026-12-17T23:53:51+00:00",
+ "generado": "2026-12-18T01:29:27+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "El Congreso de EE.UU anuló el veto de Trump sobre los archivos de Epstein",
-   "n_medios": 5,
-   "paises": [
-    "Alemania",
-    "Argentina",
-    "Estados Unidos",
-    "Italia",
-    "Rusia"
-   ],
-   "region": null,
-   "tema": "Política",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-12-17T19:02:22+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "¿Qué significa que el Congreso anulara el veto de Trump sobre Epstein?",
-     "url": "https://www.nytimes.com/es/2026/12/17/espanol/estados-unidos/trump-poder-republicanos-epstein.html",
-     "medio": "NYT en Español",
-     "fecha": "2026-12-17T22:26:27+00:00"
-    },
-    {
-     "titulo": "Senado de EEUU da revés a Trump: anula veto contra publicación de nuevos archivos de Epstein",
-     "url": "https://noticiaslatam.lat/20261217/senado-de-eeuu-da-reves-a-trump-anula-veto-contra-publicacion-de-nuevos-archivos-de-epstein-1176333370.html",
-     "medio": "Sputnik Mundo",
-     "fecha": "2026-12-17T22:10:39+00:00"
-    },
-    {
-     "titulo": "El Congreso de EE.UU anuló el veto de Trump sobre los archivos de Epstein",
-     "url": "https://www.pagina12.com.ar/2026/12/17/el-congreso-de-eeuu-anulo-el-veto-de-trump-sobre-los-archivos-de-epstein/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T21:35:33+00:00"
-    },
-    {
-     "titulo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-     "medio": "ANSA Latina",
-     "fecha": "2026-12-17T21:03:04+00:00"
-    },
-    {
-     "titulo": "EE.UU.: Congreso anula veto de Trump a nueva ley sobre el caso Epstein",
-     "url": "https://www.dw.com/es/ee-uu-congreso-anula-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein/a-80260107?maca=spa-rss-sp-all-1122-xml-mrss",
-     "medio": "DW Español",
-     "fecha": "2026-12-17T20:40:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Ordenan sacarle la tobillera a Cristina Kirchner y anulan la restricción de las visitas",
-   "n_medios": 7,
+   "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
+   "n_medios": 4,
    "paises": [
     "Argentina",
     "Brasil"
@@ -77,69 +26,22 @@
      "fecha": "2026-12-17T22:39:59+00:00"
     },
     {
-     "titulo": "Casación ordenó retirarle la tobillera electrónica a Cristina Kirchner y la militancia celebró en la calle",
-     "url": "https://www.pagina12.com.ar/2026/12/17/casacion-ordeno-retirarle-la-tobillera-electronica-a-cristina-kirchner-y-la-militancia-celebro-en-la-calle/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T22:36:12+00:00"
-    },
-    {
      "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
      "url": "https://www.diarionorte.com/338499-ordenan-quitarle-la-tobillera-a-cristina-kirchner-y-se-flexibilizan-visitas",
      "medio": "Diario Norte (Chaco)",
      "fecha": "2026-12-17T21:59:25+00:00"
     },
     {
-     "titulo": "Cristina Kirchner salió al balcón a celebrar la orden de la Justicia de sacarle la tobillera electrónica",
-     "url": "https://www.clarin.com/politica/cristina-kirchner-salio-balcon-celebrar-orden-justicia-sacarle-tobillera-electronica_0_1EwQKxTVY5.html",
-     "medio": "Clarín",
-     "fecha": "2026-12-17T21:43:02+00:00"
-    },
-    {
      "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
      "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justica-da-argentina-libera-cristina-kirchner-de-tornozeleira-eletronica-e-flexibiliza-visitas.shtml",
      "medio": "Folha · Mundo",
      "fecha": "2026-12-17T21:42:00+00:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
-   "n_medios": 4,
-   "paises": [
-    "Argentina"
-   ],
-   "region": null,
-   "tema": "Economía",
-   "ejes": [
-    "economia",
-    "politica"
-   ],
-   "desde": "2026-12-17T23:09:18+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-19-2-0-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-en-noviembre",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-17T22:02:00+00:00"
     },
     {
-     "titulo": "Celebra Milei, la inflación mayorista fue del 0% en noviembre según el Indec",
-     "url": "https://www.diarionorte.com/338494-celebra-milei-la-inflacion-mayorista-fue-del-0-en-noviembre-segun-el-indec",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-17T21:42:55+00:00"
-    },
-    {
-     "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
-     "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-17T20:59:00+00:00"
-    },
-    {
-     "titulo": "Milei y Caputo celebraron el 0% de inflación mayorista: “No más palabras, señor juez”",
-     "url": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/",
-     "medio": "El Cronista",
-     "fecha": "2026-12-17T19:55:01+00:00"
+     "titulo": "Cristina Kirchner: cómo queda la prisión domiciliaria tras el retiro de la tobillera y la flexibilización de las visitas",
+     "url": "https://www.pagina12.com.ar/2026/12/17/cristina-kirchner-como-queda-la-prision-domiciliaria-tras-el-retiro-de-la-tobillera-y-la-flexibilizacion-de-las-visitas/",
+     "medio": "Página/12",
+     "fecha": "2026-12-17T21:33:00+00:00"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T23:53:51+00:00",
+ "generado": "2026-12-18T01:29:28+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -100,11 +100,6 @@
    "medio": "InfoBAN (zona norte)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 41.8
-  },
-  {
-   "medio": "Zona Norte Diario",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 15.0
   }
  ],
  "seguimiento": [
@@ -977,68 +972,6 @@
      "url": "https://www.infoban.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-15T15:26:39+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Fallido debut del TramBus porteño: se incendió una unidad y suspendieron el servicio",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T01:25+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Fallido debut del TramBus porteño: se incendió una unidad y suspendieron el servicio",
-     "url": "https://www.zonanortediario.com.ar/14/12/2026/fallido-debut-del-trambus-porteno-se-incendio-una-unidad-y-suspendieron-el-servicio/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T01:25:56+00:00"
-    },
-    {
-     "titulo": "Incendio en el Trambus: la Ciudad suspendió el servicio hasta conocer los resultados de los peritajes",
-     "url": "https://www.infoban.com.ar/14/12/2026/incendio-en-el-trambus-la-ciudad-suspendio-el-servicio-hasta-conocer-los-resultados-de-los-peritajes/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T02:35:43+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Página/12",
-    "url": "https://www.pagina12.com.ar/2026/12/15/el-nuevo-trambus-porteno-sufrio-un-incendio-total-durante-su-primer-dia-de-servicio-en-caballito/",
-    "fecha": "2026-12-15T16:26+00:00",
-    "horas_despues": 15.0
-   }
-  },
-  {
-   "titulo": "➡️ El administrador general de la Dirección Provincial de Vialidad de Formosa (DPV), ingeniero Javier Caffa, realizó una recorrida de trabajo en la ciudad de Clorinda para supervisar las obras y acciones preventivas ante el impacto del fenómeno de El Niño",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-15T01:18+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "➡️ El administrador general de la Dirección Provincial de Vialidad de Formosa (DPV), ingeniero Javier Caffa, realizó una recorrida de trabajo en la ciudad de Clorinda para supervisar las obras y acciones preventivas ante el impacto del fenómeno de El Niño",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWC1hRG9KOEVlbjFkQkpqZUdrd1pubzg5ZHozZG5IZVBLUWY1YnR6VC1tOEVWeTlOX29aNnV0bE5pZGVkUnM5VmV0LWoyUEFjNzZFRlNR?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-15T01:18:35+00:00"
-    },
-    {
-     "titulo": "Vialidad Provincial avanza con obras y trabajos preventivos ante el impacto de El Niño",
-     "url": "https://www.diarionorte.com/338341-vialidad-provincial-avanza-con-obras-y-trabajos-preventivos-ante-el-impacto-de-el-nino",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T01:23:05+00:00"
     }
    ],
    "avisado": false
