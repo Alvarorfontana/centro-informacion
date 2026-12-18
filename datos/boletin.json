@@ -1,6 +1,782 @@
 {
  "ediciones": [
   {
+   "fecha": "2026-12-18",
+   "revisado": "2026-12-18T12:51-03:00",
+   "total": 60,
+   "leidas": 60,
+   "fallidas": [],
+   "normas": [
+    {
+     "nombre": "BANCO DE LA NACIÓN ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352038/20261218",
+     "puntos": 10,
+     "etiquetas": [
+      "Empresas del Estado",
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "El Banco de la Nación Argentina, en cumplimiento de lo dispuesto por el art. 1° del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cuales los intereses se “perciben por periodo mensual vencido”. Para Usuarios considerados Micro, Pequeña y Mediana Empresa, “Determinación de la Condición de Micro, Pequeña y Mediana Empresa”, corresponderá aplicar, desde el 28/01/2026, la tasa TAMAR correspondiente a 5 días hábiles anteriores al inicio de cada período + 6 ppa. Para Usuarios que NO puedan ser considerados Micro, Pequeña y Mediana Empresa, de acuerdo a lo dispuesto por la “Determinación de la",
+     "ia": {
+      "resumen": "El Banco de la Nación Argentina comunica que, a partir del 28/01/2026, los préstamos con caución de certificados de obras tendrán una tasa TAMAR + 6 p.p.a. para MiPyMEs y + 6,50 p.p.a. para grandes empresas, y que desde el 11/12/2026 se aplicarán nuevas tasas de interés para operaciones de descuento según el tipo de cliente y plazo. Además, se detallan las tasas nominales y efectivas vigentes para distintos períodos entre el 14/12/2026 y el 18/12/2026.",
+      "por_que_importa": "Estas condiciones afectan el costo del crédito para empresas y pueden influir en sus decisiones de inversión y financiamiento.",
+      "titulo": "Banco Nación anuncia nuevas tasas de interés para préstamos y descuentos a partir de enero y diciembre 2026",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE JUSTICIA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352055/20261218",
+     "puntos": 7,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "CORTE INTERAMERICANA DE DERECHOS HUMANOS1 CASO LÓPEZ DE BELVA Y OTRO VS. ARGENTINA SENTENCIA DE 15 DE MAYO DE 2026 (Excepciones preliminares, Fondo, Reparaciones y Costas) RESUMEN OFICIAL EMITIDO POR LA CORTE INTERAMERICANA El 15 de mayo de 2026 la Corte Interamericana de Derechos Humanos (en adelante “Corte Interamericana”, “Corte” o “Tribunal”) dictó una Sentencia mediante la cual declaró responsable internacionalmente a la República Argentina (en adelante “Estado” o “Argentina”) por la violación de los derechos a ser oído por un juez o tribunal imparcial, a ser juzgado dentro de un plazo razonable y a interrogar a los testigos presentes en el tribunal. Las violaciones se produjeron en el ",
+     "ia": {
+      "resumen": "La Corte Interamericana de Derechos Humanos dictó sentencia el 15 de mayo de 2026 declarando responsable a la República Argentina por violar derechos procesales de los abogados López de Belva y Podestá, como el derecho a ser oído por un tribunal imparcial y a un juicio dentro de plazo razonable. La Corte también rechazó las excepciones preliminares del Estado sobre competencia temporal y material, confirmando su jurisdicción en el caso.",
+      "por_que_importa": "La decisión implica responsabilidad internacional de Argentina y potenciales reparaciones, lo que afecta la credibilidad del sistema judicial y los estándares de derechos humanos en el país.",
+      "titulo": "Corte Interamericana declara responsable a Argentina por violaciones procesales",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO ADUANA MENDOZA · Disposición 548/2026 · DI-2026-548-E-ARCA-ADMEND#SDGOAI",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352032/20261218",
+     "puntos": 4,
+     "etiquetas": [
+      "Impuestos y comercio"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- APROBAR la venta de los LOTES detallados en el Anexo IF-2026-03936373-ARCA-OMSRSSUMMEND#SDGOAI, comercializados en subasta pública electrónica N.º 3.978. ARTICULO 2°.- AUTORIZAR al/los respectivos comprador/es al retiro de la mercadería subastada, luego que el/los mismo/s haya/n abonado los saldos pendientes y los impuestos correspondientes en su caso. Todo de conformidad a las cláusulas del Convenio y a las generales de la venta suscriptas con el BANCO CIUDAD DE BUENOS AIRES. ARTICULO 3°.- TOME conocimiento e intervención la Oficina de Mercaderías de Secuestros y Rezagos dependientes de la Sección Sumarios. ARTICULO 4°.- Publicar en el Boletín Oficial de la República Argentina",
+     "ia": {
+      "resumen": "La disposición aprueba la venta de los lotes detallados en el anexo, los cuales fueron adjudicados en la subasta electrónica N.º 3.978 del Banco Ciudad. Además autoriza a los compradores a retirar la mercadería una vez pagados los saldos e impuestos correspondientes.",
+      "por_que_importa": "Es la autorización oficial para la transferencia de bienes subastados, cumpliendo con la normativa aduanera y fiscal.",
+      "titulo": "Aproban venta de lotes en subasta electrónica del Banco Ciudad",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA · Comunicación “A” 8523/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352039/20261218",
+     "puntos": 4,
+     "etiquetas": [
+      "Plata pública"
+     ],
+     "movimientos": [],
+     "extracto": "15/12/2026 A LAS ENTIDADES FINANCIERAS, A LOS FIDUCIARIOS DE FIDEICOMISOS FINANCIEROS COMPRENDIDOS EN LA LEY DE ENTIDADES FINANCIERAS, A LOS OPERADORES DE CAMBIO, A LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE CRÉDITO, A LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE COMPRA, A LOS OTROS PROVEEDORES NO FINANCIEROS DE CRÉDITO, A LOS PROVEEDORES DE SERVICIOS DE PAGO QUE OFRECEN CUENTAS DE PAGO, A LOS PROVEEDORES DE SERVICIOS DE PAGO QUE CUMPLEN LA FUNCIÓN DE INICIACIÓN: Ref.: OPRAC 1-1330, RUNOR 1-1990. Comunicación A 8513. Actualización de textos ordenados. Nos dirigimos a Uds. para hacerles llegar en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde inc",
+     "ia": {
+      "resumen": "El Banco Central envía a entidades financieras y proveedores de crédito una actualización de varios textos ordenados, incluyendo tasas de interés y protección de usuarios. Se incorpora una aclaración normativa en el punto 2.1.4 del texto sobre tasas de interés y se indica dónde consultar los cambios en la web del BCRA.",
+      "por_que_importa": "Actualiza la normativa que rige a los proveedores de crédito no financieros, lo que puede afectar condiciones de préstamo y la protección de los usuarios.",
+      "titulo": "Se actualizan textos ordenados del BCRA para proveedores no financieros de crédito",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 470/2026 · RESOL-2026-470-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352010/20261218",
+     "puntos": 4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrogase, a partir del 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Dr. Héctor Francisco AGUIRRE (D.N.I. N° 24.515.870) en el cargo de Director Regional AMBA dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, autorizándose el correspondiente pago del Suplemento por Función Ejecutiva Nivel III del citado Conv",
+     "ia": {
+      "resumen": "El Decreto Nº 8/23 sustituyó el artículo 1º de la Ley de Ministerios Nº 22.520 y creó el MINISTERIO DE CAPITAL HUMANO. La resolución confirma la creación y la estructura organizativa del nuevo ministerio.",
+      "por_que_importa": "La creación de un nuevo ministerio implica cambios en la administración pública y en la gestión de recursos humanos a nivel nacional.",
+      "titulo": "Creación del Ministerio de Capital Humano",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1136/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352027/20261218",
+     "puntos": 4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1136-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-89585495- -APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR a la firma NANASHI S.A.S. Licencia para la prestación de Servicios TICs, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- INSCRIBIR a la firma NANASHI S.A.S. en el Registro de Servicios TIC , el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorizació",
+     "ia": {
+      "resumen": "El Interventor del ENACOM otorga a Nanashi S.A.S. licencia para prestar servicios TIC, tanto fijos como móviles, y la registra como Servicio de Valor Agregado – Acceso a Internet. La licencia no implica obligación del Estado de garantizar frecuencias, las cuales deben tramitarse aparte.",
+      "por_que_importa": "Con esta autorización, Nanashi podrá operar a nivel nacional e internacional, ampliando la oferta de servicios de telecomunicaciones y fomentando la competencia en el mercado.",
+      "titulo": "ENACOM otorga licencia a Nanashi S.A.S. para servicios TIC",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA SUBSECRETARÍA DE DEFENSA DEL CONSUMIDOR Y LEALTAD COMERCIAL · Disposición 990/2026 · DI-2026-990-APN-SSDCYLC#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352035/20261218",
+     "puntos": 4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Créase el Programa de Fiscalización “FiscaFácil” que servirá como medio tecnológico de planificación, organización, carga de fiscalizaciones, información, y labrado de actas de inspección en el marco de lo establecido en el ¨Protocolo de Vigilancia de Mercado¨ aprobado por la Resolución N° 56 de fecha 6 de marzo de 2026 de la ex SECRETARÍA DE INDUSTRIA Y COMERCIO del MINISTERIO DE ECONOMÍA, las Leyes Nros. 24.240 y sus modificaciones, 19.511 y sus modificaciones, y el Decreto N° 274 de fecha 17 de abril de 2019, cuya competencia sea conferida a la Autoridad de Aplicación. ARTÍCULO 2°.- Establécese que el Programa “FiscaFácil” tiene como objetivo fiscalizar, inspeccionar y verif",
+     "ia": {
+      "resumen": "El Ministerio de Economía, a través de la Subsecretaría de Defensa del Consumidor y Lealtad Comercial, inicia un procedimiento para aplicar las leyes 19.511, 24.240 y el Decreto 274/19, delegando facultades de control y sanción. Se establece la creación de un protocolo de vigilancia de mercado y la facultad de realizar inspecciones en establecimientos.",
+      "por_que_importa": "Garantiza la protección de los consumidores y la correcta medición de productos en el mercado nacional.",
+      "titulo": "Ministerio de Economía inicia procedimiento de vigilancia y sanción para protección al consumidor",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352049/20261218",
+     "puntos": 4,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2026-2376-APN-DI#INAES, se ordenó suspender operatoria del servicio de crédito A LA COOPERATIVA DE VIVIENDA, CREDITO Y CONSUMO “AYRES DEL OESTE” LIMITADA, MATRICULA Nº 36265 - EX 2026-113133945-APN-CSCYM#INAES, de conformidad a lo normado en el artículo 1 incisos c) y d) de la Resolución INAES 1659/16 (T.O. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo 1 de esa Resolución. Se notifica además que he sido designada como instructora sumariante Fdo: Dra.",
+     "ia": {
+      "resumen": "El Instituto Nacional de Asociativismo y Economía Social ordenó suspender la operativa del servicio de crédito de la cooperativa Ayres del Oeste y convocó un sumario según la Resolución 1659/16. La instructora sumariante designada es la Dra. Patricia Urga.",
+      "por_que_importa": "La suspensión y el sumario pueden afectar la disponibilidad de créditos y la estabilidad financiera de la cooperativa y sus socios.",
+      "titulo": "INAES suspende operativa de crédito de la cooperativa Ayres del Oeste y ordena sumario",
+      "noticia": "alta"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE DEFENSA · Resolución 916/2026 · RESOL-2026-916-APN-MD",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352015/20261218",
+     "puntos": 3,
+     "etiquetas": [
+      "Trabajo y social"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Apruébase la Bonificación por Desempeño Destacado de las Funciones Simples Período 2025 de la Unidad Gabinete de Asesores, correspondiente a la agente Margarita Susana TEVEZ (D.N.I. N° 17.606.401), quien revista en un cargo de la planta permanente Nivel C, Grado 13, Agrupamiento General, Tramo Avanzado del MINISTERIO DE DEFENSA, conforme lo establecido por el artículo 89 del Convenio Colectivo de Trabajo Sectorial del personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2.098 de fecha 3 de diciembre de 2008 y sus modificatorios. ARTÍCULO 2°.- El gasto que demande el cumplimiento de la presente medida se imputará con cargo a las partidas presupue",
+     "ia": {
+      "resumen": "La Resolución 916/2026 del Ministerio de Defensa autoriza iniciar el trámite de asignación de la Bonificación por Desempeño Destacado a la agente Margarita Susana Tevez, tras cumplir el procedimiento y confirmar financiamiento. Se constata la conformidad de los veedores sindicales y la incorporación del formulario correspondiente.",
+      "por_que_importa": "Es la primera vez que se aprueba la bonificación para una funcionaria del Ministerio de Defensa bajo el régimen del SINEP.",
+      "titulo": "Inicia trámite de asignación de bonificación por desempeño a la agente Margarita Susana Tevez",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS DIRECCIÓN NACIONAL DE INVERSIÓN PÚBLICA · Disposición 2/2026 · DI-2026-2-APN-DNIP#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352034/20261218",
+     "puntos": 3,
+     "etiquetas": [
+      "Deroga normas"
+     ],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Establécese el monto máximo de programa o proyecto de inversión al que hace referencia el artículo 2° de la Resolución N° 1/21 de la entonces SECRETARÍA DE EVALUACIÓN PRESUPUESTARIA, INVERSIÓN PÚBLICA Y PARTICIPACIÓN PÚBLICO PRIVADA de la JEFATURA DE GABINETE DE MINISTROS en PESOS CINCO MIL CIENTO VEINTITRÉS MILLONES ($5.123.000.000). Hasta dicho monto el programa o proyecto podrá ser aprobado directamente por el organismo o ente iniciador para su inclusión en el Plan Nacional de Inversiones Públicas (PNIP). ARTÍCULO 2°.- Establécese el monto máximo de programa o proyecto de inversión al que hace referencia el artículo 4° de la Resolución N° 1/21 de la entonces SECRETARÍA DE EV",
+     "ia": {
+      "resumen": "Se designa a la Dirección Nacional de Inversión Pública, dependiente de la Subsecretaría de Evaluación Presupuestaria, como órgano responsable del Sistema Nacional de Inversiones Públicas (SNIP). La normativa también establece que esta Dirección podrá proponer y elaborar modificaciones a las normas que regulan el SNIP.",
+      "por_que_importa": "Define quién coordina y actualiza el inventario de proyectos de inversión pública, lo que afecta la planificación y ejecución de obras y servicios públicos.",
+      "titulo": "Designan a la Dirección Nacional de Inversión Pública como responsable del SNIP",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352043/20261218",
+     "puntos": 3,
+     "etiquetas": [
+      "Provincias"
+     ],
+     "movimientos": [],
+     "extracto": "La DIRECCION GENERAL DE ADUANAS, en virtud de lo dispuesto en el Art. 1º de la Ley 25.603, para las mercaderías que se encuentren en la situación prevista en el Art. 417 de la Ley 22.415, comunica por única vez a aquellos que acrediten su derecho a disponer de las mercaderías cuya identificación se indica a continuación, que podrán dentro del plazo de TREINTA (30) días corridos, solicitar alguna destinación autorizada, previo pago de las multas que por derecho correspondieren. Transcurrido el plazo mencionado, el SERVICIO ADUANERO, procederá de acuerdo a lo dispuesto en los Arts. 2º, 3º, 4º y 5º de la Ley 25.603 y hasta tanto los titulares conserven su derecho a disponer de las mercaderías, ",
+     "ia": {
+      "resumen": "La Dirección General de Aduanas informa que los titulares de determinadas mercaderías, principalmente hoja de coca y paquetes de cigarrillos, pueden solicitar una destinación aduanera dentro de 30 días corridos pagando las multas correspondientes; pasado ese plazo, el Servicio Aduanero aplicará lo previsto en los arts. 2º a 5º de la Ley 25.603.",
+      "por_que_importa": "Es relevante porque afecta derechos de propietarios y la gestión de mercancías ilícitas en la aduana de La Quiaca.",
+      "titulo": "Titulares pueden solicitar destinación aduanera de mercaderías bajo Art. 1 de la Ley 25.603",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 481/2026 · RESOL-2026-481-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352014/20261218",
+     "puntos": 1,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Desígnase con carácter transitorio, a partir del 16 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la Abogada Marcela Nora MARINO (D.N.I. N° 23.969.200), en el cargo de Directora de Asociaciones del Trabajo, dependiente de la DIRECCIÓN NACIONAL DE ASOCIACIONES DEL TRABAJO de la SUBSECRETA"
+     ],
+     "extracto": "ARTÍCULO 1º.- Desígnase con carácter transitorio, a partir del 16 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la Abogada Marcela Nora MARINO (D.N.I. N° 23.969.200), en el cargo de Directora de Asociaciones del Trabajo, dependiente de la DIRECCIÓN NACIONAL DE ASOCIACIONES DEL TRABAJO de la SUBSECRETARÍA DE RELACIONES DEL TRABAJO de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios. Se autoriza el correspondiente pago del Supleme",
+     "ia": {
+      "resumen": "Se dispone la cobertura transitoria del cargo vacante y financiado de titular de la Dirección de Asociaciones del Trabajo del Ministerio de Capital Humano. La medida se realiza conforme a los decretos y resoluciones que regulan designaciones transitorias en la administración nacional.",
+      "por_que_importa": "Implica la continuidad institucional en la gestión de relaciones laborales dentro del ministerio.",
+      "titulo": "Designan de forma transitoria al titular de la Dirección de Asociaciones del Trabajo",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE SEGURIDAD NACIONAL · Resolución 1298/2026 · RESOL-2026-1298-APN-MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352017/20261218",
+     "puntos": 1,
+     "etiquetas": [
+      "Designaciones y renuncias"
+     ],
+     "movimientos": [
+      "Dase por designado con carácter transitorio, a partir del 1° de septiembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fecha de la presente medida, al Licenciado Rodrigo Nicolás CERUTTI (D.N.I. N° 30.887.895) en el cargo de Director de la DIRECCIÓN DE BENEFICIARIOS de la DIRECC"
+     ],
+     "extracto": "ARTÍCULO 1º.- Dase por limitada, a partir del 1° de septiembre de 2026, la designación con carácter transitorio del Licenciado Rodrigo Nicolás CERUTTI (D.N.I. N° 30.887.895) en el cargo de Director de la DIRECCIÓN DE CONTROL Y PREVENCIÓN de la DIRECCIÓN GENERAL DE OPERACIONES de la CAJA DE RETIROS, JUBILACIONES Y PENSIONES DE LA POLICÍA FEDERAL, organismo descentralizado actuante en la órbita de la SECRETARÍA DE COORDINACIÓN ADMINISTRATIVA del MINISTERIO DE SEGURIDAD NACIONAL , Nivel B - Grado 0, Función Ejecutiva III, del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/2008, sus modificatorios y complementarios. ARTÍCULO 2º.- Dase por designado con carácter tra",
+     "ia": {
+      "resumen": "La Resolución 1298/2026 del Ministerio de Seguridad Nacional dispone el inicio de designaciones transitorias de personal en la Dirección de Beneficiarios de la Caja de Retiro, Jubilaciones y Pensiones de la Policía Federal. Estas designaciones quedan exceptuadas de las restricciones del Decreto 934/2025.",
+      "por_que_importa": "Implica la incorporación de funcionarios en cargos clave para la gestión de jubilaciones y pensiones policiales.",
+      "titulo": "Inicia designaciones transitorias de personal en la Caja de Retiro de la Policía Federal",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "BIBLIOTECA NACIONAL DOCTOR MARIANO MORENO · Resolución 367/2026 · RESOL-2026-367-APN-BNMM#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352009/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Dáse por prorrogada desde el 5 de diciembre de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación de la abogada Andrea Fabiana PEROCESCHI (D.N.I. N° 22.109.965) en el cargo de Directora de la ESCUELA NACIONAL DE BIBLIOTECARIOS de la BIBLIOTECA NACIONAL DOCTOR MARIANO MORENO, organismo descentralizado en el ámbito del MINISTERIO DE CAPITAL HUMANO, con un Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/2008. Se autoriza el correspondiente pago del Suplemento por Función Ejecutiva Nivel II del citado Convenio Colectivo de Trabajo Sectorial y se efectúa",
+     "ia": {
+      "resumen": "La Biblioteca Nacional Doctor Mariano Moreno prorrogó la designación transitoria de Andrea Fabiana Peroceschi como Directora de la Escuela Nacional de Bibliotecarios. La prórroga se mantiene en los mismos términos que el nombramiento original y no implica asignación de recursos extraordinarios.",
+      "por_que_importa": "Esta medida garantiza la continuidad del liderazgo en la institución sin generar costos adicionales al presupuesto público.",
+      "titulo": "Prórroga de la designación transitoria de la Directora de la Escuela Nacional de Bibliotecarios de la Biblioteca Nacional Doctor Mariano Moreno",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 472/2026 · RESOL-2026-472-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352012/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 30 de abril de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. Elio Daniel MOLINA (D.N.I. Nº 20.682.322), en el cargo de Asesor Principal - Responsable de la AGENCIA TERRITORIAL CATAMARCA de la DIRECCIÓN REGIONAL NORTE, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel A - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional ",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano se crea mediante la sustitución del artículo 1º de la Ley de Ministerios, estableciendo su organigrama y estructura operativa. Se autoriza la designación transitoria de personal en cargos de planta permanente y extraescalafonarios bajo la nueva normativa.",
+      "por_que_importa": "La creación del Ministerio y la autorización de designaciones transitorias impactan la organización y gestión del sector público, afectando a empleados y a la administración nacional.",
+      "titulo": "Creación del Ministerio de Capital Humano y autorización de designaciones transitorias",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 474/2026 · RESOL-2026-474-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352013/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del 7 de enero de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. Eduardo Daniel VIDONI (D.N.I. Nº22.660.069) en el cargo de Analista Principal - Responsable de la Agencia Territorial CONCORDIA de la DIRECCIÓN REGIONAL CENTRO, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0 del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización excepcional po",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano se crea mediante el Decreto Nº 8/23, sustituyendo el artículo 1º de la Ley de Ministerios Nº 22.520. Se aprueba su organigrama y estructura organizativa a través de decretos y resoluciones posteriores.",
+      "por_que_importa": "La creación del nuevo ministerio redefine la administración pública y sus competencias en el ámbito del capital humano.",
+      "titulo": "Ministerio de Capital Humano creado por decreto",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "REGISTRO NACIONAL DE ARMAS · Resolución 89/2026 · RESOL-2026-89-APN-RENAR#MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352018/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1°.- Proceder a la destrucción por TRITURACION y FUNDICION de NUEVE MIL DOSCIENTOS VEINTISEIS (9226) materiales controlados, recibidos en el marco de la Ley 25.938, cuyo detalle obra en el Anexo I (IF-2026-119734558-APN-DNROAYE#RENAR), que forma parte integrante de la presente. ARTICULO 2°.- Reservar la cantidad de DOSCIENTOS SESENTA Y CUATRO (264) armas de fuego – en razón de contar con pedido de secuestro vigente-, de conformidad con lo informado mediante PV-2026-119745597- APN- DNROAYE#RENAR. ARTICULO 3°.- Reservar la cantidad de CIENTO CUARENTA Y DOS (142) materiales controlados – para ser incluidos en un futuro proceso de destrucción - de conformidad con lo informado mediante P",
+     "ia": {
+      "resumen": "El Registro Nacional de Armas (RENAR) inicia un trámite para la destrucción exclusiva de todo material controlado bajo la Ley 27.192 y sus complementarias, estableciendo métodos y procedimientos de destrucción. Se confirma que el RENAR, como sucesor de la ANMaC, tiene la facultad de determinar la forma y lugar de la destrucción, garantizando eficacia y sustentabilidad ambiental.",
+      "por_que_importa": "La norma centraliza la responsabilidad de la destrucción de armas y materiales controlados en el RENAR, reforzando la seguridad y el cumplimiento ambiental.",
+      "titulo": "RENAR inicia trámite para la destrucción exclusiva de material controlado",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE SEMILLAS · Resolución 561/2026 · RESOL-2026-561-APN-INASE#MEC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352021/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, creado por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de la creación fitogenética de arándano (Vaccinium hybrid (Vaccinium corymbosum L. x Vaccinium darrowii Camp.)) de denominación RIDLEY 1702, solicitada por la empresa MOUNTAIN BLUE ORCHARDS PTY. LTD., representada en la REPÚBLICA ARGENTINA por la firma CLARKE, MODET Y CIA. (ARGENTINA) S.A. ARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídase el respectivo ",
+     "ia": {
+      "resumen": "El Instituto Nacional de Semillas ordena la inscripción de la creación fitogenética RIDLEY 1702 en el Registro Nacional de la Propiedad de Cultivares. Se instruye a la Dirección Nacional de Registro de Variedades a expedir el título de propiedad y a publicar la inscripción.",
+      "por_que_importa": "Esta medida regula la protección legal de una nueva variedad de arándano, afectando a la industria agrícola y a la competencia del mercado.",
+      "titulo": "Instituto Nacional de Semillas ordena la inscripción de nueva variedad de arándano",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1128/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352022/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1128-APN-ENACOM#JGM FECHA 16/12/2026 EX-2025-23992151-APN-REYS#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Rectificar el artículo 2° de la Resolución ENACOM N° 1.067 del 30 de noviembre de 2026, el que quedará redactado de la siguiente manera: “ARTÍCULO 2°. - Autorizar la transferencia del espectro radioeléctrico que se detalla en los documentos identificados como IF-2026-119808008-APN-ALYAT#ENACOM e IF-2026-119808514-APN-ALYAT#ENACOM que integran la presente resolución, a favor de C.P.S. COMUNICACIONES S.A. (30-69685097-2).” 2. - Notifíquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL, comuníquese a las Direcciones com",
+     "ia": {
+      "resumen": "El interventor del ENACOM autoriza la transferencia del espectro radioeléctrico a C.P.S. COMUNICACIONES S.A. y ordena su publicación y notificación a las autoridades competentes.",
+      "por_que_importa": "Esta medida cambia la titularidad del espectro, afectando la distribución de recursos de telecomunicaciones en el país.",
+      "titulo": "ENACOM autoriza transferencia de espectro a C.P.S. COMUNICACIONES",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1132/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352023/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1132-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-97998433-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar a la firma LINK ARGENTINA S.A.S, Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Inscribir a la firma LINK ARGENTINA S.A.S en el Registro de Servicios TIC, el Servicio de Valor Agregado - Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la ",
+     "ia": {
+      "resumen": "El Ente Nacional de Comunicaciones otorga a LINK ARGENTINA S.A.S. licencia para prestar servicios TIC y lo inscribe en el Registro de Servicios TIC. Además, establece que la licencia no implica obligación del Estado de garantizar frecuencias y se requiere tramitar permiso de espectro ante ENACOM.",
+      "por_que_importa": "La autorización permite a la empresa operar servicios de Internet y telecomunicaciones, ampliando la oferta de conectividad en el país.",
+      "titulo": "ENACOM otorga licencia de servicios TIC a LINK ARGENTINA S.A.S.",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1133/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352024/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1133-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-89276328-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR al señor Julian GENTILEL Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio a registrar, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ",
+     "ia": {
+      "resumen": "El Interventor del ENACOM otorgó una licencia de servicios de TI y telecomunicaciones al señor Julián Gentilel, sin que el Estado garantice disponibilidad de frecuencias. La autorización requiere que la solicitud de uso de espectro se presente al ENACOM.",
+      "por_que_importa": "Permite a Gentilel operar servicios de telecomunicaciones, afectando la competencia y el acceso a infraestructuras de comunicación.",
+      "titulo": "ENACOM Otorga Licencia de Telecomunicaciones a Julián Gentilel",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1134/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352025/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1134-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-92325848- -APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a la firma CASILDA DIGITAL S.A. en el Registro de Servicios TIC , el servicio de Valor Agregado - Acceso Internet. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN ",
+     "ia": {
+      "resumen": "El ENACOM inscribe a Casilda Digital S.A. como proveedor de acceso a Internet en su Registro de Servicios TIC y aclara que la inscripción no implica obligación estatal de garantizar espectro radioeléctrico. Se indica que la autorización de frecuencias debe tramitarse por separado ante el mismo organismo.",
+      "por_que_importa": "La inscripción permite a la empresa operar legalmente, pero el Estado no asume la provisión de espectro, lo que afecta la planificación de recursos y la competencia en el mercado de telecomunicaciones.",
+      "titulo": "ENACOM registra a Casilda Digital como proveedor de acceso a Internet",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1135/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352026/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1135-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-95794304-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Inscribir a STYLUS S.A. en el Registro de Servicios TIC, el Servicio Fijo y Móvil por Satélite. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación de los servicios registrados, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 3.- Comunicar a STYLUS S.A. que con relación al Registro para la prestación del Servicio Fijo y Móvil por Satélite se in",
+     "ia": {
+      "resumen": "El Ente Nacional de Comunicaciones inscribe a STYLUS S.A. en el Registro de Servicios TIC para el Servicio Fijo y Móvil por Satélite, y establece que la autorización de uso de frecuencias debe tramitarse por separado ante ENACOM. Además, se indica que el titular debe usar un operador satelital inscrito en el registro de proveedores de facilidades satelitales.",
+      "por_que_importa": "Permite a STYLUS S.A. operar servicios satelitales en Argentina, pero exige cumplimiento de requisitos adicionales de espectro y proveedores.",
+      "titulo": "ENACOM autoriza a STYLUS S.A. a operar servicios satelitales",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1137/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352028/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1137-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-99442474-APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR al señor Federico Ezequiel VIVAS, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- INSCRIBIR al señor Federico Ezequiel VIVAS en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para l",
+     "ia": {
+      "resumen": "El Interventor del ENACOM otorgó una licencia de Servicios TIC al señor Federico Ezequiel Vivas y lo inscribió en el Registro de Servicios TIC como proveedor de Acceso a Internet. La resolución señala que la licencia no implica obligación del Estado de garantizar frecuencias, las cuales deben tramitarse por separado ante el ENACOM.",
+      "por_que_importa": "Esta decisión habilita a un nuevo operador para ofrecer servicios de Internet en Argentina, ampliando la oferta y competencia en el sector de telecomunicaciones.",
+      "titulo": "ENACOM otorga licencia de servicios TIC a Federico Ezequiel Vivas",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1138/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352029/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1138-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-94935033- -APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR a la firma UPNET INTERNET S.R.L, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia, en los términos del Anexo I, de la Resolución del ex MINISTERIO DE MODERNIZACIÓN N° 697/17 y modificatoria. 2.- INSCRIBIR a la firma UPNET INTERNET S.R.L, en el Registro de Servicios TIC, el Servicio de Valor Agregado - Acceso a Internet, Servicio de Reventa de Servicios de Telecomunicaciones y el",
+     "ia": {
+      "resumen": "El Ente Nacional de Comunicaciones otorga a UPNET INTERNET S.R.L. una licencia para prestar servicios TIC y registra varios servicios de valor agregado. Se establece que la licencia no implica obligación del Estado de garantizar frecuencias, las cuales deben tramitarse por separado.",
+      "por_que_importa": "Con esta licencia, UPNET puede operar legalmente en el mercado argentino, ampliando su oferta de servicios y contribuyendo a la competencia en telecomunicaciones.",
+      "titulo": "ENACOM otorga licencia a UPNET para servicios TIC",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1140/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352030/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1140-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-91351285- -APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR al señor Marcelo GENTILEL SILVA, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico t",
+     "ia": {
+      "resumen": "El Ente Nacional de Comunicaciones otorgó una licencia a Marcelo Gentilel Silva para prestar servicios de TI y telecomunicaciones, sin garantizar la disponibilidad de frecuencias. La autorización de uso de espectro debe tramitarse por separado ante ENACOM.",
+      "por_que_importa": "La decisión habilita a un operador a ofrecer servicios de telecomunicaciones, pero deja la gestión de espectro a la autoridad, lo que afecta la planificación y disponibilidad de recursos radioeléctricos.",
+      "titulo": "ENACOM otorga licencia de telecomunicaciones a Marcelo Gentilel Silva",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Resolución Sintetizada 1141/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352031/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "RESOL-2026-1141-APN-ENACOM#JGM FECHA 17/12/2026 EX-2026-90142561- -APN-ALYAT#ENACOM El Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar al señor Vicente Mauricio SODERQUVIST Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sea fijo o móvil, alámbrico o inalámbrico, nacional o internacional, con o sin infraestructura propia. 2.- Inscribir al señor Vicente Mauricio SODERQUVIST en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, par",
+     "ia": {
+      "resumen": "El Interventor del ENACOM otorgó una licencia a Vicente Mauricio Soderquvist para prestar servicios TIC y lo inscribió en el Registro de Servicios TIC. La resolución también establece que el Estado no garantiza la disponibilidad de frecuencias y que la autorización de espectro debe tramitarse por separado.",
+      "por_que_importa": "Permite a un nuevo operador ofrecer servicios de Internet en Argentina, ampliando la competencia y la oferta de servicios TIC.",
+      "titulo": "ENACOM Otorga Licencia a Nuevo Operador de Internet",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "JEFATURA DE GABINETE DE MINISTROS DIRECCIÓN NACIONAL DE INVERSIÓN PÚBLICA · Disposición 1/2026 · DI-2026-1-APN-DNIP#JGM",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352033/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Establécese, en el marco del Sistema Nacional de Inversiones Públicas (SNIP), creado por la Ley N° 24.354, una tasa de descuento del OCHO POR CIENTO (8%) anual para la evaluación económica de los proyectos de inversión pública nacional. ARTÍCULO 2°.- La presente disposición entrará en vigencia a partir del 1° de enero de 2027. ARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Marina Barbeito e. 18/12/2026 N° 95178/26 v. 18/12/2026",
+     "ia": {
+      "resumen": "El Gobierno designa a la Dirección Nacional de Inversión Pública como órgano responsable del Sistema Nacional de Inversiones Públicas (SNIP), estableciendo sus funciones y la obligación de proponer modificaciones a las normas del sistema.",
+      "por_que_importa": "Define la autoridad que gestiona la inversión pública nacional, afectando la planificación y ejecución de proyectos de interés público.",
+      "titulo": "Gobierno designa a la Dirección Nacional de Inversión Pública como responsable del SNIP",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO GERENCIA DE CONTROL PRESTACIONAL Y GERENCIA TÉCNICA · Disposición Conjunta 4/2026 · DISFC-2026-4-APN-GCP#SRT",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352036/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Téngase por acreditadas las características técnicas de la plataforma tecnológica propuesta por ANDINA ASEGURADORA DE RIESGOS DEL TRABAJO SOCIEDAD ANÓNIMA, la cual se adjunta como Anexo DI-2026-118332814-APN-SS#SRT, de acuerdo a los Ingresos de esta SUPERINTENDENCIA DE RIESGOS DEL TRABAJO (S.R.T.) N° 2.475.925 de fecha 08 de septiembre de 2026 y N° 2.619.264 de fecha 21 de septiembre de 2026, en el marco de la Resolución de la S.R.T. N° 82 de fecha 16 de diciembre de 2020, para efectuar notificaciones electrónicas a los trabajadores, en tanto la misma cumple con los requisitos técnicos de seguridad, integridad de datos e identificación de usuarios exigidos por la normativa vige",
+     "ia": {
+      "resumen": "La Superintendencia de Riesgos del Trabajo inicia un trámite para establecer canales digitales de notificación entre aseguradoras, empleadores y trabajadores, conforme a la Ley 24.557 y la Resolución 82/20.",
+      "por_que_importa": "Garantiza la celeridad y eficiencia en los procedimientos administrativos de riesgos del trabajo.",
+      "titulo": "SRT inicia trámite para digitalizar notificaciones en riesgos del trabajo",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352040/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO El Banco Central de la República Argentina, cita y emplaza por el término de 17 (diecisiete) días hábiles bancarios a Group Imp/Exp Internacional S.A.S. (CUIT 30-71621884-4) y a la señora Natalia Macarena Clavijo (D.N.I Nº 39.534.869), para que comparezcan en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Ciudad Autónoma de Buenos Aires, a estar a derecho en el Expediente N° 172165/2024, EX – 2024-00172165-GDEBCRAGFC#BCRA, Sumario N° 8715, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95), bajo apercibimiento de",
+     "ia": {
+      "resumen": "El Banco Central cita y emplaza a Group Imp/Exp Internacional S.A.S. y a la señora Natalia Macarena Clavijo a comparecer en un expediente de la Gerencia de Asuntos Contenciosos en lo Cambiario. Se les advierte de la posibilidad de declarar rebeldía si no se presentan.",
+      "por_que_importa": "La medida constituye un paso formal en un proceso penal cambiario, con potencial repercusión en las operaciones cambiarias de la empresa y la persona citada.",
+      "titulo": "Banco Central cita a empresa y a la señora Clavijo a comparecer en expediente penal cambiario",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA CLORINDA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352041/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Desde el marco de las Actuaciones que en cada caso se mencionaran, se hace saber a las personas humanas y/o entidades comprendidas, respecto al Acto Administrativo recaído en cada caso -Resolución o Auto de Apertura Sumarial-. Para la última situación -Auto de Apertura Sumarial-, es decir la Vista de Ley correspondiente, se los cita y emplaza, para que en el perentorio término de DIEZ (10) días hábiles administrativos, con más la aplicación, por la distancia prevista en el art. 1036 del Código Aduanero, se presenten a estar a derecho, evacuen su defensa, ofrezcan todas las pruebas conducentes de que intentaren valerse, todo en un mismo escrito, constituyan domicilio dentro del radio urbano d",
+     "ia": {
+      "resumen": "El Auto de Apertura Sumarial obliga a los imputados a presentarse en la Aduana Clorinda dentro de diez días hábiles para defenderse y aportar pruebas. Se les exige domicilio en la sede y patrocinio letrado, con multas mínimas según el Código Aduanero.",
+      "por_que_importa": "La medida impone sanciones económicas significativas y obliga a la defensa legal de los imputados, afectando su situación financiera y legal.",
+      "titulo": "Aduana Clorinda inicia trámite de apertura sumarial contra varios imputados",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352042/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "La División Aduana La Quiaca, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los responsables detallados seguidamente que, en el marco de los Sumarios Contenciosos que se tramitan por ante esta División Aduana se han dictado Resoluciones Fallos condenando a los responsables de las infracciones previstas y penadas en el Código Aduanero al pago de la multa correspondiente y al comiso de las mercaderías involucradas, haciéndose saber a la parte interesada que contra el presente acto podrá interponer recurso de apelación ante el Tribunal Fiscal de la Nación, o demanda contenciosa ante el Juzgado Federal de Jujuy, dentro del plazo de QUINCE (15) días hábiles cont",
+     "ia": {
+      "resumen": "La División Aduana La Quiaca notificó a los responsables que se han dictado fallos condenándolos al pago de multas y al comiso de mercaderías, y se les informa que pueden interponer recurso de apelación o demanda contenciosa en 15 días hábiles.",
+      "por_que_importa": "Indica la imposición de sanciones y la apertura de vías de defensa para los infractores, afectando sus derechos y obligaciones aduaneras.",
+      "titulo": "Aduana La Quiaca Notifica Fallos y Multas a Infractores",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352044/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se hace saber a los abajo nombrados que se ha dispuesto correr vista en los términos del art. 1101 de la ley 22.415 (Código Aduanero), para que dentro del plazo de diez (10) días hábiles perentorios comparezcan en los Sumarios Contenciosos respectivos a presentar su defensa y ofrecer pruebas por la presunta infracción imputada, bajo apercibimiento de Rebeldía (art. 1005) deberán constituir domicilio, dentro del radio de esta Aduana,(art. 1001), bajo apercibimiento de lo normado en el art. 1.004 y 1.005 del citado cuerpo legal. Se les notifica que en caso de concurrir a estar a derecho por interpósita persona deberán observar la exigencia de el art. 1.034 del C. A y que si dentro del menciona",
+     "ia": {
+      "resumen": "La Aduana Paso de los Libres ha iniciado un procedimiento de vista para que los implicados presenten defensa y pruebas en un plazo de diez días hábiles, bajo apercibimiento de rebeldía y posibles sanciones. Se les permite extinguir la acción penal pagando la multa y entregando la mercancía, de lo contrario se seguirá con la acción penal y la mercadería se pondrá a disposición de la Presidencia.",
+      "por_que_importa": "Este trámite afecta directamente a los importadores y a la recaudación aduanera, determinando multas y posibles comisos de mercancía.",
+      "titulo": "Aduana Paso de los Libres inicia trámite de vista para presunta infracción aduanera",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352046/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "En las actuaciones que al pie se detallan, se hace saber a los imputados que por las Resoluciones que se detallan se ha resulto ORDENAR EL ARCHIVO provisorio de las actuaciones en los términos de la Instrucción General 2/2023 DGA por no superar el monto de la multa mínima el tope establecido en dicha instrucción, informando asimismo que la mercadería secuestrada se encuentra disponible para su retiro por el plazo de Quince (15) días hábiles, previo pago de los tributos y cumplimiento de las obligaciones establecidas por cada tipo de mercadería. ACTUACIÓN SIGEA IMPUTADO DNI MONTO Tributos 17541-128-2022 JONATAN LERA 43220477 $ 19.433,99 USD 36,02 18734-14-2024 FERNANDEZ VIÑA MATIAS CRISTIAN 3",
+     "ia": {
+      "resumen": "El organismo ordena el archivo provisional de las actuaciones y deja disponible la mercadería secuestrada para su retiro en 15 días hábiles, previa liquidación de tributos. Se notifican a los imputados con los montos y tipos de mercadería involucrados.",
+      "por_que_importa": "Indica la apertura de un proceso administrativo que afecta a los imputados y la disponibilidad de la mercancía, lo que puede influir en la percepción pública de la gestión aduanera.",
+      "titulo": "Aduana Rosario Ordena Archivo Provisional y Permite Retiro de Mercancía",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTIAGO DEL ESTERO",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352047/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se cita a las personas mencionadas en las siguientes actuaciones sumariales, por resultar incierto y/o ignorarse su domicilio, para que en el plazo de diez (10) días hábiles contados desde la fecha de publicación, comparezcan a estar a derecho, interponer sus defensas y ofrecer pruebas, por las presuntas infracciones que se indican a la Ley N° 22.415 Código Aduanero, bajo apercibimiento de Rebeldía (arts. 1101 al 1105 C.A.). En su presentación los involucrados deberán constituir domicilio en el radio urbano de esta Aduana, sita en Avda. Obispo Victoria esquina Los Telares del Parque Industrial La Banda, provincia Santiago del Estero, según art. 1001 C.A., con intimación del cumplimiento de l",
+     "ia": {
+      "resumen": "Se citan a varias personas para comparecer en 10 días hábiles y presentar defensas ante presuntas infracciones aduaneras. Se les exige establecer domicilio en la zona urbana de la Aduana y cumplir con las disposiciones de la Ley N° 22.415.",
+      "por_que_importa": "La notificación abre un proceso administrativo que puede culminar en multas y la extinción de la acción penal por pago voluntario, afectando la posición legal y financiera de los implicados.",
+      "titulo": "Aduana de Santiago del Estero cita a 30 personas para comparecer ante presuntas infracciones aduaneras",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352050/20261218",
+     "puntos": 1,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2026-2389-APN-DI#INAES, se ordenó suspender operatoria del servicio de crédito A LA COOPERATIVA DE VIVIENDA, CREDITO Y CONSUMO TEFIN LIMITADA, MATRICULA N° 16024 - EX 2026-113184013-APN-CSCYM#INAES, de conformidad a lo normado en el artículo 1 incisos c) y d) de la Resolución INAES 1659/16 (T.O. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo 1 de esa Resolución. Se notifica además que he sido designada como instructora sumariante Fdo: Dra. Urga Patric",
+     "ia": {
+      "resumen": "El Instituto Nacional de Asociativismo y Economía Social ordenó suspender la operatividad del servicio de crédito de la Cooperativa de Vivienda, Crédito y Consumo TEFIN Limitada y convocó a un sumario. Se designó a la Dra. Patricia Urga como instructora sumariante.",
+      "por_que_importa": "La medida afecta la disponibilidad de crédito para los miembros de la cooperativa y puede influir en la estabilidad financiera de sus usuarios.",
+      "titulo": "INAES suspende operatividad de crédito de TEFIN Limitada y convoca sumario",
+      "noticia": "media"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO · Resolución 471/2026 · RESOL-2026-471-APN-MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352011/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Prorrógase, a partir del día 17 de diciembre de 2025 y por el plazo de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Sr. José Daniel MORODIEL (D.N.I. N° 25.798.490) en el cargo de Analista Principal - Responsable de la Agencia Territorial CALETA OLIVIA de la Dirección Regional AUSTRAL, dependiente de la DIRECCIÓN GENERAL DE GESTIÓN ADMINISTRATIVA TERRITORIAL de la SECRETARÍA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL del MINISTERIO DE CAPITAL HUMANO, Nivel B - Grado 0, del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, con autorización",
+     "ia": {
+      "resumen": "El Ministerio de Capital Humano inicia un trámite administrativo para la designación de personal transitorio en cargos de planta permanente y extraescalafonarios. Se establece la autoridad competente y los procedimientos a seguir según la normativa vigente.",
+      "por_que_importa": "Permite la continuidad y ajuste del personal en la administración pública, garantizando la eficiencia y cumplimiento de las leyes y decretos aplicables.",
+      "titulo": "Ministerio de Capital Humano inicia trámite de designaciones transitorias",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE SEGURIDAD NACIONAL · Resolución 1294/2026 · RESOL-2026-1294-APN-MSG",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352016/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1°.- Prorrógase con carácter transitorio por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias de los agentes de la CAJA DE RETIROS, JUBILACIONES Y PENSIONES DE LA POLICÍA FEDERAL, Organismo descentralizado actuante en la órbita del MINISTERIO DE SEGURIDAD NACIONAL detallados en el Anexo (IF-2026-115706726-APN-DRRHH#CRJYPPF), que forma parte integrante de la presente medida, a partir de la fecha y en los cargos, Niveles y Grados allí consignados, autorizándose los correspondientes pagos del Suplemento por Función Ejecutiva del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), aprobado por el Convenio Colectivo de Trabajo Sectorial homologado por el Decreto N°",
+     "ia": {
+      "resumen": "El Ministerio de Seguridad Nacional designa a Jorge Haddad como Director y a Laura Plotquín y Lucila Victoria como Subdirectoras de la Dirección General de Operaciones de la Caja de Retiro, Jefes de la Policía Federal. Estas designaciones se realizan mediante la Decisión Administrativa N° 245/24, 244/24 y 454/24, prorrogadas por la Resolución RESOL-2026-251-APNMSG.",
+      "por_que_importa": "Afecta la gestión operativa y jurídica de la Caja de Retiro, Jefes de la Policía Federal, y su estructura organizativa.",
+      "titulo": "Ministerio de Seguridad designa a nuevos directores de la Caja de Retiro",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE CULTURA · Resolución 1348/2026 · RESOL-2026-1348-APN-SC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352019/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 11 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la abogada Julieta SANCHEZ (CUIL Nº 27-38536113-6), en el cargo de Directora de Compras y Contrataciones de la Dirección General de Administración de la SUBSECRETARÍA DE COORDINACIÓN ADMINISTRATIVA, de la SECRETARÍA DE CULTURA de la PRESIDENCIA DE LA NACIÓN, Nivel B – Grado 0 del Convenio Colectivo de Trabajo Sectorial del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, sus modificatorios y complementarios, autorizándose el correspondiente pago de la Función Ejecutiva III del citado Convenio y con carácter de excepción respecto a l",
+     "ia": {
+      "resumen": "La Secretaría de Cultura aprueba la prórroga de 180 días hábiles de la designación transitoria de Julieta Sánchez como Directora de Compras y Contrataciones de la Subsecretaría de Coordinación Administrativa. La medida se fundamenta en la ausencia de convocatoria al proceso de selección y la necesidad operativa de mantener al funcionario en el cargo.",
+      "por_que_importa": "Garantiza la continuidad operativa de la dirección de compras mientras se completa el proceso de selección.",
+      "titulo": "Prórroga de 180 días de la designación transitoria de la Directora de Compras de la Secretaría de Cultura",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "SECRETARÍA DE CULTURA · Resolución 1349/2026 · RESOL-2026-1349-APN-SC",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352020/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Dase por prorrogada, a partir del 21 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la señora Mariela Florencia BOLATTI (CUIL Nº 23-26402258-4), en el cargo de Directora Nacional de Elencos Estables dependiente de la SUBSECRETARÍA DE PROMOCIÓN CULTURAL Y ARTÍSTICA de la SECRETARÍA DE CULTURA de la PRESIDENCIA DE LA NACIÓN, Nivel A – Grado 0 del Convenio Colectivo de Trabajo Sectorial del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto Nº 2098/08, sus modificatorios y complementarios, autorizándose el correspondiente pago de la Función Ejecutiva I del citado Convenio y con carácter de excepción resp",
+     "ia": {
+      "resumen": "La Secretaría de Cultura inicia un trámite para la designación transitoria de la Directora Nacional de Organismos Estables, siguiendo la normativa de la Ley 27.798 y los decretos aplicables. El procedimiento contempla la prórroga de la designación con un plazo máximo de 180 días hábiles.",
+      "por_que_importa": "Garantiza la continuidad administrativa y la legalidad de los cargos públicos en la Secretaría de Cultura.",
+      "titulo": "Inicia trámite de designación transitoria de Directora Nacional de Organismos Estables",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "ENTE NACIONAL DE COMUNICACIONES · Disposición Sintetizada 12536/2026",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352037/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "DI-2026-12536-APN-DNLAYR#ENACOM FECHA 4/12/2026 EX-2026-92528134- APN-DNLAYR#ENACOM LA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la firma INTREPID LOGISTICS S.R.L, bajo el número de prestador postal P.P. 1.466 para la oferta y prestación del siguiente servicio: ENVÍO COURIER con cobertura total en el ámbito nacional e internacional. 2- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES. Maria Florencia Torres Brizuela, Jefa de Á",
+     "ia": {
+      "resumen": "La Dirección Nacional de Licencias, Autorizaciones y Registros del ENACOM inscribe a la empresa INTREPID LOGISTICS S.R.L. como prestador postal con número P.P. 1.466 para ofrecer servicio de envío courier a nivel nacional e internacional.",
+      "por_que_importa": "Amplía la oferta de servicios postales, lo que puede mejorar la cobertura de envíos en el país.",
+      "titulo": "ENACOM inscribe a INTREPID LOGISTICS como nuevo prestador postal P.P. 1.466",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352045/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Para conocimiento y demás efectos legales, la Dirección General de Aduanas- Aduana de Posadas, notifica en los términos del Artículo 1013, inciso i) del Código Aduanero; a quien/es acrediten derecho a disponer de los rodados que se detallan, conforme lo estatuye el art. 417 inciso c) del citado texto legal; informandoles que podrán solicitar respecto de los mismos alguna destinación autorizada dentro de los 10 (diez) días corridos contados de la publicación del presente, vencido dicho plazo, se procederá a dar destinación de oficio. ACTUACION DESCRIPCION SIGEA 19447-2059-2025 SC 46-1273-2025/1 Automóvil MERCEDES BENZ Modelo C240/2004; Dominio BCH059 (Py) SIGEA 19447-2145-2025 SC 46-1421-2025",
+     "ia": {
+      "resumen": "La Aduana de Posadas notifica a los titulares de varios vehículos que pueden solicitar una destinación autorizada en 10 días; si no lo hacen, la autoridad asignará la destinación de oficio.",
+      "por_que_importa": "Es un trámite administrativo que afecta la propiedad y uso de vehículos, pero no implica un cambio de normativa ni afecta al público en general.",
+      "titulo": "Aduana de Posadas abre plazo de 10 días para solicitar destinación de vehículos",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA NORESTE",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352048/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "EDICTO NOTIFICACIÓN APERTURA DE ENCOMIENDAS INTERDICTAS - DIRECCIÓN REGIONAL ADUANERA NORESTE (DGA-ARCA) La Agencia de Recaudación y Control Aduanero hace saber a los interesados, cuya nómina se indica al pie, que se los convoca a participar del acto de apertura de bultos/encomiendas interdictadas por el Servicio Aduanero, en el marco de los controles establecidos en el Art. 123 del C.A., en los cuales resultó ser identificado como remitente del envío, y considerando que pretendida la notificación formal al domicilio la misma ha resultado infructuosa, razón por la cual sirva el presente como formal notificación en los términos del Art. 1013 inciso h) de la Ley 22.415.- El acto de apertura de",
+     "ia": {
+      "resumen": "La Dirección Regional Aduanera Noreste convoca a los interesados a participar en la apertura de bultos interdictados, notificándolos formalmente según el Art. 1013 h) de la Ley 22.415. El acto se realizará el 22/12/2026 en el Depósito de Secuestros de Puerto Iguazú.",
+      "por_que_importa": "Es una notificación oficial que inicia el trámite de apertura de encomiendas interdictas, afectando a los remitentes convocados.",
+      "titulo": "Convocatoria a apertura de bultos interdictados en Puerto Iguazú",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352051/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2026-2266-APN-DI#INAES, obrante en el EX-2026-105919795-APN-CSCYM#INAES, se ordenó suspender la operatoria del servicio de crédito a la COOPERATIVA DE CRÉDITO PROYECTAR LTDA., matrícula Nº 21.226, CUIT: 33-70092501-9, de conformidad a lo normado en el artículo 1º, incisos c) y d) de la Resolución INAES 1659/16 (T.O. Resol. Nº 3916/18). Asimismo, se dispuso la instrucción de sumario, en los términos contemplados en el Anexo I la Resolución 1659/16 (TO Res. 3916/18). Se notifica además que he sido designada instructora sumariante. Fdo: Dra Melina Guas"
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352052/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolucion RESFC-2026-2170-APN-DI#INAES, obrante en el expediente EX 2026 104276434 APN CSCYM#INAES, se ordenó suspender el servicio de crédito a la COOPERATIVA DE VIVIENDA, CREDITO Y CONSUMO COPECA LTDA matrícula Nº 27309, CUIT 30-70898062-1, de conformidad a lo normado en el artículo 1 incisos c) y d) de la Resolución INAES 1659/16 (TO 3916/18) respectivamente. Asimismo, se ordenó la instrucción de sumarios en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo 1 de esa Resolución. Se notifica además que he sido designada instru"
+    },
+    {
+     "nombre": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352053/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2025-2523 -APN-DI#INAES, se ordenó suspender la operatoria de la COOPERATIVA DE TRABAJO ZONA NORTE LTDA matrícula 44192 EX 2026-116828328 APN CSCYM#INAES, de conformidad a lo normado en el artículo 1 incisos b) de la Resolución INAES 1659/16 (T.O. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo 1 de esa Resolución. Se notifica además que he sido designada instructora sumariante FDO: DRA ANDREA DELBONO. Andrea Delbono, Instructor Sumariante, Coordinació"
+    },
+    {
+     "nombre": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352054/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "Se informa a los agentes del Mercado Eléctrico Mayorista (MEM) que la firma PARQUE SOLAR FITOVID SOCIEDAD POR ACCIONES SIMPLIFICADAS solicitó el cambio de titularidad a su favor del Parque Solar Fotovoltaico FITOVID. Esta solicitud se realiza conforme al Anexo 17 de la Resolución ex SE N° 137/92, sus modificatorias y complementarias. La presente solicitud se tramita bajo el expediente EX-2026-97373439- -APN-DGDA#MEC. El plazo para la presentación de objeciones u oposiciones es de diez (10) días corridos a partir de la fecha de la presente publicación. Marcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico. e. 18/12/2026 N° 95371/26 v. 1",
+     "ia": {
+      "resumen": "La empresa Parque Solar FITOVID Sociedad por Acciones Simplificadas presentó una solicitud de cambio de titularidad del Parque Solar Fotovoltaico FITOVID ante la Subsecretaría de Energía Eléctrica. El trámite se rige por el Anexo 17 de la Resolución ex SE N° 137/92 y tiene diez días para que se presenten objeciones.",
+      "por_que_importa": "El cambio de titularidad puede afectar la gestión y la planificación del suministro eléctrico en el mercado mayorista.",
+      "titulo": "Parque Solar FITOVID solicita cambio de titularidad del parque fotovoltaico",
+      "noticia": "baja"
+     }
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1164/2026 · DI-2026-1164-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352056/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la empresa ESEKA SOCIEDAD ANÓNIMA, por la parte empleadora, y la ASOCIACIÓN OBRERA TEXTIL DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en el documento Nº RE-2026-49818156-APN-DGDTEYSS#MCH de los autos de referencia, en el marco del artículo 4° del Decreto 633/2018, con los alcances y limitaciones del considerando séptimo de la presente. ARTÍCULO 2°. - Gírese a la Coordinación de Gestión Documental de Trabajo, Empleo y Seguridad Social dependiente de la Dirección de Gestión Documental y Despacho de la Dirección General de Gestión Documental Integridad y Transparencia de la SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRAT"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1166/2026 · DI-2026-1166-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352057/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN DE ASOCIACIONES DE TRABAJADORES DE LA SANIDAD ARGENTINA, por la parte sindical, y la FEDERACION DE CAMARAS DE EMERGENCIAS MEDICAS Y MEDICINA DOMICILIARIA, por la parte empresaria, obrante en las páginas 3/7 del documento Nº RE-2026-66966374-APN-CGDTEYS#MCH del Expediente Nº EX-2026-66966649- -APN-CGDTEYS#MCH, con los alcances y limitaciones que surgen de los considerandos cuarto a sexto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1172/2026 · DI-2026-1172-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352058/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos celebrados entre la UNION ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES, por la parte sindical, y la SOCIEDAD RURAL ARGENTINA (SRA), CONFEDERACIONES RURALES ARGENTINAS (CRA), la CONFEDERACIÓN ARGENTINA DE LA MEDIANA EMPRESA (CAME), por la parte empresaria, obrantes en el documento N° RE-2026-65807196-APN-DGDYD#JGM del Expediente N° EX-2026-65807292- -APN-DGDYD#JGM, a los que han adherido la FEDERACION AGRARIA ARGENTINA, y la CONFEDERACION INTERCOOPERATIVA AGROPECUARIA COOPERATIVA LIMITADA (CONINAGRO), mediante las actas complementarias de adhesión y ratificación obrantes en los documentos Nros. RE-2026-80150580-APN-CGDTEYS#MCH y RE-2"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1173/2026 · DI-2026-1173-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352059/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y el acta complementaria celebrados entre la UNIÓN OBRERA SALINERA ARGENTINA, por la parte sindical y la FEDERACIÓN ARGENTINA DE PRODUCTORES E INDUSTRIALIZADORES DE SAL, por la parte empresaria, obrantes en los documentos Nros. RE-2024-90055861-APN-DTD#JGM y RE-2024-107696941-APN-DTD#JGM del Expediente Nº EX-2024-70970768- -APN-DGD#MT, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTICULO 2º.- Declárense homologados el acuerdo y el acta complementaria celebrados entre la UNIÓN OBRERA SALINERA ARGENTINA, por la parte sindical, y la FEDERACIÓN ARGENTINA DE PRODUCTORES E INDUSTRIALIZADORES DE SAL, por la parte e"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1174/2026 · DI-2026-1174-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352060/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-125442343-APN-DGDTEYSS#MCH del Expediente EX-2025-125442565- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, por el sector sindical, y la CAMARA ARGENTINA DE VERIFICADORES DE AUTOMOTORES (CAVEA), por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1175/2026 · DI-2026-1175-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352061/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-38817369-APN-DGDTEYSS#MCH del Expediente Nº EX-2025-38817758- -APN-DGDTEYSS#MCH celebrados entre la UNIÓN OBREROS Y EMPLEADOS PLÁSTICOS (UOYEP), por la parte sindical, y la CÁMARA ARGENTINA DE LA INDUSTRIA PLÁSTICA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de proced"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1171/2026 · DI-2026-1171-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352062/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-63765052-APN-CGDTEYS#MCH del Expediente Nº EX-2026-63765597- -APN-CGDTEYS#MCH, celebrado entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), por la parte sindical, y la EMPRESA DISTRIBUIDORA SAN LUIS SOCIEDAD ANÓNIMA (EDESAL S.A.), por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJ"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1170/2026 · DI-2026-1170-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352063/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y anexos A y B celebrados entre la FEDERACION DE ORGANIZACIONES DE LOS MANDOS MEDIOS DE LAS TELECOMUNICACIONES (FOMMTRA), por la parte sindical, y empresa TELECOM ARGENTINA SOCIEDAD ANONIMA, por la parte empleadora, obrantes en el documento N° RE-2026-43362726-APN-DGDTEYSS#MCH del Expediente N° EX-2026-43362861- -APN-DGDTEYSS#MCH, con los alcances y limitaciones que surgen de los Considerandos Cuarto, Quinto, Sexto y Octavo de la presente conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN D"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1169/2026 · DI-2026-1169-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352064/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la UNION OBRERA METALURGICA DE LA REPUBLICA ARGENTINA -Seccional Villa Mercedes-, por la parte sindical, y la empresa METALMECANICA SOCIEDAD ANONIMA, por la parte empresaria, obrante en el documento N° RE-2026-12216899-APN-DGDTEYSS#MCH del Expediente N° EX-2026-12217189- -APN-DGDTEYSS#MCH, ratificado por la Entidad Sindical Central, conjuntamente con el acta complementaria obrante en el documento N° RE-2026-66336437-APN-CGDTEYS#MCH del Expediente Nº EX-2026-12217189- -APN-DGDTEYSS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TR"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1176/2026 · DI-2026-1176-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352065/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y anexos I, II y III obrantes en páginas 2/7 del documento Nº IF-2024-78176282-APN-DGD#MT del Expediente Nº EX-2024-78174151- -APN-DGD#MT con los alcances y limitaciones que surgen del considerando tercero de la presente, celebrados entre la ASOCIACIÓN BANCARIA (SOCIEDAD DE EMPLEADOS DE BANCO), por la parte sindical, y la firma FRATERNA COOPERATIVA DE PROVISION DE SERVICIOS LIMITADA, por la parte empleadora, conjuntamente con el acta complementaria obrante en el documento Nº IF-2025-33870184-APN-DNC#MCH de autos, con la correspondiente ratificación de la parte empleadora en el documento N° RE-2026-16001345-APN-DGDTEYSS#MCH de autos, conforme a "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1177/2026 · DI-2026-1177-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352066/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Procédase al registro del acuerdo y escalas salariales obrantes en páginas 2/7 del documento Nº IF-2025-81928121-APN-DGDTEYSS#MCH del Expediente Nº EX-2025-81907322- -APN-DGDTEYSS#MCH celebrados entre la ASOCIACIÓN BANCARIA (SOCIEDAD DE EMPLEADOS DE BANCO), por la parte sindical, y CABAL COOPERATIVA LIMITADA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO a fin de pr"
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1167/2026 · DI-2026-1167-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352067/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2025-103812733-APN-DGDTEYSS#MCH del Expediente Nº EX-2025-103813419- -APN-DGDTEYSS#MCH celebrado entre la FEDERACION ARGENTINA DE TRABAJADORES DE INDUSTRIAS QUIMICAS Y PETROQUIMICAS (FATIQYP), el SINDICATO DEL PERSONAL DE INDUSTRIAS QUIMICAS Y PETROQUIMICAS DE LA CIUDAD DE BUENOS AIRES Y ZONAS ADYACENTES, por la parte sindical, y la CAMARA ARGENTINA DE FABRICANTES DE ACUMULADORES ELECTRICOS, por la parte empleadora, con los alcances y limitaciones que surgen de los considerandos tercero y cuarto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004). ARTÍCULO 2º.- Gírese a la "
+    },
+    {
+     "nombre": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO · Disposición 1168/2026 · DI-2026-1168-APN-DNRYRT#MCH",
+     "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352068/20261218",
+     "puntos": 0,
+     "etiquetas": [],
+     "movimientos": [],
+     "extracto": "ARTICULO 1º.- Declárense homologados el acuerdo y su anexo, obrantes en el documento Nº RE-2026-82505039-APN-CGDTEYS#MCH del Expediente Nº EX-2026-82505356- -APN-CGDTEYS#MCH con los alcances y limitaciones que surgen del considerando cuarto de la presente, celebrados entre la UNION OBRERA METALURGICA DE LA REPUBLICA ARGENTINA, por la parte sindical, y la CAMARA ARGENTINA DEL ACERO, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004). ARTÍCULO 2º.- Gírese a la COORDINACIÓN DE GESTIÓN DOCUMENTAL DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL dependiente de la DIRECCIÓN DE GESTIÓN DOCUMENTAL Y DESPACHO para su registro. Cumplido, pase a la DIRECCIÓN NACIONAL DE RELACIONES "
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-17",
    "revisado": "2026-12-17T15:37-03:00",
    "total": 79,
