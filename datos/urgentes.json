@@ -1,6 +1,191 @@
 {
- "generado": "2026-12-18T16:47:16+00:00",
+ "generado": "2026-12-18T23:10:14+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+   "n_medios": 5,
+   "paises": [
+    "España",
+    "Estados Unidos",
+    "Francia",
+    "Reino Unido"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "internacional",
+    "politica"
+   ],
+   "desde": "2026-12-18T23:10:14+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Luigi Mangione es sentenciado a 35 años de prisión",
+     "url": "https://www.nytimes.com/es/2026/12/18/espanol/estados-unidos/luigi-mangione-condena-prision.html",
+     "medio": "NYT en Español",
+     "fecha": "2026-12-18T22:45:19+00:00"
+    },
+    {
+     "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+     "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+     "medio": "BBC Mundo",
+     "fecha": "2026-12-18T22:39:19+00:00"
+    },
+    {
+     "titulo": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+     "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
+     "medio": "France 24 Español",
+     "fecha": "2026-12-18T21:32:43+00:00"
+    },
+    {
+     "titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
+     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+     "medio": "Europa Press",
+     "fecha": "2026-12-18T21:29:13+00:00"
+    },
+    {
+     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+     "medio": "El País · América",
+     "fecha": "2026-12-18T21:27:57+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Javier Milei definió su agenda: cuándo hablará en cadena nacional y la entrevista con Pedro Rosemblat",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "desde": "2026-12-18T23:10:14+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Javier Milei confirmó qué día será entrevistado por Pedro Rosemblat en la Casa Rosada",
+     "url": "https://www.perfil.com/entretenimiento/javier-milei-confirmo-que-dia-sera-entrevistado-por-pedro-rosemblat-en-la-casa-rosada-abqZ31o53dTu",
+     "medio": "Perfil",
+     "fecha": "2026-12-18T22:25:18+00:00"
+    },
+    {
+     "titulo": "Milei hablará por cadena nacional y confirmó la fecha de la entrevista con Rosemblat",
+     "url": "https://www.pagina12.com.ar/2026/12/18/milei-hablara-por-cadena-nacional-y-confirmo-la-fecha-de-la-entrevista-con-rosemblat/",
+     "medio": "Página/12",
+     "fecha": "2026-12-18T22:05:18+00:00"
+    },
+    {
+     "titulo": "Javier Milei definió su agenda: cuándo hablará en cadena nacional y la entrevista con Pedro Rosemblat",
+     "url": "https://www.rionegro.com.ar/politica/javier-milei-definio-su-agenda-cuando-hablara-en-cadena-nacional-y-la-entrevista-con-pedro-rosemblat-4841848/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-18T22:05:09+00:00"
+    },
+    {
+     "titulo": "Milei confirmó su agenda, con cadena nacional y entrevista con Rosemblat incluida",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-18-18-10-0-milei-confirmo-su-agenda-con-cadena-nacional-y-entrevista-con-rosemblat-incluida",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T21:10:00+00:00"
+    },
+    {
+     "titulo": "Javier Milei brindará una cadena nacional el próximo martes a las 20.30",
+     "url": "https://www.ambito.com/javier-milei-brindara-una-cadena-nacional-el-proximi-martes-las-2030-n6357565",
+     "medio": "Ámbito",
+     "fecha": "2026-12-18T20:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "El desempleo subió a 8,3% y hay 1,9 millones de desocupados",
+   "n_medios": 5,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "estadisticas",
+    "industria"
+   ],
+   "desde": "2026-12-18T23:10:14+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "El desempleo subió a 8,3% y hay 1,9 millones de desocupados",
+     "url": "https://www.diarionorte.com/338565-el-desempleo-subio-a-83-y-hay-19-millones-de-desocupados",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T22:31:35+00:00"
+    },
+    {
+     "titulo": "La desocupación llegó al 8,3% y alcanzó su nivel más alto en cinco años",
+     "url": "https://www.rionegro.com.ar/economia/la-desocupacion-llego-al-83-y-alcanzo-su-nivel-mas-alto-en-cinco-anos-4841843/",
+     "medio": "Río Negro",
+     "fecha": "2026-12-18T21:59:09+00:00"
+    },
+    {
+     "titulo": "El desempleo subió a 8,3%, el nivel más alto desde 2021, y hay 1,9 millones de desocupados",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-18-18-14-0-el-desempleo-subio-a-8-3-el-nivel-mas-alto-desde-2021-y-hay-1-9-millones-de-desocupados",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T21:14:00+00:00"
+    },
+    {
+     "titulo": "Indec: el desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+     "url": "https://www.unoentrerios.com.ar/el-pais/indec-el-desempleo-subio-83-y-hay-12-millones-desocupados-n10298402.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T20:48:00+00:00"
+    },
+    {
+     "titulo": "El desempleo aumentó en el tercer trimestre y trepó al 8,3%: hay 1,9 millones de desocupados",
+     "url": "https://www.pagina12.com.ar/2026/12/18/el-desempleo-aumento-en-el-tercer-trimestre-y-trepo-al-83-hay-12-millones-de-desocupados/",
+     "medio": "Página/12",
+     "fecha": "2026-12-18T20:43:47+00:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Fuga de Leonardo Bertulazzi: arrestaron a otra mujer y ya son nueve los acusados por encubrimiento",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "General",
+   "ejes": [
+    "politica"
+   ],
+   "desde": "2026-12-18T23:10:14+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Otra mujer fue detenida como parte de la red que facilitó la fuga del exterrorista italiano Leonardo Bertulazzi",
+     "url": "https://www.lanacion.com.ar/seguridad/otra-mujer-fue-detenida-como-parte-de-la-red-que-facilito-la-fuga-del-exterrorista-italiano-leonardo-nid18122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-18T23:00:31+00:00"
+    },
+    {
+     "titulo": "Fuga de Leonardo Bertulazzi: detuvieron a una mujer de 75 años y ya son nueve los acusados de ayudarlo a escapar",
+     "url": "https://www.perfil.com/sociedad/fuga-de-leonardo-bertulazzi-detuvieron-a-una-mujer-de-75-anos-y-ya-son-nueve-los-acusados-de-ayudarlo-a-escapar-aph3B1q4u7jR",
+     "medio": "Perfil",
+     "fecha": "2026-12-18T22:48:04+00:00"
+    },
+    {
+     "titulo": "Cayó otra mujer por la fuga del terrorista italiano Leonardo Bertulazzi: habían hablado el día que escapó",
+     "url": "https://www.clarin.com/policiales/cayo-mujer-fuga-terrorista-italiano-leonardo-bertulazzi-hablado-dia-escapo_0_2eHHi7urGU.html",
+     "medio": "Clarín",
+     "fecha": "2026-12-18T21:47:30+00:00"
+    },
+    {
+     "titulo": "Fuga de Leonardo Bertulazzi: arrestaron a otra mujer y ya son nueve los acusados por encubrimiento",
+     "url": "https://noticiasargentinas.com/sociedad/fuga-de-leonardo-bertulazzi--arrestaron-a-otra-mujer-y-ya-son-nueve-los-acusados-por-encubrimiento_a6b2595c3384cc2f57cd0ba63",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-18T21:14:36+00:00"
+    }
+   ]
+  }
+ ]
 }

@@ -1,119 +1,100 @@
 {
- "generado": "2026-12-18T16:47:16+00:00",
+ "generado": "2026-12-18T23:10:14+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
-   "region": "norte-grande",
-   "tema": "Agro y clima",
-   "ejes": [
-    "latinoamerica"
-   ],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-17T21:20+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
-   ],
-   "notas": [
-    {
-     "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVB6YzhTSFVYR1VLM3RaeS1vVEF2aG5pajVIYkZ3c2JGVk1VUjVQTmtZbWtIVTBvNDBpdGd0U0NOT1dTQWx3RS0zMG5KNlBWdVAzdTJycC1ibS1TV3BPdWZEMFB6TnB6cUZpMW1vNGF6d09fWnFKLTZpbXVtVFMwdlRLSjhUZUQ5NUtOOWVLTzhiaC0xbllCdHNPYVM3YzdyNkxIMFdLcW5na0FLU2t2c1N1U1NQN0tMWm5vSg?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T21:20:00+00:00"
-    },
-    {
-     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros y hay alerta naranja por tormentas",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLWUwc2VTMFpBUER1OW5WRVhRVjFKb3lhZzJPbGFhQ3Fsa0RMR0kzY3p0aG1Jald3U0pWYXNkOEpBOTZTeTliUFFNdUsxZDJFRnZId3hOSkcwSXFwUUo3bWs0U2ZpT2lhWG9IaHVpdlV3R0JaZl9QcHJ2aW9Ia04xSVJ2VndXamRCRUxzWGdRSXl5cXBJR292NHFjLVpqa0NmNTBYdjhKYS02THktdXFlWVNEUl9BcnRINmlrQlFDLVQxV1MwWWk1MENVNHZzZngxWTRTVjFqUXQxampnV2c1WXRXN1o2dlFQTWVOdWVZVXk0aUphbjlDONIBhwJBVV95cUxQTlZJZDFGWlRjNUFUcUtfWWE3WkMzOXVJMFVtMjBtMnhwbFBJbVRKMlkwQ0ZkYXZQMC02MWhhaTJvU2ZKSFNXSGY4bWlDX1JjT2NmcnRuZk9aWll6aGh5dnZRQlB5akg1NTBiRVJkeVdCSHBsZFliTkN5RW5VcXVseGpfTDU5Tl9zY1k1XzZGLXI5cW5xMW9DQWdDUm9zXzNwamloS0xSMWVCUEhwNWQzaHlOc08wSW9kLTFFSzdEcjRidDVwRUR3dEgybWFJMVNvWkpBcGEwVkZuaDRhTHZpRzF3ZG5fUXNJZnRQSzBLYWFsZ3V2WjBzOGNBYXdxMGU2YmlDQjFtZw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T22:02:30+00:00"
-    },
-    {
-     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEU0LTdIRGkzM0JkcUxZa0cxVEVpUUR0aE9Peldqa1B4LUpkb0Y2NlJ3VWhJLThYeVFxZnRBd0pJRnhsZlB1VWU5bDUtTm9ra0MxSnh3MlJXUmFEcGdudDM3elJyYWlZNElLNDZ3UExrMDFyTGlmeHlkN1BoY25OdUtkelNKSVNrRFdJZkwtZDVLelNRWV96d2lrSi0?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T22:22:09+00:00"
-    },
-    {
-     "titulo": "Formosa: el río Paraguay llegó a 7,80 metros y crece la alerta - Diario El Norte",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODMyWUFHMGgxcWp3N2tSY0tObzNjSlZWbXliY2IyQmkzN3BtQ1g5NFNNZE0yM2pneUV0ajd1dkxKNVQ4enJVWXdQVTFoY05Tb3dBTko5NXNZdU5fSUNnamJhTFFtWEVxZDZJM0k3aGc5Z25sbTgyX1dfUUl6MlF2aXJnQk9rVk1JcGtPRkZtMTVQM2pm?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T23:03:55+00:00"
-    },
-    {
-     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y las familias de Clorinda se mueven en canoas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnR3UTdNT0NkSGhBYjJKZ2lCY1NpTTl6N0NxcEFmQkxLWGNNeHpfRzNsRERRemhwNFlQZlB2SmdoMl9NSWw4VGYxenVtSllmam9IQl9UUFVzWDFTTkdBcWlibDdJOVY1alFuTWVZaUxNQmk0cHl0dHpsVXlLclk5TzU3QTM3cEFydkItVDdSb1NXUjMwU1lZMHlZMzFGWHRfWk1aeTE0Rks2dGJUcWRSZDZtcklsY0Zpa3Npak1aWF9Rb19ZQ1E?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T23:10:00+00:00"
-    },
-    {
-     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlFISmdVcERVQkQxa2FIUVVkUndEd0FxcTczYTNzME9ELUhfZ0tnUV9lV0xhNi1SeTFnMnN1MXhJbmJwZ1oxLTYyRHFLUl9GTkEzUzUtQXhkUHhSMF9tT2RzOTNmSFI0OThUMUtMRVVFR0NMQlFFclRkcWlCeVkxcng0ZmFDTXVsQnF0RnVja3JCenlUaUlldDc0WHl6N21RQ1Z1dQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-18T00:25:29+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
-   "region": "buenos-aires",
-   "tema": "Geopolítica",
-   "ejes": [
-    "bolsillo",
-    "local",
-    "pj",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-18T12:20+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
-     "url": "https://www.infoban.com.ar/18/12/2026/fernando-espinoza-sigue-su-recorrida-por-el-conurbano-y-la-provincia/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-18T12:20:57+00:00"
-    },
-    {
-     "titulo": "Fernando Espinoza recorre la provincia y propone duplicar las jubilaciones y generar un “shock salarial”",
-     "url": "https://www.zonanortediario.com.ar/18/12/2026/fernando-espinoza-recorre-la-provincia-y-propone-duplicar-las-jubilaciones-y-generar-un-shock-salarial/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-18T14:16:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
-   "region": "buenos-aires",
+   "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
+   "region": "cuyo",
    "tema": "General",
    "ejes": [
-    "local",
-    "pj"
+    "bolsillo"
    ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-18T09:19+00:00",
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-18T15:16+00:00",
    "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos"
    ],
    "notas": [
     {
-     "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
-     "url": "https://www.zonanortediario.com.ar/18/12/2026/julio-zamora-acompano-la-56a-edicion-de-la-fiesta-de-la-comunidad-del-rotary-club-de-general-pacheco/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-18T09:19:00+00:00"
+     "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTFwQ2hHMEFXZktld0NVbmgtSkZlWVFnMVBTd2Z5QXBHajZqd2VieERCTEY1UEdCS3hTZkFBWWptSlN3NFhMM2NDYmNyRmljVGtzWV9XRjV6QXh4VGtWdno3TUY3S3NJSS13TWZvX0pFbE9YcXpDWi1rd0VQSjFDdFh4TmJaZTRIMW9kS3dmN29hWkd1YXFja0U0WUV3Y2hnYVhZQ25URW5UMW9vVmhaNFViT05odW5RTDc4aTdZUGVYNktVVkVzMHNBci02SUVweFh0amFB?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-18T15:16:49+00:00"
     },
     {
-     "titulo": "El Rotary Club de General Pacheco celebró su 56ª Fiesta de la Comunidad con reconocimientos a vecinos",
-     "url": "https://www.infoban.com.ar/18/12/2026/el-rotary-club-de-general-pacheco-celebro-su-56a-fiesta-de-la-comunidad-con-reconocimientos-a-vecinos/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-18T14:32:22+00:00"
+     "titulo": "El consumo de carne vacuna cayó a 44,4 kilos por habitante",
+     "url": "https://www.unoentrerios.com.ar/economia/el-consumo-carne-vacuna-cayo-444-kilos-habitante-n10298342.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T17:33:12+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Alerta naranja por tormentas para este viernes 18 de diciembre en la ciudad de Formosa",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-18T03:00+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)",
+    "El Territorio (Misiones)"
+   ],
+   "notas": [
+    {
+     "titulo": "Alerta naranja por tormentas para este viernes 18 de diciembre en la ciudad de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTlNyNUIwX2MtaXI2N1IyMldEOGRqOUdueFI3VW82aEs5bGZEZzNueXptV1pEYk4wMXotaVNaVkJoeDJlY0JTQWc1SUZ5a2U3Tm14NktybUEzLU9ORWlxbHMtc25PTENocU1Xd2Z5eDlWUTRpSWMzYmRKdHFlOXVaUVk0b0tWWDd2cVlsLUtQTjd2QWJpRmZvTk9YWnBETndxNjctU2RNWlRLeGZ3T1hiVnpUbWlGUHpVNEtLYUpIX213N29OYnc4VUdB0gHeAUFVX3lxTE5SenZyZmFOalNwS0p1UEp0c0Y3OFk3cXpJRTJmcVBldXNyaGJJZjV4UkxYZWZ1WWttRlAwTFBlNWlXenk3ZlM5ZHBqTHlsTXZUR3k2Sll6ZUNUQWNMMmgtSGtvdlZSMFFWTFhIc2xGampZWnFIcHliSVZORHdhYWs2Z01HcGZCUVhSNGw0UHF1YVVrOTFEdjIwbnh3YTlXWjY5MUk3MVgwZFZJbGZhU2ZZQ2dJMUJhb1kyU0ViXzNDTG9qbWtzenJHSWlkTkM5Q05CVGdicFc1bzk4bkduQQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T03:00:54+00:00"
+    },
+    {
+     "titulo": "Rige una doble alerta roja y naranja por tormentas fuertes en Corrientes hasta el sábado",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-18-16-34-0-rige-una-doble-alerta-roja-y-naranja-por-tormentas-fuertes-en-corrientes-hasta-el-sabado-por-la-manana",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T19:34:00+00:00"
+    },
+    {
+     "titulo": "Tras una jornada de agobiante calor, las tormentas llegaron a Tucumán: rige una alerta naranja",
+     "url": "https://www.lagaceta.com.ar/nota/1167636/sociedad/tras-jornada-agobiante-calor-tormentas-llegaron-tucuman-rige-alerta-naranja.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-18T19:43:00+00:00"
+    },
+    {
+     "titulo": "Tormentas fuertes y posible granizo: rige advertencia naranja en Posadas y la región",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdEl5MUFGVzBkT1d3cUN2T3ZIVmxIb2JDczNPNHdjM3UzVURvSG9JcXhYRi1WYThNRGxDOWZxSm13aU50R2xPZ284RUVOV09pYUJBRHdHRXZicWJWQ3QzWEE4NVl0S0s1Zkxidm9qd3FFQ0xZRTNWbFFvSkVyWTlNQnFOS1hHNHNuU2ZrY21oYXRLR1RKY3lOY0YycVJsVUdDVEQwb1BMUlBEQ3pZNUhsUVNCZVNSRUhOSWdQY3JZdHlyTlp0d0x2TGZYbmEwZHZPbnYzZE9NS2Ztd9IB3wFBVV95cUxPSDQ2MU5mNS1xZ1R6MTZDUC00WXZRYy1Fdnc1SXpveHBocWk1RUdXbmNTajFjampLM0pHTWJfN3lNdkIxWTR6dnJkNnVLbzlwc0dXaTZSZTRzT2dLTHd5a20zYnpTRDRkMTNVR2ZuaVFiSTVWQzcyMVhKRDRBNUlJdGpnNjlVVGJTX0Y3czViVnBfTUR5R3BGWjA5cG1hSmVEc1pWWUpMbW1rTlc5YUZ5MFFYd2hvQ1JoWUxqYzZyOVlnUi1ZMWZ0NTdGcXdCZlVxU20tVVZVeGd3VXJ0cU4w?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-18T21:50:42+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-18T12:30+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-18-9-30-0-internaron-de-urgencia-a-carmen-barbieri-que-le-paso",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T12:30:00+00:00"
+    },
+    {
+     "titulo": "Fede Bal dijo que Carmen Barbieri \"se va a quedar internada un par de días\"",
+     "url": "https://www.lagaceta.com.ar/nota/1167604/espectaculos/fede-bal-dijo-carmen-barbieri-se-va-quedar-internada-par-dias.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-18T16:50:00+00:00"
     }
    ],
    "avisado": false
@@ -122,21 +103,72 @@
  "quien_se_adelanta": [
   {
    "medio": "El Litoral (Corrientes)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 17.2
+   "levantadas": 2,
+   "mediana_horas_de_ventaja": 47.2
   },
   {
    "medio": "Diario Norte (Chaco)",
    "levantadas": 1,
    "mediana_horas_de_ventaja": 8.5
-  },
-  {
-   "medio": "InfoBAN (zona norte)",
-   "levantadas": 1,
-   "mediana_horas_de_ventaja": 41.8
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "bolsillo"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-18T15:16+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTFwQ2hHMEFXZktld0NVbmgtSkZlWVFnMVBTd2Z5QXBHajZqd2VieERCTEY1UEdCS3hTZkFBWWptSlN3NFhMM2NDYmNyRmljVGtzWV9XRjV6QXh4VGtWdno3TUY3S3NJSS13TWZvX0pFbE9YcXpDWi1rd0VQSjFDdFh4TmJaZTRIMW9kS3dmN29hWkd1YXFja0U0WUV3Y2hnYVhZQ25URW5UMW9vVmhaNFViT05odW5RTDc4aTdZUGVYNktVVkVzMHNBci02SUVweFh0amFB?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-18T15:16:49+00:00"
+    },
+    {
+     "titulo": "El consumo de carne vacuna cayó a 44,4 kilos por habitante",
+     "url": "https://www.unoentrerios.com.ar/economia/el-consumo-carne-vacuna-cayo-444-kilos-habitante-n10298342.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T17:33:12+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-18T12:30+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)"
+   ],
+   "notas": [
+    {
+     "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
+     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-18-9-30-0-internaron-de-urgencia-a-carmen-barbieri-que-le-paso",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T12:30:00+00:00"
+    },
+    {
+     "titulo": "Fede Bal dijo que Carmen Barbieri \"se va a quedar internada un par de días\"",
+     "url": "https://www.lagaceta.com.ar/nota/1167604/espectaculos/fede-bal-dijo-carmen-barbieri-se-va-quedar-internada-par-dias.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-18T16:50:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
    "region": "buenos-aires",
@@ -268,45 +300,34 @@
    "primera_hora": "2026-12-17T21:20+00:00",
    "medios_regionales": [
     "Formosa (prensa local)",
-    "Uno Entre Ríos",
-    "Diario Norte (Chaco)"
+    "El Litoral (Corrientes)",
+    "La Gaceta (Tucumán)",
+    "El Territorio (Misiones)"
    ],
    "notas": [
     {
-     "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVB6YzhTSFVYR1VLM3RaeS1vVEF2aG5pajVIYkZ3c2JGVk1VUjVQTmtZbWtIVTBvNDBpdGd0U0NOT1dTQWx3RS0zMG5KNlBWdVAzdTJycC1ibS1TV3BPdWZEMFB6TnB6cUZpMW1vNGF6d09fWnFKLTZpbXVtVFMwdlRLSjhUZUQ5NUtOOWVLTzhiaC0xbllCdHNPYVM3YzdyNkxIMFdLcW5na0FLU2t2c1N1U1NQN0tMWm5vSg?oc=5",
+     "titulo": "Alerta naranja por tormentas para este viernes 18 de diciembre en la ciudad de Formosa",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTlNyNUIwX2MtaXI2N1IyMldEOGRqOUdueFI3VW82aEs5bGZEZzNueXptV1pEYk4wMXotaVNaVkJoeDJlY0JTQWc1SUZ5a2U3Tm14NktybUEzLU9ORWlxbHMtc25PTENocU1Xd2Z5eDlWUTRpSWMzYmRKdHFlOXVaUVk0b0tWWDd2cVlsLUtQTjd2QWJpRmZvTk9YWnBETndxNjctU2RNWlRLeGZ3T1hiVnpUbWlGUHpVNEtLYUpIX213N29OYnc4VUdB0gHeAUFVX3lxTE5SenZyZmFOalNwS0p1UEp0c0Y3OFk3cXpJRTJmcVBldXNyaGJJZjV4UkxYZWZ1WWttRlAwTFBlNWlXenk3ZlM5ZHBqTHlsTXZUR3k2Sll6ZUNUQWNMMmgtSGtvdlZSMFFWTFhIc2xGampZWnFIcHliSVZORHdhYWs2Z01HcGZCUVhSNGw0UHF1YVVrOTFEdjIwbnh3YTlXWjY5MUk3MVgwZFZJbGZhU2ZZQ2dJMUJhb1kyU0ViXzNDTG9qbWtzenJHSWlkTkM5Q05CVGdicFc1bzk4bkduQQ?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T21:20:00+00:00"
+     "fecha": "2026-12-18T03:00:54+00:00"
     },
     {
-     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros y hay alerta naranja por tormentas",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLWUwc2VTMFpBUER1OW5WRVhRVjFKb3lhZzJPbGFhQ3Fsa0RMR0kzY3p0aG1Jald3U0pWYXNkOEpBOTZTeTliUFFNdUsxZDJFRnZId3hOSkcwSXFwUUo3bWs0U2ZpT2lhWG9IaHVpdlV3R0JaZl9QcHJ2aW9Ia04xSVJ2VndXamRCRUxzWGdRSXl5cXBJR292NHFjLVpqa0NmNTBYdjhKYS02THktdXFlWVNEUl9BcnRINmlrQlFDLVQxV1MwWWk1MENVNHZzZngxWTRTVjFqUXQxampnV2c1WXRXN1o2dlFQTWVOdWVZVXk0aUphbjlDONIBhwJBVV95cUxQTlZJZDFGWlRjNUFUcUtfWWE3WkMzOXVJMFVtMjBtMnhwbFBJbVRKMlkwQ0ZkYXZQMC02MWhhaTJvU2ZKSFNXSGY4bWlDX1JjT2NmcnRuZk9aWll6aGh5dnZRQlB5akg1NTBiRVJkeVdCSHBsZFliTkN5RW5VcXVseGpfTDU5Tl9zY1k1XzZGLXI5cW5xMW9DQWdDUm9zXzNwamloS0xSMWVCUEhwNWQzaHlOc08wSW9kLTFFSzdEcjRidDVwRUR3dEgybWFJMVNvWkpBcGEwVkZuaDRhTHZpRzF3ZG5fUXNJZnRQSzBLYWFsZ3V2WjBzOGNBYXdxMGU2YmlDQjFtZw?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T22:02:30+00:00"
+     "titulo": "Rige una doble alerta roja y naranja por tormentas fuertes en Corrientes hasta el sábado",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-18-16-34-0-rige-una-doble-alerta-roja-y-naranja-por-tormentas-fuertes-en-corrientes-hasta-el-sabado-por-la-manana",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T19:34:00+00:00"
     },
     {
-     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEU0LTdIRGkzM0JkcUxZa0cxVEVpUUR0aE9Peldqa1B4LUpkb0Y2NlJ3VWhJLThYeVFxZnRBd0pJRnhsZlB1VWU5bDUtTm9ra0MxSnh3MlJXUmFEcGdudDM3elJyYWlZNElLNDZ3UExrMDFyTGlmeHlkN1BoY25OdUtkelNKSVNrRFdJZkwtZDVLelNRWV96d2lrSi0?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T22:22:09+00:00"
+     "titulo": "Tras una jornada de agobiante calor, las tormentas llegaron a Tucumán: rige una alerta naranja",
+     "url": "https://www.lagaceta.com.ar/nota/1167636/sociedad/tras-jornada-agobiante-calor-tormentas-llegaron-tucuman-rige-alerta-naranja.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-18T19:43:00+00:00"
     },
     {
-     "titulo": "Formosa: el río Paraguay llegó a 7,80 metros y crece la alerta - Diario El Norte",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODMyWUFHMGgxcWp3N2tSY0tObzNjSlZWbXliY2IyQmkzN3BtQ1g5NFNNZE0yM2pneUV0ajd1dkxKNVQ4enJVWXdQVTFoY05Tb3dBTko5NXNZdU5fSUNnamJhTFFtWEVxZDZJM0k3aGc5Z25sbTgyX1dfUUl6MlF2aXJnQk9rVk1JcGtPRkZtMTVQM2pm?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T23:03:55+00:00"
-    },
-    {
-     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y las familias de Clorinda se mueven en canoas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnR3UTdNT0NkSGhBYjJKZ2lCY1NpTTl6N0NxcEFmQkxLWGNNeHpfRzNsRERRemhwNFlQZlB2SmdoMl9NSWw4VGYxenVtSllmam9IQl9UUFVzWDFTTkdBcWlibDdJOVY1alFuTWVZaUxNQmk0cHl0dHpsVXlLclk5TzU3QTM3cEFydkItVDdSb1NXUjMwU1lZMHlZMzFGWHRfWk1aeTE0Rks2dGJUcWRSZDZtcklsY0Zpa3Npak1aWF9Rb19ZQ1E?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T23:10:00+00:00"
-    },
-    {
-     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlFISmdVcERVQkQxa2FIUVVkUndEd0FxcTczYTNzME9ELUhfZ0tnUV9lV0xhNi1SeTFnMnN1MXhJbmJwZ1oxLTYyRHFLUl9GTkEzUzUtQXhkUHhSMF9tT2RzOTNmSFI0OThUMUtMRVVFR0NMQlFFclRkcWlCeVkxcng0ZmFDTXVsQnF0RnVja3JCenlUaUlldDc0WHl6N21RQ1Z1dQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-18T00:25:29+00:00"
+     "titulo": "Tormentas fuertes y posible granizo: rige advertencia naranja en Posadas y la región",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdEl5MUFGVzBkT1d3cUN2T3ZIVmxIb2JDczNPNHdjM3UzVURvSG9JcXhYRi1WYThNRGxDOWZxSm13aU50R2xPZ284RUVOV09pYUJBRHdHRXZicWJWQ3QzWEE4NVl0S0s1Zkxidm9qd3FFQ0xZRTNWbFFvSkVyWTlNQnFOS1hHNHNuU2ZrY21oYXRLR1RKY3lOY0YycVJsVUdDVEQwb1BMUlBEQ3pZNUhsUVNCZVNSRUhOSWdQY3JZdHlyTlp0d0x2TGZYbmEwZHZPbnYzZE9NS2Ztd9IB3wFBVV95cUxPSDQ2MU5mNS1xZ1R6MTZDUC00WXZRYy1Fdnc1SXpveHBocWk1RUdXbmNTajFjampLM0pHTWJfN3lNdkIxWTR6dnJkNnVLbzlwc0dXaTZSZTRzT2dLTHd5a20zYnpTRDRkMTNVR2ZuaVFiSTVWQzcyMVhKRDRBNUlJdGpnNjlVVGJTX0Y3czViVnBfTUR5R3BGWjA5cG1hSmVEc1pWWUpMbW1rTlc5YUZ5MFFYd2hvQ1JoWUxqYzZyOVlnUi1ZMWZ0NTdGcXdCZlVxU20tVVZVeGd3VXJ0cU4w?oc=5",
+     "medio": "El Territorio (Misiones)",
+     "fecha": "2026-12-18T21:50:42+00:00"
     }
    ],
    "avisado": false
@@ -607,7 +628,13 @@
      "fecha": "2026-12-17T13:33:55+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Página/12",
+    "url": "https://www.pagina12.com.ar/2026/12/18/inundaciones-en-chaco-el-rio-parana-supero-los-siete-metros-y-miles-se-autoevacuan/",
+    "fecha": "2026-12-18T22:10+00:00",
+    "horas_despues": 47.2
+   }
   },
   {
    "titulo": "De un clásico de barrio a polo gastronómico: el auge de Villa Adelina que atrae a vecinos de todo San Isidro y cruza fronteras en zona norte",
@@ -1003,98 +1030,6 @@
      "url": "https://www.zonanortediario.com.ar/16/12/2026/fuga-masiva-en-un-instituto-de-menores-de-pablo-nogues-escaparon-12-adolescentes-y-nueve-siguen-profugos/",
      "medio": "Zona Norte Diario",
      "fecha": "2026-12-16T10:06:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [
-    "industria",
-    "politica"
-   ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-15T22:24+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
-     "url": "https://www.infoban.com.ar/15/12/2026/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:24:00+00:00"
-    },
-    {
-     "titulo": "ATE convoca a un paro general de 24 horas para el próximo lunes",
-     "url": "https://www.lagaceta.com.ar/nota/1167190/politica/ate-convoca-paro-general-24-horas-para-proximo-lunes.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T00:00:00+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Noticias Argentinas",
-    "url": "https://noticiasargentinas.com/politica/ate-se-movilizara-el-proximo-lunes-hacia-aeroparque-en-el-marco-de-un-paro-nacional-por-24-horas_a6b24087f3bb6b747b8432945",
-    "fecha": "2026-12-17T16:10+00:00",
-    "horas_despues": 41.8
-   }
-  },
-  {
-   "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T21:57+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre: más de 1.200 emprendedores y artesanos renovaron sus credenciales para comercializar en ferias municipales",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/tigre-mas-de-1-200-emprendedores-y-artesanos-renovaron-sus-credenciales-para-comercializar-en-ferias-municipales/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T21:57:17+00:00"
-    },
-    {
-     "titulo": "Más de 1200 emprendedores y artesanos del programa de Tigre renovaron sus credenciales",
-     "url": "https://www.infoban.com.ar/15/12/2026/mas-de-1200-emprendedores-y-artesanos-del-programa-de-tigre-renovaron-sus-credenciales/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:05:05+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T20:18+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Escobar suspende el estacionamiento medido por las fiestas de fin de año",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/escobar-suspende-el-estacionamiento-medido-por-las-fiestas-de-fin-de-ano/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T20:18:28+00:00"
-    },
-    {
-     "titulo": "Por las Fiestas, desde el 15 de diciembre no regirá el estacionamiento medido en Escobar",
-     "url": "https://www.infoban.com.ar/15/12/2026/por-las-fiestas-desde-el-15-de-diciembre-no-regira-el-estacionamiento-medido-en-escobar/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T22:15:46+00:00"
     }
    ],
    "avisado": false
