@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-17T16:38:18+00:00",
+ "generado": "2026-12-18T16:16:40+00:00",
  "fuentes": {
   "datos_gob_ar": {
    "nombre": "datos.gob.ar (Estado argentino)",
    "ok": true,
-   "segundos": 1.4,
+   "segundos": 1.3,
    "datos": {
     "series": [
      {
@@ -80,46 +80,46 @@
   "open_meteo": {
    "nombre": "Open-Meteo (clima)",
    "ok": true,
-   "segundos": 0.6,
+   "segundos": 0.3,
    "datos": [
     {
      "ciudad": "Corrientes",
-     "desde": "2026-12-17",
-     "hasta": "2026-12-23",
-     "lluvia_total_mm": 64.1,
-     "max_c": 35.8,
-     "min_c": 22.7
+     "desde": "2026-12-18",
+     "hasta": "2026-12-24",
+     "lluvia_total_mm": 68.7,
+     "max_c": 36.4,
+     "min_c": 22.8
     },
     {
      "ciudad": "Resistencia",
-     "desde": "2026-12-17",
-     "hasta": "2026-12-23",
-     "lluvia_total_mm": 54.5,
-     "max_c": 36.4,
-     "min_c": 21.4
+     "desde": "2026-12-18",
+     "hasta": "2026-12-24",
+     "lluvia_total_mm": 55.9,
+     "max_c": 37.6,
+     "min_c": 22.3
     },
     {
      "ciudad": "Posadas",
-     "desde": "2026-12-17",
-     "hasta": "2026-12-23",
-     "lluvia_total_mm": 75.9,
-     "max_c": 33.4,
-     "min_c": 22.0
+     "desde": "2026-12-18",
+     "hasta": "2026-12-24",
+     "lluvia_total_mm": 36.4,
+     "max_c": 34.9,
+     "min_c": 22.9
     },
     {
      "ciudad": "Formosa",
-     "desde": "2026-12-17",
-     "hasta": "2026-12-23",
-     "lluvia_total_mm": 73.5,
-     "max_c": 35.8,
-     "min_c": 21.6
+     "desde": "2026-12-18",
+     "hasta": "2026-12-24",
+     "lluvia_total_mm": 83.1,
+     "max_c": 35.9,
+     "min_c": 22.5
     }
    ]
   },
   "nasa_power": {
    "nombre": "NASA POWER (agro)",
    "ok": true,
-   "segundos": 0.4,
+   "segundos": 0.3,
    "datos": {
     "lugar": "Corrientes",
     "anio": 2025,
@@ -179,10 +179,10 @@
   "usgs_sismos": {
    "nombre": "USGS (sismos)",
    "ok": true,
-   "segundos": 0.2,
+   "segundos": 0.4,
    "datos": {
-    "periodo": "2026-11-17 a 2026-12-17",
-    "cantidad": 45,
+    "periodo": "2026-11-18 a 2026-12-18",
+    "cantidad": 46,
     "mas_fuertes": [
      {
       "magnitud": 5.2,
@@ -215,7 +215,7 @@
   "wikidata": {
    "nombre": "Wikidata",
    "ok": true,
-   "segundos": 2.0,
+   "segundos": 2.1,
    "datos": [
     {
      "buscado": "Axel Kicillof",
