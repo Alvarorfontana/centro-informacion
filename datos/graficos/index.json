@@ -37,11 +37,11 @@
   {
     "id": "desocupacion-3t-2026-historico-desocupacion",
     "titulo": "La desocupación en el tercer trimestre de cada año",
-    "periodo": "tercer trimestre de 2022 a tercer trimestre de 2026"
+    "periodo": "tercer trimestre de 2019 a tercer trimestre de 2026"
   },
   {
     "id": "desocupacion-3t-2026-historico-actividad-empleo",
-    "titulo": "Actividad y empleo en el tercer trimestre, 2023 a 2026",
-    "periodo": "tercer trimestre de 2023 a tercer trimestre de 2026"
+    "titulo": "Actividad y empleo en el tercer trimestre de cada año",
+    "periodo": "tercer trimestre de 2019 a tercer trimestre de 2026"
   }
 ]

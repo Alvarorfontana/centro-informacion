@@ -5,10 +5,14 @@
   "unidad": "porcentaje",
   "origen": "EPH del INDEC, 31 aglomerados urbanos, tercer trimestre de cada año",
   "tipo": "lineas",
-  "titulo": "Actividad y empleo en el tercer trimestre, 2023 a 2026",
-  "bajada": "La actividad sube y el empleo baja: más gente busca trabajo y menos lo consigue.",
-  "periodo": "tercer trimestre de 2023 a tercer trimestre de 2026",
+  "titulo": "Actividad y empleo en el tercer trimestre de cada año",
+  "bajada": "La actividad se recuperó y se estabilizó cerca de 48,6%; el empleo cae en 2026.",
+  "periodo": "tercer trimestre de 2019 a tercer trimestre de 2026",
   "categorias": [
+    "3T 2019",
+    "3T 2020",
+    "3T 2021",
+    "3T 2022",
     "3T 2023",
     "3T 2024",
     "3T 2025",
@@ -18,6 +22,10 @@
     {
       "nombre": "Tasa de actividad",
       "valores": [
+        47.2,
+        42.3,
+        46.7,
+        47.6,
         48.2,
         48.3,
         48.6,
@@ -27,6 +35,10 @@
     {
       "nombre": "Tasa de empleo",
       "valores": [
+        42.6,
+        37.4,
+        42.9,
+        44.2,
         45.5,
         45.0,
         45.4,

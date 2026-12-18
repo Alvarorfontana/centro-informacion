@@ -6,9 +6,12 @@
   "origen": "EPH del INDEC, 31 aglomerados urbanos, tercer trimestre de cada año",
   "tipo": "lineas",
   "titulo": "La desocupación en el tercer trimestre de cada año",
-  "bajada": "Pasó de 5,7% en 2023 a 8,3% en 2026, el valor más alto de la serie reciente.",
-  "periodo": "tercer trimestre de 2022 a tercer trimestre de 2026",
+  "bajada": "Del pico de 11,7% en 2020 al mínimo de 5,7% en 2023; en 2026 volvió a 8,3%.",
+  "periodo": "tercer trimestre de 2019 a tercer trimestre de 2026",
   "categorias": [
+    "3T 2019",
+    "3T 2020",
+    "3T 2021",
     "3T 2022",
     "3T 2023",
     "3T 2024",
@@ -19,6 +22,9 @@
     {
       "nombre": "Desocupación",
       "valores": [
+        9.7,
+        11.7,
+        8.2,
         7.1,
         5.7,
         6.9,
