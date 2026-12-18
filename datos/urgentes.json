@@ -1,47 +1,55 @@
 {
- "generado": "2026-12-18T01:29:27+00:00",
+ "generado": "2026-12-18T08:01:37+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
-   "n_medios": 4,
+   "titulo": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
+   "n_medios": 5,
    "paises": [
+    "Alemania",
     "Argentina",
-    "Brasil"
+    "Cuba",
+    "España"
    ],
    "region": null,
-   "tema": "General",
+   "tema": "Energía",
    "ejes": [
-    "pj",
-    "politica"
+    "internacional",
+    "latinoamerica"
    ],
-   "desde": "2026-12-17T23:09:18+00:00",
+   "desde": "2026-12-18T08:01:37+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
-     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
-     "medio": "La Nación",
-     "fecha": "2026-12-17T22:39:59+00:00"
+     "titulo": "Tres muertos por ataque ucraniano contra un minibús en Lugansk",
+     "url": "https://www.prensa-latina.cu/2026/12/18/tres-muertos-por-ataque-ucraniano-contra-un-minibus-en-lugansk/",
+     "medio": "Prensa Latina",
+     "fecha": "2026-12-18T07:36:08+00:00"
     },
     {
-     "titulo": "Ordenan quitarle la tobillera a Cristina Kirchner y se flexibilizan visitas",
-     "url": "https://www.diarionorte.com/338499-ordenan-quitarle-la-tobillera-a-cristina-kirchner-y-se-flexibilizan-visitas",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-17T21:59:25+00:00"
+     "titulo": "EE.UU. hundió otra presunta 'narcolancha' en el Mar Caribe: al menos 3 muertos",
+     "url": "https://www.perfil.com/internacional/ee.uu.-hundio-otra-presunta-narcolancha-en-el-mar-caribe-al-menos-3-muertos-aPJQL7C2mTmh",
+     "medio": "Perfil",
+     "fecha": "2026-12-18T06:38:06+00:00"
     },
     {
-     "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
-     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justica-da-argentina-libera-cristina-kirchner-de-tornozeleira-eletronica-e-flexibiliza-visitas.shtml",
-     "medio": "Folha · Mundo",
-     "fecha": "2026-12-17T21:42:00+00:00"
+     "titulo": "El Comando Sur de Estados Unidos atacó una lancha que transportaba drogas en el mar Caribe: tres muertos",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/18/el-comando-sur-de-estados-unidos-ataco-una-lancha-que-transportaba-drogas-en-el-mar-caribe-tres-muertos/",
+     "medio": "Infobae América",
+     "fecha": "2026-12-18T06:23:22+00:00"
     },
     {
-     "titulo": "Cristina Kirchner: cómo queda la prisión domiciliaria tras el retiro de la tobillera y la flexibilización de las visitas",
-     "url": "https://www.pagina12.com.ar/2026/12/17/cristina-kirchner-como-queda-la-prision-domiciliaria-tras-el-retiro-de-la-tobillera-y-la-flexibilizacion-de-las-visitas/",
-     "medio": "Página/12",
-     "fecha": "2026-12-17T21:33:00+00:00"
+     "titulo": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
+     "url": "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-xml-mrss",
+     "medio": "DW Español",
+     "fecha": "2026-12-18T05:49:00+00:00"
+    },
+    {
+     "titulo": "Al menos tres muertos en un nuevo ataque de EEUU contra una supuesta narcolancha en el mar Caribe",
+     "url": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-nuevo-ataque-eeuu-contra-supuesta-narcolancha-mar-caribe-20261218050633.html",
+     "medio": "Europa Press",
+     "fecha": "2026-12-18T04:06:33+00:00"
     }
    ]
   }

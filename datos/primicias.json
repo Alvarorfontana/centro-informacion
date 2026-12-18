@@ -1,32 +1,90 @@
 {
- "generado": "2026-12-18T01:29:28+00:00",
+ "generado": "2026-12-18T08:01:37+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
+   "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
    "region": "norte-grande",
-   "tema": "General",
+   "tema": "Sociedad",
    "ejes": [
     "industria"
    ],
    "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-17T21:42+00:00",
+   "primera_hora": "2026-12-18T07:30+00:00",
    "medios_regionales": [
     "Diario Norte (Chaco)",
     "Formosa (prensa local)"
    ],
    "notas": [
     {
-     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
-     "url": "https://www.diarionorte.com/338495-con-el-primer-alto-horno-biosiderurgico-del-pais-formosa-convierte-una-plaga-en-insumo-para-el-acero",
+     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+     "url": "https://www.diarionorte.com/338515-la-cgt-formosa-rechazo-el-dictamen-del-procurador-general-sobre-la-reforma-constitucional-provincial",
      "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-17T21:42:55+00:00"
+     "fecha": "2026-12-18T07:30:06+00:00"
     },
     {
-     "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2traU9NMk1iQVZQNGZJSUk4RGdmazJ0d0NJS2ZiTTlTUGZabjkzMEEzWTRtc1IzbzEwanBlSTRtdEx1QmZ6SGhlc2RoSXhzNkRfWnE0cUI2QzZjTXpmdmhtV3o1aml0a0U1eUhFM0M2Z2taSjlMbGtadFhFR3Z3d0FITjE3SHBDcmVOVnUzNVBNd1BZdWg3SmN3NXZ5X25Ha2JIYTIxWFlPU054OU53TWRPNHNCMmh2c2FMRTZNOXZNSmRSUmtZWmFiUjBCYmhF?oc=5",
+     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUlBrazhmU1I3YTNMUUR5alpna083RUFOWWVLNnZHUHU1akN3eW5IbmNBekxvcExlVFNGVnZqSWFCQ3NvUWxQdmJ0RzZwSV9aM3Etc2QtZVZIaTNsbkJla1I5SnlzTW4yb0ZRaEQzeEh2V2tJc1BzUkwxYTloVHZyY3FYVlhNdVREX2FwZVRmNzdjRjVSaWRXOGR5WFB6WnZZWHk2S1BHQ3VEMkhyamJXZ2xxZEdqb1RzNktDX2tCOWpybVlSWkJzNzhaRXNnMFhY?oc=5",
      "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-17T21:45:00+00:00"
+     "fecha": "2026-12-18T07:34:25+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+   "region": "centro",
+   "tema": "Economía",
+   "ejes": [
+    "economia"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-17T20:59+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-17T20:59:00+00:00"
+    },
+    {
+     "titulo": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-19-2-0-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-en-noviembre",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-17T22:02:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-17T20:32+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-17-32-0-milei-invito-a-pedro-rosemblat-a-una-entrevista-en-vivo-en-la-casa-rosada",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-17T20:32:00+00:00"
+    },
+    {
+     "titulo": "Javier Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en la Casa Rosada",
+     "url": "https://www.unoentrerios.com.ar/el-pais/javier-milei-invito-pedro-rosemblat-entrevistarlo-vivo-la-casa-rosada-n10298206.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-17T23:43:44+00:00"
     }
    ],
    "avisado": false
@@ -104,6 +162,35 @@
  ],
  "seguimiento": [
   {
+   "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+   "region": "norte-grande",
+   "tema": "Sociedad",
+   "ejes": [
+    "industria"
+   ],
+   "primer_medio": "Diario Norte (Chaco)",
+   "primera_hora": "2026-12-18T07:30+00:00",
+   "medios_regionales": [
+    "Diario Norte (Chaco)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+     "url": "https://www.diarionorte.com/338515-la-cgt-formosa-rechazo-el-dictamen-del-procurador-general-sobre-la-reforma-constitucional-provincial",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T07:30:06+00:00"
+    },
+    {
+     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUlBrazhmU1I3YTNMUUR5alpna083RUFOWWVLNnZHUHU1akN3eW5IbmNBekxvcExlVFNGVnZqSWFCQ3NvUWxQdmJ0RzZwSV9aM3Etc2QtZVZIaTNsbkJla1I5SnlzTW4yb0ZRaEQzeEh2V2tJc1BzUkwxYTloVHZyY3FYVlhNdVREX2FwZVRmNzdjRjVSaWRXOGR5WFB6WnZZWHk2S1BHQ3VEMkhyamJXZ2xxZEdqb1RzNktDX2tCOWpybVlSWkJzNzhaRXNnMFhY?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T07:34:25+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Con el primer alto horno biosiderúrgico del país Formosa convierte una plaga en insumo para el acero",
    "region": "norte-grande",
    "tema": "General",
@@ -128,6 +215,64 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2traU9NMk1iQVZQNGZJSUk4RGdmazJ0d0NJS2ZiTTlTUGZabjkzMEEzWTRtc1IzbzEwanBlSTRtdEx1QmZ6SGhlc2RoSXhzNkRfWnE0cUI2QzZjTXpmdmhtV3o1aml0a0U1eUhFM0M2Z2taSjlMbGtadFhFR3Z3d0FITjE3SHBDcmVOVnUzNVBNd1BZdWg3SmN3NXZ5X25Ha2JIYTIxWFlPU054OU53TWRPNHNCMmh2c2FMRTZNOXZNSmRSUmtZWmFiUjBCYmhF?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-17T21:45:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+   "region": "centro",
+   "tema": "Economía",
+   "ejes": [
+    "economia"
+   ],
+   "primer_medio": "Uno Entre Ríos",
+   "primera_hora": "2026-12-17T20:59+00:00",
+   "medios_regionales": [
+    "Uno Entre Ríos",
+    "El Litoral (Corrientes)"
+   ],
+   "notas": [
+    {
+     "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-17T20:59:00+00:00"
+    },
+    {
+     "titulo": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-19-2-0-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-en-noviembre",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-17T22:02:00+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
+   "region": "norte-grande",
+   "tema": "Política",
+   "ejes": [
+    "politica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-17T20:32+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Uno Entre Ríos"
+   ],
+   "notas": [
+    {
+     "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-17-32-0-milei-invito-a-pedro-rosemblat-a-una-entrevista-en-vivo-en-la-casa-rosada",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-17T20:32:00+00:00"
+    },
+    {
+     "titulo": "Javier Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en la Casa Rosada",
+     "url": "https://www.unoentrerios.com.ar/el-pais/javier-milei-invito-pedro-rosemblat-entrevistarlo-vivo-la-casa-rosada-n10298206.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-17T23:43:44+00:00"
     }
    ],
    "avisado": false
