@@ -81,6 +81,15 @@ setInterval(traerExternas,4000);
 function persist(){mergeExterno();try{localStorage.setItem(KEY,JSON.stringify(db));$('saveState').textContent='Guardado en este navegador · '+new Date().toLocaleTimeString('es-AR',{hourCycle:'h23'})}catch(e){if(compactar()){try{localStorage.setItem(KEY,JSON.stringify(db));toast('Mesa compactada: se recortó el historial viejo para hacer lugar a notas nuevas.');return}catch(e2){}}toast('No hay espacio suficiente. Exportá un respaldo.');}}
 function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&Array.isArray(x.notes)&&Array.isArray(x.assets))db=x}catch{};render()}
 function current(){return db.notes.find(n=>n.id===selected)}
+function limpiarGraficos(t){t=String(t||'').replace(/\r/g,'');
+ t=t.replace(/(?:\n[ \t]*---[ \t]*)?\n[ \t]*(?:#{1,4}\s*)?Gráficos para web con Chart\.js[\s\S]*$/i,'');
+ t=t.replace(/```(?:html|js|javascript)[\s\S]*?(?:```|$)/gi,'');
+ t=t.replace(/<script[\s\S]*?(?:<\/script>|$)/gi,'');
+ t=t.replace(/<div[^>]*>\s*<canvas[\s\S]*?<\/div>/gi,'').replace(/<canvas[\s\S]*?(?:<\/canvas>|\/>)/gi,'');
+ t=t.replace(/^[ \t]*```(?:markdown|md)?[ \t]*$/gim,'');
+ t=t.replace(/^[ \t]*(?:#{1,4}\s*)?Gráfico \d+\..*\n(?:[ \t]*\n)?(?:[ \t]*\*?Fuente:.*\n?)?/gim,'');
+ t=t.replace(/^[ \t]*>?\s*\**Cómo leer los gráficos:?\**.*\n?/gim,'');
+ t=t.replace(/\n{3,}/g,'\n\n').trim().replace(/\n[ \t]*---[ \t]*$/,'');return t.trim()+'\n'}
 function borrarNota(id){const n=db.notes.find(x=>x.id===id);if(!n)return;if(!confirm('¿Borrar esta nota para siempre?\n\n'+n.title+'\n\nNo se puede deshacer. Si solo querés sacarla de la bandeja, usá Archivar.'))return;db.borradas=[...(db.borradas||[]),n.id,...(n.sourceId?[n.sourceId]:[])].slice(-500);db.notes=db.notes.filter(x=>x.id!==id);if(selected===id)selected=null;persist();render();toast('Nota borrada')}
 function snapshot(n){n.versions=n.versions||[];n.versions.unshift({at:new Date().toISOString(),title:n.title,summary:n.summary,body:n.body,by:n.updatedBy||'Editor local'});n.versions=n.versions.slice(0,30)}
 function makeNote(data={}){const n={id:uid(),title:data.title||'Nueva nota sin título',summary:data.summary||'',body:data.body||'',section:data.section||'Argentina',author:data.author||'Redacción',status:'En edición',assignee:'',due:'',image:'',caption:'',tags:[],sources:data.sources||[],versions:[],created:new Date().toISOString(),updated:new Date().toISOString(),updatedBy:'Editor local'};snapshot(n);db.notes.unshift(n);selected=n.id;persist();render();toast('Nota creada')}
@@ -222,7 +231,7 @@ const FORMATO=['Entregame la nota en este formato exacto, en un bloque de códig
 '}'].join('\n');
 $('miFormato').onclick=()=>{const ok=()=>toast('Formato copiado: pegáselo a la IA junto con tu pedido');if(navigator.clipboard)navigator.clipboard.writeText(FORMATO).then(ok,()=>prompt('Copiá este formato:',FORMATO));else prompt('Copiá este formato:',FORMATO)};$('miCerrar').onclick=cerrar;f.addEventListener('click',e=>{if(e.target===f)cerrar()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.classList.contains('abierto'))cerrar()});
-const ordenarMiNota=()=>{const texto=$('miTexto').value.trim(),pedido=$('miPedido').value.trim(),firma=$('miFirma').value.trim()||'Redacción';
+const ordenarMiNota=()=>{const texto=limpiarGraficos($('miTexto').value).trim(),pedido=$('miPedido').value.trim(),firma=$('miFirma').value.trim()||'Redacción';
  if(texto.length<120){$('miEstado').textContent='Pegá la nota completa.';return}
  const b=$('miIr');b.disabled=true;b.textContent='Ordenando…';$('miEstado').textContent='Ordenando la nota y buscando fotos, tarda unos segundos.';
  fetchMesa('/api/ordenar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({texto,pedido})}).then(r=>r.json().then(j=>({ok:r.ok,j}))).then(({ok,j})=>{if(!ok||!j.ok)throw new Error(j.error||'No se pudo ordenar.');
@@ -268,7 +277,7 @@ const mdAHtml=t=>t.replace(/\r/g,'').split(/\n{2,}/).map(b=>b.trim()).filter(Boo
  if(/^>\s?/.test(b))return '<blockquote>'+inline(b.replace(/^>\s?/gm,''))+'</blockquote>';
  return '<p>'+inline(b).replace(/ {2,}\n/g,'<br>').replace(/\n/g,' ')+'</p>'}).join('\n');
 const quitar=v=>String(v||'').trim().replace(/^(["'])(.*)\1$/,'$2');
-function leer(t){const m=t.replace(/^\uFEFF/,'').match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);const d={};let cuerpo=t;
+function leer(t){t=limpiarGraficos(t);const m=t.replace(/^\uFEFF/,'').match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);const d={};let cuerpo=t;
  if(m){cuerpo=m[2];let k='';m[1].split('\n').forEach(l=>{const it=l.match(/^\s+-\s+(.*)$/);if(it&&k){(d[k]=Array.isArray(d[k])?d[k]:[]).push(quitar(it[1]));return}const kv=l.match(/^([A-Za-z_]+):\s*(.*)$/);if(kv){k=kv[1];d[k]=quitar(kv[2])}})}
  else{const h=t.match(/^#\s+(.+)$/m);if(h){d.title=h[1].trim();cuerpo=t.replace(h[0],'')}}
  return {d,cuerpo:cuerpo.trim()}}
