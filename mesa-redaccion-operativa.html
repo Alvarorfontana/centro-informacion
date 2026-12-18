@@ -280,6 +280,7 @@ const quitar=v=>String(v||'').trim().replace(/^(["'])(.*)\1$/,'$2');
 function leer(t){t=limpiarGraficos(t);const m=t.replace(/^\uFEFF/,'').match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);const d={};let cuerpo=t;
  if(m){cuerpo=m[2];let k='';m[1].split('\n').forEach(l=>{const it=l.match(/^\s+-\s+(.*)$/);if(it&&k){(d[k]=Array.isArray(d[k])?d[k]:[]).push(quitar(it[1]));return}const kv=l.match(/^([A-Za-z_]+):\s*(.*)$/);if(kv){k=kv[1];d[k]=quitar(kv[2])}})}
  else{const h=t.match(/^#\s+(.+)$/m);if(h){d.title=h[1].trim();cuerpo=t.replace(h[0],'')}}
+ const AL={titulo:'title',bajada:'description',copete:'description',firma:'author',autor:'author',seccion:'section',epigrafe:'imageCaption',etiquetas:'tags'};Object.keys(AL).forEach(k=>{if(d[k]&&!d[AL[k]])d[AL[k]]=d[k]});if(typeof d.tags==='string')d.tags=d.tags.replace(/^\[|\]$/g,'').split(',').map(x=>quitar(x)).filter(Boolean);
  return {d,cuerpo:cuerpo.trim()}}
 $('miMdArchivo').onchange=e=>{const a=e.target.files[0];if(!a)return;const r=new FileReader();r.onload=()=>{md=leer(String(r.result));const p=md.cuerpo.split(/\s+/).filter(Boolean).length;
  $('miMdInfo').textContent='Leída: «'+(md.d.title||'sin título')+'» · '+p+' palabras'+(md.d.volanta?' · '+md.d.volanta:'')+'. Ahora tocá «Cargar .md tal cual».';
