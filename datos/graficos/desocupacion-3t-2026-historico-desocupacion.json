@@ -1,0 +1,30 @@
+{
+  "fuente": "INDEC, Encuesta Permanente de Hogares · Gráfico: Diario Federal",
+  "corte": "2026-12-18",
+  "sufijo": "%",
+  "unidad": "porcentaje",
+  "origen": "EPH del INDEC, 31 aglomerados urbanos, tercer trimestre de cada año",
+  "tipo": "lineas",
+  "titulo": "La desocupación en el tercer trimestre de cada año",
+  "bajada": "Pasó de 5,7% en 2023 a 8,3% en 2026, el valor más alto de la serie reciente.",
+  "periodo": "tercer trimestre de 2022 a tercer trimestre de 2026",
+  "categorias": [
+    "3T 2022",
+    "3T 2023",
+    "3T 2024",
+    "3T 2025",
+    "3T 2026"
+  ],
+  "series": [
+    {
+      "nombre": "Desocupación",
+      "valores": [
+        7.1,
+        5.7,
+        6.9,
+        6.6,
+        8.3
+      ]
+    }
+  ]
+}
