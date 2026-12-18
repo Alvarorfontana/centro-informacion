@@ -1,55 +1,52 @@
 {
- "generado": "2026-12-18T08:01:37+00:00",
+ "generado": "2026-12-18T15:24:45+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
  "urgentes": [
   {
-   "titulo": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
-   "n_medios": 5,
+   "titulo": "Desactivaron un paquete con explosivos en el edificio central de YPF",
+   "n_medios": 6,
    "paises": [
-    "Alemania",
-    "Argentina",
-    "Cuba",
-    "España"
+    "Argentina"
    ],
    "region": null,
    "tema": "Energía",
    "ejes": [
-    "internacional",
-    "latinoamerica"
+    "energia",
+    "politica"
    ],
-   "desde": "2026-12-18T08:01:37+00:00",
+   "desde": "2026-12-18T15:24:45+00:00",
    "avisado": false,
    "notas": [
     {
-     "titulo": "Tres muertos por ataque ucraniano contra un minibús en Lugansk",
-     "url": "https://www.prensa-latina.cu/2026/12/18/tres-muertos-por-ataque-ucraniano-contra-un-minibus-en-lugansk/",
-     "medio": "Prensa Latina",
-     "fecha": "2026-12-18T07:36:08+00:00"
+     "titulo": "La policía desactivó un paquete bomba en el edificio central de YPF: estaba dirigido a Horacio Marín",
+     "url": "https://www.lanacion.com.ar/seguridad/la-policia-desactivo-un-paquete-bomba-en-el-edificio-central-de-ypf-nid18122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-18T15:18:54+00:00"
     },
     {
-     "titulo": "EE.UU. hundió otra presunta 'narcolancha' en el Mar Caribe: al menos 3 muertos",
-     "url": "https://www.perfil.com/internacional/ee.uu.-hundio-otra-presunta-narcolancha-en-el-mar-caribe-al-menos-3-muertos-aPJQL7C2mTmh",
-     "medio": "Perfil",
-     "fecha": "2026-12-18T06:38:06+00:00"
+     "titulo": "YPF: desactivaron unpaquete explosivo",
+     "url": "https://www.unoentrerios.com.ar/el-pais/ypf-desactivaron-unpaquete-explosivo-n10298300.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T14:43:00+00:00"
     },
     {
-     "titulo": "El Comando Sur de Estados Unidos atacó una lancha que transportaba drogas en el mar Caribe: tres muertos",
-     "url": "https://www.infobae.com/america/america-latina/2026/12/18/el-comando-sur-de-estados-unidos-ataco-una-lancha-que-transportaba-drogas-en-el-mar-caribe-tres-muertos/",
-     "medio": "Infobae América",
-     "fecha": "2026-12-18T06:23:22+00:00"
+     "titulo": "Desactivaron un paquete con explosivos dirigido al presidente de YPF en Puerto Madero",
+     "url": "https://www.diarionorte.com/338539-desactivaron-un-paquete-con-explosivos-dirigido-al-presidente-de-ypf-en-puerto-madero",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T14:05:36+00:00"
     },
     {
-     "titulo": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
-     "url": "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-xml-mrss",
-     "medio": "DW Español",
-     "fecha": "2026-12-18T05:49:00+00:00"
+     "titulo": "Intento de atentado en YPF: detectaron un paquete con explosivos en la sede central de la empresa",
+     "url": "https://www.cronista.com/economia-politica/intento-de-atentado-en-ypf-detectaron-un-paquete-con-explosivos-en-la-sede-central-de-la-empresa/",
+     "medio": "El Cronista",
+     "fecha": "2026-12-18T12:09:52+00:00"
     },
     {
-     "titulo": "Al menos tres muertos en un nuevo ataque de EEUU contra una supuesta narcolancha en el mar Caribe",
-     "url": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-nuevo-ataque-eeuu-contra-supuesta-narcolancha-mar-caribe-20261218050633.html",
-     "medio": "Europa Press",
-     "fecha": "2026-12-18T04:06:33+00:00"
+     "titulo": "Paquete explosivo en YPF: cómo era el artefacto dirigido a Horacio Marín y qué pistas sigue la Justicia",
+     "url": "https://www.lagaceta.com.ar/nota/1167560/seguridad/paquete-explosivo-ypf-como-era-artefacto-dirigido-horacio-marin-pistas-sigue-justicia.html",
+     "medio": "La Gaceta (Tucumán)",
+     "fecha": "2026-12-18T11:43:00+00:00"
     }
    ]
   }

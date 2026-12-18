@@ -1,148 +1,119 @@
 {
- "generado": "2026-12-18T08:01:37+00:00",
+ "generado": "2026-12-18T15:24:45+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
-   "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
+   "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
    "region": "norte-grande",
-   "tema": "Sociedad",
+   "tema": "Agro y clima",
    "ejes": [
-    "industria"
+    "latinoamerica"
    ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-18T07:30+00:00",
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-17T21:20+00:00",
    "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "Formosa (prensa local)"
-   ],
-   "notas": [
-    {
-     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
-     "url": "https://www.diarionorte.com/338515-la-cgt-formosa-rechazo-el-dictamen-del-procurador-general-sobre-la-reforma-constitucional-provincial",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-18T07:30:06+00:00"
-    },
-    {
-     "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUlBrazhmU1I3YTNMUUR5alpna083RUFOWWVLNnZHUHU1akN3eW5IbmNBekxvcExlVFNGVnZqSWFCQ3NvUWxQdmJ0RzZwSV9aM3Etc2QtZVZIaTNsbkJla1I5SnlzTW4yb0ZRaEQzeEh2V2tJc1BzUkwxYTloVHZyY3FYVlhNdVREX2FwZVRmNzdjRjVSaWRXOGR5WFB6WnZZWHk2S1BHQ3VEMkhyamJXZ2xxZEdqb1RzNktDX2tCOWpybVlSWkJzNzhaRXNnMFhY?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-18T07:34:25+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
-   "region": "centro",
-   "tema": "Economía",
-   "ejes": [
-    "economia"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-17T20:59+00:00",
-   "medios_regionales": [
+    "Formosa (prensa local)",
     "Uno Entre Ríos",
-    "El Litoral (Corrientes)"
+    "Diario Norte (Chaco)"
    ],
    "notas": [
     {
-     "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
-     "url": "https://www.unoentrerios.com.ar/economia/indec-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-noviembre-n10298178.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-17T20:59:00+00:00"
+     "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVB6YzhTSFVYR1VLM3RaeS1vVEF2aG5pajVIYkZ3c2JGVk1VUjVQTmtZbWtIVTBvNDBpdGd0U0NOT1dTQWx3RS0zMG5KNlBWdVAzdTJycC1ibS1TV3BPdWZEMFB6TnB6cUZpMW1vNGF6d09fWnFKLTZpbXVtVFMwdlRLSjhUZUQ5NUtOOWVLTzhiaC0xbllCdHNPYVM3YzdyNkxIMFdLcW5na0FLU2t2c1N1U1NQN0tMWm5vSg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T21:20:00+00:00"
     },
     {
-     "titulo": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-19-2-0-no-hubo-variacion-y-la-inflacion-mayorista-fue-del-0-en-noviembre",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-17T22:02:00+00:00"
+     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros y hay alerta naranja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLWUwc2VTMFpBUER1OW5WRVhRVjFKb3lhZzJPbGFhQ3Fsa0RMR0kzY3p0aG1Jald3U0pWYXNkOEpBOTZTeTliUFFNdUsxZDJFRnZId3hOSkcwSXFwUUo3bWs0U2ZpT2lhWG9IaHVpdlV3R0JaZl9QcHJ2aW9Ia04xSVJ2VndXamRCRUxzWGdRSXl5cXBJR292NHFjLVpqa0NmNTBYdjhKYS02THktdXFlWVNEUl9BcnRINmlrQlFDLVQxV1MwWWk1MENVNHZzZngxWTRTVjFqUXQxampnV2c1WXRXN1o2dlFQTWVOdWVZVXk0aUphbjlDONIBhwJBVV95cUxQTlZJZDFGWlRjNUFUcUtfWWE3WkMzOXVJMFVtMjBtMnhwbFBJbVRKMlkwQ0ZkYXZQMC02MWhhaTJvU2ZKSFNXSGY4bWlDX1JjT2NmcnRuZk9aWll6aGh5dnZRQlB5akg1NTBiRVJkeVdCSHBsZFliTkN5RW5VcXVseGpfTDU5Tl9zY1k1XzZGLXI5cW5xMW9DQWdDUm9zXzNwamloS0xSMWVCUEhwNWQzaHlOc08wSW9kLTFFSzdEcjRidDVwRUR3dEgybWFJMVNvWkpBcGEwVkZuaDRhTHZpRzF3ZG5fUXNJZnRQSzBLYWFsZ3V2WjBzOGNBYXdxMGU2YmlDQjFtZw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T22:02:30+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEU0LTdIRGkzM0JkcUxZa0cxVEVpUUR0aE9Peldqa1B4LUpkb0Y2NlJ3VWhJLThYeVFxZnRBd0pJRnhsZlB1VWU5bDUtTm9ra0MxSnh3MlJXUmFEcGdudDM3elJyYWlZNElLNDZ3UExrMDFyTGlmeHlkN1BoY25OdUtkelNKSVNrRFdJZkwtZDVLelNRWV96d2lrSi0?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T22:22:09+00:00"
+    },
+    {
+     "titulo": "Formosa: el río Paraguay llegó a 7,80 metros y crece la alerta - Diario El Norte",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODMyWUFHMGgxcWp3N2tSY0tObzNjSlZWbXliY2IyQmkzN3BtQ1g5NFNNZE0yM2pneUV0ajd1dkxKNVQ4enJVWXdQVTFoY05Tb3dBTko5NXNZdU5fSUNnamJhTFFtWEVxZDZJM0k3aGc5Z25sbTgyX1dfUUl6MlF2aXJnQk9rVk1JcGtPRkZtMTVQM2pm?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T23:03:55+00:00"
+    },
+    {
+     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y las familias de Clorinda se mueven en canoas",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnR3UTdNT0NkSGhBYjJKZ2lCY1NpTTl6N0NxcEFmQkxLWGNNeHpfRzNsRERRemhwNFlQZlB2SmdoMl9NSWw4VGYxenVtSllmam9IQl9UUFVzWDFTTkdBcWlibDdJOVY1alFuTWVZaUxNQmk0cHl0dHpsVXlLclk5TzU3QTM3cEFydkItVDdSb1NXUjMwU1lZMHlZMzFGWHRfWk1aeTE0Rks2dGJUcWRSZDZtcklsY0Zpa3Npak1aWF9Rb19ZQ1E?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T23:10:00+00:00"
+    },
+    {
+     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlFISmdVcERVQkQxa2FIUVVkUndEd0FxcTczYTNzME9ELUhfZ0tnUV9lV0xhNi1SeTFnMnN1MXhJbmJwZ1oxLTYyRHFLUl9GTkEzUzUtQXhkUHhSMF9tT2RzOTNmSFI0OThUMUtMRVVFR0NMQlFFclRkcWlCeVkxcng0ZmFDTXVsQnF0RnVja3JCenlUaUlldDc0WHl6N21RQ1Z1dQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T00:25:29+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
-   "region": "norte-grande",
-   "tema": "Política",
+   "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
+   "region": "buenos-aires",
+   "tema": "Geopolítica",
    "ejes": [
+    "bolsillo",
+    "local",
+    "pj",
     "politica"
    ],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-17T20:32+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "Uno Entre Ríos"
-   ],
-   "notas": [
-    {
-     "titulo": "Milei invitó a Pedro Rosemblat a una entrevista en vivo en la Casa Rosada",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-17-32-0-milei-invito-a-pedro-rosemblat-a-una-entrevista-en-vivo-en-la-casa-rosada",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-17T20:32:00+00:00"
-    },
-    {
-     "titulo": "Javier Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en la Casa Rosada",
-     "url": "https://www.unoentrerios.com.ar/el-pais/javier-milei-invito-pedro-rosemblat-entrevistarlo-vivo-la-casa-rosada-n10298206.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-17T23:43:44+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Detuvieron a dos ladrones de cables en Olivos",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
    "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-17T20:16+00:00",
+   "primera_hora": "2026-12-18T12:20+00:00",
    "medios_regionales": [
     "InfoBAN (zona norte)",
     "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Detuvieron a dos ladrones de cables en Olivos",
-     "url": "https://www.infoban.com.ar/17/12/2026/detuvieron-a-dos-ladrones-de-cables-en-olivos/",
+     "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
+     "url": "https://www.infoban.com.ar/18/12/2026/fernando-espinoza-sigue-su-recorrida-por-el-conurbano-y-la-provincia/",
      "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T20:16:58+00:00"
+     "fecha": "2026-12-18T12:20:57+00:00"
     },
     {
-     "titulo": "Cayeron dos ladrones de cables en Olivos tras un seguimiento por las cámaras de ESCUDO",
-     "url": "https://www.zonanortediario.com.ar/17/12/2026/cayeron-dos-ladrones-de-cables-en-olivos-tras-un-seguimiento-por-las-camaras-de-escudo/",
+     "titulo": "Fernando Espinoza recorre la provincia y propone duplicar las jubilaciones y generar un “shock salarial”",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/fernando-espinoza-recorre-la-provincia-y-propone-duplicar-las-jubilaciones-y-generar-un-shock-salarial/",
      "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T20:35:36+00:00"
+     "fecha": "2026-12-18T14:16:54+00:00"
     }
    ],
    "avisado": false
   },
   {
-   "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
+   "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
    "region": "buenos-aires",
    "tema": "General",
    "ejes": [
-    "local"
+    "local",
+    "pj"
    ],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-17T16:51+00:00",
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-18T09:19+00:00",
    "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
    ],
    "notas": [
     {
-     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
-     "url": "https://www.infoban.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-17T16:51:12+00:00"
+     "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/julio-zamora-acompano-la-56a-edicion-de-la-fiesta-de-la-comunidad-del-rotary-club-de-general-pacheco/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-18T09:19:00+00:00"
     },
     {
-     "titulo": "Soledad Martínez visitó las futuras instalaciones de Tesla en Vicente López",
-     "url": "https://www.zonanortediario.com.ar/17/12/2026/soledad-martinez-visito-las-futuras-instalaciones-de-tesla-en-vicente-lopez/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-17T21:00:01+00:00"
+     "titulo": "El Rotary Club de General Pacheco celebró su 56ª Fiesta de la Comunidad con reconocimientos a vecinos",
+     "url": "https://www.infoban.com.ar/18/12/2026/el-rotary-club-de-general-pacheco-celebro-su-56a-fiesta-de-la-comunidad-con-reconocimientos-a-vecinos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-18T14:32:22+00:00"
     }
    ],
    "avisado": false
@@ -150,9 +121,14 @@
  ],
  "quien_se_adelanta": [
   {
+   "medio": "El Litoral (Corrientes)",
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 17.2
+  },
+  {
    "medio": "Diario Norte (Chaco)",
-   "levantadas": 2,
-   "mediana_horas_de_ventaja": 23.3
+   "levantadas": 1,
+   "mediana_horas_de_ventaja": 8.5
   },
   {
    "medio": "InfoBAN (zona norte)",
@@ -161,6 +137,68 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
+   "region": "buenos-aires",
+   "tema": "Geopolítica",
+   "ejes": [
+    "bolsillo",
+    "local",
+    "pj",
+    "politica"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-18T12:20+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
+     "url": "https://www.infoban.com.ar/18/12/2026/fernando-espinoza-sigue-su-recorrida-por-el-conurbano-y-la-provincia/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-18T12:20:57+00:00"
+    },
+    {
+     "titulo": "Fernando Espinoza recorre la provincia y propone duplicar las jubilaciones y generar un “shock salarial”",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/fernando-espinoza-recorre-la-provincia-y-propone-duplicar-las-jubilaciones-y-generar-un-shock-salarial/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-18T14:16:54+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [
+    "local",
+    "pj"
+   ],
+   "primer_medio": "Zona Norte Diario",
+   "primera_hora": "2026-12-18T09:19+00:00",
+   "medios_regionales": [
+    "Zona Norte Diario",
+    "InfoBAN (zona norte)"
+   ],
+   "notas": [
+    {
+     "titulo": "Julio Zamora acompañó la 56ª edición de la Fiesta de la Comunidad del Rotary Club de General Pacheco",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/julio-zamora-acompano-la-56a-edicion-de-la-fiesta-de-la-comunidad-del-rotary-club-de-general-pacheco/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-18T09:19:00+00:00"
+    },
+    {
+     "titulo": "El Rotary Club de General Pacheco celebró su 56ª Fiesta de la Comunidad con reconocimientos a vecinos",
+     "url": "https://www.infoban.com.ar/18/12/2026/el-rotary-club-de-general-pacheco-celebro-su-56a-fiesta-de-la-comunidad-con-reconocimientos-a-vecinos/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-18T14:32:22+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "La CGT Formosa rechazó el dictamen del Procurador General sobre la reforma constitucional provincial",
    "region": "norte-grande",
@@ -220,6 +258,60 @@
    "avisado": false
   },
   {
+   "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-17T21:20+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Inundaciones en Formosa: alerta naranja por tormentas y crecida del río Paraguay",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVB6YzhTSFVYR1VLM3RaeS1vVEF2aG5pajVIYkZ3c2JGVk1VUjVQTmtZbWtIVTBvNDBpdGd0U0NOT1dTQWx3RS0zMG5KNlBWdVAzdTJycC1ibS1TV3BPdWZEMFB6TnB6cUZpMW1vNGF6d09fWnFKLTZpbXVtVFMwdlRLSjhUZUQ5NUtOOWVLTzhiaC0xbllCdHNPYVM3YzdyNkxIMFdLcW5na0FLU2t2c1N1U1NQN0tMWm5vSg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T21:20:00+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros y hay alerta naranja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLWUwc2VTMFpBUER1OW5WRVhRVjFKb3lhZzJPbGFhQ3Fsa0RMR0kzY3p0aG1Jald3U0pWYXNkOEpBOTZTeTliUFFNdUsxZDJFRnZId3hOSkcwSXFwUUo3bWs0U2ZpT2lhWG9IaHVpdlV3R0JaZl9QcHJ2aW9Ia04xSVJ2VndXamRCRUxzWGdRSXl5cXBJR292NHFjLVpqa0NmNTBYdjhKYS02THktdXFlWVNEUl9BcnRINmlrQlFDLVQxV1MwWWk1MENVNHZzZngxWTRTVjFqUXQxampnV2c1WXRXN1o2dlFQTWVOdWVZVXk0aUphbjlDONIBhwJBVV95cUxQTlZJZDFGWlRjNUFUcUtfWWE3WkMzOXVJMFVtMjBtMnhwbFBJbVRKMlkwQ0ZkYXZQMC02MWhhaTJvU2ZKSFNXSGY4bWlDX1JjT2NmcnRuZk9aWll6aGh5dnZRQlB5akg1NTBiRVJkeVdCSHBsZFliTkN5RW5VcXVseGpfTDU5Tl9zY1k1XzZGLXI5cW5xMW9DQWdDUm9zXzNwamloS0xSMWVCUEhwNWQzaHlOc08wSW9kLTFFSzdEcjRidDVwRUR3dEgybWFJMVNvWkpBcGEwVkZuaDRhTHZpRzF3ZG5fUXNJZnRQSzBLYWFsZ3V2WjBzOGNBYXdxMGU2YmlDQjFtZw?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T22:02:30+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay alcanzó los 7,80 metros",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEU0LTdIRGkzM0JkcUxZa0cxVEVpUUR0aE9Peldqa1B4LUpkb0Y2NlJ3VWhJLThYeVFxZnRBd0pJRnhsZlB1VWU5bDUtTm9ra0MxSnh3MlJXUmFEcGdudDM3elJyYWlZNElLNDZ3UExrMDFyTGlmeHlkN1BoY25OdUtkelNKSVNrRFdJZkwtZDVLelNRWV96d2lrSi0?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T22:22:09+00:00"
+    },
+    {
+     "titulo": "Formosa: el río Paraguay llegó a 7,80 metros y crece la alerta - Diario El Norte",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODMyWUFHMGgxcWp3N2tSY0tObzNjSlZWbXliY2IyQmkzN3BtQ1g5NFNNZE0yM2pneUV0ajd1dkxKNVQ4enJVWXdQVTFoY05Tb3dBTko5NXNZdU5fSUNnamJhTFFtWEVxZDZJM0k3aGc5Z25sbTgyX1dfUUl6MlF2aXJnQk9rVk1JcGtPRkZtMTVQM2pm?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T23:03:55+00:00"
+    },
+    {
+     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y las familias de Clorinda se mueven en canoas",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnR3UTdNT0NkSGhBYjJKZ2lCY1NpTTl6N0NxcEFmQkxLWGNNeHpfRzNsRERRemhwNFlQZlB2SmdoMl9NSWw4VGYxenVtSllmam9IQl9UUFVzWDFTTkdBcWlibDdJOVY1alFuTWVZaUxNQmk0cHl0dHpsVXlLclk5TzU3QTM3cEFydkItVDdSb1NXUjMwU1lZMHlZMzFGWHRfWk1aeTE0Rks2dGJUcWRSZDZtcklsY0Zpa3Npak1aWF9Rb19ZQ1E?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-17T23:10:00+00:00"
+    },
+    {
+     "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlFISmdVcERVQkQxa2FIUVVkUndEd0FxcTczYTNzME9ELUhfZ0tnUV9lV0xhNi1SeTFnMnN1MXhJbmJwZ1oxLTYyRHFLUl9GTkEzUzUtQXhkUHhSMF9tT2RzOTNmSFI0OThUMUtMRVVFR0NMQlFFclRkcWlCeVkxcng0ZmFDTXVsQnF0RnVja3JCenlUaUlldDc0WHl6N21RQ1Z1dQ?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T00:25:29+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Indec: no hubo variación y la inflación mayorista fue del 0% en noviembre",
    "region": "centro",
    "tema": "Economía",
@@ -275,7 +367,13 @@
      "fecha": "2026-12-17T23:43:44+00:00"
     }
    ],
-   "avisado": false
+   "avisado": false,
+   "levantada": {
+    "medio": "Página/12",
+    "url": "https://www.pagina12.com.ar/2026/12/18/javier-milei-acepto-una-entrevista-en-vivo-en-casa-rosada-con-pedro-rosemblat-para-gelatina/",
+    "fecha": "2026-12-18T13:45+00:00",
+    "horas_despues": 17.2
+   }
   },
   {
    "titulo": "Detuvieron a dos ladrones de cables en Olivos",
@@ -1051,72 +1149,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG9FbzJJT2huTzVvOEc5Rm4ya21hTkVGaFBVN1MxVFc2TW4xYURaYkxHSnA0dU5qZjFIbWkyNFpHYzhHX3hGcWFxRlJKZTREUENheGM3eU5jT09fcEJuQWtCeG1iMHZLanowSFBwbDNwNkp5dlU2UEVXZ1NnUS03cE45SlVGcGN5TUNQc1Q2V0dmVmhwQkFMU3ViVHh3R1FNQnJQUDNDYktOU3g0aHMzMFFTb2tNMlpGSTZ30gHAAUFVX3lxTE5Ud3FJMzR0MWdzQUVJRS1oNy1ZR1M3NkNWLWU5b0F6Nlc1X3dGb21LNHl0c1hkdmh6aENDaVRwY2VPc1A5NUt6TUlPQUd1MGNMNzhnMVIyQXpfdGtjVDlzSVo3SHJqUkRXMktNaERIQ3FobUxibVZiTTU3MHY3dE1OdnZzRW1JMUtjRVFXUFg0RVFGQnNaS3d1RExNc3lqS0hQNVp3Ukp2TDI0bjc3VzRUUzhULXFzQ3RhSW1OQVFBTg?oc=5",
      "medio": "Formosa (prensa local)",
      "fecha": "2026-12-15T16:41:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
-   "region": "norte-grande",
-   "tema": "Sociedad",
-   "ejes": [
-    "bolsillo",
-    "politica"
-   ],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-15T15:03+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "ANSES paga mañana jubilaciones mínimas con aguinaldo y bono",
-     "url": "https://www.diarionorte.com/338370-anses-paga-manana-jubilaciones-minimas-con-aguinaldo-y-bono",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-15T15:03:51+00:00"
-    },
-    {
-     "titulo": "Cuándo cobran el aguinaldo los jubilados del IPS?",
-     "url": "https://www.infoban.com.ar/15/12/2026/cuando-cobran-el-aguinaldo-los-jubilados-del-ips/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T16:09:27+00:00"
-    }
-   ],
-   "avisado": false,
-   "levantada": {
-    "medio": "Perfil",
-    "url": "https://www.perfil.com/nea/corrientes-paga-el-medio-aguinaldo-y-el-primer-tramo-del-bono-de-600.000-entre-el-18-y-el-23-de-diciembre-aIsmP0R41hXa",
-    "fecha": "2026-12-16T14:23+00:00",
-    "horas_despues": 23.3
-   }
-  },
-  {
-   "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "fmi",
-    "politica"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-15T11:58+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas con más de 141 mil planes de pago formalizados",
-     "url": "https://www.zonanortediario.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas-con-mas-de-141-mil-planes-de-pago-formalizados/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-15T11:58:55+00:00"
-    },
-    {
-     "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas",
-     "url": "https://www.infoban.com.ar/15/12/2026/arba-inicia-la-ultima-etapa-del-regimen-especial-para-regularizar-deudas/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-15T15:26:39+00:00"
     }
    ],
    "avisado": false
