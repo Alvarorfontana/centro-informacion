@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:13:22+00:00",
+ "generado": "2026-12-19T15:54:24+00:00",
  "ventana_horas": 24,
  "primicias": [
   {
@@ -1067,62 +1067,6 @@
     "fecha": "2026-12-17T01:35+00:00",
     "horas_despues": 8.5
    }
-  },
-  {
-   "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T15:45+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T15:45:31+00:00"
-    },
-    {
-     "titulo": "La Justicia rechazó el pedido de salidas transitorias para Luis Patti",
-     "url": "https://www.infoban.com.ar/16/12/2026/la-justicia-rechazo-el-pedido-de-salidas-transitorias-para-luis-patti/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T16:17:05+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [
-    "politica"
-   ],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-16T15:21+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "PSG venció a Mamelodi Sundowns y se consagró bicampeón del mundo",
-     "url": "https://www.lagaceta.com.ar/nota/1167279/deportes/psg-vencio-mamelodi-sundowns-se-consagro-bicampeon-mundo.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T15:21:00+00:00"
-    },
-    {
-     "titulo": "PSG venció a Mamelodi Sundowns y se consagró campeón de la Copa Intercontinental",
-     "url": "https://www.rionegro.com.ar/deportes/futbol/psg-vencio-a-mamelodi-sundowns-y-se-consagro-campeon-de-la-copa-intercontinental-4839149/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-16T17:58:26+00:00"
-    }
-   ],
-   "avisado": false
   }
  ]
 }
