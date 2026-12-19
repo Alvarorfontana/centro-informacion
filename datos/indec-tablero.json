@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:29:28+00:00",
+ "generado": "2026-12-19T15:35:43+00:00",
  "series": {
   "ipc": {
    "id": "148.3_INIVELNAL_DICI_M_26",
@@ -341,7 +341,7 @@
    ],
    "var_periodo_pct": 0.07,
    "var_interanual_pct": -1.73,
-   "segundos": 0.7
+   "segundos": 1.1
   },
   "expo": {
    "id": "74.3_IET_0_M_16",
@@ -569,7 +569,7 @@
    ],
    "var_periodo_pct": 5.26,
    "var_interanual_pct": -1.83,
-   "segundos": 0.6
+   "segundos": 0.7
   },
   "desocupacion": {
    "id": "45.2_ECTDT_0_T_33",
@@ -682,7 +682,7 @@
     ]
    ],
    "variacion_puntos": 0.1,
-   "segundos": 1.1
+   "segundos": 0.9
   }
  }
 }
