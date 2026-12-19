@@ -1,6 +1,45 @@
 {
- "generado": "2026-12-19T08:01:32+00:00",
+ "generado": "2026-12-19T14:44:57+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": []
+ "urgentes": [
+  {
+   "titulo": "Fuerte choque entre un camión y un colectivo en Recoleta: al menos 17 heridos",
+   "n_medios": 4,
+   "paises": [
+    "Argentina"
+   ],
+   "region": null,
+   "tema": "Agro y clima",
+   "ejes": [],
+   "desde": "2026-12-19T14:44:57+00:00",
+   "avisado": false,
+   "notas": [
+    {
+     "titulo": "Chocaron un colectivo de la línea 102 y un camión en Recoleta: hubo 17 heridos",
+     "url": "https://noticiasargentinas.com/sociedad/chocaron-un-colectivo-de-la-linea-102-y-un-camion-en-recoleta--hubo-17-heridos_a6b2688edab6eb2cabdf032d0",
+     "medio": "Noticias Argentinas",
+     "fecha": "2026-12-19T13:41:17+00:00"
+    },
+    {
+     "titulo": "Choque entre un camión y un colectivo de la línea 102 en Santa Fe y Paraná: 17 heridos",
+     "url": "https://www.perfil.com/sociedad/choque-entre-un-camion-y-un-colectivo-de-la-linea-102-en-santa-fe-y-parana-17-heridos-aete51e8DYGy",
+     "medio": "Perfil",
+     "fecha": "2026-12-19T13:00:22+00:00"
+    },
+    {
+     "titulo": "Fuerte choque entre un camión y un colectivo en Recoleta: al menos 17 heridos",
+     "url": "https://www.lanacion.com.ar/sociedad/fuerte-choque-entre-un-camion-y-un-colectivo-en-recoleta-al-menos-17-heridos-nid19122026/",
+     "medio": "La Nación",
+     "fecha": "2026-12-19T12:55:28+00:00"
+    },
+    {
+     "titulo": "Accidente en Recoleta: violento choque entre un camión y un colectivo",
+     "url": "https://www.pagina12.com.ar/2026/12/19/recoleta-violento-choque-entre-un-camion-y-un-colectivo/",
+     "medio": "Página/12",
+     "fecha": "2026-12-19T12:25:18+00:00"
+    }
+   ]
+  }
+ ]
 }

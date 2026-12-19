@@ -1,7 +1,98 @@
 {
- "generado": "2026-12-19T08:01:32+00:00",
+ "generado": "2026-12-19T14:44:57+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "El desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "estadisticas",
+    "industria"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-18T19:23+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbW9faWZfaDduVmFZN0h5OS1nRVVzOTczU1JIZ3ZzRE1IX1dLWXRuTkxoOWJIcTJDSFd4ZmFPeU1faURyOFJremtyTUpSUjloTzdtbFNZUWFsRTF3NzBMOUxzbGlHb3ZIM01YUjlrVzkyVmwxb3pDaGFVRmp2SWpIeExSMEhDX0JCUnlQYWhPOXFqRnJvTnVDRFZzZ09FZVR2NEZONkdsTThROUZqM1QySTMtaTNNMEE5WjZVUg?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-18T19:23:01+00:00"
+    },
+    {
+     "titulo": "Indec: el desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+     "url": "https://www.unoentrerios.com.ar/el-pais/indec-el-desempleo-subio-83-y-hay-12-millones-desocupados-n10298402.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T20:48:00+00:00"
+    },
+    {
+     "titulo": "El desempleo subió a 8,3% y hay 1,9 millones de desocupados",
+     "url": "https://www.diarionorte.com/338565-el-desempleo-subio-a-83-y-hay-19-millones-de-desocupados",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T22:31:35+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Corrientes: alerta roja por tormentas, el Paraná supera la evacuación y el Uruguay no cede",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-18T23:44+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Corrientes: alerta roja por tormentas, el Paraná supera la evacuación y el Uruguay no cede",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-18-20-44-0-corrientes-alerta-roja-por-tormentas-el-parana-supera-la-evacuacion-y-el-uruguay-crece",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T23:44:00+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay superó los ocho metros y rige una alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORTgxVVR2UVhOQ3piN2oxMk5ZREJYTXFjSkNKM2Ywdk9VU1h0bDVnRlhRaTBrRTF5TkJscGJVa1RYZGlsdk1CWDBjbkR2WWR2RG5ZV21CVWNfd2NVZ1pUOUtQYjlxNEx5RlNSN25tRHNuR1hyODB5UUJfV0taaEJZTUtBcGZ1dWFjbkt4djg1eWZhTzMxd0RtWldRa3EzQlEyRzF6XzVjSGVUd2VuSk5aZGV1dGFUN1lqUkZfTmwwdW1ObUNrMG5lSXBVVGZ3MU5raFVySTRpTUpKYVdBcUlqcGRIV2ZCVlBkcUtrd1loV2xoUEx0SGJj0gH3AUFVX3lxTE5FODFVVHZRWE5DemI3ajEyTllEQlhNcWNKQ0ozZjB2T1VTWHRsNWdGWFFpMGtFMXlOQmxwYlVrVFhkaWx2TUJYMGNuRHZZZHZEbllXbUJVY193Y1VnWlQ5S1BiOXE0THlGU1I3bm1Ec25HWHI4MHlRQl9XS1poQllNS0FwZnV1YWNuS3h2ODV5ZmFPMzF3RG1aV1FrcTNCUTJHMXpfNWNIZVR3ZW5KTlpkZXV0YVQ3WWpSRl9ObDB1bU5tQ2swbmVJcFVUZncxTmtoVXJJNGlNSkphV0FxSWpwZEhXZkJWUGRxS2t3WWhXbGhQTHRIYmM?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T04:55:00+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa dejan a más de 2.000 familias evacuadas y rige un alerta roja por tormentas para hoy",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEl0SEhEYVRhUndfcUdpRm1SRWJYaGc1ZFcyNWFRZkpFWG5tV0dFS1lrT3JTb3hZZklBUXBpdkRqZzlkdVp2X29ydV8xdUFiVU0zcjBJaC1uZ0V4NHZYSWNPSWdUUlNjVnhHalRVV25IV1EtWTR2b0J6X1p6ZjdPWkpkeWlWN1hkeHZZSG54ZmJyQU96QTB3c19Cbm1QRlVOekVXa1RYbXZ6bll1STVkR05UZUJHeGhlV2Y5TENOa0ZVUjU0MjlYVksxYVAzOG_SAc8BQVVfeXFMTnRJdEhIRGFUYVJ3X3FHaUZtUkViWGhnNWRXMjVhUWZKRVhubVdHRUtZa09yU294WWZJQVFwaXZEamc5ZHVadl9vcnVfMXVBYlVNM3IwSWgtbmdFeDR2WEljT0lnVFJTY1Z4R2pUVVduSFdRLVk0dm9Cel9aemY3T1pKZHlpVjdYZHh2WUhueGZickFPekEwd3NfQm5tUEZVTnpFV2tUWG12em5ZdUk1ZEdOVGVCR3hoZVdmOUxDTmtGVVI1NDI5WFZLMWFQMzhv?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T11:25:00+00:00"
+    },
+    {
+     "titulo": "Impresionante temporal en Formosa: hay más de 2.000 familias evacuadas y alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTBHNzQza2lKaXJDU3prT0ZWUzRSVE5PR1RmMDREbEI5bUQtT2tTVzlCU0NfZldXWlgzd3ZoOFBRb0pzRXpISzdSLXJwdmdQU096SXBjaE11RE5BY082VXRTN21yRExhb1RMWWE3dmdJeVFSN2lwVzMtUngycWRqS1Uyb2llcE9Yd0VkOFJ1Z2RsZHBiMGgwRHkyQ1dXTnpocl9ZTHlBQndBekMxeGdPTTlaVTNDdmZkRzZrdERKWHlxdURXY3VQYg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:11:21+00:00"
+    },
+    {
+     "titulo": "Las inundaciones en Formosa obligaron a evacuar a más de 2 mil familias y rige una alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVFOcTZmZmROLWNZbmxXX25jTXF4ZFNuaUJuQnVxWG9xeEJmLTc2WURzMjlNOVJnVzFnZzBHS2hBa2xMcFRIVDdxd1o5a29VUUNhUlBYODB3UGRoSWFhbzVmQ3pCaEJOcHF4OURUSlJiemJHVFVuVTlkc1RFT0RJUkZqTHUxdVhRTVI5YUVLUHpjcmI5VEtTTGxOa1NhYmt0YndRQUdHX29qTGIzNmJqZUtzOXhpV1lTQjFiOXJMbFZIQmEyQ1ZHN3lseUp1VEp4U3c?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:36:04+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay superó los 8 metros y un fuerte temporal anegó la capital",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGx4dWJPb2J5ZTNZSFNqcTVSV01TX3Q4ZU1BeEFFX054YkdSS3lacDRiMmF3SWZuT3lTdnRmNmJfVVIwUGhXU013SzVaRUNUemhfSEZYZjdzbGR3MVlHazI1bkdpOXBVbGhLa2trSm82M2RvQ21rU1lHVVNSbzNqMzFqYzZCOTdwVktEQ0NtWlI1UGN2WV9lTTNWQjFaSGpPS0lxQXhNc0dYOFhiaEdaVlMxUmxPelFZS25CZTdiY3dISjdwem5iNUlmTHZLUm51a1FKNzM1c0tTczBKSnNNVHJ3emFVLTVfZ1BSWnNR?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:47:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
    "region": "norte-grande",
@@ -63,30 +154,28 @@
    "avisado": false
   },
   {
-   "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
-   "region": "cuyo",
+   "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último de los tres acusados por el homicidio",
+   "region": "buenos-aires",
    "tema": "General",
-   "ejes": [
-    "bolsillo"
-   ],
-   "primer_medio": "El Diario de la República (San Luis)",
-   "primera_hora": "2026-12-18T15:16+00:00",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-19T03:40+00:00",
    "medios_regionales": [
-    "El Diario de la República (San Luis)",
-    "Uno Entre Ríos"
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
    ],
    "notas": [
     {
-     "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTFwQ2hHMEFXZktld0NVbmgtSkZlWVFnMVBTd2Z5QXBHajZqd2VieERCTEY1UEdCS3hTZkFBWWptSlN3NFhMM2NDYmNyRmljVGtzWV9XRjV6QXh4VGtWdno3TUY3S3NJSS13TWZvX0pFbE9YcXpDWi1rd0VQSjFDdFh4TmJaZTRIMW9kS3dmN29hWkd1YXFja0U0WUV3Y2hnYVhZQ25URW5UMW9vVmhaNFViT05odW5RTDc4aTdZUGVYNktVVkVzMHNBci02SUVweFh0amFB?oc=5",
-     "medio": "El Diario de la República (San Luis)",
-     "fecha": "2026-12-18T15:16:49+00:00"
+     "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último de los tres acusados por el homicidio",
+     "url": "https://www.infoban.com.ar/19/12/2026/crimen-de-ramiro-sosa-en-san-fernando-detuvieron-al-ultimo-de-los-tres-acusados-por-el-homicidio/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-19T03:40:50+00:00"
     },
     {
-     "titulo": "El consumo de carne vacuna cayó a 44,4 kilos por habitante",
-     "url": "https://www.unoentrerios.com.ar/economia/el-consumo-carne-vacuna-cayo-444-kilos-habitante-n10298342.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-18T17:33:12+00:00"
+     "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último prófugo en La Matanza",
+     "url": "https://www.zonanortediario.com.ar/19/12/2026/crimen-de-ramiro-sosa-en-san-fernando-detuvieron-al-ultimo-profugo-en-la-matanza/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-19T04:16:30+00:00"
     }
    ],
    "avisado": false
@@ -106,6 +195,86 @@
  ],
  "seguimiento": [
   {
+   "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último de los tres acusados por el homicidio",
+   "region": "buenos-aires",
+   "tema": "General",
+   "ejes": [],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-19T03:40+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último de los tres acusados por el homicidio",
+     "url": "https://www.infoban.com.ar/19/12/2026/crimen-de-ramiro-sosa-en-san-fernando-detuvieron-al-ultimo-de-los-tres-acusados-por-el-homicidio/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-19T03:40:50+00:00"
+    },
+    {
+     "titulo": "Crimen de Ramiro Sosa en San Fernando: detuvieron al último prófugo en La Matanza",
+     "url": "https://www.zonanortediario.com.ar/19/12/2026/crimen-de-ramiro-sosa-en-san-fernando-detuvieron-al-ultimo-profugo-en-la-matanza/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-19T04:16:30+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "Corrientes: alerta roja por tormentas, el Paraná supera la evacuación y el Uruguay no cede",
+   "region": "norte-grande",
+   "tema": "Agro y clima",
+   "ejes": [
+    "latinoamerica"
+   ],
+   "primer_medio": "El Litoral (Corrientes)",
+   "primera_hora": "2026-12-18T23:44+00:00",
+   "medios_regionales": [
+    "El Litoral (Corrientes)",
+    "Formosa (prensa local)"
+   ],
+   "notas": [
+    {
+     "titulo": "Corrientes: alerta roja por tormentas, el Paraná supera la evacuación y el Uruguay no cede",
+     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-18-20-44-0-corrientes-alerta-roja-por-tormentas-el-parana-supera-la-evacuacion-y-el-uruguay-crece",
+     "medio": "El Litoral (Corrientes)",
+     "fecha": "2026-12-18T23:44:00+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay superó los ocho metros y rige una alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORTgxVVR2UVhOQ3piN2oxMk5ZREJYTXFjSkNKM2Ywdk9VU1h0bDVnRlhRaTBrRTF5TkJscGJVa1RYZGlsdk1CWDBjbkR2WWR2RG5ZV21CVWNfd2NVZ1pUOUtQYjlxNEx5RlNSN25tRHNuR1hyODB5UUJfV0taaEJZTUtBcGZ1dWFjbkt4djg1eWZhTzMxd0RtWldRa3EzQlEyRzF6XzVjSGVUd2VuSk5aZGV1dGFUN1lqUkZfTmwwdW1ObUNrMG5lSXBVVGZ3MU5raFVySTRpTUpKYVdBcUlqcGRIV2ZCVlBkcUtrd1loV2xoUEx0SGJj0gH3AUFVX3lxTE5FODFVVHZRWE5DemI3ajEyTllEQlhNcWNKQ0ozZjB2T1VTWHRsNWdGWFFpMGtFMXlOQmxwYlVrVFhkaWx2TUJYMGNuRHZZZHZEbllXbUJVY193Y1VnWlQ5S1BiOXE0THlGU1I3bm1Ec25HWHI4MHlRQl9XS1poQllNS0FwZnV1YWNuS3h2ODV5ZmFPMzF3RG1aV1FrcTNCUTJHMXpfNWNIZVR3ZW5KTlpkZXV0YVQ3WWpSRl9ObDB1bU5tQ2swbmVJcFVUZncxTmtoVXJJNGlNSkphV0FxSWpwZEhXZkJWUGRxS2t3WWhXbGhQTHRIYmM?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T04:55:00+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa dejan a más de 2.000 familias evacuadas y rige un alerta roja por tormentas para hoy",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEl0SEhEYVRhUndfcUdpRm1SRWJYaGc1ZFcyNWFRZkpFWG5tV0dFS1lrT3JTb3hZZklBUXBpdkRqZzlkdVp2X29ydV8xdUFiVU0zcjBJaC1uZ0V4NHZYSWNPSWdUUlNjVnhHalRVV25IV1EtWTR2b0J6X1p6ZjdPWkpkeWlWN1hkeHZZSG54ZmJyQU96QTB3c19Cbm1QRlVOekVXa1RYbXZ6bll1STVkR05UZUJHeGhlV2Y5TENOa0ZVUjU0MjlYVksxYVAzOG_SAc8BQVVfeXFMTnRJdEhIRGFUYVJ3X3FHaUZtUkViWGhnNWRXMjVhUWZKRVhubVdHRUtZa09yU294WWZJQVFwaXZEamc5ZHVadl9vcnVfMXVBYlVNM3IwSWgtbmdFeDR2WEljT0lnVFJTY1Z4R2pUVVduSFdRLVk0dm9Cel9aemY3T1pKZHlpVjdYZHh2WUhueGZickFPekEwd3NfQm5tUEZVTnpFV2tUWG12em5ZdUk1ZEdOVGVCR3hoZVdmOUxDTmtGVVI1NDI5WFZLMWFQMzhv?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T11:25:00+00:00"
+    },
+    {
+     "titulo": "Impresionante temporal en Formosa: hay más de 2.000 familias evacuadas y alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTBHNzQza2lKaXJDU3prT0ZWUzRSVE5PR1RmMDREbEI5bUQtT2tTVzlCU0NfZldXWlgzd3ZoOFBRb0pzRXpISzdSLXJwdmdQU096SXBjaE11RE5BY082VXRTN21yRExhb1RMWWE3dmdJeVFSN2lwVzMtUngycWRqS1Uyb2llcE9Yd0VkOFJ1Z2RsZHBiMGgwRHkyQ1dXTnpocl9ZTHlBQndBekMxeGdPTTlaVTNDdmZkRzZrdERKWHlxdURXY3VQYg?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:11:21+00:00"
+    },
+    {
+     "titulo": "Las inundaciones en Formosa obligaron a evacuar a más de 2 mil familias y rige una alerta roja por tormentas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVFOcTZmZmROLWNZbmxXX25jTXF4ZFNuaUJuQnVxWG9xeEJmLTc2WURzMjlNOVJnVzFnZzBHS2hBa2xMcFRIVDdxd1o5a29VUUNhUlBYODB3UGRoSWFhbzVmQ3pCaEJOcHF4OURUSlJiemJHVFVuVTlkc1RFT0RJUkZqTHUxdVhRTVI5YUVLUHpjcmI5VEtTTGxOa1NhYmt0YndRQUdHX29qTGIzNmJqZUtzOXhpV1lTQjFiOXJMbFZIQmEyQ1ZHN3lseUp1VEp4U3c?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:36:04+00:00"
+    },
+    {
+     "titulo": "Inundaciones en Formosa: el río Paraguay superó los 8 metros y un fuerte temporal anegó la capital",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGx4dWJPb2J5ZTNZSFNqcTVSV01TX3Q4ZU1BeEFFX054YkdSS3lacDRiMmF3SWZuT3lTdnRmNmJfVVIwUGhXU013SzVaRUNUemhfSEZYZjdzbGR3MVlHazI1bkdpOXBVbGhLa2trSm82M2RvQ21rU1lHVVNSbzNqMzFqYzZCOTdwVktEQ0NtWlI1UGN2WV9lTTNWQjFaSGpPS0lxQXhNc0dYOFhiaEdaVlMxUmxPelFZS25CZTdiY3dISjdwem5iNUlmTHZLUm51a1FKNzM1c0tTczBKSnNNVHJ3emFVLTVfZ1BSWnNR?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-19T12:47:48+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
    "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
    "region": "norte-grande",
    "tema": "General",
@@ -161,6 +330,44 @@
      "url": "https://www.zonanortediario.com.ar/18/12/2026/la-mitad-de-los-hogares-argentinos-gasta-sus-ahorros-vende-pertenencias-o-pide-ayuda-para-llegar-a-fin-de-mes/",
      "medio": "Zona Norte Diario",
      "fecha": "2026-12-18T22:12:08+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "El desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+   "region": "cuyo",
+   "tema": "General",
+   "ejes": [
+    "bolsillo",
+    "estadisticas",
+    "industria"
+   ],
+   "primer_medio": "El Diario de la República (San Luis)",
+   "primera_hora": "2026-12-18T19:23+00:00",
+   "medios_regionales": [
+    "El Diario de la República (San Luis)",
+    "Uno Entre Ríos",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "El desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbW9faWZfaDduVmFZN0h5OS1nRVVzOTczU1JIZ3ZzRE1IX1dLWXRuTkxoOWJIcTJDSFd4ZmFPeU1faURyOFJremtyTUpSUjloTzdtbFNZUWFsRTF3NzBMOUxzbGlHb3ZIM01YUjlrVzkyVmwxb3pDaGFVRmp2SWpIeExSMEhDX0JCUnlQYWhPOXFqRnJvTnVDRFZzZ09FZVR2NEZONkdsTThROUZqM1QySTMtaTNNMEE5WjZVUg?oc=5",
+     "medio": "El Diario de la República (San Luis)",
+     "fecha": "2026-12-18T19:23:01+00:00"
+    },
+    {
+     "titulo": "Indec: el desempleo subió a 8,3% y hay 1,2 millones de desocupados",
+     "url": "https://www.unoentrerios.com.ar/el-pais/indec-el-desempleo-subio-83-y-hay-12-millones-desocupados-n10298402.html",
+     "medio": "Uno Entre Ríos",
+     "fecha": "2026-12-18T20:48:00+00:00"
+    },
+    {
+     "titulo": "El desempleo subió a 8,3% y hay 1,9 millones de desocupados",
+     "url": "https://www.diarionorte.com/338565-el-desempleo-subio-a-83-y-hay-19-millones-de-desocupados",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T22:31:35+00:00"
     }
    ],
    "avisado": false
@@ -913,148 +1120,6 @@
      "url": "https://www.rionegro.com.ar/deportes/futbol/psg-vencio-a-mamelodi-sundowns-y-se-consagro-campeon-de-la-copa-intercontinental-4839149/",
      "medio": "Río Negro",
      "fecha": "2026-12-16T17:58:26+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [
-    "local",
-    "pj"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T13:37+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Tigre incorporó cascos de realidad virtual para la rehabilitación de pacientes en el sistema de salud pública",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-para-la-rehabilitacion-de-pacientes-en-el-sistema-de-salud-publica/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T13:37:46+00:00"
-    },
-    {
-     "titulo": "Tigre incorporó cascos de realidad virtual en el Centro de Rehabilitación Psicofísica para Adultos \"Juana Azurduy\"",
-     "url": "https://www.infoban.com.ar/16/12/2026/tigre-incorporo-cascos-de-realidad-virtual-en-el-centro-de-rehabilitacion-psicofisica-para-adultos-juana-azurduy/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T13:43:54+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Diario Norte (Chaco)",
-   "primera_hora": "2026-12-16T13:06+00:00",
-   "medios_regionales": [
-    "Diario Norte (Chaco)",
-    "El Litoral (Corrientes)"
-   ],
-   "notas": [
-    {
-     "titulo": "La Fiesta Nacional del Chamamé se presentará en Buenos Aires",
-     "url": "https://www.diarionorte.com/338414-la-fiesta-nacional-del-chamame-se-presentara-en-buenos-aires",
-     "medio": "Diario Norte (Chaco)",
-     "fecha": "2026-12-16T13:06:50+00:00"
-    },
-    {
-     "titulo": "Abren la convocatoria para el Ballet Oficial de la 36ª Fiesta Nacional del Chamamé",
-     "url": "https://www.ellitoral.com.ar/cultura/2026-12-16-13-0-0-abren-la-convocatoria-para-el-ballet-oficial-de-la-36-fiesta-nacional-del-chamame",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-16T16:00:00+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
-   "region": "centro",
-   "tema": "Sociedad",
-   "ejes": [
-    "industria"
-   ],
-   "primer_medio": "Uno Entre Ríos",
-   "primera_hora": "2026-12-16T12:24+00:00",
-   "medios_regionales": [
-    "Uno Entre Ríos",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Bancarios en Entre Ríos no atenderán al público de 11 a 13, el 21",
-     "url": "https://www.unoentrerios.com.ar/la-provincia/bancarios-rios-no-atenderan-al-publico-11-13-el-21-n10297840.html",
-     "medio": "Uno Entre Ríos",
-     "fecha": "2026-12-16T12:24:55+00:00"
-    },
-    {
-     "titulo": "Los bancarios acatarán el paro de la CGT del lunes 21 y atenderán solo hasta las 13",
-     "url": "https://www.infoban.com.ar/16/12/2026/los-bancarios-acataran-el-paro-de-la-cgt-del-lunes-21-y-atenderan-solo-hasta-las-13/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T14:25:40+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "La Gaceta (Tucumán)",
-   "primera_hora": "2026-12-16T10:21+00:00",
-   "medios_regionales": [
-    "La Gaceta (Tucumán)",
-    "Río Negro"
-   ],
-   "notas": [
-    {
-     "titulo": "Hallazgo histórico en La Rioja: completan el esqueleto del \"abuelo de los dinosaurios\"",
-     "url": "https://www.lagaceta.com.ar/nota/1167227/sociedad/hallazgo-historico-rioja-completan-esqueleto-abuelo-dinosaurios.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-16T10:21:00+00:00"
-    },
-    {
-     "titulo": "Hallan en La Rioja el esqueleto más completo del «abuelo de los dinosaurios»: medía un metro y cazaba de noche",
-     "url": "https://www.rionegro.com.ar/sociedad/hallan-en-la-rioja-el-esqueleto-mas-completo-del-abuelo-de-los-dinosaurios-media-un-metro-y-cazaba-de-noche-4838609/",
-     "medio": "Río Negro",
-     "fecha": "2026-12-16T13:52:45+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
-   "region": "buenos-aires",
-   "tema": "General",
-   "ejes": [
-    "local"
-   ],
-   "primer_medio": "Zona Norte Diario",
-   "primera_hora": "2026-12-16T10:11+00:00",
-   "medios_regionales": [
-    "Zona Norte Diario",
-    "InfoBAN (zona norte)"
-   ],
-   "notas": [
-    {
-     "titulo": "Don Torcuato: detuvieron a un hombre que le robó el celular a una persona desvanecida en la vía pública",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/don-torcuato-detuvieron-a-un-hombre-que-le-robo-el-celular-a-una-persona-desvanecida-en-la-via-publica/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T10:11:00+00:00"
-    },
-    {
-     "titulo": "Un hombre le robó el celular a una persona desvanecida en Don Torcuato: fue detectado por las cámaras y detenido",
-     "url": "https://www.infoban.com.ar/16/12/2026/un-hombre-le-robo-el-celular-a-una-persona-desvanecida-en-don-torcuato-fue-detectado-por-las-camaras-y-detenido/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T12:23:37+00:00"
     }
    ],
    "avisado": false
