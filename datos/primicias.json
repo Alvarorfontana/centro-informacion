@@ -1,7 +1,67 @@
 {
- "generado": "2026-12-19T01:16:38+00:00",
+ "generado": "2026-12-19T08:01:32+00:00",
  "ventana_horas": 24,
  "primicias": [
+  {
+   "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "latinoamerica",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-18T22:47+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDlyV3p0Y1o5VzNmZGRLc0ZFNXh6WDBNTjRPUno2bUNpTGpLSDljRFVZTG9YbGhUSWNJZ1BtY1NLc3lURUJiX0k0WlVZQ2JOSFRVbUxCSnlNcHZWd0twOExCRDZIaWJoN3JpRHpIMmh3RU1tVDh3UTRfNjRTTVczWS1HdXJjNGluSEp0SzF4eFBRbDlJcXllWE9lZ3ExOF9JNjJnTUhyRE5MMzJVeklCbE80Q2pkS3BQN2pWUEF2ZFZxMGsxMjNB?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T22:47:02+00:00"
+    },
+    {
+     "titulo": "Por intervención de la Defensoría del Pueblo declaran emergencia ambiental en Cateura",
+     "url": "https://www.diarionorte.com/338568-por-intervencion-de-la-defensoria-del-pueblo-declaran-emergencia-ambiental-en-cateura",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T23:37:20+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La mitad de los hogares argentinos recurre a sus ahorros, préstamos o ayuda para llegar a fin de mes",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-18T21:32+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "La mitad de los hogares argentinos recurre a sus ahorros, préstamos o ayuda para llegar a fin de mes",
+     "url": "https://www.infoban.com.ar/18/12/2026/la-mitad-de-los-hogares-argentinos-recurre-a-sus-ahorros-prestamos-o-ayuda-para-llegar-a-fin-de-mes/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-18T21:32:15+00:00"
+    },
+    {
+     "titulo": "La mitad de los hogares argentinos gasta sus ahorros, vende pertenencias o pide ayuda para llegar a fin de mes",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/la-mitad-de-los-hogares-argentinos-gasta-sus-ahorros-vende-pertenencias-o-pide-ayuda-para-llegar-a-fin-de-mes/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-18T22:12:08+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
    "region": "cuyo",
@@ -30,74 +90,6 @@
     }
    ],
    "avisado": false
-  },
-  {
-   "titulo": "Alerta naranja por tormentas para este viernes 18 de diciembre en la ciudad de Formosa",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "Formosa (prensa local)",
-   "primera_hora": "2026-12-18T03:00+00:00",
-   "medios_regionales": [
-    "Formosa (prensa local)",
-    "El Litoral (Corrientes)",
-    "La Gaceta (Tucumán)",
-    "El Territorio (Misiones)"
-   ],
-   "notas": [
-    {
-     "titulo": "Alerta naranja por tormentas para este viernes 18 de diciembre en la ciudad de Formosa",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTlNyNUIwX2MtaXI2N1IyMldEOGRqOUdueFI3VW82aEs5bGZEZzNueXptV1pEYk4wMXotaVNaVkJoeDJlY0JTQWc1SUZ5a2U3Tm14NktybUEzLU9ORWlxbHMtc25PTENocU1Xd2Z5eDlWUTRpSWMzYmRKdHFlOXVaUVk0b0tWWDd2cVlsLUtQTjd2QWJpRmZvTk9YWnBETndxNjctU2RNWlRLeGZ3T1hiVnpUbWlGUHpVNEtLYUpIX213N29OYnc4VUdB0gHeAUFVX3lxTE5SenZyZmFOalNwS0p1UEp0c0Y3OFk3cXpJRTJmcVBldXNyaGJJZjV4UkxYZWZ1WWttRlAwTFBlNWlXenk3ZlM5ZHBqTHlsTXZUR3k2Sll6ZUNUQWNMMmgtSGtvdlZSMFFWTFhIc2xGampZWnFIcHliSVZORHdhYWs2Z01HcGZCUVhSNGw0UHF1YVVrOTFEdjIwbnh3YTlXWjY5MUk3MVgwZFZJbGZhU2ZZQ2dJMUJhb1kyU0ViXzNDTG9qbWtzenJHSWlkTkM5Q05CVGdicFc1bzk4bkduQQ?oc=5",
-     "medio": "Formosa (prensa local)",
-     "fecha": "2026-12-18T03:00:54+00:00"
-    },
-    {
-     "titulo": "Rige una doble alerta roja y naranja por tormentas fuertes en Corrientes hasta el sábado",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-18-16-34-0-rige-una-doble-alerta-roja-y-naranja-por-tormentas-fuertes-en-corrientes-hasta-el-sabado-por-la-manana",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-18T19:34:00+00:00"
-    },
-    {
-     "titulo": "Tras una jornada de agobiante calor, las tormentas llegaron a Tucumán: rige una alerta naranja",
-     "url": "https://www.lagaceta.com.ar/nota/1167636/sociedad/tras-jornada-agobiante-calor-tormentas-llegaron-tucuman-rige-alerta-naranja.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-18T19:43:00+00:00"
-    },
-    {
-     "titulo": "Tormentas fuertes y posible granizo: rige advertencia naranja en Posadas y la región",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdEl5MUFGVzBkT1d3cUN2T3ZIVmxIb2JDczNPNHdjM3UzVURvSG9JcXhYRi1WYThNRGxDOWZxSm13aU50R2xPZ284RUVOV09pYUJBRHdHRXZicWJWQ3QzWEE4NVl0S0s1Zkxidm9qd3FFQ0xZRTNWbFFvSkVyWTlNQnFOS1hHNHNuU2ZrY21oYXRLR1RKY3lOY0YycVJsVUdDVEQwb1BMUlBEQ3pZNUhsUVNCZVNSRUhOSWdQY3JZdHlyTlp0d0x2TGZYbmEwZHZPbnYzZE9NS2Ztd9IB3wFBVV95cUxPSDQ2MU5mNS1xZ1R6MTZDUC00WXZRYy1Fdnc1SXpveHBocWk1RUdXbmNTajFjampLM0pHTWJfN3lNdkIxWTR6dnJkNnVLbzlwc0dXaTZSZTRzT2dLTHd5a20zYnpTRDRkMTNVR2ZuaVFiSTVWQzcyMVhKRDRBNUlJdGpnNjlVVGJTX0Y3czViVnBfTUR5R3BGWjA5cG1hSmVEc1pWWUpMbW1rTlc5YUZ5MFFYd2hvQ1JoWUxqYzZyOVlnUi1ZMWZ0NTdGcXdCZlVxU20tVVZVeGd3VXJ0cU4w?oc=5",
-     "medio": "El Territorio (Misiones)",
-     "fecha": "2026-12-18T21:50:42+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
-   "region": "norte-grande",
-   "tema": "General",
-   "ejes": [],
-   "primer_medio": "El Litoral (Corrientes)",
-   "primera_hora": "2026-12-18T12:30+00:00",
-   "medios_regionales": [
-    "El Litoral (Corrientes)",
-    "La Gaceta (Tucumán)"
-   ],
-   "notas": [
-    {
-     "titulo": "Internaron de urgencia a Carmen Barbieri: qué le pasó",
-     "url": "https://www.ellitoral.com.ar/espectaculos/2026-12-18-9-30-0-internaron-de-urgencia-a-carmen-barbieri-que-le-paso",
-     "medio": "El Litoral (Corrientes)",
-     "fecha": "2026-12-18T12:30:00+00:00"
-    },
-    {
-     "titulo": "Fede Bal dijo que Carmen Barbieri \"se va a quedar internada un par de días\"",
-     "url": "https://www.lagaceta.com.ar/nota/1167604/espectaculos/fede-bal-dijo-carmen-barbieri-se-va-quedar-internada-par-dias.html",
-     "medio": "La Gaceta (Tucumán)",
-     "fecha": "2026-12-18T16:50:00+00:00"
-    }
-   ],
-   "avisado": false
   }
  ],
  "quien_se_adelanta": [
@@ -113,6 +105,66 @@
   }
  ],
  "seguimiento": [
+  {
+   "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
+   "region": "norte-grande",
+   "tema": "General",
+   "ejes": [
+    "latinoamerica",
+    "politica"
+   ],
+   "primer_medio": "Formosa (prensa local)",
+   "primera_hora": "2026-12-18T22:47+00:00",
+   "medios_regionales": [
+    "Formosa (prensa local)",
+    "Diario Norte (Chaco)"
+   ],
+   "notas": [
+    {
+     "titulo": "Por intervención de la Defensoría del Pueblo de Formosa declaran emergencia ambiental en Cateura",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDlyV3p0Y1o5VzNmZGRLc0ZFNXh6WDBNTjRPUno2bUNpTGpLSDljRFVZTG9YbGhUSWNJZ1BtY1NLc3lURUJiX0k0WlVZQ2JOSFRVbUxCSnlNcHZWd0twOExCRDZIaWJoN3JpRHpIMmh3RU1tVDh3UTRfNjRTTVczWS1HdXJjNGluSEp0SzF4eFBRbDlJcXllWE9lZ3ExOF9JNjJnTUhyRE5MMzJVeklCbE80Q2pkS3BQN2pWUEF2ZFZxMGsxMjNB?oc=5",
+     "medio": "Formosa (prensa local)",
+     "fecha": "2026-12-18T22:47:02+00:00"
+    },
+    {
+     "titulo": "Por intervención de la Defensoría del Pueblo declaran emergencia ambiental en Cateura",
+     "url": "https://www.diarionorte.com/338568-por-intervencion-de-la-defensoria-del-pueblo-declaran-emergencia-ambiental-en-cateura",
+     "medio": "Diario Norte (Chaco)",
+     "fecha": "2026-12-18T23:37:20+00:00"
+    }
+   ],
+   "avisado": false
+  },
+  {
+   "titulo": "La mitad de los hogares argentinos recurre a sus ahorros, préstamos o ayuda para llegar a fin de mes",
+   "region": "buenos-aires",
+   "tema": "Energía",
+   "ejes": [
+    "bolsillo",
+    "estadisticas"
+   ],
+   "primer_medio": "InfoBAN (zona norte)",
+   "primera_hora": "2026-12-18T21:32+00:00",
+   "medios_regionales": [
+    "InfoBAN (zona norte)",
+    "Zona Norte Diario"
+   ],
+   "notas": [
+    {
+     "titulo": "La mitad de los hogares argentinos recurre a sus ahorros, préstamos o ayuda para llegar a fin de mes",
+     "url": "https://www.infoban.com.ar/18/12/2026/la-mitad-de-los-hogares-argentinos-recurre-a-sus-ahorros-prestamos-o-ayuda-para-llegar-a-fin-de-mes/",
+     "medio": "InfoBAN (zona norte)",
+     "fecha": "2026-12-18T21:32:15+00:00"
+    },
+    {
+     "titulo": "La mitad de los hogares argentinos gasta sus ahorros, vende pertenencias o pide ayuda para llegar a fin de mes",
+     "url": "https://www.zonanortediario.com.ar/18/12/2026/la-mitad-de-los-hogares-argentinos-gasta-sus-ahorros-vende-pertenencias-o-pide-ayuda-para-llegar-a-fin-de-mes/",
+     "medio": "Zona Norte Diario",
+     "fecha": "2026-12-18T22:12:08+00:00"
+    }
+   ],
+   "avisado": false
+  },
   {
    "titulo": "Cayó el consumo de la carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
    "region": "cuyo",
@@ -1003,33 +1055,6 @@
      "url": "https://www.infoban.com.ar/16/12/2026/un-hombre-le-robo-el-celular-a-una-persona-desvanecida-en-don-torcuato-fue-detectado-por-las-camaras-y-detenido/",
      "medio": "InfoBAN (zona norte)",
      "fecha": "2026-12-16T12:23:37+00:00"
-    }
-   ],
-   "avisado": false
-  },
-  {
-   "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
-   "region": "buenos-aires",
-   "tema": "Sociedad",
-   "ejes": [],
-   "primer_medio": "InfoBAN (zona norte)",
-   "primera_hora": "2026-12-16T02:22+00:00",
-   "medios_regionales": [
-    "InfoBAN (zona norte)",
-    "Zona Norte Diario"
-   ],
-   "notas": [
-    {
-     "titulo": "Fuga de un instituto de menores en Pablo Nogués: escaparon 12 adolescentes y buscan a nueve",
-     "url": "https://www.infoban.com.ar/15/12/2026/fuga-de-un-instituto-de-menores-en-pablo-nogues-escaparon-12-adolescentes-y-buscan-a-nueve/",
-     "medio": "InfoBAN (zona norte)",
-     "fecha": "2026-12-16T02:22:23+00:00"
-    },
-    {
-     "titulo": "Fuga masiva en un instituto de menores de Pablo Nogués: escaparon 12 adolescentes y nueve siguen prófugos",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/fuga-masiva-en-un-instituto-de-menores-de-pablo-nogues-escaparon-12-adolescentes-y-nueve-siguen-profugos/",
-     "medio": "Zona Norte Diario",
-     "fecha": "2026-12-16T10:06:00+00:00"
     }
    ],
    "avisado": false

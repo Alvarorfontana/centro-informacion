@@ -1,57 +1,6 @@
 {
- "generado": "2026-12-19T01:16:37+00:00",
+ "generado": "2026-12-19T08:01:32+00:00",
  "ventana_horas": 4,
  "min_medios": 4,
- "urgentes": [
-  {
-   "titulo": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
-   "n_medios": 5,
-   "paises": [
-    "España",
-    "Estados Unidos",
-    "Francia",
-    "Reino Unido"
-   ],
-   "region": null,
-   "tema": "General",
-   "ejes": [
-    "internacional",
-    "politica"
-   ],
-   "desde": "2026-12-18T23:10:14+00:00",
-   "avisado": false,
-   "notas": [
-    {
-     "titulo": "Luigi Mangione es sentenciado a 35 años de prisión",
-     "url": "https://www.nytimes.com/es/2026/12/18/espanol/estados-unidos/luigi-mangione-condena-prision.html",
-     "medio": "NYT en Español",
-     "fecha": "2026-12-18T22:45:19+00:00"
-    },
-    {
-     "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
-     "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
-     "medio": "BBC Mundo",
-     "fecha": "2026-12-18T22:39:19+00:00"
-    },
-    {
-     "titulo": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
-     "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
-     "medio": "France 24 Español",
-     "fecha": "2026-12-18T21:32:43+00:00"
-    },
-    {
-     "titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
-     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-     "medio": "Europa Press",
-     "fecha": "2026-12-18T21:29:13+00:00"
-    },
-    {
-     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-     "medio": "El País · América",
-     "fecha": "2026-12-18T21:27:57+00:00"
-    }
-   ]
-  }
- ]
+ "urgentes": []
 }
